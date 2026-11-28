@@ -491,7 +491,7 @@
         ]
       },
       "47": {
-        "total": 1,
+        "total": 3,
         "components": [
           {
             "stat": "minutes",
@@ -504,6 +504,12 @@
             "name": "Yellow cards",
             "value": 1,
             "points": -1
+          },
+          {
+            "stat": "defensive_contribution",
+            "name": "Defensive Contribution",
+            "value": 12,
+            "points": 2
           }
         ]
       },
@@ -1475,5 +1481,5 @@
       }
     }
   },
-  "generatedAt": "2026-11-28T19:21:01.637Z"
+  "generatedAt": "2026-11-28T19:22:11.547Z"
 }
