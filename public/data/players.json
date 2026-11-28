@@ -485,28 +485,6 @@
       "positionRank": 4
     },
     {
-      "id": 346,
-      "name": "Calvert-Lewin",
-      "position": "FWD",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 177815,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-05T18:30:07.960444Z",
-      "points": 56,
-      "ppg": 4.7,
-      "goals": 5,
-      "assists": 2,
-      "cleanSheets": 6,
-      "bonus": 9,
-      "positionRank": 6
-    },
-    {
       "id": 60,
       "name": "Hill",
       "position": "DEF",
@@ -571,6 +549,28 @@
       "cleanSheets": 4,
       "bonus": 3,
       "positionRank": 7
+    },
+    {
+      "id": 346,
+      "name": "Calvert-Lewin",
+      "position": "FWD",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 177815,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-05T18:30:07.960444Z",
+      "points": 55,
+      "ppg": 4.6,
+      "goals": 5,
+      "assists": 2,
+      "cleanSheets": 6,
+      "bonus": 8,
+      "positionRank": 6
     },
     {
       "id": 399,
@@ -1563,6 +1563,28 @@
       "positionRank": 35
     },
     {
+      "id": 331,
+      "name": "Gudmundsson",
+      "position": "DEF",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 243526,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-08T12:30:09.622622Z",
+      "points": 40,
+      "ppg": 4,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 4,
+      "bonus": 2,
+      "positionRank": 27
+    },
+    {
       "id": 26,
       "name": "Havertz",
       "position": "FWD",
@@ -1627,28 +1649,6 @@
       "cleanSheets": 4,
       "bonus": 2,
       "positionRank": 10
-    },
-    {
-      "id": 331,
-      "name": "Gudmundsson",
-      "position": "DEF",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 243526,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-08T12:30:09.622622Z",
-      "points": 39,
-      "ppg": 3.9,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 4,
-      "bonus": 1,
-      "positionRank": 28
     },
     {
       "id": 388,
@@ -1736,7 +1736,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 3,
-      "positionRank": 27
+      "positionRank": 28
     },
     {
       "id": 277,
@@ -14853,5 +14853,5 @@
     "bonus": 9,
     "positionRank": 1
   },
-  "generatedAt": "2026-11-28T16:54:08.360Z"
+  "generatedAt": "2026-11-28T16:57:34.846Z"
 }
