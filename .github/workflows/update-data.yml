@@ -57,18 +57,31 @@ on:
     # that window at least once.
     - cron: '0 */3 * * *'
   workflow_dispatch:
+    inputs:
+      watch:
+        description: 'If a match is near or live, stay open and poll every minute'
+        type: boolean
+        default: true
 
-# Never let two runs commit over each other.
+# Never let two runs commit over each other. A watching job holds this group
+# for hours; anything that fires meanwhile waits as the single pending run
+# (GitHub cancels older pending ones), which is fine — the watcher is already
+# fetching.
 concurrency:
   group: update-data
   cancel-in-progress: false
 
 permissions:
   contents: write
+  # To dispatch its own successor when a watch hits the job time limit
+  # mid-matchday. A workflow_dispatch made with GITHUB_TOKEN does start a new
+  # run (it is one of the two events exempt from the no-recursion rule).
+  actions: write
 
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
 
@@ -77,35 +90,46 @@ jobs:
           node-version: '24'
           cache: npm
 
-      # Three kinds of scheduled trigger, three different questions. A
-      # matchday cron asks the fixture list whether a kickoff is near, and
-      # if so stays open afterwards to poll every minute (`watch`). The
-      # morning-after crons ask whether a gameweek confirms today. Everything
-      # else — the press-day window, the heartbeat, a push, a manual run —
-      # always runs once, same as before.
+      # Decided by the clock and the fixture list, not by which cron fired.
+      # GitHub delivers these crons hours late or drops them outright (28 Nov
+      # 2026: the 07:45 cron arrived at 16:23 with two games in progress, and
+      # not one of the ~60 matchday crons arrived at all), so the old rule —
+      # "only a matchday cron may watch" — threw away the few runs that did
+      # turn up during a match. Now any scheduled run, or a manual one, that
+      # finds a match in its window polls, and one that finds a kickoff
+      # within 5 hours waits for it instead of hoping the next cron is on
+      # time.
+      #
+      # When nothing is near, the cron still matters: matchday crons do
+      # nothing, reveal-window crons ask whether a gameweek confirms today,
+      # and everything else (press days, heartbeat) runs once.
       - name: Is this worth running?
         id: gate
         run: |
+          plan=$(node scripts/watch-plan.mjs 300)
+          echo "Watch plan: $plan"
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.watch }}" = "true" ]; then
+            [ "$plan" != "idle" ] && watch=true || watch=false
+          else
+            watch=false
+          fi
+          echo "watch=$watch" >> "$GITHUB_OUTPUT"
+          if [ "$plan" = "poll" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           case "${{ github.event.schedule }}" in
             "*/15 10-23 * * 6,0"|"*/15 16-23 * * 1-5")
-              if node scripts/is-match-window.mjs; then
-                echo "run=true" >> "$GITHUB_OUTPUT"
-                echo "watch=true" >> "$GITHUB_OUTPUT"
-              else
-                echo "run=false" >> "$GITHUB_OUTPUT"
-                echo "watch=false" >> "$GITHUB_OUTPUT"
-              fi
+              echo "run=false" >> "$GITHUB_OUTPUT"
               ;;
             "2 8 * * *"|"2 9 * * *"|"45 7 * * *"|"*/15 8-10 * * *"|"*/30 11-14 * * *"| \
             "2 23 * * *"|"2 0 * * *"|"*/15 22,23 * * *"|"*/15 0,1 * * *")
-              echo "watch=false" >> "$GITHUB_OUTPUT"
               node scripts/is-reveal-morning.mjs \
                 && echo "run=true" >> "$GITHUB_OUTPUT" \
                 || echo "run=false" >> "$GITHUB_OUTPUT"
               ;;
             *)
               echo "run=true" >> "$GITHUB_OUTPUT"
-              echo "watch=false" >> "$GITHUB_OUTPUT"
               ;;
           esac
 
@@ -114,7 +138,7 @@ jobs:
       # and carries the framing over unchanged without it, so a broken
       # lockfile or registry can never stop the scores updating.
       - name: Install
-        if: steps.gate.outputs.run == 'true'
+        if: steps.gate.outputs.run == 'true' || steps.gate.outputs.watch == 'true'
         run: npm ci --ignore-scripts=false || echo "Install failed; scores will still update, framing will not."
         continue-on-error: true
 
@@ -128,37 +152,13 @@ jobs:
       #
       # Data lives at raw.githubusercontent.com now, not baked into the Pages
       # build (see src/data.tsx), so this commit is the whole publish — no
-      # deploy dispatch follows it any more. That used to be the fragile part:
-      # a workflow's own push cannot trigger another workflow, so deploy was
-      # dispatched by hand, which fought Pages' own "cancel whatever is still
-      # in flight" behaviour, which needed a skip-if-in-flight workaround that
-      # only self-corrects if another change-worthy push follows. A commit
-      # here is now the entire mechanism — nothing left to skip or get
-      # cancelled.
+      # deploy dispatch follows it.
       - name: Commit if anything changed
         if: steps.gate.outputs.run == 'true'
         run: |
-          if [ -z "$(git status --porcelain public/data)" ]; then
-            echo "No change."
-            exit 0
-          fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/data
-          git commit -m "Update league data"
-          # A scheduled run can race a push; rebase and retry rather than
-          # fail. A failed rebase leaves the tree mid-conflict, so each retry
-          # aborts any stuck rebase first — otherwise a genuine conflict (two
-          # runs touching the same file in the same minute, not just a clean
-          # fast-forward) fails identically on every attempt with "unmerged
-          # files" rather than actually retrying the pull.
-          for attempt in 1 2 3; do
-            git rebase --abort 2>/dev/null || true
-            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push && exit 0
-            echo "Push attempt $attempt failed, retrying..."
-            sleep 5
-          done
-          exit 1
+          scripts/commit-data.sh
 
       # Runs on every trigger, gated or not — a quiet gate is exactly the
       # case a silently-dead schedule would also produce, so this cannot
@@ -167,44 +167,42 @@ jobs:
       - name: Guard — the data cannot go quiet mid-season
         run: node scripts/check-data-freshness.mjs
 
-      # Only a matchday cron that found a fixture near kickoff reaches here.
-      # The step above already did one fetch; this one checks whether that
-      # fetch actually found something in progress, and if so keeps the job
-      # open, polling every 60 seconds, until nothing is live or four hours
-      # pass (GitHub's own 6-hour job limit is the backstop beyond that). A
-      # manual dispatch or a code push never watches, even mid-match — this
-      # is deliberately scoped to the scheduled matchday trigger alone, so a
-      # manual run for testing never accidentally holds a runner open for
-      # hours.
-      - name: Watch while a match is live
+      # Stays open while the plan is poll or wait: fetches every minute while
+      # a match is in its window, every 15 minutes while waiting for the next
+      # one (which also keeps the heartbeat and any reveal going while this
+      # job holds the concurrency group). Stops when the plan goes idle.
+      #
+      # GitHub kills a job at 6 hours, and a Saturday runs 12:20-20:10. So at
+      # 320 minutes, if a match is still near, this dispatches its own
+      # successor (it queues behind this run) instead of trusting a cron to
+      # pick up the second half of the day.
+      - name: Watch while a match is near or live
         if: steps.gate.outputs.watch == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for i in $(seq 1 240); do
-            if ! node scripts/is-match-live.mjs; then
-              echo "Nothing live; stopping the watch after $((i - 1)) extra minute(s)."
+          start=$(date +%s)
+          if [ "${{ steps.gate.outputs.run }}" = "true" ]; then last_fetch=$start; else last_fetch=0; fi
+          while :; do
+            plan=$(node scripts/watch-plan.mjs 300)
+            elapsed=$(( ($(date +%s) - start) / 60 ))
+            if [ "$plan" = "idle" ]; then
+              echo "Nothing near; stopping the watch after ${elapsed} minute(s)."
               break
             fi
+            if [ "$elapsed" -ge 320 ]; then
+              echo "Plan is still '$plan' at the time limit; handing over to a fresh run."
+              gh workflow run update-data.yml --ref "${GITHUB_REF_NAME}" -f watch=true \
+                || echo "::warning::Hand-over dispatch failed; the next cron will have to pick this up."
+              break
+            fi
+            [ "$plan" = "poll" ] && interval=60 || interval=900
             sleep 60
-            node scripts/fetch-data.mjs || echo "Fetch failed this minute; trying again next minute."
-            if [ -z "$(git status --porcelain public/data)" ]; then
-              echo "No change this minute."
-              continue
-            fi
-            git add public/data
-            git commit -m "Update league data"
-            pushed=false
-            for attempt in 1 2 3; do
-              git rebase --abort 2>/dev/null || true
-              if git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push; then
-                pushed=true
-                break
-              fi
-              echo "Push attempt $attempt failed, retrying..."
-              sleep 5
-            done
-            if [ "$pushed" != "true" ]; then
-              echo "Could not push after 3 attempts; the commit stays local and will go out with next minute's push."
-            fi
+            if [ $(( $(date +%s) - last_fetch )) -lt "$interval" ]; then continue; fi
+            last_fetch=$(date +%s)
+            echo "--- $(date -u +%H:%M) ($plan)"
+            node scripts/fetch-data.mjs || { echo "Fetch failed; trying again next time."; continue; }
+            scripts/commit-data.sh || echo "Push failed; the commit goes out with the next successful push."
           done
