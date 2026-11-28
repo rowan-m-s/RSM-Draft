@@ -138,7 +138,7 @@
         "starter": true,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 0
+        "points": 7
       },
       {
         "element": 31,
@@ -202,7 +202,7 @@
         "starter": true,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 0
+        "points": 3
       },
       {
         "element": 465,
@@ -284,7 +284,7 @@
         "starter": true,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 0
+        "points": 6
       },
       {
         "element": 387,
@@ -390,7 +390,7 @@
         "starter": true,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 0
+        "points": 5
       },
       {
         "element": 60,
@@ -406,7 +406,7 @@
         "starter": true,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 0
+        "points": 12
       },
       {
         "element": 16,
@@ -454,7 +454,7 @@
         "starter": true,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 0
+        "points": 12
       },
       {
         "element": 401,
@@ -520,7 +520,7 @@
         "starter": true,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 0
+        "points": 8
       },
       {
         "element": 230,
@@ -536,7 +536,7 @@
         "starter": true,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 0
+        "points": 10
       },
       {
         "element": 154,
@@ -576,7 +576,7 @@
         "starter": true,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 0
+        "points": 8
       },
       {
         "element": 26,
@@ -592,7 +592,7 @@
         "starter": false,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 0
+        "points": 2
       },
       {
         "element": 10,
@@ -658,7 +658,7 @@
         "starter": true,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 0
+        "points": 3
       },
       {
         "element": 13,
@@ -690,7 +690,7 @@
         "starter": true,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 0
+        "points": 2
       },
       {
         "element": 379,
@@ -738,7 +738,7 @@
         "starter": false,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 0
+        "points": 1
       }
     ],
     "wood": [
@@ -796,7 +796,7 @@
         "starter": true,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 0
+        "points": 4
       },
       {
         "element": 286,
@@ -992,7 +992,7 @@
         "starter": true,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 0
+        "points": 7
       },
       {
         "element": 356,
@@ -1024,7 +1024,7 @@
         "starter": true,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 0
+        "points": 9
       },
       {
         "element": 525,
@@ -1040,7 +1040,7 @@
         "starter": true,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 0
+        "points": 1
       },
       {
         "element": 15,
@@ -1146,7 +1146,7 @@
         "starter": true,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 0
+        "points": 8
       },
       {
         "element": 34,
@@ -1178,7 +1178,7 @@
         "starter": true,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 0
+        "points": 6
       },
       {
         "element": 591,
@@ -1284,7 +1284,7 @@
         "starter": true,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 0
+        "points": 1
       },
       {
         "element": 47,
@@ -1852,10 +1852,10 @@
       "clubShort": "BRE",
       "clubCode": 94,
       "photoCode": 75115,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null
+      "status": "d",
+      "chanceOfPlaying": 75,
+      "news": "Ankle injury - 75% chance of playing",
+      "newsAdded": "2026-11-28T16:30:05.448452Z"
     },
     "109": {
       "name": "Verbruggen",
@@ -2464,10 +2464,10 @@
       "clubShort": "LEE",
       "clubCode": 2,
       "photoCode": 226182,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null
+      "status": "s",
+      "chanceOfPlaying": 0,
+      "news": "Suspended until 5 Dec",
+      "newsAdded": "2026-11-28T16:30:05.673310Z"
     },
     "331": {
       "name": "Gudmundsson",
@@ -2824,9 +2824,9 @@
       "clubShort": "MUN",
       "clubCode": 1,
       "photoCode": 141746,
-      "status": "d",
+      "status": "a",
       "chanceOfPlaying": 75,
-      "news": "Illness - 75% chance of playing",
+      "news": null,
       "newsAdded": "2026-11-27T13:00:06.141043Z"
     },
     "427": {
@@ -3334,5 +3334,5 @@
       "newsAdded": null
     }
   },
-  "generatedAt": "2026-11-28T11:14:51.238Z"
+  "generatedAt": "2026-11-28T16:54:08.360Z"
 }

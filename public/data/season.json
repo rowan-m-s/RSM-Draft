@@ -3,9 +3,9 @@
     {
       "key": "wood",
       "rank": 1,
-      "total": 548,
-      "gw": 12,
-      "month": 102,
+      "total": 552,
+      "gw": 16,
+      "month": 106,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -20,9 +20,9 @@
     {
       "key": "bennett",
       "rank": 2,
-      "total": 527,
-      "gw": 0,
-      "month": 101,
+      "total": 532,
+      "gw": 5,
+      "month": 106,
       "kochCount": 0,
       "motmCount": 1,
       "forfeits": 0,
@@ -37,9 +37,9 @@
     {
       "key": "paddy",
       "rank": 3,
-      "total": 503,
-      "gw": 2,
-      "month": 84,
+      "total": 529,
+      "gw": 28,
+      "month": 110,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -47,7 +47,7 @@
       "balance": 5,
       "topPerformer": {
         "playerName": "Muharemović",
-        "points": 58,
+        "points": 66,
         "managerKey": "paddy"
       }
     },
@@ -71,9 +71,9 @@
     {
       "key": "jason",
       "rank": 5,
-      "total": 472,
-      "gw": 9,
-      "month": 81,
+      "total": 489,
+      "gw": 26,
+      "month": 98,
       "kochCount": 2,
       "motmCount": 0,
       "forfeits": 10,
@@ -103,11 +103,28 @@
       }
     },
     {
-      "key": "wallis",
+      "key": "jls",
       "rank": 7,
-      "total": 436,
-      "gw": 0,
-      "month": 88,
+      "total": 443,
+      "gw": 29,
+      "month": 104,
+      "kochCount": 3,
+      "motmCount": 0,
+      "forfeits": 15,
+      "potsWon": 0,
+      "balance": -15,
+      "topPerformer": {
+        "playerName": "João Pedro",
+        "points": 47,
+        "managerKey": "jls"
+      }
+    },
+    {
+      "key": "wallis",
+      "rank": 8,
+      "total": 442,
+      "gw": 6,
+      "month": 94,
       "kochCount": 2,
       "motmCount": 0,
       "forfeits": 10,
@@ -121,10 +138,10 @@
     },
     {
       "key": "ollie",
-      "rank": 8,
-      "total": 427,
-      "gw": 4,
-      "month": 76,
+      "rank": 9,
+      "total": 428,
+      "gw": 5,
+      "month": 77,
       "kochCount": 1,
       "motmCount": 0,
       "forfeits": 5,
@@ -137,28 +154,11 @@
       }
     },
     {
-      "key": "jls",
-      "rank": 9,
-      "total": 414,
-      "gw": 0,
-      "month": 75,
-      "kochCount": 3,
-      "motmCount": 0,
-      "forfeits": 15,
-      "potsWon": 0,
-      "balance": -15,
-      "topPerformer": {
-        "playerName": "João Pedro",
-        "points": 47,
-        "managerKey": "jls"
-      }
-    },
-    {
       "key": "dj",
       "rank": 10,
-      "total": 409,
-      "gw": 0,
-      "month": 63,
+      "total": 423,
+      "gw": 14,
+      "month": 77,
       "kochCount": 2,
       "motmCount": 0,
       "forfeits": 10,
@@ -166,16 +166,16 @@
       "balance": -10,
       "topPerformer": {
         "playerName": "Schade",
-        "points": 47,
+        "points": 53,
         "managerKey": "dj"
       }
     },
     {
       "key": "kellett",
       "rank": 11,
-      "total": 402,
-      "gw": 1,
-      "month": 44,
+      "total": 412,
+      "gw": 11,
+      "month": 54,
       "kochCount": 1,
       "motmCount": 0,
       "forfeits": 5,
@@ -195,7 +195,7 @@
     "keys": [
       "wood"
     ],
-    "total": 548,
+    "total": 552,
     "since": 4,
     "sinceByKey": {
       "wood": 4
@@ -205,7 +205,7 @@
     "displaced": "paddy",
     "changed": false
   },
-  "generatedAt": "2026-11-28T11:14:51.238Z",
+  "generatedAt": "2026-11-28T16:54:08.360Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
@@ -253,7 +253,7 @@
       "jls": 248875,
       "paddy": 219847,
       "bennett": 219168,
-      "wood": 444102,
+      "wood": 141746,
       "rowan": 222531,
       "jason": 184029,
       "dj": 437730,
