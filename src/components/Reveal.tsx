@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { CardImage } from './Img'
+import motmGraphics from '../config/motm-graphics.json'
 import { money } from '../lib/season'
 import { asset } from '../lib/assets'
 import { TICKER_LOOP_GAP_MS, TOTAL_MS as KOCH_TOTAL_MS } from '../lib/kochTimeline'
@@ -57,6 +58,8 @@ interface RevealItem {
   /** Which graphic set, per manager. */
   setFor: (key: ManagerKey) => 'koch' | 'motm'
   playerCodeFor?: (key: ManagerKey) => number | null
+  /** A one-off graphic for this award (motm-graphics.json), else null. */
+  variantFor?: (key: ManagerKey) => string | null
   label: string
   /** The manager's MVP for the period, on the MOTM card and ticker. */
   mvp?: { playerName: string; points: number } | null
@@ -116,6 +119,8 @@ export function confirmedAwards(data: Dataset): RevealItem[] {
       managerKeys: month.winnerKeys,
       points: month.totals[month.winnerKeys[0]] ?? 0,
       setFor: () => 'motm',
+      variantFor: (key) =>
+        (motmGraphics as Record<string, Record<string, string>>)[month.id]?.[key] ? month.id : null,
       label: `Manager of the Month · ${month.label}`,
       mvp: month.topPerformerByManager?.[month.winnerKeys[0]] ?? null,
       money: `${money(month.potPerWinner)} won`,
@@ -348,6 +353,7 @@ function MotmContent({
               <CardImage
                 set={item.setFor(key)}
                 playerCode={item.playerCodeFor?.(key) ?? null}
+                variant={item.variantFor?.(key) ?? null}
                 managerKey={key}
                 alt={`${nameOf(key)}, ${item.label}`}
                 className="sting-el sting-el-1 aspect-square w-[74vw] max-w-[350px] shrink-0 sm:w-96 sm:max-w-none"
@@ -487,6 +493,7 @@ function KochContent({ item, names, nameOf }: { item: RevealItem; names: string;
               key={key}
               set={item.setFor(key)}
               playerCode={item.playerCodeFor?.(key) ?? null}
+              variant={item.variantFor?.(key) ?? null}
               managerKey={key}
               alt={`${nameOf(key)}, ${item.label}`}
               className="aspect-square w-[74vw] max-w-[350px] shrink-0 sm:w-96 sm:max-w-none"
