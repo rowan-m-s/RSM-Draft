@@ -1098,7 +1098,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 3,
-      "positionRank": 19
+      "positionRank": 18
     },
     {
       "id": 449,
@@ -1142,7 +1142,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 18
+      "positionRank": 17
     },
     {
       "id": 555,
@@ -1431,6 +1431,28 @@
       "positionRank": 23
     },
     {
+      "id": 268,
+      "name": "King",
+      "position": "MID",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 577725,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-07T20:00:09.169385Z",
+      "points": 45,
+      "ppg": 3.8,
+      "goals": 2,
+      "assists": 2,
+      "cleanSheets": 6,
+      "bonus": 3,
+      "positionRank": 29
+    },
+    {
       "id": 529,
       "name": "Roefs",
       "position": "GKP",
@@ -1484,10 +1506,10 @@
       "teamId": 5,
       "photoCode": 83299,
       "owner": "kellett",
-      "status": "a",
+      "status": "d",
       "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-22T09:30:09.629652Z",
+      "news": "Unspecified injury - 75% chance of playing",
+      "newsAdded": "2026-11-29T14:30:05.705898Z",
       "points": 42,
       "ppg": 4.2,
       "goals": 1,
@@ -1495,28 +1517,6 @@
       "cleanSheets": 5,
       "bonus": 1,
       "positionRank": 26
-    },
-    {
-      "id": 268,
-      "name": "King",
-      "position": "MID",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 577725,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-07T20:00:09.169385Z",
-      "points": 42,
-      "ppg": 3.5,
-      "goals": 2,
-      "assists": 1,
-      "cleanSheets": 6,
-      "bonus": 3,
-      "positionRank": 32
     },
     {
       "id": 250,
@@ -2619,6 +2619,28 @@
       "positionRank": 80
     },
     {
+      "id": 271,
+      "name": "Muniz",
+      "position": "FWD",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 244042,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 27,
+      "ppg": 2.7,
+      "goals": 3,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 5,
+      "positionRank": 18
+    },
+    {
       "id": 499,
       "name": "Pedro Porro",
       "position": "DEF",
@@ -2682,7 +2704,7 @@
       "assists": 0,
       "cleanSheets": 6,
       "bonus": 0,
-      "positionRank": 19
+      "positionRank": 20
     },
     {
       "id": 123,
@@ -2726,7 +2748,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 3,
-      "positionRank": 18
+      "positionRank": 19
     },
     {
       "id": 467,
@@ -2836,7 +2858,7 @@
       "assists": 2,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 20
+      "positionRank": 21
     },
     {
       "id": 398,
@@ -2968,7 +2990,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 21
+      "positionRank": 22
     },
     {
       "id": 553,
@@ -2991,28 +3013,6 @@
       "cleanSheets": 1,
       "bonus": 3,
       "positionRank": 23
-    },
-    {
-      "id": 271,
-      "name": "Muniz",
-      "position": "FWD",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 244042,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 22,
-      "ppg": 2.2,
-      "goals": 2,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 4,
-      "positionRank": 22
     },
     {
       "id": 492,
@@ -3668,13 +3668,13 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-08-22T17:30:07.668197Z",
-      "points": 50,
-      "ppg": 4.2,
+      "points": 49,
+      "ppg": 4.1,
       "goals": 1,
       "assists": 0,
       "cleanSheets": 5,
-      "bonus": 3,
-      "positionRank": 17
+      "bonus": 2,
+      "positionRank": 19
     },
     {
       "id": 338,
@@ -3696,7 +3696,7 @@
       "assists": 3,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 29
+      "positionRank": 30
     },
     {
       "id": 95,
@@ -3718,7 +3718,7 @@
       "assists": 4,
       "cleanSheets": 4,
       "bonus": 5,
-      "positionRank": 30
+      "positionRank": 31
     },
     {
       "id": 261,
@@ -3740,7 +3740,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 7,
-      "positionRank": 31
+      "positionRank": 32
     },
     {
       "id": 264,
@@ -4535,28 +4535,6 @@
       "positionRank": 71
     },
     {
-      "id": 579,
-      "name": "Charles",
-      "position": "MID",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 463210,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 30,
-      "ppg": 2.5,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 4,
-      "bonus": 1,
-      "positionRank": 73
-    },
-    {
       "id": 176,
       "name": "Dasilva",
       "position": "DEF",
@@ -4645,6 +4623,28 @@
       "positionRank": 52
     },
     {
+      "id": 579,
+      "name": "Charles",
+      "position": "MID",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 463210,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 29,
+      "ppg": 2.4,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 0,
+      "positionRank": 75
+    },
+    {
       "id": 313,
       "name": "Clarke",
       "position": "MID",
@@ -4664,7 +4664,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 74
+      "positionRank": 73
     },
     {
       "id": 595,
@@ -4708,7 +4708,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 75
+      "positionRank": 74
     },
     {
       "id": 161,
@@ -6348,10 +6348,10 @@
       "teamId": 17,
       "photoCode": 636852,
       "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
+      "status": "d",
+      "chanceOfPlaying": 75,
+      "news": "Illness - 75% chance of playing",
+      "newsAdded": "2026-11-29T14:30:05.969253Z",
       "points": 14,
       "ppg": 1.6,
       "goals": 0,
@@ -7558,10 +7558,10 @@
       "teamId": 17,
       "photoCode": 613221,
       "owner": null,
-      "status": "a",
+      "status": "d",
       "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-23T14:30:10.429365Z",
+      "news": "Unspecified injury - 75% chance of playing",
+      "newsAdded": "2026-11-29T14:30:06.094566Z",
       "points": 8,
       "ppg": 1.3,
       "goals": 0,
@@ -14853,5 +14853,5 @@
     "bonus": 9,
     "positionRank": 1
   },
-  "generatedAt": "2026-11-29T14:34:11.429Z"
+  "generatedAt": "2026-11-29T14:35:19.941Z"
 }
