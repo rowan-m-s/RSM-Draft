@@ -331,6 +331,28 @@
       "positionRank": 7
     },
     {
+      "id": 1,
+      "name": "Raya",
+      "position": "GKP",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 154561,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": 75,
+      "news": null,
+      "newsAdded": "2026-11-21T19:00:05.753960Z",
+      "points": 62,
+      "ppg": 5.2,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 7,
+      "bonus": 6,
+      "positionRank": 2
+    },
+    {
       "id": 332,
       "name": "Justin",
       "position": "DEF",
@@ -351,28 +373,6 @@
       "cleanSheets": 5,
       "bonus": 5,
       "positionRank": 8
-    },
-    {
-      "id": 1,
-      "name": "Raya",
-      "position": "GKP",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 154561,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": 75,
-      "news": null,
-      "newsAdded": "2026-11-21T19:00:05.753960Z",
-      "points": 61,
-      "ppg": 5.1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 7,
-      "bonus": 6,
-      "positionRank": 2
     },
     {
       "id": 109,
@@ -749,6 +749,28 @@
       "positionRank": 12
     },
     {
+      "id": 362,
+      "name": "Jacquet",
+      "position": "DEF",
+      "club": "Liverpool",
+      "clubShort": "LIV",
+      "clubCode": 14,
+      "teamId": 14,
+      "photoCode": 606702,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-06T00:30:10.323830Z",
+      "points": 54,
+      "ppg": 4.5,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 3,
+      "positionRank": 13
+    },
+    {
       "id": 496,
       "name": "Kinsky",
       "position": "GKP",
@@ -834,7 +856,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 13
+      "positionRank": 14
     },
     {
       "id": 350,
@@ -857,28 +879,6 @@
       "cleanSheets": 5,
       "bonus": 5,
       "positionRank": 6
-    },
-    {
-      "id": 362,
-      "name": "Jacquet",
-      "position": "DEF",
-      "club": "Liverpool",
-      "clubShort": "LIV",
-      "clubCode": 14,
-      "teamId": 14,
-      "photoCode": 606702,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-06T00:30:10.323830Z",
-      "points": 52,
-      "ppg": 4.3,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 3,
-      "positionRank": 15
     },
     {
       "id": 555,
@@ -922,7 +922,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 7,
-      "positionRank": 14
+      "positionRank": 15
     },
     {
       "id": 580,
@@ -14853,5 +14853,5 @@
     "bonus": 17,
     "positionRank": 1
   },
-  "generatedAt": "2026-11-29T17:41:10.985Z"
+  "generatedAt": "2026-11-29T17:44:34.493Z"
 }
