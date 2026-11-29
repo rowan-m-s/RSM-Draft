@@ -702,7 +702,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 8,
-      "positionRank": 13
+      "positionRank": 12
     },
     {
       "id": 15,
@@ -2883,6 +2883,28 @@
       "positionRank": 70
     },
     {
+      "id": 464,
+      "name": "Wissa",
+      "position": "FWD",
+      "club": "Newcastle",
+      "clubShort": "NEW",
+      "clubCode": 4,
+      "teamId": 17,
+      "photoCode": 216646,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 24,
+      "ppg": 2,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 2,
+      "bonus": 2,
+      "positionRank": 22
+    },
+    {
       "id": 398,
       "name": "Foden",
       "position": "MID",
@@ -3013,28 +3035,6 @@
       "cleanSheets": 4,
       "bonus": 1,
       "positionRank": 98
-    },
-    {
-      "id": 464,
-      "name": "Wissa",
-      "position": "FWD",
-      "club": "Newcastle",
-      "clubShort": "NEW",
-      "clubCode": 4,
-      "teamId": 17,
-      "photoCode": 216646,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 23,
-      "ppg": 2.1,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 2,
-      "bonus": 2,
-      "positionRank": 22
     },
     {
       "id": 492,
@@ -3668,13 +3668,13 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-08-22T17:30:07.668197Z",
-      "points": 55,
-      "ppg": 4.6,
+      "points": 54,
+      "ppg": 4.5,
       "goals": 1,
       "assists": 0,
       "cleanSheets": 6,
-      "bonus": 3,
-      "positionRank": 12
+      "bonus": 2,
+      "positionRank": 13
     },
     {
       "id": 338,
@@ -5415,28 +5415,6 @@
       "positionRank": 72
     },
     {
-      "id": 644,
-      "name": "Thomas",
-      "position": "MID",
-      "club": "Hull City",
-      "clubShort": "HUL",
-      "clubCode": 88,
-      "teamId": 11,
-      "photoCode": 243951,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 22,
-      "ppg": 3.1,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 1,
-      "bonus": 3,
-      "positionRank": 105
-    },
-    {
       "id": 175,
       "name": "van Ewijk",
       "position": "DEF",
@@ -5566,7 +5544,29 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 106
+      "positionRank": 105
+    },
+    {
+      "id": 644,
+      "name": "Thomas",
+      "position": "MID",
+      "club": "Hull City",
+      "clubShort": "HUL",
+      "clubCode": 88,
+      "teamId": 11,
+      "photoCode": 243951,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 21,
+      "ppg": 3,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 1,
+      "bonus": 2,
+      "positionRank": 107
     },
     {
       "id": 635,
@@ -5588,7 +5588,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 107
+      "positionRank": 106
     },
     {
       "id": 611,
@@ -14853,5 +14853,5 @@
     "bonus": 9,
     "positionRank": 1
   },
-  "generatedAt": "2026-11-29T15:30:59.085Z"
+  "generatedAt": "2026-11-29T15:32:07.502Z"
 }
