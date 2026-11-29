@@ -464,7 +464,7 @@
           {
             "stat": "defensive_contribution",
             "name": "Defensive Contribution",
-            "value": 12,
+            "value": 13,
             "points": 2
           }
         ]
@@ -508,7 +508,7 @@
           {
             "stat": "defensive_contribution",
             "name": "Defensive Contribution",
-            "value": 12,
+            "value": 13,
             "points": 2
           }
         ]
@@ -969,7 +969,7 @@
         ]
       },
       "87": {
-        "total": 12,
+        "total": 14,
         "components": [
           {
             "stat": "minutes",
@@ -988,6 +988,12 @@
             "name": "Clean sheets",
             "value": 1,
             "points": 4
+          },
+          {
+            "stat": "defensive_contribution",
+            "name": "Defensive Contribution",
+            "value": 10,
+            "points": 2
           }
         ]
       },
@@ -1481,5 +1487,5 @@
       }
     }
   },
-  "generatedAt": "2026-11-28T19:30:07.449Z"
+  "generatedAt": "2026-11-29T01:48:02.978Z"
 }

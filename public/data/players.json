@@ -265,6 +265,28 @@
       "positionRank": 6
     },
     {
+      "id": 87,
+      "name": "Ajer",
+      "position": "DEF",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 191866,
+      "owner": "jls",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 62,
+      "ppg": 5.2,
+      "goals": 2,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 1,
+      "positionRank": 7
+    },
+    {
       "id": 332,
       "name": "Justin",
       "position": "DEF",
@@ -284,7 +306,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 5,
-      "positionRank": 7
+      "positionRank": 8
     },
     {
       "id": 1,
@@ -307,28 +329,6 @@
       "cleanSheets": 7,
       "bonus": 6,
       "positionRank": 2
-    },
-    {
-      "id": 87,
-      "name": "Ajer",
-      "position": "DEF",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 191866,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 60,
-      "ppg": 5,
-      "goals": 2,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 1,
-      "positionRank": 8
     },
     {
       "id": 366,
@@ -2462,7 +2462,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 57
+      "positionRank": 56
     },
     {
       "id": 239,
@@ -3730,10 +3730,10 @@
       "teamId": 10,
       "photoCode": 477555,
       "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
+      "status": "d",
+      "chanceOfPlaying": 25,
+      "news": "Groin injury - 25% chance of playing",
+      "newsAdded": "2026-11-28T23:00:06.007355Z",
       "points": 41,
       "ppg": 3.7,
       "goals": 1,
@@ -4620,7 +4620,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 4,
-      "positionRank": 58
+      "positionRank": 57
     },
     {
       "id": 64,
@@ -4643,28 +4643,6 @@
       "cleanSheets": 4,
       "bonus": 0,
       "positionRank": 55
-    },
-    {
-      "id": 85,
-      "name": "Van den Berg",
-      "position": "DEF",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 444765,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-15T15:30:06.416627Z",
-      "points": 29,
-      "ppg": 4.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 3,
-      "positionRank": 56
     },
     {
       "id": 579,
@@ -4730,7 +4708,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 59
+      "positionRank": 58
     },
     {
       "id": 545,
@@ -4841,6 +4819,28 @@
       "cleanSheets": 4,
       "bonus": 0,
       "positionRank": 78
+    },
+    {
+      "id": 85,
+      "name": "Van den Berg",
+      "position": "DEF",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 444765,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-15T15:30:06.416627Z",
+      "points": 27,
+      "ppg": 4.5,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 3,
+      "bonus": 3,
+      "positionRank": 59
     },
     {
       "id": 637,
@@ -5710,10 +5710,10 @@
       "teamId": 4,
       "photoCode": 508395,
       "owner": null,
-      "status": "a",
+      "status": "d",
       "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-17T15:00:07.992801Z",
+      "news": "Knock - 75% chance of playing",
+      "newsAdded": "2026-11-28T21:00:05.558457Z",
       "points": 19,
       "ppg": 2.1,
       "goals": 1,
@@ -5798,10 +5798,10 @@
       "teamId": 16,
       "photoCode": 95658,
       "owner": null,
-      "status": "a",
+      "status": "s",
       "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-11T01:00:09.173434Z",
+      "news": "Suspended until 5 Dec",
+      "newsAdded": "2026-11-28T21:00:05.849057Z",
       "points": 18,
       "ppg": 1.5,
       "goals": 0,
@@ -14853,5 +14853,5 @@
     "bonus": 9,
     "positionRank": 1
   },
-  "generatedAt": "2026-11-28T19:26:44.292Z"
+  "generatedAt": "2026-11-29T01:48:02.978Z"
 }
