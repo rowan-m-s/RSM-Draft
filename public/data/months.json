@@ -283,8 +283,8 @@
         12
       ],
       "totals": {
-        "rushy": 117,
-        "kellett": 72,
+        "rushy": 128,
+        "kellett": 81,
         "wallis": 111,
         "jls": 124,
         "paddy": 138,
@@ -295,10 +295,12 @@
         "dj": 115,
         "ollie": 119
       },
-      "pot": 10,
-      "settled": false,
-      "winnerKeys": [],
-      "potPerWinner": 0,
+      "pot": 15,
+      "settled": true,
+      "winnerKeys": [
+        "rowan"
+      ],
+      "potPerWinner": 15,
       "topPerformer": {
         "playerName": "Wirtz",
         "points": 34,
@@ -363,5 +365,5 @@
       }
     }
   ],
-  "generatedAt": "2026-11-29T18:29:06.988Z"
+  "generatedAt": "2026-11-29T19:27:07.035Z"
 }

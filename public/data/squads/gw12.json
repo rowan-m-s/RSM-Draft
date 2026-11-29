@@ -6,8 +6,8 @@
   "started": true,
   "finished": false,
   "dataChecked": false,
-  "locallyFinalised": false,
-  "confirmed": false,
+  "locallyFinalised": true,
+  "confirmed": true,
   "squads": {
     "rushy": [
       {
@@ -21,9 +21,9 @@
       {
         "element": 499,
         "position": 2,
-        "starter": true,
+        "starter": false,
         "subbedOn": false,
-        "subbedOff": false,
+        "subbedOff": true,
         "points": 0
       },
       {
@@ -109,8 +109,8 @@
       {
         "element": 502,
         "position": 13,
-        "starter": false,
-        "subbedOn": false,
+        "starter": true,
+        "subbedOn": true,
         "subbedOff": false,
         "points": 11
       },
@@ -151,9 +151,9 @@
       {
         "element": 116,
         "position": 3,
-        "starter": true,
+        "starter": false,
         "subbedOn": false,
-        "subbedOff": false,
+        "subbedOff": true,
         "points": 0
       },
       {
@@ -239,8 +239,8 @@
       {
         "element": 305,
         "position": 14,
-        "starter": false,
-        "subbedOn": false,
+        "starter": true,
+        "subbedOn": true,
         "subbedOff": false,
         "points": 9
       },
@@ -663,9 +663,9 @@
       {
         "element": 13,
         "position": 6,
-        "starter": true,
+        "starter": false,
         "subbedOn": false,
-        "subbedOff": false,
+        "subbedOff": true,
         "points": 0
       },
       {
@@ -727,8 +727,8 @@
       {
         "element": 277,
         "position": 14,
-        "starter": false,
-        "subbedOn": false,
+        "starter": true,
+        "subbedOn": true,
         "subbedOff": false,
         "points": 0
       },
@@ -3334,5 +3334,5 @@
       "newsAdded": null
     }
   },
-  "generatedAt": "2026-11-29T18:35:52.831Z"
+  "generatedAt": "2026-11-29T19:27:07.035Z"
 }
