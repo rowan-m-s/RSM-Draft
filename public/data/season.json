@@ -3,9 +3,9 @@
     {
       "key": "wood",
       "rank": 1,
-      "total": 572,
-      "gw": 36,
-      "month": 126,
+      "total": 571,
+      "gw": 35,
+      "month": 125,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -37,9 +37,9 @@
     {
       "key": "paddy",
       "rank": 3,
-      "total": 559,
-      "gw": 58,
-      "month": 140,
+      "total": 557,
+      "gw": 56,
+      "month": 138,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -137,8 +137,25 @@
       }
     },
     {
-      "key": "wallis",
+      "key": "dj",
       "rank": 9,
+      "total": 461,
+      "gw": 52,
+      "month": 115,
+      "kochCount": 2,
+      "motmCount": 0,
+      "forfeits": 10,
+      "potsWon": 0,
+      "balance": -10,
+      "topPerformer": {
+        "playerName": "Schade",
+        "points": 53,
+        "managerKey": "dj"
+      }
+    },
+    {
+      "key": "wallis",
+      "rank": 10,
       "total": 459,
       "gw": 23,
       "month": 111,
@@ -151,23 +168,6 @@
         "playerName": "Gabriel",
         "points": 68,
         "managerKey": "wallis"
-      }
-    },
-    {
-      "key": "dj",
-      "rank": 10,
-      "total": 456,
-      "gw": 47,
-      "month": 110,
-      "kochCount": 2,
-      "motmCount": 0,
-      "forfeits": 10,
-      "potsWon": 0,
-      "balance": -10,
-      "topPerformer": {
-        "playerName": "Schade",
-        "points": 53,
-        "managerKey": "dj"
       }
     },
     {
@@ -195,7 +195,7 @@
     "keys": [
       "wood"
     ],
-    "total": 572,
+    "total": 571,
     "since": 4,
     "sinceByKey": {
       "wood": 4
@@ -205,7 +205,7 @@
     "displaced": "paddy",
     "changed": false
   },
-  "generatedAt": "2026-11-29T18:07:36.450Z",
+  "generatedAt": "2026-11-29T18:15:31.789Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
