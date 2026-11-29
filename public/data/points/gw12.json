@@ -232,13 +232,19 @@
         ]
       },
       "138": {
-        "total": 1,
+        "total": 0,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
             "value": 23,
             "points": 1
+          },
+          {
+            "stat": "yellow_cards",
+            "name": "Yellow cards",
+            "value": 1,
+            "points": -1
           }
         ]
       },
@@ -2123,7 +2129,7 @@
     },
     "120": {
       "112": {
-        "total": 6,
+        "total": 7,
         "components": [
           {
             "stat": "minutes",
@@ -2136,6 +2142,12 @@
             "name": "Clean sheets",
             "value": 1,
             "points": 4
+          },
+          {
+            "stat": "bonus",
+            "name": "Bonus",
+            "value": 1,
+            "points": 1
           }
         ]
       },
@@ -2359,5 +2371,5 @@
       }
     }
   },
-  "generatedAt": "2026-11-29T15:57:15.002Z"
+  "generatedAt": "2026-11-29T15:58:23.446Z"
 }
