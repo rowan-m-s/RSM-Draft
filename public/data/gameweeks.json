@@ -2062,17 +2062,17 @@
       "scoresProvisional": true,
       "kochReady": true,
       "yetByManager": {
-        "rushy": 4,
-        "kellett": 7,
-        "wallis": 8,
-        "jls": 6,
-        "paddy": 6,
-        "bennett": 5,
-        "wood": 8,
-        "rowan": 6,
-        "jason": 5,
-        "dj": 4,
-        "ollie": 6
+        "rushy": 1,
+        "kellett": 3,
+        "wallis": 2,
+        "jls": 3,
+        "paddy": 4,
+        "bennett": 1,
+        "wood": 2,
+        "rowan": 0,
+        "jason": 1,
+        "dj": 2,
+        "ollie": 1
       },
       "fixturesRemaining": true,
       "dataChecked": false,
@@ -2083,15 +2083,15 @@
       "scores": {
         "rushy": 22,
         "kellett": 13,
-        "wallis": 10,
-        "jls": 35,
+        "wallis": 11,
+        "jls": 36,
         "paddy": 33,
-        "bennett": 17,
-        "wood": 23,
-        "rowan": 34,
+        "bennett": 19,
+        "wood": 25,
+        "rowan": 36,
         "jason": 35,
         "dj": 37,
-        "ollie": 13
+        "ollie": 15
       },
       "kochKeys": [],
       "charged": 0,
@@ -2172,10 +2172,10 @@
           "element": 412
         },
         "jls": {
-          "playerName": "Ngumoha",
+          "playerName": "Hill",
           "points": 1,
           "managerKey": "jls",
-          "element": 369
+          "element": 60
         },
         "paddy": {
           "playerName": "Barnes",
@@ -2214,10 +2214,10 @@
           "element": 202
         },
         "ollie": {
-          "playerName": "Mbeumo",
+          "playerName": "King",
           "points": 1,
           "managerKey": "ollie",
-          "element": 427
+          "element": 268
         }
       },
       "kochGraphicByManager": {
@@ -2231,7 +2231,7 @@
         "rowan": null,
         "jason": null,
         "dj": null,
-        "ollie": 446008
+        "ollie": null
       }
     },
     {
@@ -2885,5 +2885,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-11-29T14:09:02.277Z"
+  "generatedAt": "2026-11-29T14:10:10.602Z"
 }
