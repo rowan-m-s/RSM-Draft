@@ -329,7 +329,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 35,
+            "value": 37,
             "points": 1
           }
         ]
@@ -340,7 +340,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 35,
+            "value": 37,
             "points": 1
           },
           {
@@ -357,7 +357,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 35,
+            "value": 37,
             "points": 1
           },
           {
@@ -378,7 +378,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 35,
+            "value": 37,
             "points": 1
           }
         ]
@@ -393,7 +393,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 35,
+            "value": 37,
             "points": 1
           }
         ]
@@ -404,7 +404,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 35,
+            "value": 37,
             "points": 1
           }
         ]
@@ -415,7 +415,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 35,
+            "value": 37,
             "points": 1
           }
         ]
@@ -426,7 +426,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 35,
+            "value": 37,
             "points": 1
           }
         ]
@@ -1920,19 +1920,19 @@
     },
     "120": {
       "112": {
-        "total": 3,
+        "total": 2,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 35,
+            "value": 38,
             "points": 1
           },
           {
             "stat": "bonus",
             "name": "Bonus",
-            "value": 2,
-            "points": 2
+            "value": 1,
+            "points": 1
           }
         ]
       },
@@ -1942,7 +1942,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 35,
+            "value": 38,
             "points": 1
           }
         ]
@@ -1953,7 +1953,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 35,
+            "value": 38,
             "points": 1
           }
         ]
@@ -1963,23 +1963,35 @@
         "components": []
       },
       "502": {
-        "total": 1,
+        "total": 6,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 35,
+            "value": 38,
             "points": 1
+          },
+          {
+            "stat": "assists",
+            "name": "Assists",
+            "value": 1,
+            "points": 3
+          },
+          {
+            "stat": "bonus",
+            "name": "Bonus",
+            "value": 2,
+            "points": 2
           }
         ]
       },
       "503": {
-        "total": 1,
+        "total": 0,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 35,
+            "value": 38,
             "points": 1
           },
           {
@@ -1987,28 +1999,16 @@
             "name": "Yellow cards",
             "value": 1,
             "points": -1
-          },
-          {
-            "stat": "bonus",
-            "name": "Bonus",
-            "value": 1,
-            "points": 1
           }
         ]
       },
       "512": {
-        "total": 2,
+        "total": 1,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 35,
-            "points": 1
-          },
-          {
-            "stat": "bonus",
-            "name": "Bonus",
-            "value": 1,
+            "value": 38,
             "points": 1
           }
         ]
@@ -2019,7 +2019,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 35,
+            "value": 38,
             "points": 1
           },
           {
@@ -2046,7 +2046,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 35,
+            "value": 38,
             "points": 1
           }
         ]
@@ -2057,24 +2057,18 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 35,
+            "value": 38,
             "points": 1
           }
         ]
       },
       "542": {
-        "total": 2,
+        "total": 1,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 35,
-            "points": 1
-          },
-          {
-            "stat": "bonus",
-            "name": "Bonus",
-            "value": 1,
+            "value": 38,
             "points": 1
           }
         ]
@@ -2084,18 +2078,12 @@
         "components": []
       },
       "553": {
-        "total": 2,
+        "total": 1,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 35,
-            "points": 1
-          },
-          {
-            "stat": "bonus",
-            "name": "Bonus",
-            "value": 1,
+            "value": 38,
             "points": 1
           }
         ]
@@ -2106,5 +2094,5 @@
       }
     }
   },
-  "generatedAt": "2026-11-29T14:42:11.538Z"
+  "generatedAt": "2026-11-29T14:43:19.824Z"
 }
