@@ -2003,28 +2003,6 @@
       "positionRank": 13
     },
     {
-      "id": 384,
-      "name": "Donnarumma",
-      "position": "GKP",
-      "club": "Man City",
-      "clubShort": "MCI",
-      "clubCode": 43,
-      "teamId": 15,
-      "photoCode": 204936,
-      "owner": "wood",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 37,
-      "ppg": 3.1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 1,
-      "positionRank": 14
-    },
-    {
       "id": 12,
       "name": "Saka",
       "position": "MID",
@@ -2067,6 +2045,28 @@
       "cleanSheets": 3,
       "bonus": 2,
       "positionRank": 48
+    },
+    {
+      "id": 384,
+      "name": "Donnarumma",
+      "position": "GKP",
+      "club": "Man City",
+      "clubShort": "MCI",
+      "clubCode": 43,
+      "teamId": 15,
+      "photoCode": 204936,
+      "owner": "wood",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 36,
+      "ppg": 3,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 3,
+      "bonus": 1,
+      "positionRank": 14
     },
     {
       "id": 469,
@@ -14853,5 +14853,5 @@
     "bonus": 17,
     "positionRank": 1
   },
-  "generatedAt": "2026-11-29T18:16:40.299Z"
+  "generatedAt": "2026-11-29T18:20:04.917Z"
 }
