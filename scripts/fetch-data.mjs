@@ -773,6 +773,21 @@ async function main() {
     fixtures: allFixtures,
     teamOfElement: (id) => elements.find((e) => e.id === Number(id))?.team ?? null,
   })
+  /* One-off early reveals: src/config/reveal-overrides.json maps a gameweek
+     id to the time its breaking-news reveal may play from, replacing the
+     usual 00:00-London-next-day. Read on every run so the next fetch does
+     not put the reveal back. Empty in a normal week. */
+  try {
+    const early = JSON.parse(await readFile('src/config/reveal-overrides.json', 'utf8'))
+    for (const gw of gameweeks) {
+      if (early[gw.id]) {
+        gw.revealFromUtc = early[gw.id]
+        log(`  GW${gw.id}: reveal brought forward to ${early[gw.id]} (reveal-overrides.json).`)
+      }
+    }
+  } catch {
+    /* No overrides file: every reveal keeps its normal time. */
+  }
   const months = buildMonths({ gameweeks, managerKeys, perGw, elementName })
   const season = buildSeason({ gameweeks, months, managerKeys, generatedAt, perGw, elementName })
 
