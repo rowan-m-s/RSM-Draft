@@ -485,28 +485,6 @@
       "positionRank": 5
     },
     {
-      "id": 8,
-      "name": "Calafiori",
-      "position": "DEF",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 466075,
-      "owner": "wood",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-24T18:30:08.735545Z",
-      "points": 59,
-      "ppg": 4.9,
-      "goals": 1,
-      "assists": 2,
-      "cleanSheets": 6,
-      "bonus": 3,
-      "positionRank": 10
-    },
-    {
       "id": 31,
       "name": "Konsa",
       "position": "DEF",
@@ -526,7 +504,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 7,
-      "positionRank": 11
+      "positionRank": 10
     },
     {
       "id": 40,
@@ -571,6 +549,28 @@
       "cleanSheets": 5,
       "bonus": 3,
       "positionRank": 8
+    },
+    {
+      "id": 8,
+      "name": "Calafiori",
+      "position": "DEF",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 466075,
+      "owner": "wood",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-24T18:30:08.735545Z",
+      "points": 58,
+      "ppg": 4.8,
+      "goals": 1,
+      "assists": 2,
+      "cleanSheets": 6,
+      "bonus": 3,
+      "positionRank": 11
     },
     {
       "id": 236,
@@ -14853,5 +14853,5 @@
     "bonus": 9,
     "positionRank": 1
   },
-  "generatedAt": "2026-11-29T16:35:31.912Z"
+  "generatedAt": "2026-11-29T16:43:29.336Z"
 }
