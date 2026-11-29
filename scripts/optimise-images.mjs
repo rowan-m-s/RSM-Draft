@@ -265,7 +265,29 @@ async function main() {
    * right up until someone misnames a real asset, at which point a typo and a
    * deliberate exclusion look identical. So every file is accounted for.
    */
-  const classified = sources.map(classifySourceFile)
+  /* One-off Manager of the Month graphics, keyed by month then manager in
+     src/config/motm-graphics.json. They are pulled out before
+     classification so a file named like a Leader graphic never joins the
+     Leader rotation: it is only ever shown on a *confirmed* MOTM card for
+     that month. Written to motm/{key}.{YYYY-MM}.{format}. */
+  const motmMonths = JSON.parse(await readFile('src/config/motm-graphics.json', 'utf8').catch(() => '{}'))
+  const monthJobs = []
+  for (const [month, byManager] of Object.entries(motmMonths)) {
+    for (const [key, filename] of Object.entries(byManager)) {
+      if (!MANAGER_KEYS.includes(key)) {
+        console.error(`motm-graphics.json: "${key}" (${month}) is not a manager key.`)
+        process.exit(1)
+      }
+      // May sit in a subfolder (e.g. held/) so the main scan never sees it.
+      if (!(await mtime(path.join(SOURCE_DIR, filename)))) {
+        console.error(`motm-graphics.json: ${filename} (${month}, ${key}) is not in ${SOURCE_DIR}/.`)
+        process.exit(1)
+      }
+      monthJobs.push({ filename, key, month, source: path.join(SOURCE_DIR, filename) })
+    }
+  }
+  const monthFiles = new Set(monthJobs.map((job) => job.filename))
+  const classified = sources.filter((name) => !monthFiles.has(name)).map(classifySourceFile)
   const jobs = classified
     .filter((entry) => entry.status === 'asset')
     .map((entry) => ({ ...entry, source: path.join(SOURCE_DIR, entry.filename) }))
@@ -361,7 +383,11 @@ async function main() {
     const perManager = MANAGER_KEYS.map((key) => `${key} ${(manifest[set]?.[key] ?? []).length}`)
     console.log(`${set[0].toUpperCase() + set.slice(1)} graphics:  ${perManager.join(', ')}`)
     const none = MANAGER_KEYS.filter((key) => !(manifest[set]?.[key] ?? []).length)
-    if (none.length > 0) {
+    // Koch always has the manager's base graphic to fall back on, so a
+    // manager with no player-specific Koch is fine. Leader has no base.
+    if (none.length > 0 && MANAGER_SETS.includes(set)) {
+      console.log(`  (no player ${set} graphic for ${none.join(', ')}: their base ${set} image is used)`)
+    } else if (none.length > 0) {
       console.error(`\nNo ${set} graphic for: ${none.join(', ')}. Every manager needs at least one.\n`)
       process.exit(1)
     }
@@ -422,6 +448,28 @@ async function main() {
       dimensions: `${meta.width}×${meta.height}`,
       head: head ? `top ${(head.headTop * 100).toFixed(0)}% chin ${(head.chin * 100).toFixed(0)}%` : '',
     })
+  }
+
+  for (const job of monthJobs) {
+    const recipe = RECIPES.motm
+    const sourceTime = await mtime(job.source)
+    for (const format of FORMATS) {
+      const target = outPath('motm', `${job.key}.${job.month}`, recipe.sizes[0], recipe.sizes, format)
+      if (!force && (await mtime(target)) > sourceTime) {
+        skipped++
+        continue
+      }
+      let pipeline = sharp(job.source)
+        .rotate()
+        .resize({ width: recipe.sizes[0], height: recipe.sizes[0], fit: recipe.fit, withoutEnlargement: true })
+      pipeline =
+        format === 'webp'
+          ? pipeline.webp({ quality: QUALITY.webp })
+          : pipeline.jpeg({ quality: QUALITY.jpg, mozjpeg: true, chromaSubsampling: '4:4:4' })
+      await pipeline.toFile(target)
+      written++
+    }
+    console.log(`MOTM ${job.month}: ${job.key} -> motm/${job.key}.${job.month} (shown only once that month is confirmed)`)
   }
 
   console.table(report)

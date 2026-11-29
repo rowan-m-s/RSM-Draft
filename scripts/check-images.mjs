@@ -50,7 +50,8 @@ async function main() {
   for (const set of PLAYER_SETS) {
     for (const key of MANAGER_KEYS) {
       const list = manifest[set]?.[key] ?? []
-      if (list.length === 0) problems.push(`${set}: no graphic for ${key}`)
+      // Koch falls back to the manager's base graphic; Leader has no base.
+      if (list.length === 0 && !MANAGER_SETS.includes(set)) problems.push(`${set}: no graphic for ${key}`)
       for (const entry of list) {
         if (!Number.isInteger(entry.code)) problems.push(`${set}: ${key} entry "${entry.name}" has no player code`)
         for (const format of FORMATS) {
@@ -58,6 +59,19 @@ async function main() {
           checked++
           if (!(await exists(file))) problems.push(`missing ${file} — named by the ${set} manifest`)
         }
+      }
+    }
+  }
+
+  // One-off MOTM graphics for a given month: src/config/motm-graphics.json.
+  const motmMonths = JSON.parse(readFileSync('src/config/motm-graphics.json', 'utf8'))
+  for (const [month, byManager] of Object.entries(motmMonths)) {
+    for (const key of Object.keys(byManager)) {
+      if (!MANAGER_KEYS.includes(key)) problems.push(`motm-graphics.json: "${key}" (${month}) is not a manager key`)
+      for (const format of FORMATS) {
+        const file = path.join(OUT_DIR, 'motm', `${key}.${month}.${format}`)
+        checked++
+        if (!(await exists(file))) problems.push(`missing ${file} — named by motm-graphics.json`)
       }
     }
   }
