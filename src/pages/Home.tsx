@@ -3,6 +3,7 @@ import { DeadlineStrip } from '../components/Countdown'
 import { DataFooter } from '../components/Freshness'
 import { CardImage } from '../components/Img'
 import { MiniTable, PageBody } from '../components/Layout'
+import motmGraphics from '../config/motm-graphics.json'
 import { useData } from '../data'
 import { kochesOf, money, monthWinnersOf } from '../lib/season'
 import type { Gameweek, Leader, ManagerKey, Month } from '../types'
@@ -219,6 +220,13 @@ function MotmCard({
               set={confirmed ? 'motm' : 'leader'}
               managerKey={key}
               playerCode={confirmed ? undefined : leaderGraphicFor(key)}
+              // A one-off graphic for this month (motm-graphics.json), only
+              // once the win is confirmed; provisional keeps the Leader one.
+              variant={
+                confirmed && (motmGraphics as Record<string, Record<string, string>>)[month.id]?.[key]
+                  ? month.id
+                  : null
+              }
               alt={`${nameOf(key)}, ${confirmed ? 'manager of the month' : 'leading the month'}`}
               enlargeTitle={`Manager of the month${confirmed ? '' : ' (so far)'} - ${nameOf(key)} - ${month.totals[key]} pts`}
               className="aspect-square w-28 shrink-0 sm:w-36"

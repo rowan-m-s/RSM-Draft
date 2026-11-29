@@ -198,6 +198,7 @@ export function CardImage({
   set,
   managerKey,
   playerCode,
+  variant,
   alt,
   className = '',
   enlargeTitle,
@@ -206,6 +207,8 @@ export function CardImage({
   managerKey: string
   /** For player-keyed sets (leader, koch): which of the manager's graphics. */
   playerCode?: number | null
+  /** For manager sets: a one-off file, `{key}.{variant}`, in place of the base one. */
+  variant?: string | null
   alt: string
   className?: string
   /** When given, tapping the image opens it large under this title. */
@@ -217,12 +220,12 @@ export function CardImage({
     ? playerGraphic(set as 'leader' | 'koch', managerKey, playerCode!, 'webp')
     : set === 'leader'
       ? null
-      : managerImage(set, managerKey, 'webp')
+      : managerImage(set, variant ? `${managerKey}.${variant}` : managerKey, 'webp')
   const jpg = keyed
     ? playerGraphic(set as 'leader' | 'koch', managerKey, playerCode!, 'jpg')
     : set === 'leader'
       ? null
-      : managerImage(set, managerKey, 'jpg')
+      : managerImage(set, variant ? `${managerKey}.${variant}` : managerKey, 'jpg')
   const picture = (
     <Img
       webp={webp ?? undefined}
