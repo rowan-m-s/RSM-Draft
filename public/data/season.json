@@ -3,9 +3,9 @@
     {
       "key": "wood",
       "rank": 1,
-      "total": 569,
-      "gw": 33,
-      "month": 123,
+      "total": 571,
+      "gw": 35,
+      "month": 125,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -37,9 +37,9 @@
     {
       "key": "paddy",
       "rank": 3,
-      "total": 543,
-      "gw": 42,
-      "month": 124,
+      "total": 545,
+      "gw": 44,
+      "month": 126,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -71,9 +71,9 @@
     {
       "key": "jason",
       "rank": 5,
-      "total": 509,
-      "gw": 46,
-      "month": 118,
+      "total": 510,
+      "gw": 47,
+      "month": 119,
       "kochCount": 2,
       "motmCount": 0,
       "forfeits": 10,
@@ -81,16 +81,16 @@
       "balance": -10,
       "topPerformer": {
         "playerName": "Ødegaard",
-        "points": 55,
+        "points": 56,
         "managerKey": "jason"
       }
     },
     {
       "key": "ollie",
       "rank": 6,
-      "total": 467,
-      "gw": 44,
-      "month": 116,
+      "total": 468,
+      "gw": 45,
+      "month": 117,
       "kochCount": 1,
       "motmCount": 0,
       "forfeits": 5,
@@ -120,28 +120,11 @@
       }
     },
     {
-      "key": "wallis",
-      "rank": 8,
-      "total": 457,
-      "gw": 21,
-      "month": 109,
-      "kochCount": 2,
-      "motmCount": 0,
-      "forfeits": 10,
-      "potsWon": 0,
-      "balance": -10,
-      "topPerformer": {
-        "playerName": "Gabriel",
-        "points": 67,
-        "managerKey": "wallis"
-      }
-    },
-    {
       "key": "jls",
-      "rank": 9,
-      "total": 456,
-      "gw": 42,
-      "month": 117,
+      "rank": 8,
+      "total": 459,
+      "gw": 45,
+      "month": 120,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -154,11 +137,28 @@
       }
     },
     {
+      "key": "wallis",
+      "rank": 9,
+      "total": 458,
+      "gw": 22,
+      "month": 110,
+      "kochCount": 2,
+      "motmCount": 0,
+      "forfeits": 10,
+      "potsWon": 0,
+      "balance": -10,
+      "topPerformer": {
+        "playerName": "Gabriel",
+        "points": 68,
+        "managerKey": "wallis"
+      }
+    },
+    {
       "key": "dj",
       "rank": 10,
-      "total": 453,
-      "gw": 44,
-      "month": 107,
+      "total": 455,
+      "gw": 46,
+      "month": 109,
       "kochCount": 2,
       "motmCount": 0,
       "forfeits": 10,
@@ -173,9 +173,9 @@
     {
       "key": "kellett",
       "rank": 11,
-      "total": 419,
-      "gw": 18,
-      "month": 61,
+      "total": 421,
+      "gw": 20,
+      "month": 63,
       "kochCount": 1,
       "motmCount": 0,
       "forfeits": 5,
@@ -183,7 +183,7 @@
       "balance": -5,
       "topPerformer": {
         "playerName": "Haaland",
-        "points": 72,
+        "points": 73,
         "managerKey": "kellett"
       }
     }
@@ -195,7 +195,7 @@
     "keys": [
       "wood"
     ],
-    "total": 569,
+    "total": 571,
     "since": 4,
     "sinceByKey": {
       "wood": 4
@@ -205,7 +205,7 @@
     "displaced": "paddy",
     "changed": false
   },
-  "generatedAt": "2026-11-29T16:04:05.831Z",
+  "generatedAt": "2026-11-29T16:33:15.073Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
