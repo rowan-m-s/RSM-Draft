@@ -278,7 +278,8 @@ async function main() {
         console.error(`motm-graphics.json: "${key}" (${month}) is not a manager key.`)
         process.exit(1)
       }
-      if (!sources.includes(filename)) {
+      // May sit in a subfolder (e.g. held/) so the main scan never sees it.
+      if (!(await mtime(path.join(SOURCE_DIR, filename)))) {
         console.error(`motm-graphics.json: ${filename} (${month}, ${key}) is not in ${SOURCE_DIR}/.`)
         process.exit(1)
       }
