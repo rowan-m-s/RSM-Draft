@@ -858,7 +858,7 @@
           {
             "stat": "defensive_contribution",
             "name": "Defensive Contribution",
-            "value": 12,
+            "value": 14,
             "points": 2
           }
         ]
@@ -932,7 +932,7 @@
         ]
       },
       "70": {
-        "total": 5,
+        "total": 3,
         "components": [
           {
             "stat": "minutes",
@@ -947,10 +947,10 @@
             "points": 5
           },
           {
-            "stat": "yellow_cards",
-            "name": "Yellow cards",
+            "stat": "red_cards",
+            "name": "Red cards",
             "value": 1,
-            "points": -1
+            "points": -3
           }
         ]
       },
@@ -2371,5 +2371,5 @@
       }
     }
   },
-  "generatedAt": "2026-11-29T16:01:48.720Z"
+  "generatedAt": "2026-11-29T16:04:05.831Z"
 }
