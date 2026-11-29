@@ -1101,28 +1101,6 @@
       "positionRank": 18
     },
     {
-      "id": 449,
-      "name": "Hall",
-      "position": "DEF",
-      "club": "Newcastle",
-      "clubShort": "NEW",
-      "clubCode": 4,
-      "teamId": 17,
-      "photoCode": 487838,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": 75,
-      "news": null,
-      "newsAdded": "2026-11-21T19:30:06.216627Z",
-      "points": 49,
-      "ppg": 4.1,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 2,
-      "bonus": 7,
-      "positionRank": 20
-    },
-    {
       "id": 88,
       "name": "Kayode",
       "position": "DEF",
@@ -1164,6 +1142,28 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 3,
+      "positionRank": 20
+    },
+    {
+      "id": 449,
+      "name": "Hall",
+      "position": "DEF",
+      "club": "Newcastle",
+      "clubShort": "NEW",
+      "clubCode": 4,
+      "teamId": 17,
+      "photoCode": 487838,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": 75,
+      "news": null,
+      "newsAdded": "2026-11-21T19:30:06.216627Z",
+      "points": 48,
+      "ppg": 4,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 2,
+      "bonus": 6,
       "positionRank": 21
     },
     {
@@ -2157,6 +2157,28 @@
       "positionRank": 13
     },
     {
+      "id": 566,
+      "name": "Horníček",
+      "position": "GKP",
+      "club": "Newcastle",
+      "clubShort": "NEW",
+      "clubCode": 4,
+      "teamId": 17,
+      "photoCode": 470551,
+      "owner": "kellett",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 33,
+      "ppg": 2.8,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 2,
+      "bonus": 2,
+      "positionRank": 14
+    },
+    {
       "id": 202,
       "name": "Richards",
       "position": "DEF",
@@ -2220,28 +2242,6 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 14
-    },
-    {
-      "id": 566,
-      "name": "Horníček",
-      "position": "GKP",
-      "club": "Newcastle",
-      "clubShort": "NEW",
-      "clubCode": 4,
-      "teamId": 17,
-      "photoCode": 470551,
-      "owner": "kellett",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 32,
-      "ppg": 2.7,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 2,
-      "bonus": 1,
       "positionRank": 14
     },
     {
@@ -3424,12 +3424,12 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-09-12T14:00:09.378740Z",
-      "points": 14,
-      "ppg": 2,
+      "points": 13,
+      "ppg": 1.9,
       "goals": 0,
       "assists": 0,
       "cleanSheets": 0,
-      "bonus": 1,
+      "bonus": 0,
       "positionRank": 20
     },
     {
@@ -14853,5 +14853,5 @@
     "bonus": 9,
     "positionRank": 1
   },
-  "generatedAt": "2026-11-29T14:35:19.941Z"
+  "generatedAt": "2026-11-29T14:37:37.580Z"
 }
