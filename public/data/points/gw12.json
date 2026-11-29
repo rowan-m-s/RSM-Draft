@@ -52,7 +52,7 @@
         ]
       },
       "5": {
-        "total": 7,
+        "total": 6,
         "components": [
           {
             "stat": "minutes",
@@ -70,6 +70,12 @@
             "stat": "goals_conceded",
             "name": "Goals conceded",
             "value": 2,
+            "points": -1
+          },
+          {
+            "stat": "yellow_cards",
+            "name": "Yellow cards",
+            "value": 1,
             "points": -1
           }
         ]
@@ -2681,5 +2687,5 @@
       }
     }
   },
-  "generatedAt": "2026-11-29T18:21:13.187Z"
+  "generatedAt": "2026-11-29T18:23:28.717Z"
 }
