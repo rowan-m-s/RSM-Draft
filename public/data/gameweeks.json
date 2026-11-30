@@ -2057,7 +2057,7 @@
       "waiversUtc": "2026-11-26T18:30:00Z",
       "tradesUtc": "2026-11-25T18:30:00Z",
       "month": "2026-11",
-      "finished": false,
+      "finished": true,
       "started": true,
       "scoresProvisional": false,
       "kochReady": true,
@@ -2074,8 +2074,8 @@
         "dj": 0,
         "ollie": 0
       },
-      "fixturesRemaining": true,
-      "dataChecked": false,
+      "fixturesRemaining": false,
+      "dataChecked": true,
       "locallyFinalised": true,
       "confirmed": true,
       "confirmExpectedUtc": "2026-11-30T16:30:00.000Z",
@@ -2104,7 +2104,7 @@
           "managerKey": "rushy"
         },
         "kellett": {
-          "playerName": "Haaland",
+          "playerName": "Davis",
           "points": 9,
           "managerKey": "kellett"
         },
@@ -2887,5 +2887,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-11-30T02:22:02.429Z"
+  "generatedAt": "2026-11-30T12:47:37.051Z"
 }

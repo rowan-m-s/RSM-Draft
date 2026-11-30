@@ -19,17 +19,9 @@
         "points": 0
       },
       {
-        "element": 499,
-        "starter": false,
-        "position": 2,
-        "subbedOn": false,
-        "subbedOff": false,
-        "points": 0
-      },
-      {
-        "element": 151,
+        "element": 502,
         "starter": true,
-        "position": 3,
+        "position": 2,
         "subbedOn": false,
         "subbedOff": false,
         "points": 0
@@ -37,7 +29,7 @@
       {
         "element": 32,
         "starter": true,
-        "position": 4,
+        "position": 3,
         "subbedOn": false,
         "subbedOff": false,
         "points": 0
@@ -45,13 +37,21 @@
       {
         "element": 469,
         "starter": true,
+        "position": 4,
+        "subbedOn": false,
+        "subbedOff": false,
+        "points": 0
+      },
+      {
+        "element": 151,
+        "starter": true,
         "position": 5,
         "subbedOn": false,
         "subbedOff": false,
         "points": 0
       },
       {
-        "element": 14,
+        "element": 40,
         "starter": true,
         "position": 6,
         "subbedOn": false,
@@ -59,7 +59,7 @@
         "points": 0
       },
       {
-        "element": 512,
+        "element": 366,
         "starter": true,
         "position": 7,
         "subbedOn": false,
@@ -67,7 +67,7 @@
         "points": 0
       },
       {
-        "element": 40,
+        "element": 14,
         "starter": true,
         "position": 8,
         "subbedOn": false,
@@ -83,7 +83,7 @@
         "points": 0
       },
       {
-        "element": 366,
+        "element": 512,
         "starter": true,
         "position": 10,
         "subbedOn": false,
@@ -107,8 +107,8 @@
         "points": 0
       },
       {
-        "element": 502,
-        "starter": true,
+        "element": 499,
+        "starter": false,
         "position": 13,
         "subbedOn": false,
         "subbedOff": false,
@@ -149,15 +149,15 @@
         "points": 0
       },
       {
-        "element": 116,
-        "starter": false,
+        "element": 305,
+        "starter": true,
         "position": 3,
         "subbedOn": false,
         "subbedOff": false,
         "points": 0
       },
       {
-        "element": 149,
+        "element": 36,
         "starter": true,
         "position": 4,
         "subbedOn": false,
@@ -165,7 +165,7 @@
         "points": 0
       },
       {
-        "element": 36,
+        "element": 149,
         "starter": true,
         "position": 5,
         "subbedOn": false,
@@ -181,7 +181,7 @@
         "points": 0
       },
       {
-        "element": 123,
+        "element": 336,
         "starter": true,
         "position": 7,
         "subbedOn": false,
@@ -197,7 +197,7 @@
         "points": 0
       },
       {
-        "element": 336,
+        "element": 123,
         "starter": true,
         "position": 9,
         "subbedOn": false,
@@ -205,7 +205,7 @@
         "points": 0
       },
       {
-        "element": 465,
+        "element": 411,
         "starter": true,
         "position": 10,
         "subbedOn": false,
@@ -213,7 +213,7 @@
         "points": 0
       },
       {
-        "element": 411,
+        "element": 465,
         "starter": true,
         "position": 11,
         "subbedOn": false,
@@ -237,8 +237,8 @@
         "points": 0
       },
       {
-        "element": 305,
-        "starter": true,
+        "element": 116,
+        "starter": false,
         "position": 14,
         "subbedOn": false,
         "subbedOff": false,
@@ -653,7 +653,7 @@
         "points": 0
       },
       {
-        "element": 98,
+        "element": 277,
         "starter": true,
         "position": 5,
         "subbedOn": false,
@@ -661,8 +661,8 @@
         "points": 0
       },
       {
-        "element": 13,
-        "starter": false,
+        "element": 98,
+        "starter": true,
         "position": 6,
         "subbedOn": false,
         "subbedOff": false,
@@ -677,7 +677,7 @@
         "points": 0
       },
       {
-        "element": 68,
+        "element": 183,
         "starter": true,
         "position": 8,
         "subbedOn": false,
@@ -685,7 +685,7 @@
         "points": 0
       },
       {
-        "element": 183,
+        "element": 68,
         "starter": true,
         "position": 9,
         "subbedOn": false,
@@ -725,8 +725,8 @@
         "points": 0
       },
       {
-        "element": 277,
-        "starter": true,
+        "element": 13,
+        "starter": false,
         "position": 14,
         "subbedOn": false,
         "subbedOff": false,
@@ -3334,5 +3334,5 @@
       "newsAdded": null
     }
   },
-  "generatedAt": "2026-11-30T02:22:02.429Z"
+  "generatedAt": "2026-11-30T12:47:37.051Z"
 }
