@@ -3,9 +3,9 @@
     {
       "key": "bennett",
       "rank": 1,
-      "total": 570,
-      "gw": 9,
-      "month": 9,
+      "total": 572,
+      "gw": 11,
+      "month": 11,
       "kochCount": 0,
       "motmCount": 1,
       "forfeits": 0,
@@ -19,7 +19,7 @@
     },
     {
       "key": "wood",
-      "rank": 1,
+      "rank": 2,
       "total": 570,
       "gw": 0,
       "month": 0,
@@ -54,9 +54,9 @@
     {
       "key": "rowan",
       "rank": 4,
-      "total": 534,
-      "gw": 3,
-      "month": 3,
+      "total": 535,
+      "gw": 4,
+      "month": 4,
       "kochCount": 2,
       "motmCount": 1,
       "forfeits": 10,
@@ -193,21 +193,19 @@
   "seasonPrize": 110,
   "leader": {
     "keys": [
-      "bennett",
-      "wood"
+      "bennett"
     ],
-    "total": 570,
-    "since": 4,
+    "total": 572,
+    "since": null,
     "sinceByKey": {
-      "bennett": null,
-      "wood": 4
+      "bennett": null
     },
     "asOf": 13,
-    "weeks": 9,
-    "displaced": "paddy",
+    "weeks": 0,
+    "displaced": null,
     "changed": false
   },
-  "generatedAt": "2026-12-01T21:37:24.110Z",
+  "generatedAt": "2026-12-01T21:40:50.724Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
