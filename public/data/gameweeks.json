@@ -2244,21 +2244,21 @@
       "tradesUtc": "2026-11-29T18:30:00Z",
       "month": "2026-12",
       "finished": false,
-      "started": false,
-      "scoresProvisional": false,
+      "started": true,
+      "scoresProvisional": true,
       "kochReady": false,
       "yetByManager": {
         "rushy": 11,
-        "kellett": 11,
+        "kellett": 10,
         "wallis": 11,
         "jls": 11,
-        "paddy": 11,
-        "bennett": 11,
+        "paddy": 10,
+        "bennett": 9,
         "wood": 11,
-        "rowan": 11,
-        "jason": 11,
-        "dj": 11,
-        "ollie": 11
+        "rowan": 10,
+        "jason": 10,
+        "dj": 10,
+        "ollie": 10
       },
       "fixturesRemaining": true,
       "dataChecked": false,
@@ -2266,7 +2266,19 @@
       "confirmed": false,
       "confirmExpectedUtc": "2026-12-04T20:00:00.000Z",
       "revealFromUtc": "2026-12-04T00:10:00.000Z",
-      "scores": {},
+      "scores": {
+        "rushy": 0,
+        "kellett": 1,
+        "wallis": 0,
+        "jls": 0,
+        "paddy": 1,
+        "bennett": 2,
+        "wood": 0,
+        "rowan": 1,
+        "jason": 1,
+        "dj": 1,
+        "ollie": 1
+      },
       "kochKeys": [],
       "charged": 0,
       "topPerformerByManager": {
@@ -2276,8 +2288,8 @@
           "managerKey": "rushy"
         },
         "kellett": {
-          "playerName": "Horníček",
-          "points": 0,
+          "playerName": "Davis",
+          "points": 1,
           "managerKey": "kellett"
         },
         "wallis": {
@@ -2292,12 +2304,12 @@
         },
         "paddy": {
           "playerName": "Rushworth",
-          "points": 0,
+          "points": 1,
           "managerKey": "paddy"
         },
         "bennett": {
-          "playerName": "Kinsky",
-          "points": 0,
+          "playerName": "Pinnock",
+          "points": 1,
           "managerKey": "bennett"
         },
         "wood": {
@@ -2307,37 +2319,72 @@
         },
         "rowan": {
           "playerName": "Walton",
-          "points": 0,
+          "points": 1,
           "managerKey": "rowan"
         },
         "jason": {
-          "playerName": "Petrović",
-          "points": 0,
+          "playerName": "Thomas",
+          "points": 1,
           "managerKey": "jason"
         },
         "dj": {
-          "playerName": "Suzuki",
-          "points": 0,
+          "playerName": "Enciso",
+          "points": 1,
           "managerKey": "dj"
         },
         "ollie": {
-          "playerName": "Raya",
-          "points": 0,
+          "playerName": "Emersonn",
+          "points": 1,
           "managerKey": "ollie"
         }
       },
       "scapegoatByManager": {
         "rushy": null,
-        "kellett": null,
+        "kellett": {
+          "playerName": "Davis",
+          "points": 1,
+          "managerKey": "kellett",
+          "element": 305
+        },
         "wallis": null,
         "jls": null,
-        "paddy": null,
-        "bennett": null,
+        "paddy": {
+          "playerName": "Rushworth",
+          "points": 1,
+          "managerKey": "paddy",
+          "element": 110
+        },
+        "bennett": {
+          "playerName": "Pinnock",
+          "points": 1,
+          "managerKey": "bennett",
+          "element": 91
+        },
         "wood": null,
-        "rowan": null,
-        "jason": null,
-        "dj": null,
-        "ollie": null
+        "rowan": {
+          "playerName": "Walton",
+          "points": 1,
+          "managerKey": "rowan",
+          "element": 300
+        },
+        "jason": {
+          "playerName": "Thomas",
+          "points": 1,
+          "managerKey": "jason",
+          "element": 173
+        },
+        "dj": {
+          "playerName": "Enciso",
+          "points": 1,
+          "managerKey": "dj",
+          "element": 591
+        },
+        "ollie": {
+          "playerName": "Emersonn",
+          "points": 1,
+          "managerKey": "ollie",
+          "element": 316
+        }
       },
       "kochGraphicByManager": {
         "rushy": null,
@@ -2979,5 +3026,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-01T18:34:44.056Z"
+  "generatedAt": "2026-12-01T20:03:32.293Z"
 }
