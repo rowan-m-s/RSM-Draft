@@ -815,6 +815,28 @@
       "positionRank": 13
     },
     {
+      "id": 183,
+      "name": "Rudoni",
+      "position": "MID",
+      "club": "Coventry City",
+      "clubShort": "COV",
+      "clubCode": 9,
+      "teamId": 7,
+      "photoCode": 480457,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-07-23T12:01:23.481435Z",
+      "points": 53,
+      "ppg": 4.1,
+      "goals": 3,
+      "assists": 2,
+      "cleanSheets": 2,
+      "bonus": 5,
+      "positionRank": 15
+    },
+    {
       "id": 94,
       "name": "Schade",
       "position": "MID",
@@ -879,28 +901,6 @@
       "cleanSheets": 5,
       "bonus": 5,
       "positionRank": 6
-    },
-    {
-      "id": 183,
-      "name": "Rudoni",
-      "position": "MID",
-      "club": "Coventry City",
-      "clubShort": "COV",
-      "clubCode": 9,
-      "teamId": 7,
-      "photoCode": 480457,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-07-23T12:01:23.481435Z",
-      "points": 52,
-      "ppg": 4,
-      "goals": 3,
-      "assists": 2,
-      "cleanSheets": 2,
-      "bonus": 4,
-      "positionRank": 15
     },
     {
       "id": 555,
@@ -6094,28 +6094,6 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 123
-    },
-    {
-      "id": 188,
-      "name": "Torp",
-      "position": "MID",
-      "club": "Coventry City",
-      "clubShort": "COV",
-      "clubCode": 9,
-      "teamId": 7,
-      "photoCode": 226965,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 17,
-      "ppg": 1.9,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 0,
-      "bonus": 1,
       "positionRank": 122
     },
     {
@@ -6160,7 +6138,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 124
+      "positionRank": 123
     },
     {
       "id": 516,
@@ -6271,6 +6249,28 @@
       "cleanSheets": 1,
       "bonus": 0,
       "positionRank": 95
+    },
+    {
+      "id": 188,
+      "name": "Torp",
+      "position": "MID",
+      "club": "Coventry City",
+      "clubShort": "COV",
+      "clubCode": 9,
+      "teamId": 7,
+      "photoCode": 226965,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 16,
+      "ppg": 1.8,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 124
     },
     {
       "id": 583,
@@ -14875,5 +14875,5 @@
     "bonus": 17,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-01T20:41:41.735Z"
+  "generatedAt": "2026-12-01T20:42:49.089Z"
 }
