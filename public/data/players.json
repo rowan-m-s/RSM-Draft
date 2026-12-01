@@ -2286,7 +2286,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 4,
-      "positionRank": 58
+      "positionRank": 59
     },
     {
       "id": 512,
@@ -2308,7 +2308,7 @@
       "assists": 3,
       "cleanSheets": 5,
       "bonus": 2,
-      "positionRank": 59
+      "positionRank": 60
     },
     {
       "id": 91,
@@ -3182,12 +3182,12 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 21,
-      "ppg": 2.3,
+      "points": 20,
+      "ppg": 2.2,
       "goals": 0,
       "assists": 0,
       "cleanSheets": 0,
-      "bonus": 1,
+      "bonus": 0,
       "positionRank": 19
     },
     {
@@ -4205,6 +4205,28 @@
       "positionRank": 57
     },
     {
+      "id": 619,
+      "name": "Palacios",
+      "position": "MID",
+      "club": "Ipswich Town",
+      "clubShort": "IPS",
+      "clubCode": 40,
+      "teamId": 12,
+      "photoCode": 218543,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 34,
+      "ppg": 2.8,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 1,
+      "positionRank": 58
+    },
+    {
       "id": 254,
       "name": "Robinson",
       "position": "DEF",
@@ -4225,28 +4247,6 @@
       "cleanSheets": 3,
       "bonus": 1,
       "positionRank": 44
-    },
-    {
-      "id": 619,
-      "name": "Palacios",
-      "position": "MID",
-      "club": "Ipswich Town",
-      "clubShort": "IPS",
-      "clubCode": 40,
-      "teamId": 12,
-      "photoCode": 218543,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 33,
-      "ppg": 2.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 61
     },
     {
       "id": 202,
@@ -4290,7 +4290,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 5,
-      "positionRank": 60
+      "positionRank": 61
     },
     {
       "id": 242,
@@ -14875,5 +14875,5 @@
     "bonus": 17,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-01T21:07:14.652Z"
+  "generatedAt": "2026-12-01T21:08:45.534Z"
 }
