@@ -4579,6 +4579,28 @@
       "positionRank": 72
     },
     {
+      "id": 313,
+      "name": "Clarke",
+      "position": "MID",
+      "club": "Ipswich Town",
+      "clubShort": "IPS",
+      "clubCode": 40,
+      "teamId": 12,
+      "photoCode": 443261,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 30,
+      "ppg": 2.5,
+      "goals": 2,
+      "assists": 1,
+      "cleanSheets": 0,
+      "bonus": 3,
+      "positionRank": 76
+    },
+    {
       "id": 176,
       "name": "Dasilva",
       "position": "DEF",
@@ -4642,7 +4664,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 76
+      "positionRank": 77
     },
     {
       "id": 101,
@@ -4686,7 +4708,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 77
+      "positionRank": 78
     },
     {
       "id": 579,
@@ -4709,28 +4731,6 @@
       "cleanSheets": 4,
       "bonus": 0,
       "positionRank": 81
-    },
-    {
-      "id": 313,
-      "name": "Clarke",
-      "position": "MID",
-      "club": "Ipswich Town",
-      "clubShort": "IPS",
-      "clubCode": 40,
-      "teamId": 12,
-      "photoCode": 443261,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 29,
-      "ppg": 2.6,
-      "goals": 2,
-      "assists": 1,
-      "cleanSheets": 0,
-      "bonus": 3,
-      "positionRank": 78
     },
     {
       "id": 37,
@@ -5613,28 +5613,6 @@
       "positionRank": 26
     },
     {
-      "id": 315,
-      "name": "Fatawu",
-      "position": "MID",
-      "club": "Ipswich Town",
-      "clubShort": "IPS",
-      "clubCode": 40,
-      "teamId": 12,
-      "photoCode": 531442,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-19T15:30:10.126897Z",
-      "points": 21,
-      "ppg": 1.8,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 109
-    },
-    {
       "id": 145,
       "name": "Fofana",
       "position": "DEF",
@@ -5676,7 +5654,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 1,
-      "positionRank": 110
+      "positionRank": 109
     },
     {
       "id": 644,
@@ -5698,7 +5676,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 2,
-      "positionRank": 111
+      "positionRank": 110
     },
     {
       "id": 611,
@@ -5763,6 +5741,28 @@
       "goals": 0,
       "assists": 1,
       "cleanSheets": 4,
+      "bonus": 0,
+      "positionRank": 111
+    },
+    {
+      "id": 315,
+      "name": "Fatawu",
+      "position": "MID",
+      "club": "Ipswich Town",
+      "clubShort": "IPS",
+      "clubCode": 40,
+      "teamId": 12,
+      "photoCode": 531442,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-19T15:30:10.126897Z",
+      "points": 20,
+      "ppg": 1.7,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 112
     },
@@ -14875,5 +14875,5 @@
     "bonus": 17,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-01T21:16:49.393Z"
+  "generatedAt": "2026-12-01T21:19:08.266Z"
 }
