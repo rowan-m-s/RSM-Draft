@@ -441,7 +441,7 @@
         "points": 0
       },
       {
-        "element": 108,
+        "element": 401,
         "starter": true,
         "position": 9,
         "subbedOn": false,
@@ -449,17 +449,9 @@
         "points": 0
       },
       {
-        "element": 401,
-        "starter": true,
-        "position": 10,
-        "subbedOn": false,
-        "subbedOff": false,
-        "points": 0
-      },
-      {
         "element": 350,
         "starter": false,
-        "position": 11,
+        "position": 10,
         "subbedOn": false,
         "subbedOff": false,
         "points": 0
@@ -467,7 +459,7 @@
       {
         "element": 393,
         "starter": false,
-        "position": 12,
+        "position": 11,
         "subbedOn": false,
         "subbedOff": false,
         "points": 0
@@ -475,7 +467,7 @@
       {
         "element": 6,
         "starter": false,
-        "position": 13,
+        "position": 12,
         "subbedOn": false,
         "subbedOff": false,
         "points": 0
@@ -483,13 +475,21 @@
       {
         "element": 165,
         "starter": false,
-        "position": 14,
+        "position": 13,
         "subbedOn": false,
         "subbedOff": false,
         "points": 0
       },
       {
         "element": 238,
+        "starter": false,
+        "position": 14,
+        "subbedOn": false,
+        "subbedOff": false,
+        "points": 0
+      },
+      {
+        "element": 440,
         "starter": false,
         "position": 15,
         "subbedOn": false,
@@ -1845,18 +1845,6 @@
       "news": "Suspended until 5 Dec",
       "newsAdded": "2026-11-08T14:30:09.097484Z"
     },
-    "108": {
-      "name": "Wilson",
-      "position": "FWD",
-      "teamId": 4,
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "photoCode": 75115,
-      "status": "d",
-      "chanceOfPlaying": 75,
-      "news": "Ankle injury - 75% chance of playing",
-      "newsAdded": "2026-11-28T16:30:05.448452Z"
-    },
     "109": {
       "name": "Verbruggen",
       "position": "GKP",
@@ -1936,9 +1924,9 @@
       "clubShort": "BHA",
       "clubCode": 36,
       "photoCode": 83299,
-      "status": "d",
+      "status": "i",
       "chanceOfPlaying": 100,
-      "news": "Unspecified injury - 75% chance of playing",
+      "news": "Unspecified injury - Unknown return date",
       "newsAdded": "2026-11-29T14:30:05.705898Z"
     },
     "122": {
@@ -2586,7 +2574,7 @@
       "photoCode": 243298,
       "status": "i",
       "chanceOfPlaying": 0,
-      "news": "Calf injury - Expected back 2 Dec",
+      "news": "Calf injury - Expected back 5 Dec",
       "newsAdded": "2026-11-22T16:30:05.520808Z"
     },
     "368": {
@@ -2852,6 +2840,18 @@
       "chanceOfPlaying": 0,
       "news": "Shin injury - Unknown return date",
       "newsAdded": "2026-09-20T19:30:08.505755Z"
+    },
+    "440": {
+      "name": "Zirkzee",
+      "position": "FWD",
+      "teamId": 16,
+      "clubShort": "MUN",
+      "clubCode": 1,
+      "photoCode": 458249,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null
     },
     "445": {
       "name": "Thiaw",
@@ -3334,5 +3334,5 @@
       "newsAdded": null
     }
   },
-  "generatedAt": "2026-12-01T05:22:21.558Z"
+  "generatedAt": "2026-12-01T15:48:51.580Z"
 }
