@@ -2267,17 +2267,17 @@
       "confirmExpectedUtc": "2026-12-04T20:00:00.000Z",
       "revealFromUtc": "2026-12-04T00:10:00.000Z",
       "scores": {
-        "rushy": 4,
-        "kellett": 3,
-        "wallis": 0,
-        "jls": 0,
-        "paddy": 7,
-        "bennett": 16,
-        "wood": 2,
-        "rowan": 7,
-        "jason": 9,
-        "dj": 3,
-        "ollie": 3
+        "rushy": 5,
+        "kellett": 4,
+        "wallis": 1,
+        "jls": 3,
+        "paddy": 10,
+        "bennett": 18,
+        "wood": 4,
+        "rowan": 8,
+        "jason": 10,
+        "dj": 5,
+        "ollie": 4
       },
       "kochKeys": [],
       "charged": 0,
@@ -2293,13 +2293,13 @@
           "managerKey": "kellett"
         },
         "wallis": {
-          "playerName": "Lammens",
-          "points": 0,
+          "playerName": "Justin",
+          "points": 1,
           "managerKey": "wallis"
         },
         "jls": {
           "playerName": "A.Becker",
-          "points": 0,
+          "points": 1,
           "managerKey": "jls"
         },
         "paddy": {
@@ -2313,7 +2313,7 @@
           "managerKey": "bennett"
         },
         "wood": {
-          "playerName": "Belloumi",
+          "playerName": "Donnarumma",
           "points": 1,
           "managerKey": "wood"
         },
@@ -2351,19 +2351,29 @@
           "managerKey": "kellett",
           "element": 305
         },
-        "wallis": null,
-        "jls": null,
+        "wallis": {
+          "playerName": "Justin",
+          "points": 1,
+          "managerKey": "wallis",
+          "element": 332
+        },
+        "jls": {
+          "playerName": "A.Becker",
+          "points": 1,
+          "managerKey": "jls",
+          "element": 350
+        },
         "paddy": {
-          "playerName": "Palmer",
+          "playerName": "Calvert-Lewin",
           "points": 1,
           "managerKey": "paddy",
-          "element": 154
+          "element": 346
         },
         "bennett": {
-          "playerName": "Pinnock",
-          "points": 6,
+          "playerName": "Araujo",
+          "points": 1,
           "managerKey": "bennett",
-          "element": 91
+          "element": 580
         },
         "wood": {
           "playerName": "Belloumi",
@@ -2401,7 +2411,7 @@
         "kellett": null,
         "wallis": null,
         "jls": null,
-        "paddy": 244851,
+        "paddy": null,
         "bennett": null,
         "wood": null,
         "rowan": null,
@@ -3036,5 +3046,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-02T19:33:10.715Z"
+  "generatedAt": "2026-12-02T19:34:18.897Z"
 }
