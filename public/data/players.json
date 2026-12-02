@@ -199,6 +199,28 @@
       "positionRank": 4
     },
     {
+      "id": 109,
+      "name": "Verbruggen",
+      "position": "GKP",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 489639,
+      "owner": "jls",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 71,
+      "ppg": 5.5,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 8,
+      "bonus": 8,
+      "positionRank": 1
+    },
+    {
       "id": 379,
       "name": "Isak",
       "position": "FWD",
@@ -284,7 +306,7 @@
       "assists": 0,
       "cleanSheets": 8,
       "bonus": 6,
-      "positionRank": 1
+      "positionRank": 2
     },
     {
       "id": 60,
@@ -307,28 +329,6 @@
       "cleanSheets": 5,
       "bonus": 7,
       "positionRank": 5
-    },
-    {
-      "id": 109,
-      "name": "Verbruggen",
-      "position": "GKP",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 489639,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 68,
-      "ppg": 5.2,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 8,
-      "bonus": 5,
-      "positionRank": 2
     },
     {
       "id": 330,
@@ -573,28 +573,6 @@
       "positionRank": 6
     },
     {
-      "id": 555,
-      "name": "Silva",
-      "position": "DEF",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 483067,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 61,
-      "ppg": 4.7,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 4,
-      "positionRank": 11
-    },
-    {
       "id": 286,
       "name": "Belloumi",
       "position": "MID",
@@ -659,6 +637,28 @@
       "cleanSheets": 3,
       "bonus": 12,
       "positionRank": 6
+    },
+    {
+      "id": 555,
+      "name": "Silva",
+      "position": "DEF",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 483067,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 60,
+      "ppg": 4.6,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 3,
+      "positionRank": 11
     },
     {
       "id": 127,
@@ -1585,28 +1585,6 @@
       "positionRank": 30
     },
     {
-      "id": 57,
-      "name": "Petrović",
-      "position": "GKP",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 457569,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 47,
-      "ppg": 3.6,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 2,
-      "positionRank": 9
-    },
-    {
       "id": 529,
       "name": "Roefs",
       "position": "GKP",
@@ -1626,7 +1604,29 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 7,
-      "positionRank": 10
+      "positionRank": 9
+    },
+    {
+      "id": 61,
+      "name": "Truffert",
+      "position": "DEF",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 494521,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 47,
+      "ppg": 3.6,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 5,
+      "bonus": 4,
+      "positionRank": 27
     },
     {
       "id": 237,
@@ -1651,15 +1651,15 @@
       "positionRank": 31
     },
     {
-      "id": 61,
-      "name": "Truffert",
-      "position": "DEF",
+      "id": 57,
+      "name": "Petrović",
+      "position": "GKP",
       "club": "Bournemouth",
       "clubShort": "BOU",
       "clubCode": 91,
       "teamId": 3,
-      "photoCode": 494521,
-      "owner": "bennett",
+      "photoCode": 457569,
+      "owner": "jason",
       "status": "a",
       "chanceOfPlaying": null,
       "news": null,
@@ -1667,10 +1667,10 @@
       "points": 46,
       "ppg": 3.5,
       "goals": 0,
-      "assists": 1,
+      "assists": 0,
       "cleanSheets": 5,
-      "bonus": 3,
-      "positionRank": 27
+      "bonus": 1,
+      "positionRank": 10
     },
     {
       "id": 258,
@@ -7483,6 +7483,28 @@
       "positionRank": 112
     },
     {
+      "id": 613,
+      "name": "Hadjam",
+      "position": "DEF",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 512123,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-14T15:00:05.225678Z",
+      "points": 10,
+      "ppg": 2.5,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 117
+    },
+    {
       "id": 584,
       "name": "Hamer",
       "position": "MID",
@@ -7637,28 +7659,6 @@
       "positionRank": 115
     },
     {
-      "id": 613,
-      "name": "Hadjam",
-      "position": "DEF",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 512123,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-14T15:00:05.225678Z",
-      "points": 9,
-      "ppg": 3,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 120
-    },
-    {
       "id": 630,
       "name": "Harwood-Bellis",
       "position": "DEF",
@@ -7700,7 +7700,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 117
+      "positionRank": 118
     },
     {
       "id": 406,
@@ -7744,7 +7744,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 119
+      "positionRank": 120
     },
     {
       "id": 130,
@@ -7766,7 +7766,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 118
+      "positionRank": 119
     },
     {
       "id": 131,
@@ -14875,5 +14875,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-02T21:42:33.344Z"
+  "generatedAt": "2026-12-02T21:43:41.441Z"
 }
