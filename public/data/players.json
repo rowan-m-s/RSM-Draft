@@ -375,28 +375,6 @@
       "positionRank": 2
     },
     {
-      "id": 40,
-      "name": "Rogers",
-      "position": "MID",
-      "club": "Chelsea",
-      "clubShort": "CHE",
-      "clubCode": 8,
-      "teamId": 6,
-      "photoCode": 244850,
-      "owner": "rushy",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 62,
-      "ppg": 4.8,
-      "goals": 5,
-      "assists": 2,
-      "cleanSheets": 2,
-      "bonus": 5,
-      "positionRank": 4
-    },
-    {
       "id": 571,
       "name": "Tzolakis",
       "position": "GKP",
@@ -460,7 +438,7 @@
       "assists": 3,
       "cleanSheets": 3,
       "bonus": 5,
-      "positionRank": 6
+      "positionRank": 5
     },
     {
       "id": 60,
@@ -526,7 +504,7 @@
       "assists": 3,
       "cleanSheets": 3,
       "bonus": 6,
-      "positionRank": 5
+      "positionRank": 4
     },
     {
       "id": 480,
@@ -549,6 +527,28 @@
       "cleanSheets": 1,
       "bonus": 9,
       "positionRank": 7
+    },
+    {
+      "id": 40,
+      "name": "Rogers",
+      "position": "MID",
+      "club": "Chelsea",
+      "clubShort": "CHE",
+      "clubCode": 8,
+      "teamId": 6,
+      "photoCode": 244850,
+      "owner": "rushy",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 60,
+      "ppg": 4.6,
+      "goals": 5,
+      "assists": 2,
+      "cleanSheets": 2,
+      "bonus": 3,
+      "positionRank": 6
     },
     {
       "id": 286,
@@ -3386,7 +3386,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 137
+      "positionRank": 138
     },
     {
       "id": 25,
@@ -6537,6 +6537,28 @@
       "positionRank": 133
     },
     {
+      "id": 77,
+      "name": "Adli",
+      "position": "MID",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 489888,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-15T16:00:07.590566Z",
+      "points": 13,
+      "ppg": 2.6,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 3,
+      "positionRank": 137
+    },
+    {
       "id": 614,
       "name": "Ahoka",
       "position": "MID",
@@ -6556,7 +6578,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 141
+      "positionRank": 142
     },
     {
       "id": 320,
@@ -6622,7 +6644,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 1,
-      "positionRank": 139
+      "positionRank": 140
     },
     {
       "id": 456,
@@ -6644,7 +6666,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 140
+      "positionRank": 141
     },
     {
       "id": 241,
@@ -6666,7 +6688,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 138
+      "positionRank": 139
     },
     {
       "id": 498,
@@ -6711,28 +6733,6 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 98
-    },
-    {
-      "id": 77,
-      "name": "Adli",
-      "position": "MID",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 489888,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-15T16:00:07.590566Z",
-      "points": 12,
-      "ppg": 2.4,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 2,
-      "positionRank": 142
     },
     {
       "id": 100,
@@ -14875,5 +14875,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-02T20:43:34.547Z"
+  "generatedAt": "2026-12-02T20:44:42.380Z"
 }
