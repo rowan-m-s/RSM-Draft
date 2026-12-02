@@ -309,28 +309,6 @@
       "positionRank": 1
     },
     {
-      "id": 40,
-      "name": "Rogers",
-      "position": "MID",
-      "club": "Chelsea",
-      "clubShort": "CHE",
-      "clubCode": 8,
-      "teamId": 6,
-      "photoCode": 244850,
-      "owner": "rushy",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 63,
-      "ppg": 4.8,
-      "goals": 5,
-      "assists": 2,
-      "cleanSheets": 2,
-      "bonus": 6,
-      "positionRank": 4
-    },
-    {
       "id": 385,
       "name": "Trafford",
       "position": "GKP",
@@ -375,14 +353,14 @@
       "positionRank": 7
     },
     {
-      "id": 571,
-      "name": "Tzolakis",
-      "position": "GKP",
-      "club": "Hull City",
-      "clubShort": "HUL",
-      "clubCode": 88,
-      "teamId": 11,
-      "photoCode": 473284,
+      "id": 40,
+      "name": "Rogers",
+      "position": "MID",
+      "club": "Chelsea",
+      "clubShort": "CHE",
+      "clubCode": 8,
+      "teamId": 6,
+      "photoCode": 244850,
       "owner": "rushy",
       "status": "a",
       "chanceOfPlaying": null,
@@ -390,11 +368,11 @@
       "newsAdded": null,
       "points": 62,
       "ppg": 4.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 4,
-      "bonus": 10,
-      "positionRank": 3
+      "goals": 5,
+      "assists": 2,
+      "cleanSheets": 2,
+      "bonus": 5,
+      "positionRank": 4
     },
     {
       "id": 332,
@@ -441,6 +419,28 @@
       "positionRank": 5
     },
     {
+      "id": 571,
+      "name": "Tzolakis",
+      "position": "GKP",
+      "club": "Hull City",
+      "clubShort": "HUL",
+      "clubCode": 88,
+      "teamId": 11,
+      "photoCode": 473284,
+      "owner": "rushy",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 61,
+      "ppg": 4.7,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 9,
+      "positionRank": 4
+    },
+    {
       "id": 109,
       "name": "Verbruggen",
       "position": "GKP",
@@ -460,7 +460,7 @@
       "assists": 0,
       "cleanSheets": 7,
       "bonus": 5,
-      "positionRank": 4
+      "positionRank": 3
     },
     {
       "id": 453,
@@ -483,6 +483,28 @@
       "cleanSheets": 3,
       "bonus": 5,
       "positionRank": 6
+    },
+    {
+      "id": 480,
+      "name": "Gibbs-White",
+      "position": "MID",
+      "club": "Nott'm Forest",
+      "clubShort": "NFO",
+      "clubCode": 17,
+      "teamId": 18,
+      "photoCode": 222531,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-16T17:30:09.546992Z",
+      "points": 60,
+      "ppg": 5,
+      "goals": 3,
+      "assists": 4,
+      "cleanSheets": 1,
+      "bonus": 9,
+      "positionRank": 7
     },
     {
       "id": 60,
@@ -548,7 +570,7 @@
       "assists": 4,
       "cleanSheets": 5,
       "bonus": 3,
-      "positionRank": 7
+      "positionRank": 8
     },
     {
       "id": 31,
@@ -614,7 +636,7 @@
       "assists": 2,
       "cleanSheets": 4,
       "bonus": 10,
-      "positionRank": 9
+      "positionRank": 10
     },
     {
       "id": 166,
@@ -702,7 +724,7 @@
       "assists": 3,
       "cleanSheets": 8,
       "bonus": 1,
-      "positionRank": 11
+      "positionRank": 12
     },
     {
       "id": 15,
@@ -724,7 +746,7 @@
       "assists": 1,
       "cleanSheets": 7,
       "bonus": 9,
-      "positionRank": 10
+      "positionRank": 11
     },
     {
       "id": 399,
@@ -746,29 +768,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 9,
-      "positionRank": 12
-    },
-    {
-      "id": 480,
-      "name": "Gibbs-White",
-      "position": "MID",
-      "club": "Nott'm Forest",
-      "clubShort": "NFO",
-      "clubCode": 17,
-      "teamId": 18,
-      "photoCode": 222531,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-16T17:30:09.546992Z",
-      "points": 55,
-      "ppg": 4.6,
-      "goals": 3,
-      "assists": 3,
-      "cleanSheets": 1,
-      "bonus": 7,
-      "positionRank": 13
+      "positionRank": 14
     },
     {
       "id": 362,
@@ -806,13 +806,13 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 54,
+      "points": 55,
       "ppg": 4.2,
       "goals": 3,
       "assists": 3,
       "cleanSheets": 2,
-      "bonus": 7,
-      "positionRank": 14
+      "bonus": 8,
+      "positionRank": 13
     },
     {
       "id": 356,
@@ -2264,7 +2264,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 3,
-      "positionRank": 45
+      "positionRank": 44
     },
     {
       "id": 67,
@@ -2553,28 +2553,6 @@
       "positionRank": 71
     },
     {
-      "id": 467,
-      "name": "Sels",
-      "position": "GKP",
-      "club": "Nott'm Forest",
-      "clubShort": "NFO",
-      "clubCode": 17,
-      "teamId": 18,
-      "photoCode": 85633,
-      "owner": "rushy",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 31,
-      "ppg": 2.4,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 3,
-      "positionRank": 16
-    },
-    {
       "id": 526,
       "name": "Solanke",
       "position": "FWD",
@@ -2683,6 +2661,28 @@
       "cleanSheets": 5,
       "bonus": 0,
       "positionRank": 81
+    },
+    {
+      "id": 467,
+      "name": "Sels",
+      "position": "GKP",
+      "club": "Nott'm Forest",
+      "clubShort": "NFO",
+      "clubCode": 17,
+      "teamId": 18,
+      "photoCode": 85633,
+      "owner": "rushy",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 29,
+      "ppg": 2.2,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 1,
+      "positionRank": 16
     },
     {
       "id": 447,
@@ -2858,7 +2858,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 97
+      "positionRank": 96
     },
     {
       "id": 393,
@@ -2946,7 +2946,7 @@
       "assists": 2,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 100
+      "positionRank": 99
     },
     {
       "id": 14,
@@ -2968,7 +2968,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 103
+      "positionRank": 102
     },
     {
       "id": 412,
@@ -3386,7 +3386,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 141
+      "positionRank": 142
     },
     {
       "id": 25,
@@ -3518,7 +3518,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 170
+      "positionRank": 171
     },
     {
       "id": 223,
@@ -3652,7 +3652,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 8,
-      "positionRank": 8
+      "positionRank": 9
     },
     {
       "id": 338,
@@ -4114,7 +4114,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 46
+      "positionRank": 45
     },
     {
       "id": 556,
@@ -4180,28 +4180,6 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 44
-    },
-    {
-      "id": 202,
-      "name": "Richards",
-      "position": "DEF",
-      "club": "Crystal Palace",
-      "clubShort": "CRY",
-      "clubCode": 31,
-      "teamId": 8,
-      "photoCode": 427623,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 36,
-      "ppg": 2.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 0,
       "positionRank": 43
     },
     {
@@ -4225,6 +4203,28 @@
       "cleanSheets": 2,
       "bonus": 1,
       "positionRank": 57
+    },
+    {
+      "id": 202,
+      "name": "Richards",
+      "position": "DEF",
+      "club": "Crystal Palace",
+      "clubShort": "CRY",
+      "clubCode": 31,
+      "teamId": 8,
+      "photoCode": 427623,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 35,
+      "ppg": 2.7,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 0,
+      "positionRank": 46
     },
     {
       "id": 335,
@@ -5151,28 +5151,6 @@
       "positionRank": 71
     },
     {
-      "id": 644,
-      "name": "Thomas",
-      "position": "MID",
-      "club": "Hull City",
-      "clubShort": "HUL",
-      "clubCode": 88,
-      "teamId": 11,
-      "photoCode": 243951,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 25,
-      "ppg": 3.1,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 1,
-      "bonus": 5,
-      "positionRank": 91
-    },
-    {
       "id": 608,
       "name": "Yalcouyé",
       "position": "MID",
@@ -5214,7 +5192,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 92
+      "positionRank": 91
     },
     {
       "id": 184,
@@ -5236,7 +5214,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 93
+      "positionRank": 92
     },
     {
       "id": 240,
@@ -5258,7 +5236,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 94
+      "positionRank": 93
     },
     {
       "id": 200,
@@ -5302,7 +5280,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 95
+      "positionRank": 94
     },
     {
       "id": 541,
@@ -5346,7 +5324,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 2,
-      "positionRank": 98
+      "positionRank": 97
     },
     {
       "id": 369,
@@ -5368,7 +5346,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 2,
-      "positionRank": 96
+      "positionRank": 95
     },
     {
       "id": 577,
@@ -5390,7 +5368,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 101
+      "positionRank": 100
     },
     {
       "id": 514,
@@ -5412,7 +5390,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 99
+      "positionRank": 98
     },
     {
       "id": 635,
@@ -5434,7 +5412,7 @@
       "assists": 2,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 102
+      "positionRank": 101
     },
     {
       "id": 632,
@@ -5456,7 +5434,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 107
+      "positionRank": 106
     },
     {
       "id": 572,
@@ -5478,7 +5456,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 1,
-      "positionRank": 106
+      "positionRank": 105
     },
     {
       "id": 457,
@@ -5500,7 +5478,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 104
+      "positionRank": 103
     },
     {
       "id": 551,
@@ -5522,7 +5500,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 105
+      "positionRank": 104
     },
     {
       "id": 598,
@@ -5566,7 +5544,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 108
+      "positionRank": 107
     },
     {
       "id": 563,
@@ -5588,7 +5566,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 109
+      "positionRank": 108
     },
     {
       "id": 93,
@@ -5611,6 +5589,28 @@
       "cleanSheets": 1,
       "bonus": 3,
       "positionRank": 76
+    },
+    {
+      "id": 644,
+      "name": "Thomas",
+      "position": "MID",
+      "club": "Hull City",
+      "clubShort": "HUL",
+      "clubCode": 88,
+      "teamId": 11,
+      "photoCode": 243951,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 22,
+      "ppg": 2.8,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 1,
+      "bonus": 2,
+      "positionRank": 109
     },
     {
       "id": 327,
@@ -6424,7 +6424,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 1,
-      "positionRank": 133
+      "positionRank": 134
     },
     {
       "id": 618,
@@ -6446,7 +6446,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 135
+      "positionRank": 136
     },
     {
       "id": 617,
@@ -6468,7 +6468,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 134
+      "positionRank": 135
     },
     {
       "id": 347,
@@ -6515,6 +6515,28 @@
       "positionRank": 132
     },
     {
+      "id": 489,
+      "name": "Yates",
+      "position": "MID",
+      "club": "Nott'm Forest",
+      "clubShort": "NFO",
+      "clubCode": 17,
+      "teamId": 18,
+      "photoCode": 204968,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-17T20:30:08.195072Z",
+      "points": 14,
+      "ppg": 2.8,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 3,
+      "positionRank": 133
+    },
+    {
       "id": 614,
       "name": "Ahoka",
       "position": "MID",
@@ -6534,7 +6556,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 138
+      "positionRank": 139
     },
     {
       "id": 320,
@@ -6600,7 +6622,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 1,
-      "positionRank": 137
+      "positionRank": 138
     },
     {
       "id": 241,
@@ -6622,7 +6644,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 136
+      "positionRank": 137
     },
     {
       "id": 498,
@@ -6666,7 +6688,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 139
+      "positionRank": 140
     },
     {
       "id": 153,
@@ -6710,7 +6732,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 140
+      "positionRank": 141
     },
     {
       "id": 631,
@@ -6732,7 +6754,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 143
+      "positionRank": 144
     },
     {
       "id": 11,
@@ -6776,7 +6798,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 144
+      "positionRank": 145
     },
     {
       "id": 446,
@@ -6842,7 +6864,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 142
+      "positionRank": 143
     },
     {
       "id": 77,
@@ -6864,7 +6886,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 2,
-      "positionRank": 145
+      "positionRank": 146
     },
     {
       "id": 162,
@@ -6886,7 +6908,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 146
+      "positionRank": 147
     },
     {
       "id": 84,
@@ -6930,7 +6952,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 148
+      "positionRank": 149
     },
     {
       "id": 581,
@@ -6974,7 +6996,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 156
+      "positionRank": 157
     },
     {
       "id": 371,
@@ -6996,7 +7018,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 150
+      "positionRank": 151
     },
     {
       "id": 585,
@@ -7040,7 +7062,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 154
+      "positionRank": 155
     },
     {
       "id": 381,
@@ -7062,7 +7084,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 151
+      "positionRank": 152
     },
     {
       "id": 186,
@@ -7084,7 +7106,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 147
+      "positionRank": 148
     },
     {
       "id": 152,
@@ -7128,7 +7150,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 149
+      "positionRank": 150
     },
     {
       "id": 429,
@@ -7150,7 +7172,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 153
+      "positionRank": 154
     },
     {
       "id": 403,
@@ -7172,7 +7194,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 152
+      "positionRank": 153
     },
     {
       "id": 269,
@@ -7260,7 +7282,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 155
+      "positionRank": 156
     },
     {
       "id": 136,
@@ -7326,7 +7348,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 159
+      "positionRank": 160
     },
     {
       "id": 51,
@@ -7348,7 +7370,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 157
+      "positionRank": 158
     },
     {
       "id": 584,
@@ -7370,7 +7392,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 161
+      "positionRank": 162
     },
     {
       "id": 638,
@@ -7392,7 +7414,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 162
+      "positionRank": 163
     },
     {
       "id": 164,
@@ -7414,7 +7436,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 158
+      "positionRank": 159
     },
     {
       "id": 548,
@@ -7436,7 +7458,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 160
+      "positionRank": 161
     },
     {
       "id": 490,
@@ -7568,7 +7590,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 163
+      "positionRank": 164
     },
     {
       "id": 329,
@@ -7634,7 +7656,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 165
+      "positionRank": 166
     },
     {
       "id": 634,
@@ -7744,7 +7766,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 164
+      "positionRank": 165
     },
     {
       "id": 630,
@@ -7788,7 +7810,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 1,
-      "positionRank": 166
+      "positionRank": 167
     },
     {
       "id": 419,
@@ -7832,7 +7854,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 167
+      "positionRank": 168
     },
     {
       "id": 420,
@@ -7876,7 +7898,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 174
+      "positionRank": 175
     },
     {
       "id": 543,
@@ -7898,7 +7920,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 175
+      "positionRank": 176
     },
     {
       "id": 245,
@@ -7920,7 +7942,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 171
+      "positionRank": 172
     },
     {
       "id": 42,
@@ -7942,7 +7964,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 169
+      "positionRank": 170
     },
     {
       "id": 488,
@@ -7964,7 +7986,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 173
+      "positionRank": 174
     },
     {
       "id": 310,
@@ -7986,7 +8008,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 172
+      "positionRank": 173
     },
     {
       "id": 81,
@@ -8052,7 +8074,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 168
+      "positionRank": 169
     },
     {
       "id": 62,
@@ -8140,7 +8162,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 179
+      "positionRank": 180
     },
     {
       "id": 231,
@@ -8184,7 +8206,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 177
+      "positionRank": 178
     },
     {
       "id": 643,
@@ -8228,7 +8250,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 178
+      "positionRank": 179
     },
     {
       "id": 596,
@@ -8272,29 +8294,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 176
-    },
-    {
-      "id": 489,
-      "name": "Yates",
-      "position": "MID",
-      "club": "Nott'm Forest",
-      "clubShort": "NFO",
-      "clubCode": 17,
-      "teamId": 18,
-      "photoCode": 204968,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-17T20:30:08.195072Z",
-      "points": 6,
-      "ppg": 1.2,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 180
+      "positionRank": 177
     },
     {
       "id": 243,
@@ -14875,5 +14875,5 @@
     "bonus": 20,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-02T20:14:04.064Z"
+  "generatedAt": "2026-12-02T20:15:12.184Z"
 }
