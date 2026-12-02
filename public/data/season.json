@@ -3,9 +3,9 @@
     {
       "key": "paddy",
       "rank": 1,
-      "total": 606,
-      "gw": 49,
-      "month": 49,
+      "total": 607,
+      "gw": 50,
+      "month": 50,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -37,9 +37,9 @@
     {
       "key": "bennett",
       "rank": 3,
-      "total": 598,
-      "gw": 37,
-      "month": 37,
+      "total": 594,
+      "gw": 33,
+      "month": 33,
       "kochCount": 0,
       "motmCount": 1,
       "forfeits": 0,
@@ -54,9 +54,9 @@
     {
       "key": "rowan",
       "rank": 4,
-      "total": 573,
-      "gw": 42,
-      "month": 42,
+      "total": 574,
+      "gw": 43,
+      "month": 43,
       "kochCount": 2,
       "motmCount": 1,
       "forfeits": 10,
@@ -71,9 +71,9 @@
     {
       "key": "jason",
       "rank": 5,
-      "total": 541,
-      "gw": 31,
-      "month": 31,
+      "total": 540,
+      "gw": 30,
+      "month": 30,
       "kochCount": 2,
       "motmCount": 0,
       "forfeits": 10,
@@ -81,16 +81,16 @@
       "balance": -10,
       "topPerformer": {
         "playerName": "Ødegaard",
-        "points": 59,
+        "points": 58,
         "managerKey": "jason"
       }
     },
     {
       "key": "rushy",
       "rank": 6,
-      "total": 516,
-      "gw": 36,
-      "month": 36,
+      "total": 514,
+      "gw": 34,
+      "month": 34,
       "kochCount": 0,
       "motmCount": 0,
       "forfeits": 0,
@@ -139,9 +139,9 @@
     {
       "key": "ollie",
       "rank": 9,
-      "total": 490,
-      "gw": 20,
-      "month": 20,
+      "total": 486,
+      "gw": 16,
+      "month": 16,
       "kochCount": 1,
       "motmCount": 0,
       "forfeits": 5,
@@ -149,30 +149,13 @@
       "balance": -5,
       "topPerformer": {
         "playerName": "Raya",
-        "points": 67,
+        "points": 63,
         "managerKey": "ollie"
       }
     },
     {
-      "key": "wallis",
-      "rank": 10,
-      "total": 482,
-      "gw": 23,
-      "month": 23,
-      "kochCount": 3,
-      "motmCount": 0,
-      "forfeits": 15,
-      "potsWon": 0,
-      "balance": -15,
-      "topPerformer": {
-        "playerName": "Gabriel",
-        "points": 77,
-        "managerKey": "wallis"
-      }
-    },
-    {
       "key": "kellett",
-      "rank": 11,
+      "rank": 10,
       "total": 475,
       "gw": 36,
       "month": 36,
@@ -186,6 +169,23 @@
         "points": 89,
         "managerKey": "kellett"
       }
+    },
+    {
+      "key": "wallis",
+      "rank": 10,
+      "total": 475,
+      "gw": 16,
+      "month": 16,
+      "kochCount": 3,
+      "motmCount": 0,
+      "forfeits": 15,
+      "potsWon": 0,
+      "balance": -15,
+      "topPerformer": {
+        "playerName": "Gabriel",
+        "points": 70,
+        "managerKey": "wallis"
+      }
     }
   ],
   "latestSettledGameweek": 12,
@@ -195,7 +195,7 @@
     "keys": [
       "paddy"
     ],
-    "total": 606,
+    "total": 607,
     "since": null,
     "sinceByKey": {
       "paddy": null
@@ -205,7 +205,7 @@
     "displaced": null,
     "changed": false
   },
-  "generatedAt": "2026-12-02T22:02:57.747Z",
+  "generatedAt": "2026-12-02T22:04:05.870Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
@@ -255,9 +255,9 @@
       "bennett": 219168,
       "wood": 465730,
       "rowan": 222531,
-      "jason": 184029,
+      "jason": 97032,
       "dj": 502500,
-      "ollie": 154561
+      "ollie": 446008
     }
   },
   "kochCount": {
