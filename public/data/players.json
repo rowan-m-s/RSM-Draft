@@ -485,28 +485,6 @@
       "positionRank": 9
     },
     {
-      "id": 555,
-      "name": "Silva",
-      "position": "DEF",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 483067,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 62,
-      "ppg": 4.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 5,
-      "positionRank": 10
-    },
-    {
       "id": 480,
       "name": "Gibbs-White",
       "position": "MID",
@@ -548,7 +526,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 5,
-      "positionRank": 11
+      "positionRank": 10
     },
     {
       "id": 40,
@@ -593,6 +571,28 @@
       "cleanSheets": 3,
       "bonus": 6,
       "positionRank": 6
+    },
+    {
+      "id": 555,
+      "name": "Silva",
+      "position": "DEF",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 483067,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 61,
+      "ppg": 4.7,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 4,
+      "positionRank": 11
     },
     {
       "id": 286,
@@ -14875,5 +14875,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-02T21:36:53.126Z"
+  "generatedAt": "2026-12-02T21:38:01.115Z"
 }
