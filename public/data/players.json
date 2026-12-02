@@ -218,6 +218,28 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 16,
+      "positionRank": 4
+    },
+    {
+      "id": 295,
+      "name": "McBurnie",
+      "position": "FWD",
+      "club": "Hull City",
+      "clubShort": "HUL",
+      "clubCode": 88,
+      "teamId": 11,
+      "photoCode": 169432,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 69,
+      "ppg": 5.3,
+      "goals": 6,
+      "assists": 4,
+      "cleanSheets": 5,
+      "bonus": 12,
       "positionRank": 3
     },
     {
@@ -263,28 +285,6 @@
       "cleanSheets": 5,
       "bonus": 3,
       "positionRank": 6
-    },
-    {
-      "id": 295,
-      "name": "McBurnie",
-      "position": "FWD",
-      "club": "Hull City",
-      "clubShort": "HUL",
-      "clubCode": 88,
-      "teamId": 11,
-      "photoCode": 169432,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 64,
-      "ppg": 4.9,
-      "goals": 5,
-      "assists": 4,
-      "cleanSheets": 5,
-      "bonus": 11,
-      "positionRank": 4
     },
     {
       "id": 1,
@@ -1868,7 +1868,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 3,
-      "positionRank": 30
+      "positionRank": 31
     },
     {
       "id": 367,
@@ -1912,7 +1912,7 @@
       "assists": 2,
       "cleanSheets": 4,
       "bonus": 2,
-      "positionRank": 33
+      "positionRank": 34
     },
     {
       "id": 597,
@@ -1978,7 +1978,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 1,
-      "positionRank": 34
+      "positionRank": 35
     },
     {
       "id": 155,
@@ -2022,7 +2022,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 35
+      "positionRank": 36
     },
     {
       "id": 57,
@@ -2676,12 +2676,12 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 29,
+      "points": 28,
       "ppg": 2.2,
       "goals": 0,
       "assists": 0,
       "cleanSheets": 1,
-      "bonus": 1,
+      "bonus": 0,
       "positionRank": 16
     },
     {
@@ -3721,6 +3721,28 @@
       "positionRank": 36
     },
     {
+      "id": 586,
+      "name": "Mendy",
+      "position": "DEF",
+      "club": "Hull City",
+      "clubShort": "HUL",
+      "clubCode": 88,
+      "teamId": 11,
+      "photoCode": 606930,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-16T19:00:05.574151Z",
+      "points": 42,
+      "ppg": 4.2,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 3,
+      "bonus": 1,
+      "positionRank": 30
+    },
+    {
       "id": 460,
       "name": "Willock",
       "position": "MID",
@@ -3828,7 +3850,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 2,
-      "positionRank": 31
+      "positionRank": 32
     },
     {
       "id": 290,
@@ -3894,7 +3916,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 1,
-      "positionRank": 32
+      "positionRank": 33
     },
     {
       "id": 210,
@@ -3917,28 +3939,6 @@
       "cleanSheets": 1,
       "bonus": 3,
       "positionRank": 43
-    },
-    {
-      "id": 586,
-      "name": "Mendy",
-      "position": "DEF",
-      "club": "Hull City",
-      "clubShort": "HUL",
-      "clubCode": 88,
-      "teamId": 11,
-      "photoCode": 606930,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-16T19:00:05.574151Z",
-      "points": 39,
-      "ppg": 3.9,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 1,
-      "positionRank": 36
     },
     {
       "id": 377,
@@ -14875,5 +14875,5 @@
     "bonus": 20,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-02T20:26:31.042Z"
+  "generatedAt": "2026-12-02T20:27:39.516Z"
 }
