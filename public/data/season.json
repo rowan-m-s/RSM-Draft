@@ -3,9 +3,9 @@
     {
       "key": "paddy",
       "rank": 1,
-      "total": 591,
-      "gw": 34,
-      "month": 34,
+      "total": 590,
+      "gw": 33,
+      "month": 33,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -19,7 +19,7 @@
     },
     {
       "key": "wood",
-      "rank": 2,
+      "rank": 1,
       "total": 590,
       "gw": 20,
       "month": 20,
@@ -71,9 +71,9 @@
     {
       "key": "jason",
       "rank": 5,
-      "total": 535,
-      "gw": 25,
-      "month": 25,
+      "total": 534,
+      "gw": 24,
+      "month": 24,
       "kochCount": 2,
       "motmCount": 0,
       "forfeits": 10,
@@ -81,7 +81,7 @@
       "balance": -10,
       "topPerformer": {
         "playerName": "Ødegaard",
-        "points": 59,
+        "points": 58,
         "managerKey": "jason"
       }
     },
@@ -105,9 +105,9 @@
     {
       "key": "jls",
       "rank": 7,
-      "total": 484,
-      "gw": 21,
-      "month": 21,
+      "total": 483,
+      "gw": 20,
+      "month": 20,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -122,9 +122,9 @@
     {
       "key": "dj",
       "rank": 8,
-      "total": 483,
-      "gw": 22,
-      "month": 22,
+      "total": 482,
+      "gw": 21,
+      "month": 21,
       "kochCount": 2,
       "motmCount": 0,
       "forfeits": 10,
@@ -193,19 +193,21 @@
   "seasonPrize": 110,
   "leader": {
     "keys": [
-      "paddy"
+      "paddy",
+      "wood"
     ],
-    "total": 591,
-    "since": null,
+    "total": 590,
+    "since": 4,
     "sinceByKey": {
-      "paddy": null
+      "paddy": null,
+      "wood": 4
     },
     "asOf": 13,
-    "weeks": 0,
+    "weeks": 9,
     "displaced": null,
     "changed": false
   },
-  "generatedAt": "2026-12-02T20:56:03.007Z",
+  "generatedAt": "2026-12-02T20:57:10.917Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
@@ -255,7 +257,7 @@
       "bennett": 219168,
       "wood": 444102,
       "rowan": 586309,
-      "jason": 184029,
+      "jason": 97032,
       "dj": 502500,
       "ollie": 154561
     }
