@@ -1,8 +1,25 @@
 {
   "rows": [
     {
-      "key": "wood",
+      "key": "paddy",
       "rank": 1,
+      "total": 607,
+      "gw": 50,
+      "month": 50,
+      "kochCount": 1,
+      "motmCount": 1,
+      "forfeits": 5,
+      "potsWon": 10,
+      "balance": 5,
+      "topPerformer": {
+        "playerName": "Barnes",
+        "points": 76,
+        "managerKey": "paddy"
+      }
+    },
+    {
+      "key": "wood",
+      "rank": 2,
       "total": 602,
       "gw": 32,
       "month": 32,
@@ -18,28 +35,11 @@
       }
     },
     {
-      "key": "paddy",
-      "rank": 2,
-      "total": 601,
-      "gw": 44,
-      "month": 44,
-      "kochCount": 1,
-      "motmCount": 1,
-      "forfeits": 5,
-      "potsWon": 10,
-      "balance": 5,
-      "topPerformer": {
-        "playerName": "Barnes",
-        "points": 71,
-        "managerKey": "paddy"
-      }
-    },
-    {
       "key": "bennett",
       "rank": 3,
-      "total": 597,
-      "gw": 36,
-      "month": 36,
+      "total": 596,
+      "gw": 35,
+      "month": 35,
       "kochCount": 0,
       "motmCount": 1,
       "forfeits": 0,
@@ -54,9 +54,9 @@
     {
       "key": "rowan",
       "rank": 4,
-      "total": 575,
-      "gw": 44,
-      "month": 44,
+      "total": 574,
+      "gw": 43,
+      "month": 43,
       "kochCount": 2,
       "motmCount": 1,
       "forfeits": 10,
@@ -156,9 +156,9 @@
     {
       "key": "wallis",
       "rank": 10,
-      "total": 483,
-      "gw": 24,
-      "month": 24,
+      "total": 482,
+      "gw": 23,
+      "month": 23,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -193,19 +193,19 @@
   "seasonPrize": 110,
   "leader": {
     "keys": [
-      "wood"
+      "paddy"
     ],
-    "total": 602,
-    "since": 4,
+    "total": 607,
+    "since": null,
     "sinceByKey": {
-      "wood": 4
+      "paddy": null
     },
     "asOf": 13,
-    "weeks": 9,
-    "displaced": "paddy",
+    "weeks": 0,
+    "displaced": null,
     "changed": false
   },
-  "generatedAt": "2026-12-02T21:57:17.364Z",
+  "generatedAt": "2026-12-02T21:59:33.002Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
@@ -251,9 +251,9 @@
       "kellett": 223094,
       "wallis": 226597,
       "jls": 248875,
-      "paddy": 244851,
+      "paddy": 177815,
       "bennett": 219168,
-      "wood": 60307,
+      "wood": 465730,
       "rowan": 222531,
       "jason": 184029,
       "dj": 502500,
