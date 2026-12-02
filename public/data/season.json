@@ -18,8 +18,25 @@
       }
     },
     {
-      "key": "wood",
+      "key": "paddy",
       "rank": 2,
+      "total": 580,
+      "gw": 23,
+      "month": 23,
+      "kochCount": 1,
+      "motmCount": 1,
+      "forfeits": 5,
+      "potsWon": 10,
+      "balance": 5,
+      "topPerformer": {
+        "playerName": "Muharemović",
+        "points": 66,
+        "managerKey": "paddy"
+      }
+    },
+    {
+      "key": "wood",
+      "rank": 3,
       "total": 579,
       "gw": 9,
       "month": 9,
@@ -32,23 +49,6 @@
         "playerName": "De Cuyper",
         "points": 79,
         "managerKey": "wood"
-      }
-    },
-    {
-      "key": "paddy",
-      "rank": 3,
-      "total": 577,
-      "gw": 20,
-      "month": 20,
-      "kochCount": 1,
-      "motmCount": 1,
-      "forfeits": 5,
-      "potsWon": 10,
-      "balance": 5,
-      "topPerformer": {
-        "playerName": "Muharemović",
-        "points": 66,
-        "managerKey": "paddy"
       }
     },
     {
@@ -71,9 +71,9 @@
     {
       "key": "jason",
       "rank": 5,
-      "total": 533,
-      "gw": 23,
-      "month": 23,
+      "total": 532,
+      "gw": 22,
+      "month": 22,
       "kochCount": 2,
       "motmCount": 0,
       "forfeits": 10,
@@ -88,9 +88,9 @@
     {
       "key": "rushy",
       "rank": 6,
-      "total": 502,
-      "gw": 22,
-      "month": 22,
+      "total": 499,
+      "gw": 19,
+      "month": 19,
       "kochCount": 0,
       "motmCount": 0,
       "forfeits": 0,
@@ -105,9 +105,9 @@
     {
       "key": "jls",
       "rank": 7,
-      "total": 475,
-      "gw": 12,
-      "month": 12,
+      "total": 477,
+      "gw": 14,
+      "month": 14,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -121,7 +121,7 @@
     },
     {
       "key": "ollie",
-      "rank": 7,
+      "rank": 8,
       "total": 475,
       "gw": 5,
       "month": 5,
@@ -139,9 +139,9 @@
     {
       "key": "dj",
       "rank": 9,
-      "total": 473,
-      "gw": 12,
-      "month": 12,
+      "total": 472,
+      "gw": 11,
+      "month": 11,
       "kochCount": 2,
       "motmCount": 0,
       "forfeits": 10,
@@ -149,7 +149,7 @@
       "balance": -10,
       "topPerformer": {
         "playerName": "Schade",
-        "points": 57,
+        "points": 56,
         "managerKey": "dj"
       }
     },
@@ -205,7 +205,7 @@
     "displaced": null,
     "changed": false
   },
-  "generatedAt": "2026-12-02T20:39:01.881Z",
+  "generatedAt": "2026-12-02T20:40:09.987Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
