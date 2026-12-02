@@ -1,8 +1,25 @@
 {
   "rows": [
     {
-      "key": "paddy",
+      "key": "wood",
       "rank": 1,
+      "total": 602,
+      "gw": 32,
+      "month": 32,
+      "kochCount": 1,
+      "motmCount": 1,
+      "forfeits": 5,
+      "potsWon": 30,
+      "balance": 25,
+      "topPerformer": {
+        "playerName": "De Cuyper",
+        "points": 83,
+        "managerKey": "wood"
+      }
+    },
+    {
+      "key": "paddy",
+      "rank": 2,
       "total": 593,
       "gw": 36,
       "month": 36,
@@ -18,28 +35,11 @@
       }
     },
     {
-      "key": "wood",
-      "rank": 2,
-      "total": 592,
-      "gw": 22,
-      "month": 22,
-      "kochCount": 1,
-      "motmCount": 1,
-      "forfeits": 5,
-      "potsWon": 30,
-      "balance": 25,
-      "topPerformer": {
-        "playerName": "De Cuyper",
-        "points": 78,
-        "managerKey": "wood"
-      }
-    },
-    {
       "key": "bennett",
       "rank": 3,
-      "total": 585,
-      "gw": 24,
-      "month": 24,
+      "total": 590,
+      "gw": 29,
+      "month": 29,
       "kochCount": 0,
       "motmCount": 1,
       "forfeits": 0,
@@ -54,9 +54,9 @@
     {
       "key": "rowan",
       "rank": 4,
-      "total": 567,
-      "gw": 36,
-      "month": 36,
+      "total": 574,
+      "gw": 43,
+      "month": 43,
       "kochCount": 2,
       "motmCount": 1,
       "forfeits": 10,
@@ -71,9 +71,9 @@
     {
       "key": "jason",
       "rank": 5,
-      "total": 530,
-      "gw": 20,
-      "month": 20,
+      "total": 536,
+      "gw": 26,
+      "month": 26,
       "kochCount": 2,
       "motmCount": 0,
       "forfeits": 10,
@@ -122,9 +122,9 @@
     {
       "key": "jls",
       "rank": 8,
-      "total": 490,
-      "gw": 27,
-      "month": 27,
+      "total": 494,
+      "gw": 31,
+      "month": 31,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -156,9 +156,9 @@
     {
       "key": "kellett",
       "rank": 10,
-      "total": 468,
-      "gw": 29,
-      "month": 29,
+      "total": 472,
+      "gw": 33,
+      "month": 33,
       "kochCount": 1,
       "motmCount": 0,
       "forfeits": 5,
@@ -172,10 +172,10 @@
     },
     {
       "key": "wallis",
-      "rank": 11,
-      "total": 465,
-      "gw": 6,
-      "month": 6,
+      "rank": 10,
+      "total": 472,
+      "gw": 13,
+      "month": 13,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -193,19 +193,19 @@
   "seasonPrize": 110,
   "leader": {
     "keys": [
-      "paddy"
+      "wood"
     ],
-    "total": 593,
-    "since": null,
+    "total": 602,
+    "since": 4,
     "sinceByKey": {
-      "paddy": null
+      "wood": 4
     },
     "asOf": 13,
-    "weeks": 0,
-    "displaced": null,
+    "weeks": 9,
+    "displaced": "paddy",
     "changed": false
   },
-  "generatedAt": "2026-12-02T21:31:13.137Z",
+  "generatedAt": "2026-12-02T21:32:20.938Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
@@ -251,9 +251,9 @@
       "kellett": 223094,
       "wallis": 226597,
       "jls": 248875,
-      "paddy": 177815,
+      "paddy": 244851,
       "bennett": 219168,
-      "wood": 444102,
+      "wood": 60307,
       "rowan": 222531,
       "jason": 97032,
       "dj": 502500,
