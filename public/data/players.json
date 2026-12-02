@@ -89,6 +89,28 @@
       "positionRank": 1
     },
     {
+      "id": 366,
+      "name": "Wirtz",
+      "position": "MID",
+      "club": "Liverpool",
+      "clubShort": "LIV",
+      "clubCode": 14,
+      "teamId": 14,
+      "photoCode": 494595,
+      "owner": "rushy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-25T17:00:09.888666Z",
+      "points": 76,
+      "ppg": 5.8,
+      "goals": 3,
+      "assists": 7,
+      "cleanSheets": 5,
+      "bonus": 11,
+      "positionRank": 3
+    },
+    {
       "id": 79,
       "name": "Evanilson",
       "position": "FWD",
@@ -109,28 +131,6 @@
       "cleanSheets": 6,
       "bonus": 12,
       "positionRank": 2
-    },
-    {
-      "id": 366,
-      "name": "Wirtz",
-      "position": "MID",
-      "club": "Liverpool",
-      "clubShort": "LIV",
-      "clubCode": 14,
-      "teamId": 14,
-      "photoCode": 494595,
-      "owner": "rushy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-25T17:00:09.888666Z",
-      "points": 73,
-      "ppg": 5.6,
-      "goals": 3,
-      "assists": 7,
-      "cleanSheets": 5,
-      "bonus": 8,
-      "positionRank": 3
     },
     {
       "id": 504,
@@ -1934,7 +1934,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 1,
-      "positionRank": 34
+      "positionRank": 35
     },
     {
       "id": 472,
@@ -1956,7 +1956,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 35
+      "positionRank": 36
     },
     {
       "id": 222,
@@ -2022,7 +2022,7 @@
       "assists": 2,
       "cleanSheets": 1,
       "bonus": 4,
-      "positionRank": 45
+      "positionRank": 46
     },
     {
       "id": 277,
@@ -2396,7 +2396,7 @@
       "assists": 4,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 67
+      "positionRank": 68
     },
     {
       "id": 552,
@@ -2484,7 +2484,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 69
+      "positionRank": 70
     },
     {
       "id": 113,
@@ -2528,7 +2528,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 70
+      "positionRank": 71
     },
     {
       "id": 526,
@@ -3916,7 +3916,51 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 1,
+      "positionRank": 34
+    },
+    {
+      "id": 533,
+      "name": "Mukiele",
+      "position": "DEF",
+      "club": "Sunderland",
+      "clubShort": "SUN",
+      "clubCode": 56,
+      "teamId": 20,
+      "photoCode": 200834,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-29T18:30:09.458031Z",
+      "points": 40,
+      "ppg": 3.6,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 3,
+      "bonus": 3,
       "positionRank": 33
+    },
+    {
+      "id": 377,
+      "name": "Munoz",
+      "position": "MID",
+      "club": "Liverpool",
+      "clubShort": "LIV",
+      "clubCode": 14,
+      "teamId": 14,
+      "photoCode": 551499,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-26T03:30:05.640103Z",
+      "points": 40,
+      "ppg": 3.3,
+      "goals": 3,
+      "assists": 2,
+      "cleanSheets": 1,
+      "bonus": 4,
+      "positionRank": 45
     },
     {
       "id": 599,
@@ -3939,50 +3983,6 @@
       "cleanSheets": 3,
       "bonus": 0,
       "positionRank": 37
-    },
-    {
-      "id": 533,
-      "name": "Mukiele",
-      "position": "DEF",
-      "club": "Sunderland",
-      "clubShort": "SUN",
-      "clubCode": 56,
-      "teamId": 20,
-      "photoCode": 200834,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-29T18:30:09.458031Z",
-      "points": 39,
-      "ppg": 3.5,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 2,
-      "positionRank": 36
-    },
-    {
-      "id": 377,
-      "name": "Munoz",
-      "position": "MID",
-      "club": "Liverpool",
-      "clubShort": "LIV",
-      "clubCode": 14,
-      "teamId": 14,
-      "photoCode": 551499,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-26T03:30:05.640103Z",
-      "points": 38,
-      "ppg": 3.2,
-      "goals": 3,
-      "assists": 2,
-      "cleanSheets": 1,
-      "bonus": 2,
-      "positionRank": 46
     },
     {
       "id": 567,
@@ -4469,6 +4469,28 @@
       "positionRank": 65
     },
     {
+      "id": 545,
+      "name": "Sadiki",
+      "position": "MID",
+      "club": "Sunderland",
+      "clubShort": "SUN",
+      "clubCode": 56,
+      "teamId": 20,
+      "photoCode": 577669,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 32,
+      "ppg": 2.5,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 2,
+      "positionRank": 67
+    },
+    {
       "id": 244,
       "name": "Armstrong",
       "position": "MID",
@@ -4488,7 +4510,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 71
+      "positionRank": 72
     },
     {
       "id": 265,
@@ -4510,7 +4532,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 72
+      "positionRank": 73
     },
     {
       "id": 101,
@@ -4532,7 +4554,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 68
+      "positionRank": 69
     },
     {
       "id": 483,
@@ -4554,28 +4576,6 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 73
-    },
-    {
-      "id": 545,
-      "name": "Sadiki",
-      "position": "MID",
-      "club": "Sunderland",
-      "clubShort": "SUN",
-      "clubCode": 56,
-      "teamId": 20,
-      "photoCode": 577669,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 31,
-      "ppg": 2.4,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 4,
-      "bonus": 1,
       "positionRank": 74
     },
     {
@@ -5082,7 +5082,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 2,
-      "positionRank": 88
+      "positionRank": 89
     },
     {
       "id": 454,
@@ -5104,7 +5104,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 89
+      "positionRank": 90
     },
     {
       "id": 148,
@@ -5151,6 +5151,28 @@
       "positionRank": 71
     },
     {
+      "id": 369,
+      "name": "Ngumoha",
+      "position": "MID",
+      "club": "Liverpool",
+      "clubShort": "LIV",
+      "clubCode": 14,
+      "teamId": 14,
+      "photoCode": 611922,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 25,
+      "ppg": 2.3,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 1,
+      "bonus": 3,
+      "positionRank": 88
+    },
+    {
       "id": 608,
       "name": "Yalcouyé",
       "position": "MID",
@@ -5170,7 +5192,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 90
+      "positionRank": 91
     },
     {
       "id": 54,
@@ -5192,7 +5214,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 91
+      "positionRank": 92
     },
     {
       "id": 184,
@@ -5214,7 +5236,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 92
+      "positionRank": 93
     },
     {
       "id": 240,
@@ -5236,7 +5258,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 93
+      "positionRank": 94
     },
     {
       "id": 200,
@@ -5280,7 +5302,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 94
+      "positionRank": 95
     },
     {
       "id": 541,
@@ -5325,28 +5347,6 @@
       "cleanSheets": 3,
       "bonus": 2,
       "positionRank": 97
-    },
-    {
-      "id": 369,
-      "name": "Ngumoha",
-      "position": "MID",
-      "club": "Liverpool",
-      "clubShort": "LIV",
-      "clubCode": 14,
-      "teamId": 14,
-      "photoCode": 611922,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 24,
-      "ppg": 2.2,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 1,
-      "bonus": 2,
-      "positionRank": 95
     },
     {
       "id": 577,
@@ -14875,5 +14875,5 @@
     "bonus": 17,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-02T19:41:06.866Z"
+  "generatedAt": "2026-12-02T19:51:21.193Z"
 }
