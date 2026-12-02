@@ -67,6 +67,50 @@
       "positionRank": 1
     },
     {
+      "id": 4,
+      "name": "Gabriel",
+      "position": "DEF",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 226597,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 77,
+      "ppg": 5.9,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 8,
+      "bonus": 8,
+      "positionRank": 2
+    },
+    {
+      "id": 68,
+      "name": "Tavernier",
+      "position": "MID",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 201658,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 77,
+      "ppg": 5.9,
+      "goals": 6,
+      "assists": 1,
+      "cleanSheets": 4,
+      "bonus": 17,
+      "positionRank": 2
+    },
+    {
       "id": 366,
       "name": "Wirtz",
       "position": "MID",
@@ -86,7 +130,7 @@
       "assists": 7,
       "cleanSheets": 5,
       "bonus": 11,
-      "positionRank": 2
+      "positionRank": 3
     },
     {
       "id": 79,
@@ -111,28 +155,6 @@
       "positionRank": 2
     },
     {
-      "id": 68,
-      "name": "Tavernier",
-      "position": "MID",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 201658,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 76,
-      "ppg": 6.3,
-      "goals": 6,
-      "assists": 1,
-      "cleanSheets": 4,
-      "bonus": 17,
-      "positionRank": 3
-    },
-    {
       "id": 504,
       "name": "Vuskovic",
       "position": "DEF",
@@ -152,7 +174,7 @@
       "assists": 2,
       "cleanSheets": 8,
       "bonus": 5,
-      "positionRank": 2
+      "positionRank": 3
     },
     {
       "id": 453,
@@ -175,28 +197,6 @@
       "cleanSheets": 4,
       "bonus": 8,
       "positionRank": 4
-    },
-    {
-      "id": 4,
-      "name": "Gabriel",
-      "position": "DEF",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 226597,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 70,
-      "ppg": 5.4,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 7,
-      "bonus": 6,
-      "positionRank": 3
     },
     {
       "id": 379,
@@ -265,6 +265,28 @@
       "positionRank": 4
     },
     {
+      "id": 1,
+      "name": "Raya",
+      "position": "GKP",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 154561,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-21T19:00:05.753960Z",
+      "points": 69,
+      "ppg": 5.3,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 8,
+      "bonus": 6,
+      "positionRank": 1
+    },
+    {
       "id": 60,
       "name": "Hill",
       "position": "DEF",
@@ -306,7 +328,7 @@
       "assists": 0,
       "cleanSheets": 8,
       "bonus": 5,
-      "positionRank": 1
+      "positionRank": 2
     },
     {
       "id": 330,
@@ -353,26 +375,26 @@
       "positionRank": 7
     },
     {
-      "id": 1,
-      "name": "Raya",
-      "position": "GKP",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 154561,
-      "owner": "ollie",
+      "id": 87,
+      "name": "Ajer",
+      "position": "DEF",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 191866,
+      "owner": "jls",
       "status": "a",
-      "chanceOfPlaying": 100,
+      "chanceOfPlaying": null,
       "news": null,
-      "newsAdded": "2026-11-21T19:00:05.753960Z",
+      "newsAdded": null,
       "points": 64,
       "ppg": 4.9,
-      "goals": 0,
+      "goals": 2,
       "assists": 0,
-      "cleanSheets": 7,
-      "bonus": 6,
-      "positionRank": 2
+      "cleanSheets": 5,
+      "bonus": 1,
+      "positionRank": 8
     },
     {
       "id": 385,
@@ -395,28 +417,6 @@
       "cleanSheets": 5,
       "bonus": 11,
       "positionRank": 3
-    },
-    {
-      "id": 87,
-      "name": "Ajer",
-      "position": "DEF",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 191866,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 63,
-      "ppg": 4.8,
-      "goals": 2,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 1,
-      "positionRank": 8
     },
     {
       "id": 249,
@@ -614,7 +614,7 @@
       "assists": 4,
       "cleanSheets": 5,
       "bonus": 3,
-      "positionRank": 8
+      "positionRank": 9
     },
     {
       "id": 236,
@@ -636,7 +636,7 @@
       "assists": 2,
       "cleanSheets": 4,
       "bonus": 10,
-      "positionRank": 11
+      "positionRank": 12
     },
     {
       "id": 127,
@@ -658,7 +658,7 @@
       "assists": 3,
       "cleanSheets": 9,
       "bonus": 1,
-      "positionRank": 10
+      "positionRank": 11
     },
     {
       "id": 31,
@@ -703,6 +703,28 @@
       "cleanSheets": 3,
       "bonus": 12,
       "positionRank": 6
+    },
+    {
+      "id": 15,
+      "name": "Ødegaard",
+      "position": "MID",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 184029,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 59,
+      "ppg": 4.5,
+      "goals": 3,
+      "assists": 1,
+      "cleanSheets": 8,
+      "bonus": 9,
+      "positionRank": 10
     },
     {
       "id": 8,
@@ -771,28 +793,6 @@
       "positionRank": 14
     },
     {
-      "id": 15,
-      "name": "Ødegaard",
-      "position": "MID",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 184029,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 57,
-      "ppg": 4.4,
-      "goals": 3,
-      "assists": 1,
-      "cleanSheets": 7,
-      "bonus": 9,
-      "positionRank": 12
-    },
-    {
       "id": 362,
       "name": "Jacquet",
       "position": "DEF",
@@ -856,6 +856,28 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 9,
+      "positionRank": 14
+    },
+    {
+      "id": 94,
+      "name": "Schade",
+      "position": "MID",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 513418,
+      "owner": "dj",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-10T16:30:08.848962Z",
+      "points": 55,
+      "ppg": 4.2,
+      "goals": 4,
+      "assists": 2,
+      "cleanSheets": 3,
+      "bonus": 6,
       "positionRank": 13
     },
     {
@@ -945,28 +967,6 @@
       "cleanSheets": 2,
       "bonus": 4,
       "positionRank": 15
-    },
-    {
-      "id": 94,
-      "name": "Schade",
-      "position": "MID",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 513418,
-      "owner": "dj",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-10T16:30:08.848962Z",
-      "points": 54,
-      "ppg": 4.2,
-      "goals": 4,
-      "assists": 2,
-      "cleanSheets": 3,
-      "bonus": 6,
-      "positionRank": 14
     },
     {
       "id": 580,
@@ -1079,6 +1079,28 @@
       "positionRank": 20
     },
     {
+      "id": 98,
+      "name": "Janelt",
+      "position": "MID",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 204580,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-17T16:30:09.272910Z",
+      "points": 52,
+      "ppg": 4.3,
+      "goals": 3,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 5,
+      "positionRank": 19
+    },
+    {
       "id": 229,
       "name": "Tarkowski",
       "position": "DEF",
@@ -1142,29 +1164,29 @@
       "assists": 1,
       "cleanSheets": 8,
       "bonus": 2,
-      "positionRank": 21
+      "positionRank": 23
     },
     {
-      "id": 98,
-      "name": "Janelt",
-      "position": "MID",
+      "id": 88,
+      "name": "Kayode",
+      "position": "DEF",
       "club": "Brentford",
       "clubShort": "BRE",
       "clubCode": 94,
       "teamId": 4,
-      "photoCode": 204580,
-      "owner": "bennett",
+      "photoCode": 607464,
+      "owner": "jason",
       "status": "a",
-      "chanceOfPlaying": 100,
+      "chanceOfPlaying": null,
       "news": null,
-      "newsAdded": "2026-10-17T16:30:09.272910Z",
+      "newsAdded": null,
       "points": 51,
-      "ppg": 4.3,
-      "goals": 3,
-      "assists": 0,
+      "ppg": 3.9,
+      "goals": 1,
+      "assists": 1,
       "cleanSheets": 5,
-      "bonus": 5,
-      "positionRank": 20
+      "bonus": 1,
+      "positionRank": 22
     },
     {
       "id": 53,
@@ -1186,7 +1208,29 @@
       "assists": 4,
       "cleanSheets": 2,
       "bonus": 9,
-      "positionRank": 19
+      "positionRank": 20
+    },
+    {
+      "id": 10,
+      "name": "White",
+      "position": "DEF",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 198869,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-20T19:30:08.247780Z",
+      "points": 51,
+      "ppg": 6.4,
+      "goals": 0,
+      "assists": 3,
+      "cleanSheets": 5,
+      "bonus": 7,
+      "positionRank": 21
     },
     {
       "id": 542,
@@ -1230,29 +1274,29 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 5,
-      "positionRank": 23
+      "positionRank": 24
     },
     {
-      "id": 88,
-      "name": "Kayode",
-      "position": "DEF",
+      "id": 82,
+      "name": "Kelleher",
+      "position": "GKP",
       "club": "Brentford",
       "clubShort": "BRE",
       "clubCode": 94,
       "teamId": 4,
-      "photoCode": 607464,
-      "owner": "jason",
+      "photoCode": 200720,
+      "owner": "kellett",
       "status": "a",
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
       "points": 50,
       "ppg": 3.8,
-      "goals": 1,
-      "assists": 1,
+      "goals": 0,
+      "assists": 0,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 22
+      "positionRank": 7
     },
     {
       "id": 138,
@@ -1296,7 +1340,7 @@
       "assists": 3,
       "cleanSheets": 4,
       "bonus": 5,
-      "positionRank": 24
+      "positionRank": 25
     },
     {
       "id": 368,
@@ -1319,28 +1363,6 @@
       "cleanSheets": 5,
       "bonus": 6,
       "positionRank": 22
-    },
-    {
-      "id": 82,
-      "name": "Kelleher",
-      "position": "GKP",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 200720,
-      "owner": "kellett",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 49,
-      "ppg": 3.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 1,
-      "positionRank": 7
     },
     {
       "id": 427,
@@ -1560,7 +1582,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 4,
-      "positionRank": 25
+      "positionRank": 26
     },
     {
       "id": 57,
@@ -1648,7 +1670,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 3,
-      "positionRank": 26
+      "positionRank": 27
     },
     {
       "id": 258,
@@ -1673,28 +1695,6 @@
       "positionRank": 28
     },
     {
-      "id": 10,
-      "name": "White",
-      "position": "DEF",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 198869,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-20T19:30:08.247780Z",
-      "points": 45,
-      "ppg": 5.6,
-      "goals": 0,
-      "assists": 3,
-      "cleanSheets": 4,
-      "bonus": 6,
-      "positionRank": 27
-    },
-    {
       "id": 95,
       "name": "O.Dango",
       "position": "MID",
@@ -1708,8 +1708,8 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 44,
-      "ppg": 3.4,
+      "points": 45,
+      "ppg": 3.5,
       "goals": 1,
       "assists": 4,
       "cleanSheets": 4,
@@ -1956,7 +1956,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 40
+      "positionRank": 41
     },
     {
       "id": 194,
@@ -2286,7 +2286,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 4,
-      "positionRank": 54
+      "positionRank": 55
     },
     {
       "id": 69,
@@ -2308,7 +2308,7 @@
       "assists": 3,
       "cleanSheets": 2,
       "bonus": 5,
-      "positionRank": 55
+      "positionRank": 56
     },
     {
       "id": 110,
@@ -2355,6 +2355,28 @@
       "positionRank": 47
     },
     {
+      "id": 452,
+      "name": "Bruno G.",
+      "position": "MID",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 208706,
+      "owner": "jls",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-04T14:00:08.328779Z",
+      "points": 35,
+      "ppg": 3.2,
+      "goals": 2,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 4,
+      "positionRank": 63
+    },
+    {
       "id": 167,
       "name": "Delap",
       "position": "FWD",
@@ -2396,7 +2418,7 @@
       "assists": 3,
       "cleanSheets": 1,
       "bonus": 4,
-      "positionRank": 61
+      "positionRank": 62
     },
     {
       "id": 358,
@@ -2421,6 +2443,28 @@
       "positionRank": 51
     },
     {
+      "id": 16,
+      "name": "Madueke",
+      "position": "MID",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 248857,
+      "owner": "jls",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-28T00:00:08.492716Z",
+      "points": 35,
+      "ppg": 3.5,
+      "goals": 2,
+      "assists": 1,
+      "cleanSheets": 4,
+      "bonus": 4,
+      "positionRank": 60
+    },
+    {
       "id": 239,
       "name": "Garner",
       "position": "MID",
@@ -2440,29 +2484,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 2,
-      "positionRank": 63
-    },
-    {
-      "id": 452,
-      "name": "Bruno G.",
-      "position": "MID",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 208706,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-04T14:00:08.328779Z",
-      "points": 33,
-      "ppg": 3,
-      "goals": 2,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 4,
-      "positionRank": 67
+      "positionRank": 65
     },
     {
       "id": 512,
@@ -2485,28 +2507,6 @@
       "cleanSheets": 5,
       "bonus": 2,
       "positionRank": 68
-    },
-    {
-      "id": 16,
-      "name": "Madueke",
-      "position": "MID",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 248857,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-28T00:00:08.492716Z",
-      "points": 33,
-      "ppg": 3.3,
-      "goals": 2,
-      "assists": 1,
-      "cleanSheets": 3,
-      "bonus": 4,
-      "positionRank": 65
     },
     {
       "id": 552,
@@ -2548,8 +2548,8 @@
       "ppg": 3.2,
       "goals": 2,
       "assists": 1,
-      "cleanSheets": 1,
-      "bonus": 6,
+      "cleanSheets": 2,
+      "bonus": 4,
       "positionRank": 71
     },
     {
@@ -2726,7 +2726,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 67
+      "positionRank": 68
     },
     {
       "id": 525,
@@ -3367,6 +3367,28 @@
       "positionRank": 130
     },
     {
+      "id": 25,
+      "name": "Gyökeres",
+      "position": "FWD",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 224117,
+      "owner": "rushy",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 14,
+      "ppg": 1.4,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 2,
+      "bonus": 0,
+      "positionRank": 33
+    },
+    {
       "id": 440,
       "name": "Zirkzee",
       "position": "FWD",
@@ -3386,7 +3408,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 33
+      "positionRank": 34
     },
     {
       "id": 238,
@@ -3411,28 +3433,6 @@
       "positionRank": 141
     },
     {
-      "id": 25,
-      "name": "Gyökeres",
-      "position": "FWD",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 224117,
-      "owner": "rushy",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 13,
-      "ppg": 1.3,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 1,
-      "bonus": 0,
-      "positionRank": 34
-    },
-    {
       "id": 450,
       "name": "Livramento",
       "position": "DEF",
@@ -3452,7 +3452,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 105
+      "positionRank": 106
     },
     {
       "id": 223,
@@ -3543,6 +3543,28 @@
       "positionRank": 40
     },
     {
+      "id": 6,
+      "name": "Saliba",
+      "position": "DEF",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 462424,
+      "owner": "jls",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-07-23T12:01:23.289376Z",
+      "points": 5,
+      "ppg": 5,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 0,
+      "positionRank": 132
+    },
+    {
       "id": 122,
       "name": "Minteh",
       "position": "MID",
@@ -3607,28 +3629,6 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 74
-    },
-    {
-      "id": 6,
-      "name": "Saliba",
-      "position": "DEF",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 462424,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-07-23T12:01:23.289376Z",
-      "points": 0,
-      "ppg": 0,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 162
     }
   ],
   "freeAgents": [
@@ -3646,13 +3646,13 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 59,
-      "ppg": 4.5,
+      "points": 60,
+      "ppg": 4.6,
       "goals": 4,
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 8,
-      "positionRank": 9
+      "positionRank": 8
     },
     {
       "id": 338,
@@ -3809,6 +3809,28 @@
       "positionRank": 37
     },
     {
+      "id": 105,
+      "name": "Anthony",
+      "position": "MID",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 444180,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 42,
+      "ppg": 3.5,
+      "goals": 1,
+      "assists": 4,
+      "cleanSheets": 4,
+      "bonus": 3,
+      "positionRank": 39
+    },
+    {
       "id": 533,
       "name": "Mukiele",
       "position": "DEF",
@@ -3850,29 +3872,7 @@
       "assists": 2,
       "cleanSheets": 5,
       "bonus": 2,
-      "positionRank": 39
-    },
-    {
-      "id": 105,
-      "name": "Anthony",
-      "position": "MID",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 444180,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 41,
-      "ppg": 3.4,
-      "goals": 1,
-      "assists": 4,
-      "cleanSheets": 4,
-      "bonus": 3,
-      "positionRank": 41
+      "positionRank": 40
     },
     {
       "id": 264,
@@ -4051,6 +4051,28 @@
       "positionRank": 48
     },
     {
+      "id": 556,
+      "name": "M.Sangaré",
+      "position": "MID",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 513545,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 38,
+      "ppg": 2.9,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 3,
+      "bonus": 3,
+      "positionRank": 54
+    },
+    {
       "id": 640,
       "name": "Affengruber",
       "position": "DEF",
@@ -4071,28 +4093,6 @@
       "cleanSheets": 3,
       "bonus": 0,
       "positionRank": 45
-    },
-    {
-      "id": 556,
-      "name": "M.Sangaré",
-      "position": "MID",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 513545,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 37,
-      "ppg": 2.8,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 3,
-      "bonus": 3,
-      "positionRank": 57
     },
     {
       "id": 304,
@@ -4158,7 +4158,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 2,
-      "positionRank": 56
+      "positionRank": 57
     },
     {
       "id": 595,
@@ -4290,7 +4290,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 60
+      "positionRank": 61
     },
     {
       "id": 486,
@@ -4312,7 +4312,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 1,
-      "positionRank": 62
+      "positionRank": 64
     },
     {
       "id": 202,
@@ -4400,7 +4400,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 64
+      "positionRank": 66
     },
     {
       "id": 254,
@@ -4510,7 +4510,7 @@
       "assists": 2,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 66
+      "positionRank": 67
     },
     {
       "id": 544,
@@ -4928,7 +4928,29 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 68
+      "positionRank": 69
+    },
+    {
+      "id": 85,
+      "name": "Van den Berg",
+      "position": "DEF",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 444765,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-15T15:30:06.416627Z",
+      "points": 29,
+      "ppg": 4.1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 3,
+      "bonus": 3,
+      "positionRank": 67
     },
     {
       "id": 454,
@@ -4975,26 +4997,26 @@
       "positionRank": 85
     },
     {
-      "id": 85,
-      "name": "Van den Berg",
-      "position": "DEF",
+      "id": 96,
+      "name": "Damsgaard",
+      "position": "MID",
       "club": "Brentford",
       "clubShort": "BRE",
       "clubCode": 94,
       "teamId": 4,
-      "photoCode": 444765,
+      "photoCode": 440089,
       "owner": null,
       "status": "a",
       "chanceOfPlaying": 100,
       "news": null,
-      "newsAdded": "2026-08-15T15:30:06.416627Z",
-      "points": 28,
-      "ppg": 4,
+      "newsAdded": "2026-10-03T19:30:08.141728Z",
+      "points": 27,
+      "ppg": 2.5,
       "goals": 0,
-      "assists": 0,
-      "cleanSheets": 3,
+      "assists": 1,
+      "cleanSheets": 4,
       "bonus": 3,
-      "positionRank": 69
+      "positionRank": 87
     },
     {
       "id": 637,
@@ -5060,28 +5082,6 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 87
-    },
-    {
-      "id": 96,
-      "name": "Damsgaard",
-      "position": "MID",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 440089,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-03T19:30:08.141728Z",
-      "points": 26,
-      "ppg": 2.4,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 4,
-      "bonus": 3,
       "positionRank": 88
     },
     {
@@ -6075,6 +6075,28 @@
       "positionRank": 91
     },
     {
+      "id": 17,
+      "name": "Merino",
+      "position": "MID",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 195384,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 18,
+      "ppg": 1.4,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 2,
+      "bonus": 0,
+      "positionRank": 123
+    },
+    {
       "id": 33,
       "name": "Mings",
       "position": "DEF",
@@ -6116,7 +6138,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 123
+      "positionRank": 124
     },
     {
       "id": 260,
@@ -6138,7 +6160,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 124
+      "positionRank": 125
     },
     {
       "id": 46,
@@ -6160,7 +6182,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 125
+      "positionRank": 126
     },
     {
       "id": 203,
@@ -6226,7 +6248,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 126
+      "positionRank": 127
     },
     {
       "id": 506,
@@ -6359,28 +6381,6 @@
       "cleanSheets": 1,
       "bonus": 1,
       "positionRank": 133
-    },
-    {
-      "id": 17,
-      "name": "Merino",
-      "position": "MID",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 195384,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 16,
-      "ppg": 1.2,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 1,
-      "bonus": 0,
-      "positionRank": 127
     },
     {
       "id": 471,
@@ -6886,7 +6886,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 103
+      "positionRank": 104
     },
     {
       "id": 589,
@@ -6909,6 +6909,28 @@
       "cleanSheets": 2,
       "bonus": 0,
       "positionRank": 148
+    },
+    {
+      "id": 9,
+      "name": "Hincapie",
+      "position": "DEF",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 448104,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-12T15:00:07.550884Z",
+      "points": 12,
+      "ppg": 1.7,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 0,
+      "positionRank": 102
     },
     {
       "id": 381,
@@ -6974,7 +6996,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 102
+      "positionRank": 103
     },
     {
       "id": 636,
@@ -7018,7 +7040,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 104
+      "positionRank": 105
     },
     {
       "id": 136,
@@ -7084,7 +7106,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 106
+      "positionRank": 107
     },
     {
       "id": 289,
@@ -7172,7 +7194,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 107
+      "positionRank": 108
     },
     {
       "id": 318,
@@ -7282,7 +7304,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 109
+      "positionRank": 110
     },
     {
       "id": 195,
@@ -7326,7 +7348,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 110
+      "positionRank": 111
     },
     {
       "id": 256,
@@ -7348,7 +7370,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 108
+      "positionRank": 109
     },
     {
       "id": 461,
@@ -7414,7 +7436,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 115
+      "positionRank": 116
     },
     {
       "id": 51,
@@ -7458,7 +7480,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 111
+      "positionRank": 112
     },
     {
       "id": 584,
@@ -7524,7 +7546,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 113
+      "positionRank": 114
     },
     {
       "id": 375,
@@ -7590,7 +7612,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 112
+      "positionRank": 113
     },
     {
       "id": 420,
@@ -7612,7 +7634,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 114
+      "positionRank": 115
     },
     {
       "id": 613,
@@ -7634,7 +7656,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 119
+      "positionRank": 120
     },
     {
       "id": 630,
@@ -7656,7 +7678,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 120
+      "positionRank": 121
     },
     {
       "id": 90,
@@ -7678,7 +7700,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 116
+      "positionRank": 117
     },
     {
       "id": 406,
@@ -7722,7 +7744,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 118
+      "positionRank": 119
     },
     {
       "id": 130,
@@ -7744,7 +7766,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 117
+      "positionRank": 118
     },
     {
       "id": 131,
@@ -7810,7 +7832,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 121
+      "positionRank": 122
     },
     {
       "id": 620,
@@ -7832,7 +7854,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 122
+      "positionRank": 123
     },
     {
       "id": 649,
@@ -8053,28 +8075,6 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 173
-    },
-    {
-      "id": 9,
-      "name": "Hincapie",
-      "position": "DEF",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 448104,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-12T15:00:07.550884Z",
-      "points": 7,
-      "ppg": 1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 123
     },
     {
       "id": 310,
@@ -8492,7 +8492,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 132
+      "positionRank": 133
     },
     {
       "id": 212,
@@ -8624,7 +8624,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 133
+      "positionRank": 134
     },
     {
       "id": 600,
@@ -8734,7 +8734,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 135
+      "positionRank": 136
     },
     {
       "id": 565,
@@ -8800,7 +8800,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 138
+      "positionRank": 139
     },
     {
       "id": 487,
@@ -8866,7 +8866,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 137
+      "positionRank": 138
     },
     {
       "id": 482,
@@ -8932,7 +8932,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 136
+      "positionRank": 137
     },
     {
       "id": 120,
@@ -8954,7 +8954,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 134
+      "positionRank": 135
     },
     {
       "id": 463,
@@ -8998,7 +8998,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 145
+      "positionRank": 146
     },
     {
       "id": 253,
@@ -9020,7 +9020,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 141
+      "positionRank": 142
     },
     {
       "id": 648,
@@ -9064,7 +9064,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 143
+      "positionRank": 144
     },
     {
       "id": 20,
@@ -9130,7 +9130,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 142
+      "positionRank": 143
     },
     {
       "id": 142,
@@ -9152,7 +9152,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 139
+      "positionRank": 140
     },
     {
       "id": 607,
@@ -9284,7 +9284,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 144
+      "positionRank": 145
     },
     {
       "id": 147,
@@ -9306,7 +9306,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 140
+      "positionRank": 141
     },
     {
       "id": 248,
@@ -9350,7 +9350,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 146
+      "positionRank": 147
     },
     {
       "id": 308,
@@ -9372,7 +9372,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 147
+      "positionRank": 148
     },
     {
       "id": 421,
@@ -9394,7 +9394,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 149
+      "positionRank": 150
     },
     {
       "id": 576,
@@ -9460,7 +9460,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 148
+      "positionRank": 149
     },
     {
       "id": 621,
@@ -9680,7 +9680,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 157
+      "positionRank": 158
     },
     {
       "id": 641,
@@ -9746,7 +9746,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 161
+      "positionRank": 162
     },
     {
       "id": 206,
@@ -9768,7 +9768,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 154
+      "positionRank": 155
     },
     {
       "id": 370,
@@ -9856,7 +9856,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 151
+      "positionRank": 152
     },
     {
       "id": 651,
@@ -9900,7 +9900,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 152
+      "positionRank": 153
     },
     {
       "id": 179,
@@ -9922,7 +9922,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 153
+      "positionRank": 154
     },
     {
       "id": 29,
@@ -9966,7 +9966,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 155
+      "positionRank": 156
     },
     {
       "id": 612,
@@ -9988,7 +9988,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 160
+      "positionRank": 161
     },
     {
       "id": 578,
@@ -10098,7 +10098,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 159
+      "positionRank": 160
     },
     {
       "id": 66,
@@ -10120,7 +10120,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 150
+      "positionRank": 151
     },
     {
       "id": 560,
@@ -10142,7 +10142,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 158
+      "positionRank": 159
     },
     {
       "id": 396,
@@ -10164,7 +10164,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 156
+      "positionRank": 157
     },
     {
       "id": 135,
@@ -14875,5 +14875,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-02T21:33:28.847Z"
+  "generatedAt": "2026-12-02T21:34:36.811Z"
 }
