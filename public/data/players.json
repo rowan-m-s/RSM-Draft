@@ -36,8 +36,8 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 79,
-      "ppg": 6.1,
+      "points": 78,
+      "ppg": 6,
       "goals": 2,
       "assists": 4,
       "cleanSheets": 7,
@@ -793,28 +793,6 @@
       "positionRank": 14
     },
     {
-      "id": 555,
-      "name": "Silva",
-      "position": "DEF",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 483067,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 56,
-      "ppg": 4.3,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 4,
-      "bonus": 6,
-      "positionRank": 15
-    },
-    {
       "id": 279,
       "name": "Ajayi",
       "position": "DEF",
@@ -834,7 +812,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 2,
-      "positionRank": 16
+      "positionRank": 15
     },
     {
       "id": 399,
@@ -903,6 +881,28 @@
       "positionRank": 13
     },
     {
+      "id": 555,
+      "name": "Silva",
+      "position": "DEF",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 483067,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 55,
+      "ppg": 4.2,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 5,
+      "positionRank": 17
+    },
+    {
       "id": 356,
       "name": "Virgil",
       "position": "DEF",
@@ -922,7 +922,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 17
+      "positionRank": 16
     },
     {
       "id": 350,
@@ -1780,7 +1780,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 13
+      "positionRank": 12
     },
     {
       "id": 116,
@@ -1827,26 +1827,26 @@
       "positionRank": 11
     },
     {
-      "id": 57,
-      "name": "Petrović",
-      "position": "GKP",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 457569,
-      "owner": "jason",
+      "id": 472,
+      "name": "Murillo",
+      "position": "DEF",
+      "club": "Nott'm Forest",
+      "clubShort": "NFO",
+      "clubCode": 17,
+      "teamId": 18,
+      "photoCode": 575476,
+      "owner": "rowan",
       "status": "a",
-      "chanceOfPlaying": null,
+      "chanceOfPlaying": 100,
       "news": null,
-      "newsAdded": null,
+      "newsAdded": "2026-07-23T12:01:23.801183Z",
       "points": 42,
       "ppg": 3.2,
       "goals": 0,
-      "assists": 0,
-      "cleanSheets": 4,
-      "bonus": 2,
-      "positionRank": 12
+      "assists": 1,
+      "cleanSheets": 1,
+      "bonus": 0,
+      "positionRank": 31
     },
     {
       "id": 155,
@@ -1893,6 +1893,28 @@
       "positionRank": 40
     },
     {
+      "id": 57,
+      "name": "Petrović",
+      "position": "GKP",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 457569,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 41,
+      "ppg": 3.2,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 1,
+      "positionRank": 13
+    },
+    {
       "id": 194,
       "name": "Thomas-Asante",
       "position": "FWD",
@@ -1934,7 +1956,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 3,
-      "positionRank": 32
+      "positionRank": 33
     },
     {
       "id": 367,
@@ -1978,28 +2000,6 @@
       "assists": 2,
       "cleanSheets": 4,
       "bonus": 2,
-      "positionRank": 34
-    },
-    {
-      "id": 472,
-      "name": "Murillo",
-      "position": "DEF",
-      "club": "Nott'm Forest",
-      "clubShort": "NFO",
-      "clubCode": 17,
-      "teamId": 18,
-      "photoCode": 575476,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-07-23T12:01:23.801183Z",
-      "points": 40,
-      "ppg": 3.1,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 1,
-      "bonus": 0,
       "positionRank": 35
     },
     {
@@ -2355,6 +2355,28 @@
       "positionRank": 58
     },
     {
+      "id": 113,
+      "name": "F.Kadıoğlu",
+      "position": "DEF",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 231416,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-25T17:30:09.883815Z",
+      "points": 35,
+      "ppg": 3.5,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 4,
+      "positionRank": 48
+    },
+    {
       "id": 358,
       "name": "Kerkez",
       "position": "DEF",
@@ -2374,7 +2396,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 48
+      "positionRank": 49
     },
     {
       "id": 628,
@@ -2531,28 +2553,6 @@
       "positionRank": 71
     },
     {
-      "id": 113,
-      "name": "F.Kadıoğlu",
-      "position": "DEF",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 231416,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-25T17:30:09.883815Z",
-      "points": 32,
-      "ppg": 3.2,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 4,
-      "bonus": 1,
-      "positionRank": 56
-    },
-    {
       "id": 515,
       "name": "Maddison",
       "position": "MID",
@@ -2682,7 +2682,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 64
+      "positionRank": 65
     },
     {
       "id": 106,
@@ -2726,7 +2726,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 65
+      "positionRank": 66
     },
     {
       "id": 525,
@@ -3386,7 +3386,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 141
+      "positionRank": 140
     },
     {
       "id": 25,
@@ -3806,7 +3806,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 2,
-      "positionRank": 31
+      "positionRank": 32
     },
     {
       "id": 290,
@@ -3960,7 +3960,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 1,
-      "positionRank": 33
+      "positionRank": 34
     },
     {
       "id": 599,
@@ -4268,7 +4268,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 1,
-      "positionRank": 51
+      "positionRank": 52
     },
     {
       "id": 592,
@@ -4290,7 +4290,7 @@
       "assists": 3,
       "cleanSheets": 0,
       "bonus": 2,
-      "positionRank": 50
+      "positionRank": 51
     },
     {
       "id": 619,
@@ -4334,7 +4334,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 1,
-      "positionRank": 49
+      "positionRank": 50
     },
     {
       "id": 73,
@@ -4378,7 +4378,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 52
+      "positionRank": 53
     },
     {
       "id": 282,
@@ -4400,7 +4400,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 2,
-      "positionRank": 53
+      "positionRank": 54
     },
     {
       "id": 372,
@@ -4444,7 +4444,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 54
+      "positionRank": 55
     },
     {
       "id": 545,
@@ -4576,7 +4576,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 55
+      "positionRank": 56
     },
     {
       "id": 244,
@@ -4711,6 +4711,28 @@
       "positionRank": 59
     },
     {
+      "id": 151,
+      "name": "Acheampong",
+      "position": "DEF",
+      "club": "Chelsea",
+      "clubShort": "CHE",
+      "clubCode": 8,
+      "teamId": 6,
+      "photoCode": 577016,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-08T15:00:09.230933Z",
+      "points": 30,
+      "ppg": 2.7,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 2,
+      "bonus": 3,
+      "positionRank": 62
+    },
+    {
       "id": 176,
       "name": "Dasilva",
       "position": "DEF",
@@ -4730,7 +4752,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 63
+      "positionRank": 64
     },
     {
       "id": 522,
@@ -4818,7 +4840,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 62
+      "positionRank": 63
     },
     {
       "id": 579,
@@ -4884,7 +4906,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 67
+      "positionRank": 68
     },
     {
       "id": 232,
@@ -4906,7 +4928,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 66
+      "positionRank": 67
     },
     {
       "id": 339,
@@ -4949,28 +4971,6 @@
       "goals": 0,
       "assists": 0,
       "cleanSheets": 3,
-      "bonus": 3,
-      "positionRank": 68
-    },
-    {
-      "id": 151,
-      "name": "Acheampong",
-      "position": "DEF",
-      "club": "Chelsea",
-      "clubShort": "CHE",
-      "clubCode": 8,
-      "teamId": 6,
-      "photoCode": 577016,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-08T15:00:09.230933Z",
-      "points": 27,
-      "ppg": 2.5,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 2,
       "bonus": 3,
       "positionRank": 69
     },
@@ -5830,6 +5830,28 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
+      "positionRank": 116
+    },
+    {
+      "id": 213,
+      "name": "Lerma",
+      "position": "MID",
+      "club": "Crystal Palace",
+      "clubShort": "CRY",
+      "clubCode": 31,
+      "teamId": 8,
+      "photoCode": 152551,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 20,
+      "ppg": 2.2,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
       "positionRank": 115
     },
     {
@@ -5874,7 +5896,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 119
+      "positionRank": 120
     },
     {
       "id": 97,
@@ -5896,7 +5918,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 116
+      "positionRank": 117
     },
     {
       "id": 224,
@@ -5940,7 +5962,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 118
+      "positionRank": 119
     },
     {
       "id": 102,
@@ -5962,7 +5984,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 1,
-      "positionRank": 117
+      "positionRank": 118
     },
     {
       "id": 574,
@@ -5984,7 +6006,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 120
+      "positionRank": 121
     },
     {
       "id": 203,
@@ -6029,28 +6051,6 @@
       "cleanSheets": 2,
       "bonus": 0,
       "positionRank": 90
-    },
-    {
-      "id": 213,
-      "name": "Lerma",
-      "position": "MID",
-      "club": "Crystal Palace",
-      "clubShort": "CRY",
-      "clubCode": 31,
-      "teamId": 8,
-      "photoCode": 152551,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 18,
-      "ppg": 2,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 122
     },
     {
       "id": 418,
@@ -6116,7 +6116,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 121
+      "positionRank": 122
     },
     {
       "id": 260,
@@ -6603,28 +6603,6 @@
       "positionRank": 137
     },
     {
-      "id": 77,
-      "name": "Adli",
-      "position": "MID",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 489888,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-15T16:00:07.590566Z",
-      "points": 13,
-      "ppg": 2.6,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 3,
-      "positionRank": 139
-    },
-    {
       "id": 320,
       "name": "Akpom",
       "position": "FWD",
@@ -6688,7 +6666,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 140
+      "positionRank": 139
     },
     {
       "id": 340,
@@ -6710,7 +6688,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 1,
-      "positionRank": 142
+      "positionRank": 141
     },
     {
       "id": 498,
@@ -6776,6 +6754,28 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
+      "positionRank": 142
+    },
+    {
+      "id": 77,
+      "name": "Adli",
+      "position": "MID",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 489888,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-15T16:00:07.590566Z",
+      "points": 12,
+      "ppg": 2.4,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 2,
       "positionRank": 143
     },
     {
@@ -14875,5 +14875,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-02T21:23:17.551Z"
+  "generatedAt": "2026-12-02T21:24:25.564Z"
 }
