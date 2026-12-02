@@ -25,13 +25,19 @@
         ]
       },
       "34": {
-        "total": 2,
+        "total": 1,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
             "value": 90,
             "points": 2
+          },
+          {
+            "stat": "yellow_cards",
+            "name": "Yellow cards",
+            "value": 1,
+            "points": -1
           }
         ]
       },
@@ -174,12 +180,24 @@
         ]
       },
       "238": {
-        "total": 2,
+        "total": 5,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
             "value": 90,
+            "points": 2
+          },
+          {
+            "stat": "bonus",
+            "name": "Bonus",
+            "value": 1,
+            "points": 1
+          },
+          {
+            "stat": "defensive_contribution",
+            "name": "Defensive Contribution",
+            "value": 12,
             "points": 2
           }
         ]
@@ -2263,5 +2281,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-02T22:07:30.297Z"
+  "generatedAt": "2026-12-02T22:09:44.863Z"
 }
