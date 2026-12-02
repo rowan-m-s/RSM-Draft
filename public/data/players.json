@@ -749,6 +749,28 @@
       "positionRank": 12
     },
     {
+      "id": 391,
+      "name": "Gvardiol",
+      "position": "DEF",
+      "club": "Man City",
+      "clubShort": "MCI",
+      "clubCode": 43,
+      "teamId": 15,
+      "photoCode": 477424,
+      "owner": "wood",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-07T21:30:08.752464Z",
+      "points": 57,
+      "ppg": 4.4,
+      "goals": 1,
+      "assists": 5,
+      "cleanSheets": 3,
+      "bonus": 6,
+      "positionRank": 13
+    },
+    {
       "id": 362,
       "name": "Jacquet",
       "position": "DEF",
@@ -768,7 +790,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 3,
-      "positionRank": 13
+      "positionRank": 14
     },
     {
       "id": 279,
@@ -790,7 +812,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 2,
-      "positionRank": 14
+      "positionRank": 15
     },
     {
       "id": 399,
@@ -815,28 +837,6 @@
       "positionRank": 13
     },
     {
-      "id": 391,
-      "name": "Gvardiol",
-      "position": "DEF",
-      "club": "Man City",
-      "clubShort": "MCI",
-      "clubCode": 43,
-      "teamId": 15,
-      "photoCode": 477424,
-      "owner": "wood",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-07T21:30:08.752464Z",
-      "points": 55,
-      "ppg": 4.2,
-      "goals": 1,
-      "assists": 5,
-      "cleanSheets": 3,
-      "bonus": 6,
-      "positionRank": 16
-    },
-    {
       "id": 356,
       "name": "Virgil",
       "position": "DEF",
@@ -856,7 +856,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 15
+      "positionRank": 16
     },
     {
       "id": 350,
@@ -14875,5 +14875,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-02T21:08:31.902Z"
+  "generatedAt": "2026-12-02T21:09:40.037Z"
 }
