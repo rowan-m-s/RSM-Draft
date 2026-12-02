@@ -1,23 +1,6 @@
 {
   "rows": [
     {
-      "key": "paddy",
-      "rank": 1,
-      "total": 602,
-      "gw": 45,
-      "month": 45,
-      "kochCount": 1,
-      "motmCount": 1,
-      "forfeits": 5,
-      "potsWon": 10,
-      "balance": 5,
-      "topPerformer": {
-        "playerName": "Barnes",
-        "points": 71,
-        "managerKey": "paddy"
-      }
-    },
-    {
       "key": "wood",
       "rank": 1,
       "total": 602,
@@ -35,11 +18,28 @@
       }
     },
     {
+      "key": "paddy",
+      "rank": 2,
+      "total": 601,
+      "gw": 44,
+      "month": 44,
+      "kochCount": 1,
+      "motmCount": 1,
+      "forfeits": 5,
+      "potsWon": 10,
+      "balance": 5,
+      "topPerformer": {
+        "playerName": "Barnes",
+        "points": 71,
+        "managerKey": "paddy"
+      }
+    },
+    {
       "key": "bennett",
       "rank": 3,
-      "total": 595,
-      "gw": 34,
-      "month": 34,
+      "total": 597,
+      "gw": 36,
+      "month": 36,
       "kochCount": 0,
       "motmCount": 1,
       "forfeits": 0,
@@ -54,9 +54,9 @@
     {
       "key": "rowan",
       "rank": 4,
-      "total": 574,
-      "gw": 43,
-      "month": 43,
+      "total": 575,
+      "gw": 44,
+      "month": 44,
       "kochCount": 2,
       "motmCount": 1,
       "forfeits": 10,
@@ -88,9 +88,9 @@
     {
       "key": "rushy",
       "rank": 6,
-      "total": 515,
-      "gw": 35,
-      "month": 35,
+      "total": 516,
+      "gw": 36,
+      "month": 36,
       "kochCount": 0,
       "motmCount": 0,
       "forfeits": 0,
@@ -105,9 +105,9 @@
     {
       "key": "jls",
       "rank": 7,
-      "total": 500,
-      "gw": 37,
-      "month": 37,
+      "total": 502,
+      "gw": 39,
+      "month": 39,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -193,21 +193,19 @@
   "seasonPrize": 110,
   "leader": {
     "keys": [
-      "paddy",
       "wood"
     ],
     "total": 602,
     "since": 4,
     "sinceByKey": {
-      "paddy": null,
       "wood": 4
     },
     "asOf": 13,
     "weeks": 9,
-    "displaced": null,
+    "displaced": "paddy",
     "changed": false
   },
-  "generatedAt": "2026-12-02T21:56:09.652Z",
+  "generatedAt": "2026-12-02T21:57:17.364Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
@@ -253,7 +251,7 @@
       "kellett": 223094,
       "wallis": 226597,
       "jls": 248875,
-      "paddy": 177815,
+      "paddy": 244851,
       "bennett": 219168,
       "wood": 60307,
       "rowan": 222531,
