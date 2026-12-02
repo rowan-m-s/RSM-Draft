@@ -58,12 +58,12 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 78,
-      "ppg": 6,
+      "points": 77,
+      "ppg": 5.9,
       "goals": 4,
       "assists": 6,
       "cleanSheets": 7,
-      "bonus": 12,
+      "bonus": 11,
       "positionRank": 1
     },
     {
@@ -661,28 +661,6 @@
       "positionRank": 11
     },
     {
-      "id": 449,
-      "name": "Hall",
-      "position": "DEF",
-      "club": "Newcastle",
-      "clubShort": "NEW",
-      "clubCode": 4,
-      "teamId": 17,
-      "photoCode": 487838,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-21T19:30:06.216627Z",
-      "points": 58,
-      "ppg": 4.5,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 3,
-      "bonus": 8,
-      "positionRank": 12
-    },
-    {
       "id": 346,
       "name": "Calvert-Lewin",
       "position": "FWD",
@@ -746,6 +724,28 @@
       "assists": 5,
       "cleanSheets": 3,
       "bonus": 6,
+      "positionRank": 12
+    },
+    {
+      "id": 449,
+      "name": "Hall",
+      "position": "DEF",
+      "club": "Newcastle",
+      "clubShort": "NEW",
+      "clubCode": 4,
+      "teamId": 17,
+      "photoCode": 487838,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-21T19:30:06.216627Z",
+      "points": 57,
+      "ppg": 4.4,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 3,
+      "bonus": 8,
       "positionRank": 13
     },
     {
@@ -1780,7 +1780,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 12
+      "positionRank": 13
     },
     {
       "id": 116,
@@ -1849,6 +1849,28 @@
       "positionRank": 31
     },
     {
+      "id": 57,
+      "name": "Petrović",
+      "position": "GKP",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 457569,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 42,
+      "ppg": 3.2,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 2,
+      "positionRank": 12
+    },
+    {
       "id": 155,
       "name": "Enzo",
       "position": "MID",
@@ -1891,28 +1913,6 @@
       "cleanSheets": 4,
       "bonus": 0,
       "positionRank": 40
-    },
-    {
-      "id": 57,
-      "name": "Petrović",
-      "position": "GKP",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 457569,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 41,
-      "ppg": 3.2,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 4,
-      "bonus": 1,
-      "positionRank": 13
     },
     {
       "id": 194,
@@ -2044,7 +2044,7 @@
       "assists": 2,
       "cleanSheets": 1,
       "bonus": 4,
-      "positionRank": 49
+      "positionRank": 48
     },
     {
       "id": 628,
@@ -2066,7 +2066,7 @@
       "assists": 4,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 51
+      "positionRank": 50
     },
     {
       "id": 305,
@@ -2289,28 +2289,6 @@
       "positionRank": 15
     },
     {
-      "id": 69,
-      "name": "Scott",
-      "position": "MID",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 503139,
-      "owner": "kellett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-05T09:30:09.910752Z",
-      "points": 36,
-      "ppg": 4.5,
-      "goals": 1,
-      "assists": 3,
-      "cleanSheets": 1,
-      "bonus": 6,
-      "positionRank": 57
-    },
-    {
       "id": 503,
       "name": "Van de Ven",
       "position": "DEF",
@@ -2421,6 +2399,28 @@
       "positionRank": 49
     },
     {
+      "id": 69,
+      "name": "Scott",
+      "position": "MID",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 503139,
+      "owner": "kellett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-05T09:30:09.910752Z",
+      "points": 35,
+      "ppg": 4.4,
+      "goals": 1,
+      "assists": 3,
+      "cleanSheets": 1,
+      "bonus": 5,
+      "positionRank": 59
+    },
+    {
       "id": 239,
       "name": "Garner",
       "position": "MID",
@@ -2440,7 +2440,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 2,
-      "positionRank": 63
+      "positionRank": 62
     },
     {
       "id": 452,
@@ -2506,7 +2506,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 4,
-      "positionRank": 65
+      "positionRank": 64
     },
     {
       "id": 552,
@@ -4026,7 +4026,7 @@
       "assists": 2,
       "cleanSheets": 1,
       "bonus": 2,
-      "positionRank": 50
+      "positionRank": 49
     },
     {
       "id": 43,
@@ -4042,13 +4042,13 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-07-23T12:01:23.321726Z",
-      "points": 39,
-      "ppg": 3.3,
+      "points": 38,
+      "ppg": 3.2,
       "goals": 1,
       "assists": 1,
       "cleanSheets": 0,
-      "bonus": 3,
-      "positionRank": 48
+      "bonus": 2,
+      "positionRank": 51
     },
     {
       "id": 640,
@@ -4180,7 +4180,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 59
+      "positionRank": 58
     },
     {
       "id": 204,
@@ -4224,7 +4224,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 58
+      "positionRank": 57
     },
     {
       "id": 486,
@@ -4269,28 +4269,6 @@
       "cleanSheets": 1,
       "bonus": 0,
       "positionRank": 48
-    },
-    {
-      "id": 73,
-      "name": "Adams",
-      "position": "MID",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 200785,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-15T16:30:07.029928Z",
-      "points": 34,
-      "ppg": 2.6,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 4,
-      "bonus": 1,
-      "positionRank": 62
     },
     {
       "id": 656,
@@ -4356,7 +4334,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 64
+      "positionRank": 63
     },
     {
       "id": 254,
@@ -4379,6 +4357,28 @@
       "cleanSheets": 3,
       "bonus": 1,
       "positionRank": 50
+    },
+    {
+      "id": 73,
+      "name": "Adams",
+      "position": "MID",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 200785,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-15T16:30:07.029928Z",
+      "points": 33,
+      "ppg": 2.5,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 0,
+      "positionRank": 65
     },
     {
       "id": 280,
@@ -14875,5 +14875,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-02T21:28:56.893Z"
+  "generatedAt": "2026-12-02T21:30:04.983Z"
 }

@@ -19,10 +19,10 @@
     },
     {
       "key": "wood",
-      "rank": 1,
-      "total": 593,
-      "gw": 23,
-      "month": 23,
+      "rank": 2,
+      "total": 592,
+      "gw": 22,
+      "month": 22,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -156,9 +156,9 @@
     {
       "key": "kellett",
       "rank": 10,
-      "total": 469,
-      "gw": 30,
-      "month": 30,
+      "total": 468,
+      "gw": 29,
+      "month": 29,
       "kochCount": 1,
       "motmCount": 0,
       "forfeits": 5,
@@ -193,21 +193,19 @@
   "seasonPrize": 110,
   "leader": {
     "keys": [
-      "paddy",
-      "wood"
+      "paddy"
     ],
     "total": 593,
-    "since": 4,
+    "since": null,
     "sinceByKey": {
-      "paddy": null,
-      "wood": 4
+      "paddy": null
     },
     "asOf": 13,
-    "weeks": 9,
+    "weeks": 0,
     "displaced": null,
     "changed": false
   },
-  "generatedAt": "2026-12-02T21:28:56.893Z",
+  "generatedAt": "2026-12-02T21:30:04.983Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
@@ -255,7 +253,7 @@
       "jls": 248875,
       "paddy": 177815,
       "bennett": 219168,
-      "wood": 60307,
+      "wood": 444102,
       "rowan": 222531,
       "jason": 97032,
       "dj": 502500,
