@@ -573,28 +573,6 @@
       "positionRank": 6
     },
     {
-      "id": 555,
-      "name": "Silva",
-      "position": "DEF",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 483067,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 61,
-      "ppg": 4.7,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 4,
-      "positionRank": 11
-    },
-    {
       "id": 286,
       "name": "Belloumi",
       "position": "MID",
@@ -659,6 +637,28 @@
       "cleanSheets": 3,
       "bonus": 12,
       "positionRank": 6
+    },
+    {
+      "id": 555,
+      "name": "Silva",
+      "position": "DEF",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 483067,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 60,
+      "ppg": 4.6,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 3,
+      "positionRank": 11
     },
     {
       "id": 127,
@@ -1387,6 +1387,28 @@
       "positionRank": 24
     },
     {
+      "id": 61,
+      "name": "Truffert",
+      "position": "DEF",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 494521,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 49,
+      "ppg": 3.8,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 5,
+      "bonus": 6,
+      "positionRank": 26
+    },
+    {
       "id": 10,
       "name": "White",
       "position": "DEF",
@@ -1605,28 +1627,6 @@
       "cleanSheets": 4,
       "bonus": 7,
       "positionRank": 9
-    },
-    {
-      "id": 61,
-      "name": "Truffert",
-      "position": "DEF",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 494521,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 47,
-      "ppg": 3.6,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 5,
-      "bonus": 4,
-      "positionRank": 26
     },
     {
       "id": 237,
@@ -6053,6 +6053,28 @@
       "positionRank": 122
     },
     {
+      "id": 209,
+      "name": "Johnson",
+      "position": "MID",
+      "club": "Everton",
+      "clubShort": "EVE",
+      "clubCode": 11,
+      "teamId": 9,
+      "photoCode": 242898,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 18,
+      "ppg": 1.4,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 2,
+      "bonus": 0,
+      "positionRank": 125
+    },
+    {
       "id": 418,
       "name": "Maguire",
       "position": "DEF",
@@ -6160,7 +6182,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 125
+      "positionRank": 126
     },
     {
       "id": 46,
@@ -6182,7 +6204,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 126
+      "positionRank": 127
     },
     {
       "id": 203,
@@ -6249,28 +6271,6 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 93
-    },
-    {
-      "id": 209,
-      "name": "Johnson",
-      "position": "MID",
-      "club": "Everton",
-      "clubShort": "EVE",
-      "clubCode": 11,
-      "teamId": 9,
-      "photoCode": 242898,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 17,
-      "ppg": 1.4,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 2,
-      "bonus": 0,
-      "positionRank": 127
     },
     {
       "id": 506,
@@ -14875,5 +14875,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-02T21:59:33.002Z"
+  "generatedAt": "2026-12-02T22:00:41.162Z"
 }
