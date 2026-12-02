@@ -375,6 +375,28 @@
       "positionRank": 8
     },
     {
+      "id": 183,
+      "name": "Rudoni",
+      "position": "MID",
+      "club": "Coventry City",
+      "clubShort": "COV",
+      "clubCode": 9,
+      "teamId": 7,
+      "photoCode": 480457,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-07-23T12:01:23.481435Z",
+      "points": 61,
+      "ppg": 4.7,
+      "goals": 3,
+      "assists": 3,
+      "cleanSheets": 3,
+      "bonus": 6,
+      "positionRank": 4
+    },
+    {
       "id": 109,
       "name": "Verbruggen",
       "position": "GKP",
@@ -441,28 +463,6 @@
       "positionRank": 9
     },
     {
-      "id": 183,
-      "name": "Rudoni",
-      "position": "MID",
-      "club": "Coventry City",
-      "clubShort": "COV",
-      "clubCode": 9,
-      "teamId": 7,
-      "photoCode": 480457,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-07-23T12:01:23.481435Z",
-      "points": 60,
-      "ppg": 4.6,
-      "goals": 3,
-      "assists": 3,
-      "cleanSheets": 3,
-      "bonus": 5,
-      "positionRank": 4
-    },
-    {
       "id": 571,
       "name": "Tzolakis",
       "position": "GKP",
@@ -515,7 +515,7 @@
       "clubCode": 3,
       "teamId": 1,
       "photoCode": 199798,
-      "owner": "kellett",
+      "owner": "wood",
       "status": "a",
       "chanceOfPlaying": 100,
       "news": null,
@@ -581,7 +581,7 @@
       "clubCode": 3,
       "teamId": 1,
       "photoCode": 466075,
-      "owner": "wood",
+      "owner": "kellett",
       "status": "a",
       "chanceOfPlaying": 100,
       "news": null,
@@ -2286,7 +2286,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 47
+      "positionRank": 46
     },
     {
       "id": 69,
@@ -3732,7 +3732,7 @@
       "owner": null,
       "status": "i",
       "chanceOfPlaying": 0,
-      "news": "Groin injury - Unknown return date",
+      "news": "Groin injury - Expected back 16 Jan",
       "newsAdded": "2026-11-28T23:00:06.007355Z",
       "points": 41,
       "ppg": 3.7,
@@ -4139,28 +4139,6 @@
       "positionRank": 55
     },
     {
-      "id": 656,
-      "name": "Mfuni",
-      "position": "DEF",
-      "club": "Coventry City",
-      "clubShort": "COV",
-      "clubCode": 9,
-      "teamId": 7,
-      "photoCode": 566213,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 35,
-      "ppg": 4.4,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 2,
-      "bonus": 2,
-      "positionRank": 45
-    },
-    {
       "id": 204,
       "name": "Mitchell",
       "position": "DEF",
@@ -4205,6 +4183,28 @@
       "positionRank": 54
     },
     {
+      "id": 656,
+      "name": "Mfuni",
+      "position": "DEF",
+      "club": "Coventry City",
+      "clubShort": "COV",
+      "clubCode": 9,
+      "teamId": 7,
+      "photoCode": 566213,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 34,
+      "ppg": 4.3,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 2,
+      "bonus": 1,
+      "positionRank": 48
+    },
+    {
       "id": 377,
       "name": "Munoz",
       "position": "MID",
@@ -4246,7 +4246,7 @@
       "assists": 3,
       "cleanSheets": 0,
       "bonus": 2,
-      "positionRank": 48
+      "positionRank": 47
     },
     {
       "id": 619,
@@ -4290,7 +4290,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 1,
-      "positionRank": 46
+      "positionRank": 45
     },
     {
       "id": 202,
@@ -14875,5 +14875,5 @@
     "bonus": 17,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-02T00:52:50.951Z"
+  "generatedAt": "2026-12-02T17:19:47.417Z"
 }
