@@ -18,25 +18,8 @@
       }
     },
     {
-      "key": "paddy",
-      "rank": 2,
-      "total": 576,
-      "gw": 19,
-      "month": 19,
-      "kochCount": 1,
-      "motmCount": 1,
-      "forfeits": 5,
-      "potsWon": 10,
-      "balance": 5,
-      "topPerformer": {
-        "playerName": "Muharemović",
-        "points": 68,
-        "managerKey": "paddy"
-      }
-    },
-    {
       "key": "wood",
-      "rank": 3,
+      "rank": 2,
       "total": 574,
       "gw": 4,
       "month": 4,
@@ -49,6 +32,23 @@
         "playerName": "De Cuyper",
         "points": 78,
         "managerKey": "wood"
+      }
+    },
+    {
+      "key": "paddy",
+      "rank": 3,
+      "total": 573,
+      "gw": 16,
+      "month": 16,
+      "kochCount": 1,
+      "motmCount": 1,
+      "forfeits": 5,
+      "potsWon": 10,
+      "balance": 5,
+      "topPerformer": {
+        "playerName": "Muharemović",
+        "points": 66,
+        "managerKey": "paddy"
       }
     },
     {
@@ -122,9 +122,9 @@
     {
       "key": "jls",
       "rank": 8,
-      "total": 471,
-      "gw": 8,
-      "month": 8,
+      "total": 470,
+      "gw": 7,
+      "month": 7,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -156,9 +156,9 @@
     {
       "key": "wallis",
       "rank": 10,
-      "total": 460,
-      "gw": 1,
-      "month": 1,
+      "total": 459,
+      "gw": 0,
+      "month": 0,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -173,9 +173,9 @@
     {
       "key": "kellett",
       "rank": 11,
-      "total": 444,
-      "gw": 5,
-      "month": 5,
+      "total": 451,
+      "gw": 12,
+      "month": 12,
       "kochCount": 1,
       "motmCount": 0,
       "forfeits": 5,
@@ -183,7 +183,7 @@
       "balance": -5,
       "topPerformer": {
         "playerName": "Haaland",
-        "points": 82,
+        "points": 89,
         "managerKey": "kellett"
       }
     }
@@ -205,7 +205,7 @@
     "displaced": null,
     "changed": false
   },
-  "generatedAt": "2026-12-02T20:11:47.836Z",
+  "generatedAt": "2026-12-02T20:12:56.121Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
