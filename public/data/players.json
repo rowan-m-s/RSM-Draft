@@ -749,28 +749,6 @@
       "positionRank": 7
     },
     {
-      "id": 94,
-      "name": "Schade",
-      "position": "MID",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 513418,
-      "owner": "dj",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-10T16:30:08.848962Z",
-      "points": 56,
-      "ppg": 4.3,
-      "goals": 4,
-      "assists": 2,
-      "cleanSheets": 3,
-      "bonus": 8,
-      "positionRank": 13
-    },
-    {
       "id": 399,
       "name": "Cherki",
       "position": "MID",
@@ -812,6 +790,28 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 3,
+      "positionRank": 13
+    },
+    {
+      "id": 94,
+      "name": "Schade",
+      "position": "MID",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 513418,
+      "owner": "dj",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-10T16:30:08.848962Z",
+      "points": 55,
+      "ppg": 4.2,
+      "goals": 4,
+      "assists": 2,
+      "cleanSheets": 3,
+      "bonus": 7,
       "positionRank": 13
     },
     {
@@ -1123,28 +1123,6 @@
       "positionRank": 20
     },
     {
-      "id": 82,
-      "name": "Kelleher",
-      "position": "GKP",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 200720,
-      "owner": "kellett",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 51,
-      "ppg": 3.9,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 3,
-      "positionRank": 7
-    },
-    {
       "id": 53,
       "name": "Manzambi",
       "position": "MID",
@@ -1253,6 +1231,28 @@
       "cleanSheets": 5,
       "bonus": 1,
       "positionRank": 20
+    },
+    {
+      "id": 82,
+      "name": "Kelleher",
+      "position": "GKP",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 200720,
+      "owner": "kellett",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 50,
+      "ppg": 3.8,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 2,
+      "positionRank": 7
     },
     {
       "id": 138,
@@ -2176,7 +2176,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 51
+      "positionRank": 52
     },
     {
       "id": 12,
@@ -2198,7 +2198,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 4,
-      "positionRank": 50
+      "positionRank": 51
     },
     {
       "id": 397,
@@ -2220,7 +2220,7 @@
       "assists": 3,
       "cleanSheets": 3,
       "bonus": 2,
-      "positionRank": 52
+      "positionRank": 53
     },
     {
       "id": 110,
@@ -2311,28 +2311,6 @@
       "positionRank": 14
     },
     {
-      "id": 16,
-      "name": "Madueke",
-      "position": "MID",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 248857,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-28T00:00:08.492716Z",
-      "points": 35,
-      "ppg": 3.5,
-      "goals": 2,
-      "assists": 1,
-      "cleanSheets": 3,
-      "bonus": 6,
-      "positionRank": 58
-    },
-    {
       "id": 358,
       "name": "Kerkez",
       "position": "DEF",
@@ -2353,6 +2331,28 @@
       "cleanSheets": 4,
       "bonus": 1,
       "positionRank": 48
+    },
+    {
+      "id": 16,
+      "name": "Madueke",
+      "position": "MID",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 248857,
+      "owner": "jls",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-28T00:00:08.492716Z",
+      "points": 34,
+      "ppg": 3.4,
+      "goals": 2,
+      "assists": 1,
+      "cleanSheets": 3,
+      "bonus": 5,
+      "positionRank": 59
     },
     {
       "id": 445,
@@ -3941,6 +3941,28 @@
       "positionRank": 43
     },
     {
+      "id": 556,
+      "name": "M.Sangaré",
+      "position": "MID",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 513545,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 39,
+      "ppg": 3,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 3,
+      "bonus": 5,
+      "positionRank": 48
+    },
+    {
       "id": 377,
       "name": "Munoz",
       "position": "MID",
@@ -4004,7 +4026,7 @@
       "assists": 2,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 49
+      "positionRank": 50
     },
     {
       "id": 43,
@@ -4026,7 +4048,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 2,
-      "positionRank": 48
+      "positionRank": 49
     },
     {
       "id": 640,
@@ -4051,28 +4073,6 @@
       "positionRank": 42
     },
     {
-      "id": 556,
-      "name": "M.Sangaré",
-      "position": "MID",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 513545,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 37,
-      "ppg": 2.8,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 3,
-      "bonus": 3,
-      "positionRank": 55
-    },
-    {
       "id": 432,
       "name": "Mainoo",
       "position": "MID",
@@ -4092,7 +4092,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 2,
-      "positionRank": 53
+      "positionRank": 54
     },
     {
       "id": 304,
@@ -4136,7 +4136,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 2,
-      "positionRank": 54
+      "positionRank": 55
     },
     {
       "id": 534,
@@ -4224,7 +4224,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 1,
-      "positionRank": 59
+      "positionRank": 58
     },
     {
       "id": 202,
@@ -6031,28 +6031,6 @@
       "positionRank": 91
     },
     {
-      "id": 17,
-      "name": "Merino",
-      "position": "MID",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 195384,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 18,
-      "ppg": 1.4,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 1,
-      "bonus": 2,
-      "positionRank": 121
-    },
-    {
       "id": 33,
       "name": "Mings",
       "position": "DEF",
@@ -6094,7 +6072,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 122
+      "positionRank": 121
     },
     {
       "id": 260,
@@ -6116,7 +6094,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 123
+      "positionRank": 122
     },
     {
       "id": 46,
@@ -6205,6 +6183,28 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 126
+    },
+    {
+      "id": 17,
+      "name": "Merino",
+      "position": "MID",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 195384,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 17,
+      "ppg": 1.3,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 1,
+      "bonus": 1,
+      "positionRank": 123
     },
     {
       "id": 506,
@@ -14875,5 +14875,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-02T20:44:42.380Z"
+  "generatedAt": "2026-12-02T20:45:50.237Z"
 }
