@@ -2337,12 +2337,18 @@
         "components": []
       },
       "503": {
-        "total": 1,
+        "total": 2,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
             "value": 29,
+            "points": 1
+          },
+          {
+            "stat": "bonus",
+            "name": "Bonus",
+            "value": 1,
             "points": 1
           }
         ]
@@ -2387,5 +2393,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-03T20:30:03.172Z"
+  "generatedAt": "2026-12-03T20:31:11.505Z"
 }
