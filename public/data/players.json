@@ -3941,6 +3941,28 @@
       "positionRank": 45
     },
     {
+      "id": 254,
+      "name": "Robinson",
+      "position": "DEF",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 169528,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-09T11:30:11.109085Z",
+      "points": 41,
+      "ppg": 3.4,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 3,
+      "bonus": 3,
+      "positionRank": 36
+    },
+    {
       "id": 567,
       "name": "Schlager",
       "position": "MID",
@@ -3983,28 +4005,6 @@
       "cleanSheets": 1,
       "bonus": 3,
       "positionRank": 43
-    },
-    {
-      "id": 254,
-      "name": "Robinson",
-      "position": "DEF",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 169528,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-09T11:30:11.109085Z",
-      "points": 40,
-      "ppg": 3.3,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 3,
-      "bonus": 2,
-      "positionRank": 36
     },
     {
       "id": 43,
@@ -5657,6 +5657,28 @@
       "positionRank": 110
     },
     {
+      "id": 570,
+      "name": "Palacios",
+      "position": "MID",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 571779,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 22,
+      "ppg": 2,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 0,
+      "bonus": 1,
+      "positionRank": 111
+    },
+    {
       "id": 93,
       "name": "Schuster",
       "position": "DEF",
@@ -5698,7 +5720,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 1,
-      "positionRank": 114
+      "positionRank": 115
     },
     {
       "id": 327,
@@ -5742,7 +5764,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 111
+      "positionRank": 112
     },
     {
       "id": 315,
@@ -5764,7 +5786,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 113
+      "positionRank": 114
     },
     {
       "id": 145,
@@ -5808,29 +5830,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 112
-    },
-    {
-      "id": 570,
-      "name": "Palacios",
-      "position": "MID",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 571779,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 21,
-      "ppg": 2.1,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 0,
-      "bonus": 1,
-      "positionRank": 115
+      "positionRank": 113
     },
     {
       "id": 611,
@@ -6471,28 +6471,6 @@
       "positionRank": 130
     },
     {
-      "id": 520,
-      "name": "Bergvall",
-      "position": "MID",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 570526,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 75,
-      "news": null,
-      "newsAdded": "2026-11-27T15:30:06.712878Z",
-      "points": 15,
-      "ppg": 2.5,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 2,
-      "positionRank": 139
-    },
-    {
       "id": 100,
       "name": "Carvalho",
       "position": "MID",
@@ -6534,7 +6512,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 141
+      "positionRank": 140
     },
     {
       "id": 617,
@@ -6556,7 +6534,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 140
+      "positionRank": 139
     },
     {
       "id": 241,
@@ -6644,7 +6622,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 2,
-      "positionRank": 142
+      "positionRank": 141
     },
     {
       "id": 532,
@@ -6667,6 +6645,28 @@
       "cleanSheets": 1,
       "bonus": 0,
       "positionRank": 99
+    },
+    {
+      "id": 520,
+      "name": "Bergvall",
+      "position": "MID",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 570526,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 75,
+      "news": null,
+      "newsAdded": "2026-11-27T15:30:06.712878Z",
+      "points": 14,
+      "ppg": 2.3,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 1,
+      "positionRank": 143
     },
     {
       "id": 581,
@@ -6754,7 +6754,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 143
+      "positionRank": 142
     },
     {
       "id": 320,
@@ -14919,5 +14919,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-03T21:21:09.771Z"
+  "generatedAt": "2026-12-03T21:23:26.111Z"
 }
