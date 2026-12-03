@@ -177,6 +177,28 @@
       "positionRank": 4
     },
     {
+      "id": 112,
+      "name": "Van Hecke",
+      "position": "DEF",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 469142,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-30T16:00:09.552205Z",
+      "points": 71,
+      "ppg": 5.5,
+      "goals": 2,
+      "assists": 0,
+      "cleanSheets": 6,
+      "bonus": 7,
+      "positionRank": 3
+    },
+    {
       "id": 109,
       "name": "Verbruggen",
       "position": "GKP",
@@ -218,7 +240,7 @@
       "assists": 0,
       "cleanSheets": 7,
       "bonus": 5,
-      "positionRank": 3
+      "positionRank": 4
     },
     {
       "id": 379,
@@ -241,28 +263,6 @@
       "cleanSheets": 6,
       "bonus": 16,
       "positionRank": 3
-    },
-    {
-      "id": 112,
-      "name": "Van Hecke",
-      "position": "DEF",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 469142,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-30T16:00:09.552205Z",
-      "points": 70,
-      "ppg": 5.8,
-      "goals": 2,
-      "assists": 0,
-      "cleanSheets": 6,
-      "bonus": 7,
-      "positionRank": 4
     },
     {
       "id": 295,
@@ -947,6 +947,28 @@
       "positionRank": 5
     },
     {
+      "id": 496,
+      "name": "Kinsky",
+      "position": "GKP",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 485055,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 54,
+      "ppg": 4.2,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 6,
+      "bonus": 2,
+      "positionRank": 6
+    },
+    {
       "id": 13,
       "name": "Rice",
       "position": "MID",
@@ -989,28 +1011,6 @@
       "cleanSheets": 6,
       "bonus": 3,
       "positionRank": 18
-    },
-    {
-      "id": 496,
-      "name": "Kinsky",
-      "position": "GKP",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 485055,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 53,
-      "ppg": 4.4,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 6,
-      "bonus": 2,
-      "positionRank": 6
     },
     {
       "id": 95,
@@ -1450,7 +1450,7 @@
       "assists": 4,
       "cleanSheets": 1,
       "bonus": 7,
-      "positionRank": 29
+      "positionRank": 30
     },
     {
       "id": 591,
@@ -1472,7 +1472,29 @@
       "assists": 3,
       "cleanSheets": 0,
       "bonus": 6,
-      "positionRank": 30
+      "positionRank": 31
+    },
+    {
+      "id": 268,
+      "name": "King",
+      "position": "MID",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 577725,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-07T20:00:09.169385Z",
+      "points": 48,
+      "ppg": 3.7,
+      "goals": 2,
+      "assists": 2,
+      "cleanSheets": 6,
+      "bonus": 4,
+      "positionRank": 27
     },
     {
       "id": 45,
@@ -1516,7 +1538,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 4,
-      "positionRank": 27
+      "positionRank": 28
     },
     {
       "id": 165,
@@ -1539,28 +1561,6 @@
       "cleanSheets": 1,
       "bonus": 9,
       "positionRank": 10
-    },
-    {
-      "id": 268,
-      "name": "King",
-      "position": "MID",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 577725,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-07T20:00:09.169385Z",
-      "points": 47,
-      "ppg": 3.9,
-      "goals": 2,
-      "assists": 2,
-      "cleanSheets": 6,
-      "bonus": 4,
-      "positionRank": 31
     },
     {
       "id": 233,
@@ -1714,6 +1714,28 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 4,
+      "positionRank": 11
+    },
+    {
+      "id": 250,
+      "name": "Leno",
+      "position": "GKP",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 80201,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 44,
+      "ppg": 3.4,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 3,
+      "bonus": 4,
       "positionRank": 10
     },
     {
@@ -1758,29 +1780,7 @@
       "assists": 2,
       "cleanSheets": 6,
       "bonus": 2,
-      "positionRank": 36
-    },
-    {
-      "id": 250,
-      "name": "Leno",
-      "position": "GKP",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 80201,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 43,
-      "ppg": 3.6,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 4,
-      "positionRank": 12
+      "positionRank": 37
     },
     {
       "id": 226,
@@ -1802,7 +1802,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 2,
-      "positionRank": 11
+      "positionRank": 12
     },
     {
       "id": 384,
@@ -2286,7 +2286,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 4,
-      "positionRank": 55
+      "positionRank": 56
     },
     {
       "id": 69,
@@ -2308,7 +2308,29 @@
       "assists": 3,
       "cleanSheets": 2,
       "bonus": 5,
-      "positionRank": 56
+      "positionRank": 57
+    },
+    {
+      "id": 503,
+      "name": "Van de Ven",
+      "position": "DEF",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 491279,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-21T15:00:07.610517Z",
+      "points": 37,
+      "ppg": 3.4,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 3,
+      "positionRank": 46
     },
     {
       "id": 110,
@@ -2331,28 +2353,6 @@
       "cleanSheets": 2,
       "bonus": 2,
       "positionRank": 15
-    },
-    {
-      "id": 503,
-      "name": "Van de Ven",
-      "position": "DEF",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 491279,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-21T15:00:07.610517Z",
-      "points": 36,
-      "ppg": 3.6,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 3,
-      "positionRank": 47
     },
     {
       "id": 452,
@@ -2440,7 +2440,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 50
+      "positionRank": 51
     },
     {
       "id": 16,
@@ -2550,7 +2550,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 5,
-      "positionRank": 77
+      "positionRank": 78
     },
     {
       "id": 389,
@@ -2594,7 +2594,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 4,
-      "positionRank": 78
+      "positionRank": 79
     },
     {
       "id": 553,
@@ -2663,6 +2663,28 @@
       "positionRank": 16
     },
     {
+      "id": 525,
+      "name": "Fernandes",
+      "position": "MID",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 551226,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 30,
+      "ppg": 2.3,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 5,
+      "bonus": 0,
+      "positionRank": 83
+    },
+    {
       "id": 390,
       "name": "Rúben",
       "position": "DEF",
@@ -2729,28 +2751,6 @@
       "positionRank": 68
     },
     {
-      "id": 525,
-      "name": "Fernandes",
-      "position": "MID",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 551226,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 29,
-      "ppg": 2.4,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 5,
-      "bonus": 0,
-      "positionRank": 85
-    },
-    {
       "id": 123,
       "name": "Hinshelwood",
       "position": "MID",
@@ -2770,7 +2770,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 3,
-      "positionRank": 83
+      "positionRank": 85
     },
     {
       "id": 467,
@@ -2795,28 +2795,6 @@
       "positionRank": 16
     },
     {
-      "id": 447,
-      "name": "Botman",
-      "position": "DEF",
-      "club": "Newcastle",
-      "clubShort": "NEW",
-      "clubCode": 4,
-      "teamId": 17,
-      "photoCode": 220237,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 27,
-      "ppg": 3.4,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 0,
-      "positionRank": 71
-    },
-    {
       "id": 401,
       "name": "Marmoush",
       "position": "FWD",
@@ -2830,8 +2808,8 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-10-19T22:30:08.721497Z",
-      "points": 27,
-      "ppg": 2.5,
+      "points": 28,
+      "ppg": 2.3,
       "goals": 1,
       "assists": 0,
       "cleanSheets": 6,
@@ -2852,8 +2830,8 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 27,
-      "ppg": 2.7,
+      "points": 28,
+      "ppg": 2.5,
       "goals": 3,
       "assists": 0,
       "cleanSheets": 0,
@@ -2874,12 +2852,34 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-09-19T12:00:08.823872Z",
-      "points": 27,
-      "ppg": 3.9,
+      "points": 28,
+      "ppg": 3.5,
       "goals": 0,
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 3,
+      "positionRank": 70
+    },
+    {
+      "id": 447,
+      "name": "Botman",
+      "position": "DEF",
+      "club": "Newcastle",
+      "clubShort": "NEW",
+      "clubCode": 4,
+      "teamId": 17,
+      "photoCode": 220237,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 27,
+      "ppg": 3.4,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 0,
       "positionRank": 72
     },
     {
@@ -3323,6 +3323,28 @@
       "positionRank": 31
     },
     {
+      "id": 604,
+      "name": "Williams-Barnett",
+      "position": "MID",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 611917,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 17,
+      "ppg": 3.4,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 1,
+      "bonus": 3,
+      "positionRank": 128
+    },
+    {
       "id": 238,
       "name": "Grealish",
       "position": "MID",
@@ -3342,7 +3364,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 130
+      "positionRank": 131
     },
     {
       "id": 198,
@@ -3365,28 +3387,6 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 20
-    },
-    {
-      "id": 604,
-      "name": "Williams-Barnett",
-      "position": "MID",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 611917,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 16,
-      "ppg": 4,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 1,
-      "bonus": 3,
-      "positionRank": 132
     },
     {
       "id": 440,
@@ -3674,7 +3674,7 @@
       "assists": 3,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 28
+      "positionRank": 29
     },
     {
       "id": 586,
@@ -3718,7 +3718,29 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 3,
-      "positionRank": 35
+      "positionRank": 36
+    },
+    {
+      "id": 261,
+      "name": "Iwobi",
+      "position": "MID",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 153133,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 44,
+      "ppg": 3.4,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 5,
+      "bonus": 7,
+      "positionRank": 34
     },
     {
       "id": 214,
@@ -3762,29 +3784,7 @@
       "assists": 2,
       "cleanSheets": 4,
       "bonus": 3,
-      "positionRank": 34
-    },
-    {
-      "id": 261,
-      "name": "Iwobi",
-      "position": "MID",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 153133,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 43,
-      "ppg": 3.6,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 5,
-      "bonus": 7,
-      "positionRank": 38
+      "positionRank": 35
     },
     {
       "id": 211,
@@ -3806,7 +3806,7 @@
       "assists": 3,
       "cleanSheets": 2,
       "bonus": 6,
-      "positionRank": 37
+      "positionRank": 38
     },
     {
       "id": 105,
@@ -3873,6 +3873,28 @@
       "cleanSheets": 5,
       "bonus": 2,
       "positionRank": 40
+    },
+    {
+      "id": 257,
+      "name": "Bassey",
+      "position": "DEF",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 232892,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 41,
+      "ppg": 3.2,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 3,
+      "bonus": 1,
+      "positionRank": 35
     },
     {
       "id": 264,
@@ -3963,28 +3985,6 @@
       "positionRank": 43
     },
     {
-      "id": 257,
-      "name": "Bassey",
-      "position": "DEF",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 232892,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 40,
-      "ppg": 3.3,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 3,
-      "bonus": 1,
-      "positionRank": 35
-    },
-    {
       "id": 43,
       "name": "Tielemans",
       "position": "MID",
@@ -4051,6 +4051,28 @@
       "positionRank": 50
     },
     {
+      "id": 640,
+      "name": "Affengruber",
+      "position": "DEF",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 442299,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-29T08:30:08.436091Z",
+      "points": 38,
+      "ppg": 3.8,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 3,
+      "bonus": 0,
+      "positionRank": 43
+    },
+    {
       "id": 556,
       "name": "M.Sangaré",
       "position": "MID",
@@ -4070,29 +4092,29 @@
       "assists": 2,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 54
+      "positionRank": 55
     },
     {
-      "id": 640,
-      "name": "Affengruber",
-      "position": "DEF",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 442299,
+      "id": 455,
+      "name": "Tonali",
+      "position": "MID",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 432422,
       "owner": null,
       "status": "a",
       "chanceOfPlaying": 100,
       "news": null,
-      "newsAdded": "2026-10-29T08:30:08.436091Z",
-      "points": 37,
-      "ppg": 4.1,
+      "newsAdded": "2026-11-21T16:30:05.729405Z",
+      "points": 38,
+      "ppg": 3.2,
       "goals": 0,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 0,
-      "positionRank": 45
+      "assists": 1,
+      "cleanSheets": 5,
+      "bonus": 2,
+      "positionRank": 54
     },
     {
       "id": 304,
@@ -4114,7 +4136,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 44
+      "positionRank": 45
     },
     {
       "id": 64,
@@ -4136,29 +4158,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 43
-    },
-    {
-      "id": 455,
-      "name": "Tonali",
-      "position": "MID",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 432422,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-21T16:30:05.729405Z",
-      "points": 37,
-      "ppg": 3.4,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 5,
-      "bonus": 2,
-      "positionRank": 57
+      "positionRank": 44
     },
     {
       "id": 534,
@@ -4224,7 +4224,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 46
+      "positionRank": 47
     },
     {
       "id": 335,
@@ -4315,6 +4315,28 @@
       "positionRank": 49
     },
     {
+      "id": 254,
+      "name": "Robinson",
+      "position": "DEF",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 169528,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-09T11:30:11.109085Z",
+      "points": 35,
+      "ppg": 2.9,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 3,
+      "bonus": 1,
+      "positionRank": 50
+    },
+    {
       "id": 656,
       "name": "Mfuni",
       "position": "DEF",
@@ -4379,28 +4401,6 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 66
-    },
-    {
-      "id": 254,
-      "name": "Robinson",
-      "position": "DEF",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 169528,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-09T11:30:11.109085Z",
-      "points": 34,
-      "ppg": 3.1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 1,
-      "positionRank": 51
     },
     {
       "id": 41,
@@ -4601,6 +4601,28 @@
       "positionRank": 75
     },
     {
+      "id": 265,
+      "name": "Berge",
+      "position": "MID",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 207189,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 32,
+      "ppg": 2.5,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 3,
+      "bonus": 0,
+      "positionRank": 76
+    },
+    {
       "id": 595,
       "name": "Dedić",
       "position": "DEF",
@@ -4642,7 +4664,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 4,
-      "positionRank": 76
+      "positionRank": 77
     },
     {
       "id": 101,
@@ -4711,14 +4733,14 @@
       "positionRank": 57
     },
     {
-      "id": 265,
-      "name": "Berge",
+      "id": 522,
+      "name": "Gray",
       "position": "MID",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 207189,
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 547701,
       "owner": null,
       "status": "a",
       "chanceOfPlaying": null,
@@ -4726,11 +4748,11 @@
       "newsAdded": null,
       "points": 31,
       "ppg": 2.6,
-      "goals": 0,
-      "assists": 1,
+      "goals": 1,
+      "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 79
+      "positionRank": 81
     },
     {
       "id": 474,
@@ -4821,6 +4843,28 @@
       "positionRank": 63
     },
     {
+      "id": 579,
+      "name": "Charles",
+      "position": "MID",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 463210,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 30,
+      "ppg": 2.3,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 0,
+      "positionRank": 84
+    },
+    {
       "id": 176,
       "name": "Dasilva",
       "position": "DEF",
@@ -4843,28 +4887,6 @@
       "positionRank": 65
     },
     {
-      "id": 522,
-      "name": "Gray",
-      "position": "MID",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 547701,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 30,
-      "ppg": 2.7,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 0,
-      "positionRank": 82
-    },
-    {
       "id": 161,
       "name": "Lavia",
       "position": "MID",
@@ -4884,7 +4906,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 81
+      "positionRank": 82
     },
     {
       "id": 175,
@@ -4909,28 +4931,6 @@
       "positionRank": 64
     },
     {
-      "id": 579,
-      "name": "Charles",
-      "position": "MID",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 463210,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 29,
-      "ppg": 2.4,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 4,
-      "bonus": 0,
-      "positionRank": 86
-    },
-    {
       "id": 313,
       "name": "Clarke",
       "position": "MID",
@@ -4950,7 +4950,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 84
+      "positionRank": 86
     },
     {
       "id": 232,
@@ -5060,7 +5060,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 70
+      "positionRank": 71
     },
     {
       "id": 75,
@@ -5877,6 +5877,28 @@
       "positionRank": 116
     },
     {
+      "id": 519,
+      "name": "Gallagher",
+      "position": "MID",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 232787,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 20,
+      "ppg": 1.8,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 2,
+      "bonus": 0,
+      "positionRank": 121
+    },
+    {
       "id": 97,
       "name": "Jensen",
       "position": "MID",
@@ -5985,28 +6007,6 @@
       "cleanSheets": 2,
       "bonus": 1,
       "positionRank": 118
-    },
-    {
-      "id": 519,
-      "name": "Gallagher",
-      "position": "MID",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 232787,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 19,
-      "ppg": 1.9,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 2,
-      "bonus": 0,
-      "positionRank": 121
     },
     {
       "id": 224,
@@ -6163,6 +6163,28 @@
       "positionRank": 124
     },
     {
+      "id": 506,
+      "name": "Udogie",
+      "position": "DEF",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 487053,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-19T22:30:08.875960Z",
+      "points": 18,
+      "ppg": 2.3,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 2,
+      "bonus": 0,
+      "positionRank": 93
+    },
+    {
       "id": 260,
       "name": "Wilson",
       "position": "MID",
@@ -6226,7 +6248,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 93
+      "positionRank": 94
     },
     {
       "id": 583,
@@ -6270,7 +6292,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 94
+      "positionRank": 95
     },
     {
       "id": 209,
@@ -6293,28 +6315,6 @@
       "cleanSheets": 2,
       "bonus": 0,
       "positionRank": 127
-    },
-    {
-      "id": 506,
-      "name": "Udogie",
-      "position": "DEF",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 487053,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-19T22:30:08.875960Z",
-      "points": 17,
-      "ppg": 2.4,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 2,
-      "bonus": 0,
-      "positionRank": 95
     },
     {
       "id": 614,
@@ -6358,7 +6358,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 131
+      "positionRank": 132
     },
     {
       "id": 616,
@@ -6424,7 +6424,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 128
+      "positionRank": 129
     },
     {
       "id": 471,
@@ -6468,7 +6468,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 129
+      "positionRank": 130
     },
     {
       "id": 100,
@@ -7040,6 +7040,50 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
+      "positionRank": 107
+    },
+    {
+      "id": 269,
+      "name": "Sessegnon",
+      "position": "DEF",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 184349,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-17T16:30:09.374216Z",
+      "points": 12,
+      "ppg": 1.3,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 106
+    },
+    {
+      "id": 256,
+      "name": "Tete",
+      "position": "DEF",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 167074,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-18T12:30:09.546158Z",
+      "points": 12,
+      "ppg": 1.5,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
       "positionRank": 105
     },
     {
@@ -7106,7 +7150,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 106
+      "positionRank": 108
     },
     {
       "id": 289,
@@ -7194,7 +7238,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 107
+      "positionRank": 109
     },
     {
       "id": 318,
@@ -7263,28 +7307,6 @@
       "positionRank": 157
     },
     {
-      "id": 269,
-      "name": "Sessegnon",
-      "position": "DEF",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 184349,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-17T16:30:09.374216Z",
-      "points": 11,
-      "ppg": 1.4,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 109
-    },
-    {
       "id": 195,
       "name": "Simms",
       "position": "FWD",
@@ -7327,28 +7349,6 @@
       "cleanSheets": 2,
       "bonus": 0,
       "positionRank": 110
-    },
-    {
-      "id": 256,
-      "name": "Tete",
-      "position": "DEF",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 167074,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-18T12:30:09.546158Z",
-      "points": 11,
-      "ppg": 1.6,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 108
     },
     {
       "id": 461,
@@ -14919,5 +14919,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-03T20:02:40.348Z"
+  "generatedAt": "2026-12-03T20:03:50.249Z"
 }
