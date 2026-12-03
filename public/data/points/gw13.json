@@ -186,7 +186,7 @@
         ]
       },
       "238": {
-        "total": 3,
+        "total": 4,
         "components": [
           {
             "stat": "minutes",
@@ -201,9 +201,15 @@
             "points": -1
           },
           {
+            "stat": "bonus",
+            "name": "Bonus",
+            "value": 1,
+            "points": 1
+          },
+          {
             "stat": "defensive_contribution",
             "name": "Defensive Contribution",
-            "value": 12,
+            "value": 13,
             "points": 2
           }
         ]
@@ -226,7 +232,7 @@
           {
             "stat": "defensive_contribution",
             "name": "Defensive Contribution",
-            "value": 13,
+            "value": 14,
             "points": 2
           }
         ]
@@ -693,7 +699,7 @@
           {
             "stat": "defensive_contribution",
             "name": "Defensive Contribution",
-            "value": 11,
+            "value": 13,
             "points": 2
           }
         ]
@@ -981,24 +987,18 @@
         ]
       },
       "154": {
-        "total": 3,
+        "total": 2,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
             "value": 90,
             "points": 2
-          },
-          {
-            "stat": "bonus",
-            "name": "Bonus",
-            "value": 1,
-            "points": 1
           }
         ]
       },
       "156": {
-        "total": 3,
+        "total": 4,
         "components": [
           {
             "stat": "minutes",
@@ -1009,8 +1009,8 @@
           {
             "stat": "bonus",
             "name": "Bonus",
-            "value": 1,
-            "points": 1
+            "value": 2,
+            "points": 2
           }
         ]
       },
@@ -1070,7 +1070,7 @@
         ]
       },
       "223": {
-        "total": 8,
+        "total": 7,
         "components": [
           {
             "stat": "minutes",
@@ -1087,8 +1087,8 @@
           {
             "stat": "bonus",
             "name": "Bonus",
-            "value": 2,
-            "points": 2
+            "value": 1,
+            "points": 1
           }
         ]
       },
@@ -1342,7 +1342,7 @@
           {
             "stat": "defensive_contribution",
             "name": "Defensive Contribution",
-            "value": 13,
+            "value": 12,
             "points": 2
           }
         ]
@@ -1433,7 +1433,7 @@
         ]
       },
       "480": {
-        "total": 7,
+        "total": 8,
         "components": [
           {
             "stat": "minutes",
@@ -1450,8 +1450,8 @@
           {
             "stat": "bonus",
             "name": "Bonus",
-            "value": 2,
-            "points": 2
+            "value": 3,
+            "points": 3
           }
         ]
       },
@@ -2299,5 +2299,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-03T01:26:21.428Z"
+  "generatedAt": "2026-12-03T17:37:09.622Z"
 }

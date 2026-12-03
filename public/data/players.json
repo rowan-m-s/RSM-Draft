@@ -476,13 +476,13 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-10-16T17:30:09.546992Z",
-      "points": 61,
-      "ppg": 5.1,
+      "points": 62,
+      "ppg": 5.2,
       "goals": 3,
       "assists": 4,
       "cleanSheets": 1,
-      "bonus": 9,
-      "positionRank": 7
+      "bonus": 10,
+      "positionRank": 5
     },
     {
       "id": 332,
@@ -526,7 +526,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 3,
-      "positionRank": 5
+      "positionRank": 6
     },
     {
       "id": 183,
@@ -548,7 +548,7 @@
       "assists": 3,
       "cleanSheets": 3,
       "bonus": 6,
-      "positionRank": 6
+      "positionRank": 7
     },
     {
       "id": 555,
@@ -856,6 +856,28 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 9,
+      "positionRank": 15
+    },
+    {
+      "id": 156,
+      "name": "Neto",
+      "position": "MID",
+      "club": "Chelsea",
+      "clubShort": "CHE",
+      "clubCode": 8,
+      "teamId": 6,
+      "photoCode": 247632,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 55,
+      "ppg": 4.2,
+      "goals": 3,
+      "assists": 3,
+      "cleanSheets": 2,
+      "bonus": 7,
       "positionRank": 14
     },
     {
@@ -925,50 +947,6 @@
       "positionRank": 5
     },
     {
-      "id": 156,
-      "name": "Neto",
-      "position": "MID",
-      "club": "Chelsea",
-      "clubShort": "CHE",
-      "clubCode": 8,
-      "teamId": 6,
-      "photoCode": 247632,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 54,
-      "ppg": 4.2,
-      "goals": 3,
-      "assists": 3,
-      "cleanSheets": 2,
-      "bonus": 6,
-      "positionRank": 17
-    },
-    {
-      "id": 154,
-      "name": "Palmer",
-      "position": "MID",
-      "club": "Chelsea",
-      "clubShort": "CHE",
-      "clubCode": 8,
-      "teamId": 6,
-      "photoCode": 244851,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-21T13:00:09.022726Z",
-      "points": 54,
-      "ppg": 4.2,
-      "goals": 3,
-      "assists": 4,
-      "cleanSheets": 2,
-      "bonus": 4,
-      "positionRank": 16
-    },
-    {
       "id": 13,
       "name": "Rice",
       "position": "MID",
@@ -988,7 +966,7 @@
       "assists": 5,
       "cleanSheets": 7,
       "bonus": 7,
-      "positionRank": 15
+      "positionRank": 16
     },
     {
       "id": 580,
@@ -1054,6 +1032,28 @@
       "assists": 4,
       "cleanSheets": 4,
       "bonus": 8,
+      "positionRank": 17
+    },
+    {
+      "id": 154,
+      "name": "Palmer",
+      "position": "MID",
+      "club": "Chelsea",
+      "clubShort": "CHE",
+      "clubCode": 8,
+      "teamId": 6,
+      "photoCode": 244851,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-21T13:00:09.022726Z",
+      "points": 53,
+      "ppg": 4.1,
+      "goals": 3,
+      "assists": 4,
+      "cleanSheets": 2,
+      "bonus": 3,
       "positionRank": 18
     },
     {
@@ -2022,7 +2022,7 @@
       "assists": 3,
       "cleanSheets": 4,
       "bonus": 5,
-      "positionRank": 46
+      "positionRank": 48
     },
     {
       "id": 331,
@@ -2036,7 +2036,7 @@
       "owner": "paddy",
       "status": "d",
       "chanceOfPlaying": 100,
-      "news": "Back injury - 75% chance of playing",
+      "news": "Back injury - 50% chance of playing",
       "newsAdded": "2026-12-02T19:30:06.084503Z",
       "points": 40,
       "ppg": 4,
@@ -2518,9 +2518,9 @@
       "teamId": 20,
       "photoCode": 441264,
       "owner": "wood",
-      "status": "i",
+      "status": "d",
       "chanceOfPlaying": 0,
-      "news": "Muscular injury - Unknown return date",
+      "news": "Muscular injury - 50% chance of playing",
       "newsAdded": "2026-11-10T11:30:10.818854Z",
       "points": 32,
       "ppg": 4,
@@ -3323,6 +3323,28 @@
       "positionRank": 31
     },
     {
+      "id": 238,
+      "name": "Grealish",
+      "position": "MID",
+      "club": "Everton",
+      "clubShort": "EVE",
+      "clubCode": 11,
+      "teamId": 9,
+      "photoCode": 114283,
+      "owner": "jls",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-24T14:30:09.610430Z",
+      "points": 16,
+      "ppg": 1.8,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 1,
+      "positionRank": 130
+    },
+    {
       "id": 198,
       "name": "Henderson",
       "position": "GKP",
@@ -3364,29 +3386,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 131
-    },
-    {
-      "id": 238,
-      "name": "Grealish",
-      "position": "MID",
-      "club": "Everton",
-      "clubShort": "EVE",
-      "clubCode": 11,
-      "teamId": 9,
-      "photoCode": 114283,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-24T14:30:09.610430Z",
-      "points": 15,
-      "ppg": 1.7,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 0,
-      "positionRank": 136
+      "positionRank": 132
     },
     {
       "id": 440,
@@ -3455,28 +3455,6 @@
       "positionRank": 101
     },
     {
-      "id": 223,
-      "name": "Mateta",
-      "position": "FWD",
-      "club": "Crystal Palace",
-      "clubShort": "CRY",
-      "clubCode": 31,
-      "teamId": 8,
-      "photoCode": 231747,
-      "owner": "kellett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-31T18:00:09.547671Z",
-      "points": 11,
-      "ppg": 2.2,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 2,
-      "positionRank": 38
-    },
-    {
       "id": 78,
       "name": "Kroupi.Jr",
       "position": "MID",
@@ -3497,6 +3475,28 @@
       "cleanSheets": 1,
       "bonus": 0,
       "positionRank": 161
+    },
+    {
+      "id": 223,
+      "name": "Mateta",
+      "position": "FWD",
+      "club": "Crystal Palace",
+      "clubShort": "CRY",
+      "clubCode": 31,
+      "teamId": 8,
+      "photoCode": 231747,
+      "owner": "kellett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-31T18:00:09.547671Z",
+      "points": 10,
+      "ppg": 2,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 1,
+      "positionRank": 39
     },
     {
       "id": 557,
@@ -3897,6 +3897,28 @@
       "positionRank": 44
     },
     {
+      "id": 432,
+      "name": "Mainoo",
+      "position": "MID",
+      "club": "Man Utd",
+      "clubShort": "MUN",
+      "clubCode": 1,
+      "teamId": 16,
+      "photoCode": 516895,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-12T21:30:09.006287Z",
+      "points": 41,
+      "ppg": 3.7,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 0,
+      "bonus": 3,
+      "positionRank": 45
+    },
+    {
       "id": 567,
       "name": "Schlager",
       "position": "MID",
@@ -3916,7 +3938,7 @@
       "assists": 2,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 45
+      "positionRank": 46
     },
     {
       "id": 210,
@@ -3963,25 +3985,25 @@
       "positionRank": 35
     },
     {
-      "id": 432,
-      "name": "Mainoo",
+      "id": 43,
+      "name": "Tielemans",
       "position": "MID",
       "club": "Man Utd",
       "clubShort": "MUN",
       "clubCode": 1,
       "teamId": 16,
-      "photoCode": 516895,
+      "photoCode": 166989,
       "owner": null,
       "status": "a",
       "chanceOfPlaying": 100,
       "news": null,
-      "newsAdded": "2026-10-12T21:30:09.006287Z",
+      "newsAdded": "2026-07-23T12:01:23.321726Z",
       "points": 40,
-      "ppg": 3.6,
-      "goals": 0,
+      "ppg": 3.3,
+      "goals": 1,
       "assists": 1,
       "cleanSheets": 0,
-      "bonus": 2,
+      "bonus": 3,
       "positionRank": 47
     },
     {
@@ -4027,28 +4049,6 @@
       "cleanSheets": 1,
       "bonus": 2,
       "positionRank": 50
-    },
-    {
-      "id": 43,
-      "name": "Tielemans",
-      "position": "MID",
-      "club": "Man Utd",
-      "clubShort": "MUN",
-      "clubCode": 1,
-      "teamId": 16,
-      "photoCode": 166989,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-07-23T12:01:23.321726Z",
-      "points": 39,
-      "ppg": 3.3,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 0,
-      "bonus": 2,
-      "positionRank": 48
     },
     {
       "id": 556,
@@ -4214,10 +4214,10 @@
       "teamId": 8,
       "photoCode": 244723,
       "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
+      "status": "d",
+      "chanceOfPlaying": 75,
+      "news": "Unspecified injury - 75% chance of playing",
+      "newsAdded": "2026-12-03T17:00:06.221627Z",
       "points": 36,
       "ppg": 2.8,
       "goals": 2,
@@ -5490,10 +5490,10 @@
       "teamId": 11,
       "photoCode": 608227,
       "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
+      "status": "d",
+      "chanceOfPlaying": 75,
+      "news": "Calf injury - 75% chance of playing",
+      "newsAdded": "2026-12-03T16:30:05.584185Z",
       "points": 24,
       "ppg": 2.2,
       "goals": 0,
@@ -6336,7 +6336,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 132
+      "positionRank": 133
     },
     {
       "id": 516,
@@ -6358,7 +6358,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 130
+      "positionRank": 131
     },
     {
       "id": 616,
@@ -6380,7 +6380,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 133
+      "positionRank": 134
     },
     {
       "id": 655,
@@ -6402,7 +6402,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 134
+      "positionRank": 135
     },
     {
       "id": 7,
@@ -6490,7 +6490,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 135
+      "positionRank": 136
     },
     {
       "id": 618,
@@ -7392,7 +7392,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 39
+      "positionRank": 38
     },
     {
       "id": 420,
@@ -8064,9 +8064,9 @@
       "teamId": 20,
       "photoCode": 547027,
       "owner": null,
-      "status": "i",
+      "status": "d",
       "chanceOfPlaying": 0,
-      "news": "Muscular injury - Unknown return date",
+      "news": "Muscular injury - 50% chance of playing",
       "newsAdded": "2026-11-01T08:30:09.264068Z",
       "points": 7,
       "ppg": 1.8,
@@ -8350,10 +8350,10 @@
       "teamId": 13,
       "photoCode": 200617,
       "owner": null,
-      "status": "a",
+      "status": "i",
       "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-08T14:00:11.803126Z",
+      "news": "Hamstring injury - Unknown return date",
+      "newsAdded": "2026-12-03T17:00:06.309217Z",
       "points": 6,
       "ppg": 1.2,
       "goals": 0,
@@ -14919,5 +14919,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-03T01:26:21.428Z"
+  "generatedAt": "2026-12-03T17:37:09.622Z"
 }
