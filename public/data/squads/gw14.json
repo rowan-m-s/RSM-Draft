@@ -897,7 +897,7 @@
         "points": 0
       },
       {
-        "element": 604,
+        "element": 368,
         "starter": true,
         "position": 5,
         "subbedOn": false,
@@ -905,7 +905,7 @@
         "points": 0
       },
       {
-        "element": 368,
+        "element": 67,
         "starter": true,
         "position": 6,
         "subbedOn": false,
@@ -913,7 +913,7 @@
         "points": 0
       },
       {
-        "element": 67,
+        "element": 480,
         "starter": true,
         "position": 7,
         "subbedOn": false,
@@ -921,7 +921,7 @@
         "points": 0
       },
       {
-        "element": 480,
+        "element": 249,
         "starter": true,
         "position": 8,
         "subbedOn": false,
@@ -929,7 +929,7 @@
         "points": 0
       },
       {
-        "element": 249,
+        "element": 295,
         "starter": true,
         "position": 9,
         "subbedOn": false,
@@ -937,17 +937,9 @@
         "points": 0
       },
       {
-        "element": 295,
-        "starter": true,
-        "position": 10,
-        "subbedOn": false,
-        "subbedOff": false,
-        "points": 0
-      },
-      {
         "element": 226,
         "starter": false,
-        "position": 11,
+        "position": 10,
         "subbedOn": false,
         "subbedOff": false,
         "points": 0
@@ -955,7 +947,7 @@
       {
         "element": 113,
         "starter": false,
-        "position": 12,
+        "position": 11,
         "subbedOn": false,
         "subbedOff": false,
         "points": 0
@@ -963,7 +955,7 @@
       {
         "element": 569,
         "starter": false,
-        "position": 13,
+        "position": 12,
         "subbedOn": false,
         "subbedOff": false,
         "points": 0
@@ -971,13 +963,21 @@
       {
         "element": 367,
         "starter": false,
-        "position": 14,
+        "position": 13,
         "subbedOn": false,
         "subbedOff": false,
         "points": 0
       },
       {
         "element": 599,
+        "starter": false,
+        "position": 14,
+        "subbedOn": false,
+        "subbedOff": false,
+        "points": 0
+      },
+      {
+        "element": 369,
         "starter": false,
         "position": 15,
         "subbedOn": false,
@@ -2613,6 +2613,18 @@
       "news": null,
       "newsAdded": "2026-10-17T15:00:08.293301Z"
     },
+    "369": {
+      "name": "Ngumoha",
+      "position": "MID",
+      "teamId": 14,
+      "clubShort": "LIV",
+      "clubCode": 14,
+      "photoCode": 611922,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null
+    },
     "379": {
       "name": "Isak",
       "position": "FWD",
@@ -3285,18 +3297,6 @@
       "news": null,
       "newsAdded": "2026-10-25T17:00:10.080582Z"
     },
-    "604": {
-      "name": "Williams-Barnett",
-      "position": "MID",
-      "teamId": 19,
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "photoCode": 611917,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null
-    },
     "628": {
       "name": "Barcola",
       "position": "MID",
@@ -3334,5 +3334,5 @@
       "newsAdded": null
     }
   },
-  "generatedAt": "2026-12-04T14:10:47.498Z"
+  "generatedAt": "2026-12-04T16:23:43.515Z"
 }
