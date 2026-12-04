@@ -2245,7 +2245,7 @@
       "month": "2026-12",
       "finished": false,
       "started": true,
-      "scoresProvisional": true,
+      "scoresProvisional": false,
       "kochReady": true,
       "yetByManager": {
         "rushy": 0,
@@ -2262,14 +2262,14 @@
       },
       "fixturesRemaining": true,
       "dataChecked": false,
-      "locallyFinalised": false,
-      "confirmed": false,
+      "locallyFinalised": true,
+      "confirmed": true,
       "confirmExpectedUtc": "2026-12-04T20:00:00.000Z",
       "revealFromUtc": "2026-12-04T00:10:00.000Z",
       "scores": {
         "rushy": 37,
-        "kellett": 35,
-        "wallis": 25,
+        "kellett": 47,
+        "wallis": 31,
         "jls": 46,
         "paddy": 49,
         "bennett": 35,
@@ -2277,10 +2277,12 @@
         "rowan": 46,
         "jason": 33,
         "dj": 38,
-        "ollie": 22
+        "ollie": 24
       },
-      "kochKeys": [],
-      "charged": 0,
+      "kochKeys": [
+        "ollie"
+      ],
+      "charged": 5,
       "topPerformerByManager": {
         "rushy": {
           "playerName": "Wirtz",
@@ -2288,8 +2290,8 @@
           "managerKey": "rushy"
         },
         "kellett": {
-          "playerName": "Colwill",
-          "points": 8,
+          "playerName": "O.Dango",
+          "points": 10,
           "managerKey": "kellett"
         },
         "wallis": {
@@ -3046,5 +3048,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-03T21:39:24.521Z"
+  "generatedAt": "2026-12-04T00:53:36.799Z"
 }
