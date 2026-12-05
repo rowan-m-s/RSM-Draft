@@ -2352,7 +2352,7 @@
       "assists": 4,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 60
+      "positionRank": 61
     },
     {
       "id": 12,
@@ -4246,6 +4246,28 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 1,
+      "positionRank": 60
+    },
+    {
+      "id": 335,
+      "name": "Stach",
+      "position": "MID",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 466525,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-05T18:30:07.925529Z",
+      "points": 37,
+      "ppg": 2.8,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 3,
+      "bonus": 3,
       "positionRank": 59
     },
     {
@@ -4313,28 +4335,6 @@
       "cleanSheets": 1,
       "bonus": 3,
       "positionRank": 51
-    },
-    {
-      "id": 335,
-      "name": "Stach",
-      "position": "MID",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 466525,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-05T18:30:07.925529Z",
-      "points": 36,
-      "ppg": 3,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 3,
-      "positionRank": 61
     },
     {
       "id": 345,
@@ -5635,6 +5635,28 @@
       "positionRank": 111
     },
     {
+      "id": 563,
+      "name": "Maeda",
+      "position": "MID",
+      "club": "Ipswich Town",
+      "clubShort": "IPS",
+      "clubCode": 40,
+      "teamId": 12,
+      "photoCode": 442967,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 23,
+      "ppg": 1.9,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 112
+    },
+    {
       "id": 337,
       "name": "Aaronson",
       "position": "MID",
@@ -5654,7 +5676,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 1,
-      "positionRank": 112
+      "positionRank": 113
     },
     {
       "id": 203,
@@ -5699,28 +5721,6 @@
       "cleanSheets": 1,
       "bonus": 3,
       "positionRank": 26
-    },
-    {
-      "id": 563,
-      "name": "Maeda",
-      "position": "MID",
-      "club": "Ipswich Town",
-      "clubShort": "IPS",
-      "clubCode": 40,
-      "teamId": 12,
-      "photoCode": 442967,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 22,
-      "ppg": 2,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 113
     },
     {
       "id": 570,
@@ -14919,5 +14919,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-05T16:25:06.004Z"
+  "generatedAt": "2026-12-05T16:26:14.120Z"
 }
