@@ -1714,7 +1714,7 @@
       "assists": 2,
       "cleanSheets": 5,
       "bonus": 4,
-      "positionRank": 30
+      "positionRank": 31
     },
     {
       "id": 70,
@@ -1824,7 +1824,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 31
+      "positionRank": 32
     },
     {
       "id": 460,
@@ -2179,6 +2179,28 @@
       "positionRank": 48
     },
     {
+      "id": 41,
+      "name": "Buendía",
+      "position": "MID",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 195546,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 38,
+      "ppg": 3.2,
+      "goals": 1,
+      "assists": 3,
+      "cleanSheets": 2,
+      "bonus": 3,
+      "positionRank": 53
+    },
+    {
       "id": 469,
       "name": "N.Williams",
       "position": "DEF",
@@ -2242,7 +2264,7 @@
       "assists": 3,
       "cleanSheets": 2,
       "bonus": 5,
-      "positionRank": 53
+      "positionRank": 54
     },
     {
       "id": 397,
@@ -2264,7 +2286,7 @@
       "assists": 3,
       "cleanSheets": 3,
       "bonus": 2,
-      "positionRank": 55
+      "positionRank": 56
     },
     {
       "id": 64,
@@ -2352,7 +2374,7 @@
       "assists": 4,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 61
+      "positionRank": 62
     },
     {
       "id": 110,
@@ -2396,7 +2418,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 4,
-      "positionRank": 57
+      "positionRank": 58
     },
     {
       "id": 358,
@@ -2441,28 +2463,6 @@
       "cleanSheets": 0,
       "bonus": 7,
       "positionRank": 14
-    },
-    {
-      "id": 41,
-      "name": "Buendía",
-      "position": "MID",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 195546,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 35,
-      "ppg": 2.9,
-      "goals": 1,
-      "assists": 2,
-      "cleanSheets": 2,
-      "bonus": 3,
-      "positionRank": 63
     },
     {
       "id": 167,
@@ -2528,7 +2528,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 4,
-      "positionRank": 62
+      "positionRank": 63
     },
     {
       "id": 149,
@@ -3446,13 +3446,13 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-08-15T16:00:07.974271Z",
-      "points": 16,
-      "ppg": 2.7,
+      "points": 15,
+      "ppg": 2.5,
       "goals": 2,
       "assists": 0,
       "cleanSheets": 0,
-      "bonus": 3,
-      "positionRank": 34
+      "bonus": 2,
+      "positionRank": 35
     },
     {
       "id": 440,
@@ -3474,7 +3474,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 1,
-      "positionRank": 35
+      "positionRank": 34
     },
     {
       "id": 25,
@@ -3646,12 +3646,12 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-08-22T17:30:07.668197Z",
-      "points": 63,
-      "ppg": 4.5,
+      "points": 64,
+      "ppg": 4.6,
       "goals": 1,
       "assists": 0,
       "cleanSheets": 6,
-      "bonus": 2,
+      "bonus": 3,
       "positionRank": 9
     },
     {
@@ -3743,6 +3743,28 @@
       "positionRank": 28
     },
     {
+      "id": 277,
+      "name": "Egan",
+      "position": "DEF",
+      "club": "Hull City",
+      "clubShort": "HUL",
+      "clubCode": 88,
+      "teamId": 11,
+      "photoCode": 108416,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 46,
+      "ppg": 3.8,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 1,
+      "positionRank": 30
+    },
+    {
       "id": 214,
       "name": "Kamada",
       "position": "MID",
@@ -3829,28 +3851,6 @@
       "cleanSheets": 4,
       "bonus": 3,
       "positionRank": 40
-    },
-    {
-      "id": 277,
-      "name": "Egan",
-      "position": "DEF",
-      "club": "Hull City",
-      "clubShort": "HUL",
-      "clubCode": 88,
-      "teamId": 11,
-      "photoCode": 108416,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 44,
-      "ppg": 3.7,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 4,
-      "bonus": 1,
-      "positionRank": 32
     },
     {
       "id": 210,
@@ -4136,7 +4136,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 54
+      "positionRank": 55
     },
     {
       "id": 556,
@@ -4158,7 +4158,7 @@
       "assists": 2,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 56
+      "positionRank": 57
     },
     {
       "id": 304,
@@ -4202,7 +4202,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 58
+      "positionRank": 59
     },
     {
       "id": 372,
@@ -4224,7 +4224,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 60
+      "positionRank": 61
     },
     {
       "id": 335,
@@ -4246,7 +4246,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 59
+      "positionRank": 60
     },
     {
       "id": 151,
@@ -5657,6 +5657,28 @@
       "positionRank": 112
     },
     {
+      "id": 631,
+      "name": "Mbaye",
+      "position": "MID",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 638987,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 23,
+      "ppg": 2.1,
+      "goals": 1,
+      "assists": 2,
+      "cleanSheets": 0,
+      "bonus": 1,
+      "positionRank": 113
+    },
+    {
       "id": 337,
       "name": "Aaronson",
       "position": "MID",
@@ -5676,7 +5698,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 1,
-      "positionRank": 113
+      "positionRank": 114
     },
     {
       "id": 327,
@@ -5742,7 +5764,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 1,
-      "positionRank": 114
+      "positionRank": 115
     },
     {
       "id": 93,
@@ -5786,7 +5808,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 115
+      "positionRank": 116
     },
     {
       "id": 145,
@@ -5830,7 +5852,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 2,
-      "positionRank": 118
+      "positionRank": 119
     },
     {
       "id": 247,
@@ -5852,7 +5874,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 117
+      "positionRank": 118
     },
     {
       "id": 213,
@@ -5874,7 +5896,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 116
+      "positionRank": 117
     },
     {
       "id": 611,
@@ -5918,7 +5940,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 122
+      "positionRank": 123
     },
     {
       "id": 97,
@@ -5940,7 +5962,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 119
+      "positionRank": 120
     },
     {
       "id": 246,
@@ -5962,7 +5984,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 121
+      "positionRank": 122
     },
     {
       "id": 423,
@@ -6028,7 +6050,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 1,
-      "positionRank": 120
+      "positionRank": 121
     },
     {
       "id": 203,
@@ -6138,7 +6160,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 123
+      "positionRank": 124
     },
     {
       "id": 506,
@@ -6182,7 +6204,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 124
+      "positionRank": 125
     },
     {
       "id": 46,
@@ -6204,7 +6226,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 126
+      "positionRank": 127
     },
     {
       "id": 618,
@@ -6226,7 +6248,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 129
+      "positionRank": 130
     },
     {
       "id": 417,
@@ -6292,7 +6314,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 125
+      "positionRank": 126
     },
     {
       "id": 33,
@@ -6336,7 +6358,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 128
+      "positionRank": 129
     },
     {
       "id": 260,
@@ -6358,7 +6380,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 127
+      "positionRank": 128
     },
     {
       "id": 655,
@@ -6401,28 +6423,6 @@
       "goals": 0,
       "assists": 0,
       "cleanSheets": 2,
-      "bonus": 0,
-      "positionRank": 130
-    },
-    {
-      "id": 631,
-      "name": "Mbaye",
-      "position": "MID",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 638987,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 17,
-      "ppg": 1.5,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 131
     },
@@ -14919,5 +14919,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-05T16:54:46.734Z"
+  "generatedAt": "2026-12-05T16:57:04.130Z"
 }
