@@ -297,12 +297,18 @@
         "components": []
       },
       "350": {
-        "total": 1,
+        "total": 2,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
             "value": 45,
+            "points": 1
+          },
+          {
+            "stat": "saves",
+            "name": "Saves",
+            "value": 3,
             "points": 1
           }
         ]
@@ -821,5 +827,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-05T13:15:59.652Z"
+  "generatedAt": "2026-12-05T13:20:29.915Z"
 }
