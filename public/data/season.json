@@ -3,9 +3,9 @@
     {
       "key": "wood",
       "rank": 1,
-      "total": 644,
-      "gw": 41,
-      "month": 74,
+      "total": 643,
+      "gw": 40,
+      "month": 73,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -137,8 +137,25 @@
       }
     },
     {
-      "key": "dj",
+      "key": "kellett",
       "rank": 9,
+      "total": 511,
+      "gw": 25,
+      "month": 72,
+      "kochCount": 1,
+      "motmCount": 0,
+      "forfeits": 5,
+      "potsWon": 0,
+      "balance": -5,
+      "topPerformer": {
+        "playerName": "Haaland",
+        "points": 97,
+        "managerKey": "kellett"
+      }
+    },
+    {
+      "key": "dj",
+      "rank": 10,
       "total": 510,
       "gw": 11,
       "month": 49,
@@ -151,23 +168,6 @@
         "playerName": "Schade",
         "points": 55,
         "managerKey": "dj"
-      }
-    },
-    {
-      "key": "kellett",
-      "rank": 10,
-      "total": 504,
-      "gw": 18,
-      "month": 65,
-      "kochCount": 1,
-      "motmCount": 0,
-      "forfeits": 5,
-      "potsWon": 0,
-      "balance": -5,
-      "topPerformer": {
-        "playerName": "Haaland",
-        "points": 90,
-        "managerKey": "kellett"
       }
     },
     {
@@ -195,7 +195,7 @@
     "keys": [
       "wood"
     ],
-    "total": 644,
+    "total": 643,
     "since": null,
     "sinceByKey": {
       "wood": null
@@ -205,7 +205,7 @@
     "displaced": null,
     "changed": false
   },
-  "generatedAt": "2026-12-05T20:46:18.793Z",
+  "generatedAt": "2026-12-05T20:47:26.893Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
