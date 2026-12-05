@@ -463,28 +463,6 @@
       "positionRank": 7
     },
     {
-      "id": 480,
-      "name": "Gibbs-White",
-      "position": "MID",
-      "club": "Nott'm Forest",
-      "clubShort": "NFO",
-      "clubCode": 17,
-      "teamId": 18,
-      "photoCode": 222531,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-16T17:30:09.546992Z",
-      "points": 66,
-      "ppg": 5.1,
-      "goals": 3,
-      "assists": 4,
-      "cleanSheets": 1,
-      "bonus": 13,
-      "positionRank": 8
-    },
-    {
       "id": 385,
       "name": "Trafford",
       "position": "GKP",
@@ -505,6 +483,28 @@
       "cleanSheets": 5,
       "bonus": 11,
       "positionRank": 3
+    },
+    {
+      "id": 480,
+      "name": "Gibbs-White",
+      "position": "MID",
+      "club": "Nott'm Forest",
+      "clubShort": "NFO",
+      "clubCode": 17,
+      "teamId": 18,
+      "photoCode": 222531,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-16T17:30:09.546992Z",
+      "points": 65,
+      "ppg": 5,
+      "goals": 3,
+      "assists": 4,
+      "cleanSheets": 1,
+      "bonus": 12,
+      "positionRank": 8
     },
     {
       "id": 1,
@@ -7590,7 +7590,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 117
+      "positionRank": 118
     },
     {
       "id": 51,
@@ -7634,7 +7634,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 118
+      "positionRank": 119
     },
     {
       "id": 630,
@@ -7656,7 +7656,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 119
+      "positionRank": 120
     },
     {
       "id": 419,
@@ -7679,6 +7679,28 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 116
+    },
+    {
+      "id": 422,
+      "name": "Mazraoui",
+      "position": "DEF",
+      "club": "Man Utd",
+      "clubShort": "MUN",
+      "clubCode": 1,
+      "teamId": 16,
+      "photoCode": 230001,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 75,
+      "news": null,
+      "newsAdded": "2026-11-30T16:30:06.615649Z",
+      "points": 10,
+      "ppg": 1.4,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 117
     },
     {
       "id": 164,
@@ -7810,7 +7832,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 120
+      "positionRank": 121
     },
     {
       "id": 406,
@@ -7835,28 +7857,6 @@
       "positionRank": 169
     },
     {
-      "id": 422,
-      "name": "Mazraoui",
-      "position": "DEF",
-      "club": "Man Utd",
-      "clubShort": "MUN",
-      "clubCode": 1,
-      "teamId": 16,
-      "photoCode": 230001,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 75,
-      "news": null,
-      "newsAdded": "2026-11-30T16:30:06.615649Z",
-      "points": 9,
-      "ppg": 1.5,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 122
-    },
-    {
       "id": 130,
       "name": "Wieffer",
       "position": "DEF",
@@ -7876,7 +7876,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 121
+      "positionRank": 122
     },
     {
       "id": 131,
@@ -14919,5 +14919,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-05T18:14:53.347Z"
+  "generatedAt": "2026-12-05T18:16:01.370Z"
 }
