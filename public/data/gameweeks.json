@@ -2459,7 +2459,7 @@
         "jls": 0,
         "paddy": 2,
         "bennett": 5,
-        "wood": 0,
+        "wood": 1,
         "rowan": 2,
         "jason": 11,
         "dj": -2,
@@ -2499,8 +2499,8 @@
           "managerKey": "bennett"
         },
         "wood": {
-          "playerName": "Donnarumma",
-          "points": 0,
+          "playerName": "Emegha",
+          "points": 1,
           "managerKey": "wood"
         },
         "rowan": {
@@ -2546,7 +2546,12 @@
           "managerKey": "bennett",
           "element": 379
         },
-        "wood": null,
+        "wood": {
+          "playerName": "Emegha",
+          "points": 1,
+          "managerKey": "wood",
+          "element": 170
+        },
         "rowan": {
           "playerName": "Szoboszlai",
           "points": 2,
@@ -3187,5 +3192,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-05T13:53:16.965Z"
+  "generatedAt": "2026-12-05T13:54:25.194Z"
 }

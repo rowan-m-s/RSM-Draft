@@ -815,6 +815,28 @@
       "positionRank": 13
     },
     {
+      "id": 350,
+      "name": "A.Becker",
+      "position": "GKP",
+      "club": "Liverpool",
+      "clubShort": "LIV",
+      "clubCode": 14,
+      "teamId": 14,
+      "photoCode": 116535,
+      "owner": "jls",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 57,
+      "ppg": 4.1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 5,
+      "positionRank": 5
+    },
+    {
       "id": 346,
       "name": "Calvert-Lewin",
       "position": "FWD",
@@ -879,28 +901,6 @@
       "cleanSheets": 5,
       "bonus": 1,
       "positionRank": 15
-    },
-    {
-      "id": 350,
-      "name": "A.Becker",
-      "position": "GKP",
-      "club": "Liverpool",
-      "clubShort": "LIV",
-      "clubCode": 14,
-      "teamId": 14,
-      "photoCode": 116535,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 56,
-      "ppg": 4,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 5,
-      "positionRank": 5
     },
     {
       "id": 580,
@@ -3081,6 +3081,28 @@
       "positionRank": 96
     },
     {
+      "id": 170,
+      "name": "Emegha",
+      "position": "FWD",
+      "club": "Chelsea",
+      "clubShort": "CHE",
+      "clubCode": 8,
+      "teamId": 6,
+      "photoCode": 503037,
+      "owner": "wood",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-09T15:00:09.063849Z",
+      "points": 24,
+      "ppg": 4.8,
+      "goals": 3,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 5,
+      "positionRank": 23
+    },
+    {
       "id": 412,
       "name": "Lammens",
       "position": "GKP",
@@ -3122,7 +3144,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 23
+      "positionRank": 24
     },
     {
       "id": 32,
@@ -3145,28 +3167,6 @@
       "cleanSheets": 2,
       "bonus": 0,
       "positionRank": 81
-    },
-    {
-      "id": 170,
-      "name": "Emegha",
-      "position": "FWD",
-      "club": "Chelsea",
-      "clubShort": "CHE",
-      "clubCode": 8,
-      "teamId": 6,
-      "photoCode": 503037,
-      "owner": "wood",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-09T15:00:09.063849Z",
-      "points": 23,
-      "ppg": 5.8,
-      "goals": 3,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 5,
-      "positionRank": 24
     },
     {
       "id": 5,
@@ -14919,5 +14919,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-05T13:53:16.965Z"
+  "generatedAt": "2026-12-05T13:54:25.194Z"
 }
