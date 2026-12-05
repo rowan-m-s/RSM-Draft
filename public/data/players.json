@@ -64,6 +64,28 @@
       "assists": 6,
       "cleanSheets": 8,
       "bonus": 11,
+      "positionRank": 2
+    },
+    {
+      "id": 68,
+      "name": "Tavernier",
+      "position": "MID",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 201658,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 79,
+      "ppg": 5.6,
+      "goals": 6,
+      "assists": 1,
+      "cleanSheets": 4,
+      "bonus": 18,
       "positionRank": 1
     },
     {
@@ -86,28 +108,6 @@
       "assists": 7,
       "cleanSheets": 5,
       "bonus": 11,
-      "positionRank": 2
-    },
-    {
-      "id": 68,
-      "name": "Tavernier",
-      "position": "MID",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 201658,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 78,
-      "ppg": 5.6,
-      "goals": 6,
-      "assists": 1,
-      "cleanSheets": 4,
-      "bonus": 17,
       "positionRank": 3
     },
     {
@@ -309,6 +309,28 @@
       "positionRank": 4
     },
     {
+      "id": 334,
+      "name": "Muharemović",
+      "position": "DEF",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 522047,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 69,
+      "ppg": 4.9,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 5,
+      "bonus": 4,
+      "positionRank": 6
+    },
+    {
       "id": 330,
       "name": "Bogle",
       "position": "DEF",
@@ -328,28 +350,6 @@
       "assists": 1,
       "cleanSheets": 7,
       "bonus": 7,
-      "positionRank": 6
-    },
-    {
-      "id": 334,
-      "name": "Muharemović",
-      "position": "DEF",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 522047,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 68,
-      "ppg": 4.9,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 5,
-      "bonus": 3,
       "positionRank": 7
     },
     {
@@ -768,7 +768,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 3,
-      "positionRank": 13
+      "positionRank": 14
     },
     {
       "id": 31,
@@ -812,7 +812,7 @@
       "assists": 2,
       "cleanSheets": 6,
       "bonus": 3,
-      "positionRank": 14
+      "positionRank": 15
     },
     {
       "id": 15,
@@ -2135,28 +2135,6 @@
       "positionRank": 52
     },
     {
-      "id": 69,
-      "name": "Scott",
-      "position": "MID",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 503139,
-      "owner": "kellett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-05T09:30:09.910752Z",
-      "points": 39,
-      "ppg": 4.3,
-      "goals": 1,
-      "assists": 3,
-      "cleanSheets": 2,
-      "bonus": 6,
-      "positionRank": 53
-    },
-    {
       "id": 222,
       "name": "Strand Larsen",
       "position": "FWD",
@@ -2243,6 +2221,28 @@
       "cleanSheets": 2,
       "bonus": 0,
       "positionRank": 42
+    },
+    {
+      "id": 69,
+      "name": "Scott",
+      "position": "MID",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 503139,
+      "owner": "kellett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-05T09:30:09.910752Z",
+      "points": 38,
+      "ppg": 4.2,
+      "goals": 1,
+      "assists": 3,
+      "cleanSheets": 2,
+      "bonus": 6,
+      "positionRank": 53
     },
     {
       "id": 397,
@@ -3646,13 +3646,13 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-08-22T17:30:07.668197Z",
-      "points": 58,
-      "ppg": 4.1,
+      "points": 59,
+      "ppg": 4.2,
       "goals": 1,
       "assists": 0,
       "cleanSheets": 5,
-      "bonus": 2,
-      "positionRank": 15
+      "bonus": 3,
+      "positionRank": 13
     },
     {
       "id": 211,
@@ -14919,5 +14919,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-05T16:12:34.958Z"
+  "generatedAt": "2026-12-05T16:13:43.405Z"
 }
