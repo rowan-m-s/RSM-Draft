@@ -1130,7 +1130,7 @@
           {
             "stat": "goals_conceded",
             "name": "Goals conceded",
-            "value": 2,
+            "value": 3,
             "points": -1
           }
         ]
@@ -1147,7 +1147,7 @@
           {
             "stat": "goals_conceded",
             "name": "Goals conceded",
-            "value": 2,
+            "value": 3,
             "points": -1
           },
           {
@@ -1170,7 +1170,7 @@
           {
             "stat": "goals_conceded",
             "name": "Goals conceded",
-            "value": 2,
+            "value": 3,
             "points": -1
           }
         ]
@@ -1209,13 +1209,19 @@
         ]
       },
       "426": {
-        "total": 9,
+        "total": 15,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
             "value": 30,
             "points": 1
+          },
+          {
+            "stat": "goals_scored",
+            "name": "Goals scored",
+            "value": 1,
+            "points": 5
           },
           {
             "stat": "assists",
@@ -1226,8 +1232,8 @@
           {
             "stat": "bonus",
             "name": "Bonus",
-            "value": 2,
-            "points": 2
+            "value": 3,
+            "points": 3
           }
         ]
       },
@@ -1243,7 +1249,7 @@
         ]
       },
       "428": {
-        "total": 14,
+        "total": 13,
         "components": [
           {
             "stat": "minutes",
@@ -1260,8 +1266,8 @@
           {
             "stat": "bonus",
             "name": "Bonus",
-            "value": 3,
-            "points": 3
+            "value": 2,
+            "points": 2
           }
         ]
       },
@@ -1513,5 +1519,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-05T17:08:28.191Z"
+  "generatedAt": "2026-12-05T17:09:36.735Z"
 }
