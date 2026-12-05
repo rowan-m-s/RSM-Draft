@@ -58,12 +58,12 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 82,
-      "ppg": 5.9,
+      "points": 81,
+      "ppg": 5.8,
       "goals": 4,
       "assists": 6,
       "cleanSheets": 8,
-      "bonus": 13,
+      "bonus": 12,
       "positionRank": 1
     },
     {
@@ -463,6 +463,28 @@
       "positionRank": 7
     },
     {
+      "id": 480,
+      "name": "Gibbs-White",
+      "position": "MID",
+      "club": "Nott'm Forest",
+      "clubShort": "NFO",
+      "clubCode": 17,
+      "teamId": 18,
+      "photoCode": 222531,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-16T17:30:09.546992Z",
+      "points": 66,
+      "ppg": 5.1,
+      "goals": 3,
+      "assists": 4,
+      "cleanSheets": 1,
+      "bonus": 13,
+      "positionRank": 8
+    },
+    {
       "id": 385,
       "name": "Trafford",
       "position": "GKP",
@@ -483,28 +505,6 @@
       "cleanSheets": 5,
       "bonus": 11,
       "positionRank": 3
-    },
-    {
-      "id": 480,
-      "name": "Gibbs-White",
-      "position": "MID",
-      "club": "Nott'm Forest",
-      "clubShort": "NFO",
-      "clubCode": 17,
-      "teamId": 18,
-      "photoCode": 222531,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-16T17:30:09.546992Z",
-      "points": 65,
-      "ppg": 5,
-      "goals": 3,
-      "assists": 4,
-      "cleanSheets": 1,
-      "bonus": 12,
-      "positionRank": 8
     },
     {
       "id": 1,
@@ -5126,28 +5126,6 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 73
-    },
-    {
-      "id": 119,
-      "name": "Costinha",
-      "position": "DEF",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 451490,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-22T16:00:06.170652Z",
-      "points": 27,
-      "ppg": 2.3,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 3,
       "positionRank": 72
     },
     {
@@ -5171,6 +5149,28 @@
       "cleanSheets": 4,
       "bonus": 3,
       "positionRank": 94
+    },
+    {
+      "id": 119,
+      "name": "Costinha",
+      "position": "DEF",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 451490,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-22T16:00:06.170652Z",
+      "points": 26,
+      "ppg": 2.2,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 3,
+      "bonus": 2,
+      "positionRank": 73
     },
     {
       "id": 259,
@@ -14919,5 +14919,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-05T18:39:46.274Z"
+  "generatedAt": "2026-12-05T18:40:54.425Z"
 }
