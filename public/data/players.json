@@ -463,6 +463,28 @@
       "positionRank": 7
     },
     {
+      "id": 480,
+      "name": "Gibbs-White",
+      "position": "MID",
+      "club": "Nott'm Forest",
+      "clubShort": "NFO",
+      "clubCode": 17,
+      "teamId": 18,
+      "photoCode": 222531,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-16T17:30:09.546992Z",
+      "points": 66,
+      "ppg": 5.1,
+      "goals": 3,
+      "assists": 4,
+      "cleanSheets": 1,
+      "bonus": 13,
+      "positionRank": 8
+    },
+    {
       "id": 385,
       "name": "Trafford",
       "position": "GKP",
@@ -483,28 +505,6 @@
       "cleanSheets": 5,
       "bonus": 11,
       "positionRank": 3
-    },
-    {
-      "id": 480,
-      "name": "Gibbs-White",
-      "position": "MID",
-      "club": "Nott'm Forest",
-      "clubShort": "NFO",
-      "clubCode": 17,
-      "teamId": 18,
-      "photoCode": 222531,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-16T17:30:09.546992Z",
-      "points": 65,
-      "ppg": 5,
-      "goals": 3,
-      "assists": 4,
-      "cleanSheets": 1,
-      "bonus": 12,
-      "positionRank": 8
     },
     {
       "id": 1,
@@ -2902,7 +2902,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 3,
-      "positionRank": 89
+      "positionRank": 90
     },
     {
       "id": 232,
@@ -4953,6 +4953,28 @@
       "positionRank": 64
     },
     {
+      "id": 632,
+      "name": "Andrés",
+      "position": "MID",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 592984,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-14T15:00:05.235535Z",
+      "points": 30,
+      "ppg": 2.7,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 5,
+      "bonus": 1,
+      "positionRank": 89
+    },
+    {
       "id": 390,
       "name": "Rúben",
       "position": "DEF",
@@ -4975,28 +4997,6 @@
       "positionRank": 67
     },
     {
-      "id": 632,
-      "name": "Andrés",
-      "position": "MID",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 592984,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-14T15:00:05.235535Z",
-      "points": 29,
-      "ppg": 2.6,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 5,
-      "bonus": 0,
-      "positionRank": 91
-    },
-    {
       "id": 157,
       "name": "Estêvão",
       "position": "MID",
@@ -5016,7 +5016,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 5,
-      "positionRank": 90
+      "positionRank": 91
     },
     {
       "id": 85,
@@ -14919,5 +14919,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-05T18:19:24.957Z"
+  "generatedAt": "2026-12-05T18:23:57.326Z"
 }
