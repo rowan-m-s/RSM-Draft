@@ -64,6 +64,28 @@
       "assists": 6,
       "cleanSheets": 8,
       "bonus": 11,
+      "positionRank": 2
+    },
+    {
+      "id": 68,
+      "name": "Tavernier",
+      "position": "MID",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 201658,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 79,
+      "ppg": 5.6,
+      "goals": 6,
+      "assists": 1,
+      "cleanSheets": 4,
+      "bonus": 18,
       "positionRank": 1
     },
     {
@@ -86,28 +108,6 @@
       "assists": 7,
       "cleanSheets": 5,
       "bonus": 11,
-      "positionRank": 2
-    },
-    {
-      "id": 68,
-      "name": "Tavernier",
-      "position": "MID",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 201658,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 78,
-      "ppg": 5.6,
-      "goals": 6,
-      "assists": 1,
-      "cleanSheets": 4,
-      "bonus": 17,
       "positionRank": 3
     },
     {
@@ -3191,6 +3191,28 @@
       "positionRank": 83
     },
     {
+      "id": 223,
+      "name": "Mateta",
+      "position": "FWD",
+      "club": "Crystal Palace",
+      "clubShort": "CRY",
+      "clubCode": 31,
+      "teamId": 8,
+      "photoCode": 231747,
+      "owner": "kellett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-31T18:00:09.547671Z",
+      "points": 22,
+      "ppg": 3.7,
+      "goals": 3,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 4,
+      "positionRank": 25
+    },
+    {
       "id": 34,
       "name": "Pau",
       "position": "DEF",
@@ -3254,7 +3276,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 27
+      "positionRank": 28
     },
     {
       "id": 491,
@@ -3276,7 +3298,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 2,
-      "positionRank": 26
+      "positionRank": 27
     },
     {
       "id": 36,
@@ -3320,7 +3342,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 29
+      "positionRank": 30
     },
     {
       "id": 387,
@@ -3365,28 +3387,6 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 32
-    },
-    {
-      "id": 223,
-      "name": "Mateta",
-      "position": "FWD",
-      "club": "Crystal Palace",
-      "clubShort": "CRY",
-      "clubCode": 31,
-      "teamId": 8,
-      "photoCode": 231747,
-      "owner": "kellett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-31T18:00:09.547671Z",
-      "points": 18,
-      "ppg": 3,
-      "goals": 2,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 4,
-      "positionRank": 31
     },
     {
       "id": 198,
@@ -5632,7 +5632,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 25
+      "positionRank": 26
     },
     {
       "id": 315,
@@ -5984,7 +5984,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 28
+      "positionRank": 29
     },
     {
       "id": 102,
@@ -6028,7 +6028,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 30
+      "positionRank": 31
     },
     {
       "id": 423,
@@ -14919,5 +14919,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-05T15:42:08.428Z"
+  "generatedAt": "2026-12-05T15:43:16.842Z"
 }
