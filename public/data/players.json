@@ -2148,8 +2148,8 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-11-11T13:00:09.556609Z",
-      "points": 39,
-      "ppg": 3.5,
+      "points": 40,
+      "ppg": 3.3,
       "goals": 3,
       "assists": 2,
       "cleanSheets": 1,
@@ -3056,7 +3056,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 76
+      "positionRank": 77
     },
     {
       "id": 201,
@@ -3078,7 +3078,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 2,
-      "positionRank": 75
+      "positionRank": 76
     },
     {
       "id": 554,
@@ -5173,6 +5173,28 @@
       "positionRank": 96
     },
     {
+      "id": 588,
+      "name": "Khalaili",
+      "position": "DEF",
+      "club": "Crystal Palace",
+      "clubShort": "CRY",
+      "clubCode": 31,
+      "teamId": 8,
+      "photoCode": 570794,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-04T22:00:08.963040Z",
+      "points": 26,
+      "ppg": 1.9,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 0,
+      "positionRank": 74
+    },
+    {
       "id": 185,
       "name": "Sakamoto",
       "position": "MID",
@@ -5258,29 +5280,7 @@
       "assists": 3,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 74
-    },
-    {
-      "id": 588,
-      "name": "Khalaili",
-      "position": "DEF",
-      "club": "Crystal Palace",
-      "clubShort": "CRY",
-      "clubCode": 31,
-      "teamId": 8,
-      "photoCode": 570794,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-04T22:00:08.963040Z",
-      "points": 25,
-      "ppg": 1.9,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 0,
-      "positionRank": 77
+      "positionRank": 75
     },
     {
       "id": 267,
@@ -6163,6 +6163,28 @@
       "positionRank": 124
     },
     {
+      "id": 46,
+      "name": "Barkley",
+      "position": "MID",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 88894,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-16T17:30:09.276181Z",
+      "points": 18,
+      "ppg": 1.4,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 0,
+      "positionRank": 126
+    },
+    {
       "id": 618,
       "name": "Cho",
       "position": "MID",
@@ -6182,7 +6204,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 128
+      "positionRank": 129
     },
     {
       "id": 418,
@@ -6270,7 +6292,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 126
+      "positionRank": 127
     },
     {
       "id": 604,
@@ -6292,29 +6314,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 127
-    },
-    {
-      "id": 46,
-      "name": "Barkley",
-      "position": "MID",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 88894,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-16T17:30:09.276181Z",
-      "points": 17,
-      "ppg": 1.4,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 0,
-      "positionRank": 129
+      "positionRank": 128
     },
     {
       "id": 417,
@@ -14919,5 +14919,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-05T16:37:37.812Z"
+  "generatedAt": "2026-12-05T16:38:46.016Z"
 }
