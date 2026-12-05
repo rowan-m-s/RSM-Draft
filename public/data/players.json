@@ -463,28 +463,6 @@
       "positionRank": 7
     },
     {
-      "id": 87,
-      "name": "Ajer",
-      "position": "DEF",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 191866,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 66,
-      "ppg": 4.7,
-      "goals": 2,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 2,
-      "positionRank": 8
-    },
-    {
       "id": 385,
       "name": "Trafford",
       "position": "GKP",
@@ -505,6 +483,28 @@
       "cleanSheets": 5,
       "bonus": 11,
       "positionRank": 3
+    },
+    {
+      "id": 87,
+      "name": "Ajer",
+      "position": "DEF",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 191866,
+      "owner": "jls",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 65,
+      "ppg": 4.6,
+      "goals": 2,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 1,
+      "positionRank": 8
     },
     {
       "id": 480,
@@ -2179,6 +2179,28 @@
       "positionRank": 50
     },
     {
+      "id": 397,
+      "name": "Semenyo",
+      "position": "MID",
+      "club": "Man City",
+      "clubShort": "MCI",
+      "clubCode": 43,
+      "teamId": 15,
+      "photoCode": 437730,
+      "owner": "dj",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-17T17:30:09.977110Z",
+      "points": 40,
+      "ppg": 4.4,
+      "goals": 2,
+      "assists": 3,
+      "cleanSheets": 3,
+      "bonus": 3,
+      "positionRank": 53
+    },
+    {
       "id": 222,
       "name": "Strand Larsen",
       "position": "FWD",
@@ -2221,28 +2243,6 @@
       "cleanSheets": 2,
       "bonus": 2,
       "positionRank": 15
-    },
-    {
-      "id": 397,
-      "name": "Semenyo",
-      "position": "MID",
-      "club": "Man City",
-      "clubShort": "MCI",
-      "clubCode": 43,
-      "teamId": 15,
-      "photoCode": 437730,
-      "owner": "dj",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-17T17:30:09.977110Z",
-      "points": 39,
-      "ppg": 4.3,
-      "goals": 2,
-      "assists": 3,
-      "cleanSheets": 3,
-      "bonus": 2,
-      "positionRank": 53
     },
     {
       "id": 640,
@@ -14919,5 +14919,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-05T20:23:39.761Z"
+  "generatedAt": "2026-12-05T20:27:04.651Z"
 }
