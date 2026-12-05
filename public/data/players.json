@@ -366,8 +366,8 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 67,
-      "ppg": 4.8,
+      "points": 68,
+      "ppg": 4.9,
       "goals": 0,
       "assists": 0,
       "cleanSheets": 4,
@@ -900,7 +900,7 @@
       "assists": 5,
       "cleanSheets": 3,
       "bonus": 6,
-      "positionRank": 15
+      "positionRank": 16
     },
     {
       "id": 496,
@@ -3646,13 +3646,13 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-08-22T17:30:07.668197Z",
-      "points": 56,
-      "ppg": 4,
+      "points": 58,
+      "ppg": 4.1,
       "goals": 1,
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 2,
-      "positionRank": 16
+      "positionRank": 15
     },
     {
       "id": 211,
@@ -6097,28 +6097,6 @@
       "positionRank": 123
     },
     {
-      "id": 203,
-      "name": "Canvot",
-      "position": "DEF",
-      "club": "Crystal Palace",
-      "clubShort": "CRY",
-      "clubCode": 31,
-      "teamId": 8,
-      "photoCode": 651426,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 18,
-      "ppg": 1.6,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 0,
-      "positionRank": 94
-    },
-    {
       "id": 418,
       "name": "Maguire",
       "position": "DEF",
@@ -6138,7 +6116,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 95
+      "positionRank": 94
     },
     {
       "id": 17,
@@ -6273,6 +6251,28 @@
       "positionRank": 128
     },
     {
+      "id": 203,
+      "name": "Canvot",
+      "position": "DEF",
+      "club": "Crystal Palace",
+      "clubShort": "CRY",
+      "clubCode": 31,
+      "teamId": 8,
+      "photoCode": 651426,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 17,
+      "ppg": 1.5,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 0,
+      "positionRank": 96
+    },
+    {
       "id": 417,
       "name": "Dalot",
       "position": "DEF",
@@ -6358,7 +6358,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 96
+      "positionRank": 95
     },
     {
       "id": 614,
@@ -14919,5 +14919,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-05T16:11:26.772Z"
+  "generatedAt": "2026-12-05T16:12:34.958Z"
 }
