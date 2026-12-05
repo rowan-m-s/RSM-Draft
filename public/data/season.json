@@ -1,8 +1,25 @@
 {
   "rows": [
     {
-      "key": "paddy",
+      "key": "wood",
       "rank": 1,
+      "total": 638,
+      "gw": 35,
+      "month": 68,
+      "kochCount": 1,
+      "motmCount": 1,
+      "forfeits": 5,
+      "potsWon": 30,
+      "balance": 25,
+      "topPerformer": {
+        "playerName": "De Cuyper",
+        "points": 84,
+        "managerKey": "wood"
+      }
+    },
+    {
+      "key": "paddy",
+      "rank": 2,
       "total": 635,
       "gw": 29,
       "month": 78,
@@ -15,23 +32,6 @@
         "playerName": "Barnes",
         "points": 75,
         "managerKey": "paddy"
-      }
-    },
-    {
-      "key": "wood",
-      "rank": 1,
-      "total": 635,
-      "gw": 32,
-      "month": 65,
-      "kochCount": 1,
-      "motmCount": 1,
-      "forfeits": 5,
-      "potsWon": 30,
-      "balance": 25,
-      "topPerformer": {
-        "playerName": "De Cuyper",
-        "points": 84,
-        "managerKey": "wood"
       }
     },
     {
@@ -54,9 +54,9 @@
     {
       "key": "rowan",
       "rank": 4,
-      "total": 596,
-      "gw": 19,
-      "month": 65,
+      "total": 595,
+      "gw": 18,
+      "month": 64,
       "kochCount": 2,
       "motmCount": 1,
       "forfeits": 10,
@@ -193,21 +193,19 @@
   "seasonPrize": 110,
   "leader": {
     "keys": [
-      "paddy",
       "wood"
     ],
-    "total": 635,
-    "since": 13,
+    "total": 638,
+    "since": null,
     "sinceByKey": {
-      "paddy": 13,
       "wood": null
     },
     "asOf": 14,
-    "weeks": 1,
+    "weeks": 0,
     "displaced": null,
-    "changed": true
+    "changed": false
   },
-  "generatedAt": "2026-12-05T18:00:45.413Z",
+  "generatedAt": "2026-12-05T18:03:02.611Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
