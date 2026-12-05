@@ -3,9 +3,9 @@
     {
       "key": "wood",
       "rank": 1,
-      "total": 637,
-      "gw": 34,
-      "month": 67,
+      "total": 642,
+      "gw": 39,
+      "month": 72,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -13,7 +13,7 @@
       "balance": 25,
       "topPerformer": {
         "playerName": "De Cuyper",
-        "points": 84,
+        "points": 89,
         "managerKey": "wood"
       }
     },
@@ -54,9 +54,9 @@
     {
       "key": "rowan",
       "rank": 4,
-      "total": 594,
-      "gw": 17,
-      "month": 63,
+      "total": 606,
+      "gw": 29,
+      "month": 75,
       "kochCount": 2,
       "motmCount": 1,
       "forfeits": 10,
@@ -71,9 +71,9 @@
     {
       "key": "jason",
       "rank": 5,
-      "total": 570,
-      "gw": 27,
-      "month": 60,
+      "total": 571,
+      "gw": 28,
+      "month": 61,
       "kochCount": 2,
       "motmCount": 0,
       "forfeits": 10,
@@ -88,9 +88,9 @@
     {
       "key": "rushy",
       "rank": 6,
-      "total": 536,
-      "gw": 19,
-      "month": 56,
+      "total": 542,
+      "gw": 25,
+      "month": 62,
       "kochCount": 0,
       "motmCount": 0,
       "forfeits": 0,
@@ -105,9 +105,9 @@
     {
       "key": "jls",
       "rank": 7,
-      "total": 517,
-      "gw": 8,
-      "month": 54,
+      "total": 522,
+      "gw": 13,
+      "month": 59,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -120,8 +120,25 @@
       }
     },
     {
-      "key": "dj",
+      "key": "wallis",
       "rank": 8,
+      "total": 513,
+      "gw": 23,
+      "month": 54,
+      "kochCount": 3,
+      "motmCount": 0,
+      "forfeits": 15,
+      "potsWon": 0,
+      "balance": -15,
+      "topPerformer": {
+        "playerName": "Vuskovic",
+        "points": 75,
+        "managerKey": "wallis"
+      }
+    },
+    {
+      "key": "dj",
+      "rank": 9,
       "total": 506,
       "gw": 7,
       "month": 45,
@@ -134,23 +151,6 @@
         "playerName": "Schade",
         "points": 55,
         "managerKey": "dj"
-      }
-    },
-    {
-      "key": "wallis",
-      "rank": 9,
-      "total": 503,
-      "gw": 13,
-      "month": 44,
-      "kochCount": 3,
-      "motmCount": 0,
-      "forfeits": 15,
-      "potsWon": 0,
-      "balance": -15,
-      "topPerformer": {
-        "playerName": "Gabriel",
-        "points": 70,
-        "managerKey": "wallis"
       }
     },
     {
@@ -195,7 +195,7 @@
     "keys": [
       "wood"
     ],
-    "total": 637,
+    "total": 642,
     "since": null,
     "sinceByKey": {
       "wood": null
@@ -205,7 +205,7 @@
     "displaced": null,
     "changed": false
   },
-  "generatedAt": "2026-12-05T18:47:45.766Z",
+  "generatedAt": "2026-12-05T18:48:54.025Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
