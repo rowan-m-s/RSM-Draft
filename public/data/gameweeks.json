@@ -2453,16 +2453,16 @@
       "confirmExpectedUtc": "2026-12-07T16:30:00.000Z",
       "revealFromUtc": "2026-12-07T00:00:00.000Z",
       "scores": {
-        "rushy": 8,
-        "kellett": 13,
+        "rushy": 7,
+        "kellett": 12,
         "wallis": 4,
         "jls": 2,
         "paddy": 17,
-        "bennett": 9,
+        "bennett": 8,
         "wood": 5,
         "rowan": 11,
         "jason": 11,
-        "dj": 1,
+        "dj": -1,
         "ollie": 2
       },
       "kochKeys": [],
@@ -2514,7 +2514,7 @@
           "managerKey": "jason"
         },
         "dj": {
-          "playerName": "Suzuki",
+          "playerName": "Enciso",
           "points": 1,
           "managerKey": "dj"
         },
@@ -2527,13 +2527,13 @@
       "scapegoatByManager": {
         "rushy": {
           "playerName": "Cash",
-          "points": 1,
+          "points": 0,
           "managerKey": "rushy",
           "element": 32
         },
         "kellett": {
           "playerName": "Maatsen",
-          "points": 1,
+          "points": 0,
           "managerKey": "kellett",
           "element": 36
         },
@@ -2557,7 +2557,7 @@
         },
         "bennett": {
           "playerName": "Lindelöf",
-          "points": 1,
+          "points": 0,
           "managerKey": "bennett",
           "element": 37
         },
@@ -3207,5 +3207,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-05T15:36:24.516Z"
+  "generatedAt": "2026-12-05T15:37:33.234Z"
 }
