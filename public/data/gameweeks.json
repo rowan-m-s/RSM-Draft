@@ -2457,13 +2457,13 @@
         "kellett": 0,
         "wallis": 0,
         "jls": 0,
-        "paddy": 2,
-        "bennett": 5,
-        "wood": 1,
+        "paddy": 5,
+        "bennett": 4,
+        "wood": 5,
         "rowan": 2,
-        "jason": 11,
+        "jason": 10,
         "dj": -2,
-        "ollie": 2
+        "ollie": 1
       },
       "kochKeys": [],
       "charged": 0,
@@ -2490,17 +2490,17 @@
         },
         "paddy": {
           "playerName": "Palmer",
-          "points": 2,
+          "points": 5,
           "managerKey": "paddy"
         },
         "bennett": {
           "playerName": "Araujo",
-          "points": 3,
+          "points": 2,
           "managerKey": "bennett"
         },
         "wood": {
           "playerName": "Emegha",
-          "points": 1,
+          "points": 5,
           "managerKey": "wood"
         },
         "rowan": {
@@ -2510,7 +2510,7 @@
         },
         "jason": {
           "playerName": "Neto",
-          "points": 7,
+          "points": 8,
           "managerKey": "jason"
         },
         "dj": {
@@ -2520,7 +2520,7 @@
         },
         "ollie": {
           "playerName": "Jacquet",
-          "points": 2,
+          "points": 1,
           "managerKey": "ollie"
         }
       },
@@ -2536,19 +2536,19 @@
         "jls": null,
         "paddy": {
           "playerName": "Palmer",
-          "points": 2,
+          "points": 5,
           "managerKey": "paddy",
           "element": 154
         },
         "bennett": {
-          "playerName": "Isak",
+          "playerName": "Araujo",
           "points": 2,
           "managerKey": "bennett",
-          "element": 379
+          "element": 580
         },
         "wood": {
           "playerName": "Emegha",
-          "points": 1,
+          "points": 5,
           "managerKey": "wood",
           "element": 170
         },
@@ -2560,7 +2560,7 @@
         },
         "jason": {
           "playerName": "Kerkez",
-          "points": 2,
+          "points": 1,
           "managerKey": "jason",
           "element": 358
         },
@@ -2572,7 +2572,7 @@
         },
         "ollie": {
           "playerName": "Jacquet",
-          "points": 2,
+          "points": 1,
           "managerKey": "ollie",
           "element": 362
         }
@@ -2583,7 +2583,7 @@
         "wallis": null,
         "jls": null,
         "paddy": 244851,
-        "bennett": 219168,
+        "bennett": null,
         "wood": null,
         "rowan": null,
         "jason": null,
@@ -3192,5 +3192,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-05T14:13:48.610Z"
+  "generatedAt": "2026-12-05T14:14:56.693Z"
 }
