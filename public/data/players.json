@@ -190,12 +190,12 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-09-27T10:30:09.051435Z",
-      "points": 72,
+      "points": 71,
       "ppg": 5.5,
       "goals": 7,
       "assists": 1,
       "cleanSheets": 6,
-      "bonus": 17,
+      "bonus": 16,
       "positionRank": 3
     },
     {
@@ -859,28 +859,6 @@
       "positionRank": 15
     },
     {
-      "id": 350,
-      "name": "A.Becker",
-      "position": "GKP",
-      "club": "Liverpool",
-      "clubShort": "LIV",
-      "clubCode": 14,
-      "teamId": 14,
-      "photoCode": 116535,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 56,
-      "ppg": 4,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 6,
-      "positionRank": 5
-    },
-    {
       "id": 496,
       "name": "Kinsky",
       "position": "GKP",
@@ -900,7 +878,7 @@
       "assists": 0,
       "cleanSheets": 6,
       "bonus": 2,
-      "positionRank": 6
+      "positionRank": 5
     },
     {
       "id": 356,
@@ -923,6 +901,28 @@
       "cleanSheets": 5,
       "bonus": 1,
       "positionRank": 16
+    },
+    {
+      "id": 350,
+      "name": "A.Becker",
+      "position": "GKP",
+      "club": "Liverpool",
+      "clubShort": "LIV",
+      "clubCode": 14,
+      "teamId": 14,
+      "photoCode": 116535,
+      "owner": "jls",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 55,
+      "ppg": 3.9,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 5,
+      "positionRank": 6
     },
     {
       "id": 580,
@@ -2616,7 +2616,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 4,
-      "positionRank": 79
+      "positionRank": 80
     },
     {
       "id": 515,
@@ -2638,7 +2638,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 5,
-      "positionRank": 80
+      "positionRank": 81
     },
     {
       "id": 401,
@@ -2704,7 +2704,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 4,
-      "positionRank": 81
+      "positionRank": 82
     },
     {
       "id": 553,
@@ -4620,7 +4620,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 78
+      "positionRank": 79
     },
     {
       "id": 595,
@@ -4665,6 +4665,28 @@
       "cleanSheets": 1,
       "bonus": 3,
       "positionRank": 77
+    },
+    {
+      "id": 161,
+      "name": "Lavia",
+      "position": "MID",
+      "club": "Chelsea",
+      "clubShort": "CHE",
+      "clubCode": 8,
+      "teamId": 6,
+      "photoCode": 514356,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 32,
+      "ppg": 2.7,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 1,
+      "bonus": 1,
+      "positionRank": 78
     },
     {
       "id": 539,
@@ -4752,7 +4774,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 3,
-      "positionRank": 82
+      "positionRank": 83
     },
     {
       "id": 525,
@@ -4797,28 +4819,6 @@
       "cleanSheets": 1,
       "bonus": 1,
       "positionRank": 63
-    },
-    {
-      "id": 161,
-      "name": "Lavia",
-      "position": "MID",
-      "club": "Chelsea",
-      "clubShort": "CHE",
-      "clubCode": 8,
-      "teamId": 6,
-      "photoCode": 514356,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 31,
-      "ppg": 2.6,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 1,
-      "bonus": 0,
-      "positionRank": 83
     },
     {
       "id": 483,
@@ -14919,5 +14919,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-05T13:51:00.065Z"
+  "generatedAt": "2026-12-05T13:52:08.269Z"
 }
