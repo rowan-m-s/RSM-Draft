@@ -58,12 +58,12 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 81,
-      "ppg": 5.8,
+      "points": 82,
+      "ppg": 5.9,
       "goals": 4,
       "assists": 6,
       "cleanSheets": 8,
-      "bonus": 12,
+      "bonus": 13,
       "positionRank": 1
     },
     {
@@ -7285,6 +7285,28 @@
       "positionRank": 109
     },
     {
+      "id": 490,
+      "name": "Wood",
+      "position": "FWD",
+      "club": "Nott'm Forest",
+      "clubShort": "NFO",
+      "clubCode": 17,
+      "teamId": 18,
+      "photoCode": 60689,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 12,
+      "ppg": 1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 39
+    },
+    {
       "id": 420,
       "name": "Yoro",
       "position": "DEF",
@@ -7502,7 +7524,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 1,
-      "positionRank": 39
+      "positionRank": 40
     },
     {
       "id": 461,
@@ -7525,28 +7547,6 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 163
-    },
-    {
-      "id": 490,
-      "name": "Wood",
-      "position": "FWD",
-      "club": "Nott'm Forest",
-      "clubShort": "NFO",
-      "clubCode": 17,
-      "teamId": 18,
-      "photoCode": 60689,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 11,
-      "ppg": 1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 40
     },
     {
       "id": 473,
@@ -7766,7 +7766,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 170
+      "positionRank": 171
     },
     {
       "id": 620,
@@ -7835,6 +7835,28 @@
       "positionRank": 121
     },
     {
+      "id": 488,
+      "name": "I.Sangaré",
+      "position": "MID",
+      "club": "Nott'm Forest",
+      "clubShort": "NFO",
+      "clubCode": 17,
+      "teamId": 18,
+      "photoCode": 210462,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-28T09:30:07.471668Z",
+      "points": 9,
+      "ppg": 1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 170
+    },
+    {
       "id": 406,
       "name": "Kovačić",
       "position": "MID",
@@ -7898,7 +7920,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 171
+      "positionRank": 172
     },
     {
       "id": 508,
@@ -7967,28 +7989,6 @@
       "positionRank": 124
     },
     {
-      "id": 488,
-      "name": "I.Sangaré",
-      "position": "MID",
-      "club": "Nott'm Forest",
-      "clubShort": "NFO",
-      "clubCode": 17,
-      "teamId": 18,
-      "photoCode": 210462,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-28T09:30:07.471668Z",
-      "points": 8,
-      "ppg": 1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 173
-    },
-    {
       "id": 310,
       "name": "Matusiwa",
       "position": "MID",
@@ -8008,7 +8008,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 172
+      "positionRank": 173
     },
     {
       "id": 81,
@@ -14919,5 +14919,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-05T18:44:20.056Z"
+  "generatedAt": "2026-12-05T18:47:45.766Z"
 }
