@@ -45,28 +45,6 @@
       "positionRank": 1
     },
     {
-      "id": 504,
-      "name": "Vuskovic",
-      "position": "DEF",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 610799,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-29T15:30:06.190202Z",
-      "points": 83,
-      "ppg": 5.9,
-      "goals": 1,
-      "assists": 2,
-      "cleanSheets": 9,
-      "bonus": 6,
-      "positionRank": 2
-    },
-    {
       "id": 124,
       "name": "Groß",
       "position": "MID",
@@ -87,6 +65,28 @@
       "cleanSheets": 9,
       "bonus": 11,
       "positionRank": 1
+    },
+    {
+      "id": 504,
+      "name": "Vuskovic",
+      "position": "DEF",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 610799,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-29T15:30:06.190202Z",
+      "points": 82,
+      "ppg": 5.9,
+      "goals": 1,
+      "assists": 2,
+      "cleanSheets": 9,
+      "bonus": 5,
+      "positionRank": 2
     },
     {
       "id": 109,
@@ -1362,7 +1362,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 5,
-      "positionRank": 26
+      "positionRank": 27
     },
     {
       "id": 138,
@@ -1428,7 +1428,7 @@
       "assists": 3,
       "cleanSheets": 5,
       "bonus": 6,
-      "positionRank": 25
+      "positionRank": 26
     },
     {
       "id": 591,
@@ -3699,6 +3699,28 @@
       "positionRank": 19
     },
     {
+      "id": 472,
+      "name": "Murillo",
+      "position": "DEF",
+      "club": "Nott'm Forest",
+      "clubShort": "NFO",
+      "clubCode": 17,
+      "teamId": 18,
+      "photoCode": 575476,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-07-23T12:01:23.801183Z",
+      "points": 51,
+      "ppg": 3.6,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 2,
+      "bonus": 1,
+      "positionRank": 24
+    },
+    {
       "id": 502,
       "name": "Robertson",
       "position": "DEF",
@@ -3718,7 +3740,7 @@
       "assists": 3,
       "cleanSheets": 4,
       "bonus": 5,
-      "positionRank": 24
+      "positionRank": 25
     },
     {
       "id": 338,
@@ -3741,28 +3763,6 @@
       "cleanSheets": 5,
       "bonus": 0,
       "positionRank": 28
-    },
-    {
-      "id": 472,
-      "name": "Murillo",
-      "position": "DEF",
-      "club": "Nott'm Forest",
-      "clubShort": "NFO",
-      "clubCode": 17,
-      "teamId": 18,
-      "photoCode": 575476,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-07-23T12:01:23.801183Z",
-      "points": 50,
-      "ppg": 3.6,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 2,
-      "bonus": 0,
-      "positionRank": 27
     },
     {
       "id": 277,
@@ -14919,5 +14919,5 @@
     "bonus": 9,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-05T18:59:06.064Z"
+  "generatedAt": "2026-12-05T19:00:14.358Z"
 }
