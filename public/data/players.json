@@ -463,6 +463,28 @@
       "positionRank": 3
     },
     {
+      "id": 156,
+      "name": "Neto",
+      "position": "MID",
+      "club": "Chelsea",
+      "clubShort": "CHE",
+      "clubCode": 8,
+      "teamId": 6,
+      "photoCode": 247632,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 63,
+      "ppg": 4.5,
+      "goals": 3,
+      "assists": 4,
+      "cleanSheets": 3,
+      "bonus": 9,
+      "positionRank": 6
+    },
+    {
       "id": 571,
       "name": "Tzolakis",
       "position": "GKP",
@@ -504,7 +526,7 @@
       "assists": 4,
       "cleanSheets": 1,
       "bonus": 10,
-      "positionRank": 6
+      "positionRank": 7
     },
     {
       "id": 332,
@@ -527,28 +549,6 @@
       "cleanSheets": 5,
       "bonus": 5,
       "positionRank": 9
-    },
-    {
-      "id": 156,
-      "name": "Neto",
-      "position": "MID",
-      "club": "Chelsea",
-      "clubShort": "CHE",
-      "clubCode": 8,
-      "teamId": 6,
-      "photoCode": 247632,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 61,
-      "ppg": 4.4,
-      "goals": 3,
-      "assists": 4,
-      "cleanSheets": 3,
-      "bonus": 7,
-      "positionRank": 7
     },
     {
       "id": 183,
@@ -2597,28 +2597,6 @@
       "positionRank": 71
     },
     {
-      "id": 28,
-      "name": "Martinez",
-      "position": "GKP",
-      "club": "Chelsea",
-      "clubShort": "CHE",
-      "clubCode": 8,
-      "teamId": 6,
-      "photoCode": 98980,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-17T13:30:08.724000Z",
-      "points": 33,
-      "ppg": 3.3,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 2,
-      "bonus": 3,
-      "positionRank": 16
-    },
-    {
       "id": 552,
       "name": "Brobbey",
       "position": "FWD",
@@ -2704,6 +2682,28 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 3,
+      "positionRank": 16
+    },
+    {
+      "id": 28,
+      "name": "Martinez",
+      "position": "GKP",
+      "club": "Chelsea",
+      "clubShort": "CHE",
+      "clubCode": 8,
+      "teamId": 6,
+      "photoCode": 98980,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-17T13:30:08.724000Z",
+      "points": 32,
+      "ppg": 3.2,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 2,
+      "bonus": 2,
       "positionRank": 16
     },
     {
@@ -14919,5 +14919,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-05T14:10:22.376Z"
+  "generatedAt": "2026-12-05T14:11:30.932Z"
 }
