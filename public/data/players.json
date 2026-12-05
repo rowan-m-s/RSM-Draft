@@ -221,6 +221,28 @@
       "positionRank": 3
     },
     {
+      "id": 334,
+      "name": "Muharemović",
+      "position": "DEF",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 522047,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 71,
+      "ppg": 5.1,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 5,
+      "bonus": 3,
+      "positionRank": 3
+    },
+    {
       "id": 109,
       "name": "Verbruggen",
       "position": "GKP",
@@ -262,7 +284,7 @@
       "assists": 0,
       "cleanSheets": 7,
       "bonus": 5,
-      "positionRank": 3
+      "positionRank": 4
     },
     {
       "id": 112,
@@ -284,7 +306,7 @@
       "assists": 0,
       "cleanSheets": 6,
       "bonus": 7,
-      "positionRank": 4
+      "positionRank": 5
     },
     {
       "id": 330,
@@ -306,7 +328,7 @@
       "assists": 1,
       "cleanSheets": 7,
       "bonus": 7,
-      "positionRank": 6
+      "positionRank": 7
     },
     {
       "id": 60,
@@ -328,7 +350,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 7,
-      "positionRank": 5
+      "positionRank": 6
     },
     {
       "id": 295,
@@ -351,28 +373,6 @@
       "cleanSheets": 5,
       "bonus": 12,
       "positionRank": 4
-    },
-    {
-      "id": 334,
-      "name": "Muharemović",
-      "position": "DEF",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 522047,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 69,
-      "ppg": 4.9,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 5,
-      "bonus": 3,
-      "positionRank": 7
     },
     {
       "id": 286,
@@ -3012,7 +3012,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 2,
-      "positionRank": 96
+      "positionRank": 95
     },
     {
       "id": 465,
@@ -5170,29 +5170,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 2,
-      "positionRank": 97
-    },
-    {
-      "id": 267,
-      "name": "Lukić",
-      "position": "MID",
-      "club": "Ipswich Town",
-      "clubShort": "IPS",
-      "clubCode": 40,
-      "teamId": 12,
-      "photoCode": 212314,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-19T15:30:08.949503Z",
-      "points": 26,
-      "ppg": 2.6,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 95
+      "positionRank": 96
     },
     {
       "id": 185,
@@ -5236,7 +5214,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 98
+      "positionRank": 97
     },
     {
       "id": 148,
@@ -5281,6 +5259,28 @@
       "cleanSheets": 1,
       "bonus": 0,
       "positionRank": 77
+    },
+    {
+      "id": 267,
+      "name": "Lukić",
+      "position": "MID",
+      "club": "Ipswich Town",
+      "clubShort": "IPS",
+      "clubCode": 40,
+      "teamId": 12,
+      "photoCode": 212314,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-19T15:30:08.949503Z",
+      "points": 25,
+      "ppg": 2.5,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 98
     },
     {
       "id": 405,
@@ -14919,5 +14919,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-05T16:30:47.493Z"
+  "generatedAt": "2026-12-05T16:31:56.032Z"
 }
