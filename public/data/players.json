@@ -463,28 +463,6 @@
       "positionRank": 7
     },
     {
-      "id": 480,
-      "name": "Gibbs-White",
-      "position": "MID",
-      "club": "Nott'm Forest",
-      "clubShort": "NFO",
-      "clubCode": 17,
-      "teamId": 18,
-      "photoCode": 222531,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-16T17:30:09.546992Z",
-      "points": 66,
-      "ppg": 5.1,
-      "goals": 3,
-      "assists": 4,
-      "cleanSheets": 1,
-      "bonus": 13,
-      "positionRank": 8
-    },
-    {
       "id": 385,
       "name": "Trafford",
       "position": "GKP",
@@ -505,6 +483,28 @@
       "cleanSheets": 5,
       "bonus": 11,
       "positionRank": 3
+    },
+    {
+      "id": 480,
+      "name": "Gibbs-White",
+      "position": "MID",
+      "club": "Nott'm Forest",
+      "clubShort": "NFO",
+      "clubCode": 17,
+      "teamId": 18,
+      "photoCode": 222531,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-16T17:30:09.546992Z",
+      "points": 65,
+      "ppg": 5,
+      "goals": 3,
+      "assists": 4,
+      "cleanSheets": 1,
+      "bonus": 12,
+      "positionRank": 8
     },
     {
       "id": 1,
@@ -2594,7 +2594,7 @@
       "assists": 3,
       "cleanSheets": 5,
       "bonus": 2,
-      "positionRank": 70
+      "positionRank": 71
     },
     {
       "id": 552,
@@ -3034,7 +3034,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 2,
-      "positionRank": 73
+      "positionRank": 74
     },
     {
       "id": 369,
@@ -4466,7 +4466,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 72
+      "positionRank": 73
     },
     {
       "id": 280,
@@ -4532,7 +4532,29 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 71
+      "positionRank": 72
+    },
+    {
+      "id": 483,
+      "name": "Ndoye",
+      "position": "MID",
+      "club": "Nott'm Forest",
+      "clubShort": "NFO",
+      "clubCode": 17,
+      "teamId": 18,
+      "photoCode": 456512,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-29T15:00:10.057610Z",
+      "points": 34,
+      "ppg": 2.6,
+      "goals": 2,
+      "assists": 0,
+      "cleanSheets": 2,
+      "bonus": 4,
+      "positionRank": 70
     },
     {
       "id": 619,
@@ -4554,7 +4576,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 73
+      "positionRank": 74
     },
     {
       "id": 265,
@@ -4576,7 +4598,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 76
+      "positionRank": 77
     },
     {
       "id": 313,
@@ -4598,7 +4620,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 77
+      "positionRank": 78
     },
     {
       "id": 242,
@@ -4620,7 +4642,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 75
+      "positionRank": 76
     },
     {
       "id": 161,
@@ -4642,29 +4664,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 74
-    },
-    {
-      "id": 483,
-      "name": "Ndoye",
-      "position": "MID",
-      "club": "Nott'm Forest",
-      "clubShort": "NFO",
-      "clubCode": 17,
-      "teamId": 18,
-      "photoCode": 456512,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-29T15:00:10.057610Z",
-      "points": 33,
-      "ppg": 2.5,
-      "goals": 2,
-      "assists": 0,
-      "cleanSheets": 2,
-      "bonus": 3,
-      "positionRank": 78
+      "positionRank": 75
     },
     {
       "id": 545,
@@ -5151,6 +5151,28 @@
       "positionRank": 94
     },
     {
+      "id": 119,
+      "name": "Costinha",
+      "position": "DEF",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 451490,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-22T16:00:06.170652Z",
+      "points": 26,
+      "ppg": 2.2,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 3,
+      "bonus": 2,
+      "positionRank": 73
+    },
+    {
       "id": 259,
       "name": "Diop",
       "position": "DEF",
@@ -5170,7 +5192,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 74
+      "positionRank": 75
     },
     {
       "id": 415,
@@ -5259,28 +5281,6 @@
       "cleanSheets": 1,
       "bonus": 0,
       "positionRank": 98
-    },
-    {
-      "id": 119,
-      "name": "Costinha",
-      "position": "DEF",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 451490,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-22T16:00:06.170652Z",
-      "points": 25,
-      "ppg": 2.1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 1,
-      "positionRank": 75
     },
     {
       "id": 148,
@@ -7329,6 +7329,28 @@
       "positionRank": 114
     },
     {
+      "id": 584,
+      "name": "Hamer",
+      "position": "MID",
+      "club": "Coventry City",
+      "clubShort": "COV",
+      "clubCode": 9,
+      "teamId": 7,
+      "photoCode": 196100,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 11,
+      "ppg": 1.1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 163
+    },
+    {
       "id": 638,
       "name": "Larsson",
       "position": "MID",
@@ -7348,7 +7370,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 163
+      "positionRank": 164
     },
     {
       "id": 186,
@@ -7568,7 +7590,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 164
+      "positionRank": 165
     },
     {
       "id": 613,
@@ -7591,28 +7613,6 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 118
-    },
-    {
-      "id": 584,
-      "name": "Hamer",
-      "position": "MID",
-      "club": "Coventry City",
-      "clubShort": "COV",
-      "clubCode": 9,
-      "teamId": 7,
-      "photoCode": 196100,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 10,
-      "ppg": 1.1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 167
     },
     {
       "id": 630,
@@ -7678,7 +7678,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 166
+      "positionRank": 167
     },
     {
       "id": 164,
@@ -7700,7 +7700,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 165
+      "positionRank": 166
     },
     {
       "id": 329,
@@ -14919,5 +14919,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-05T17:59:36.438Z"
+  "generatedAt": "2026-12-05T18:00:45.413Z"
 }
