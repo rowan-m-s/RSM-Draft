@@ -58,12 +58,12 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 80,
-      "ppg": 5.7,
+      "points": 81,
+      "ppg": 5.8,
       "goals": 6,
       "assists": 1,
       "cleanSheets": 4,
-      "bonus": 19,
+      "bonus": 20,
       "positionRank": 1
     },
     {
@@ -309,6 +309,28 @@
       "positionRank": 4
     },
     {
+      "id": 334,
+      "name": "Muharemović",
+      "position": "DEF",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 522047,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 69,
+      "ppg": 4.9,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 5,
+      "bonus": 4,
+      "positionRank": 6
+    },
+    {
       "id": 330,
       "name": "Bogle",
       "position": "DEF",
@@ -328,29 +350,29 @@
       "assists": 1,
       "cleanSheets": 7,
       "bonus": 7,
-      "positionRank": 6
+      "positionRank": 7
     },
     {
-      "id": 334,
-      "name": "Muharemović",
-      "position": "DEF",
+      "id": 346,
+      "name": "Calvert-Lewin",
+      "position": "FWD",
       "club": "Leeds",
       "clubShort": "LEE",
       "clubCode": 2,
       "teamId": 13,
-      "photoCode": 522047,
+      "photoCode": 177815,
       "owner": "paddy",
       "status": "a",
-      "chanceOfPlaying": null,
+      "chanceOfPlaying": 100,
       "news": null,
-      "newsAdded": null,
-      "points": 68,
-      "ppg": 4.9,
-      "goals": 0,
+      "newsAdded": "2026-11-05T18:30:07.960444Z",
+      "points": 65,
+      "ppg": 4.6,
+      "goals": 6,
       "assists": 2,
-      "cleanSheets": 5,
-      "bonus": 3,
-      "positionRank": 7
+      "cleanSheets": 6,
+      "bonus": 11,
+      "positionRank": 5
     },
     {
       "id": 1,
@@ -397,28 +419,6 @@
       "positionRank": 3
     },
     {
-      "id": 571,
-      "name": "Tzolakis",
-      "position": "GKP",
-      "club": "Hull City",
-      "clubShort": "HUL",
-      "clubCode": 88,
-      "teamId": 11,
-      "photoCode": 473284,
-      "owner": "rushy",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 65,
-      "ppg": 4.6,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 4,
-      "bonus": 10,
-      "positionRank": 4
-    },
-    {
       "id": 87,
       "name": "Ajer",
       "position": "DEF",
@@ -460,7 +460,7 @@
       "assists": 2,
       "cleanSheets": 4,
       "bonus": 8,
-      "positionRank": 5
+      "positionRank": 6
     },
     {
       "id": 40,
@@ -485,6 +485,28 @@
       "positionRank": 5
     },
     {
+      "id": 571,
+      "name": "Tzolakis",
+      "position": "GKP",
+      "club": "Hull City",
+      "clubShort": "HUL",
+      "clubCode": 88,
+      "teamId": 11,
+      "photoCode": 473284,
+      "owner": "rushy",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 64,
+      "ppg": 4.6,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 9,
+      "positionRank": 4
+    },
+    {
       "id": 156,
       "name": "Neto",
       "position": "MID",
@@ -504,50 +526,6 @@
       "assists": 4,
       "cleanSheets": 3,
       "bonus": 9,
-      "positionRank": 6
-    },
-    {
-      "id": 555,
-      "name": "Silva",
-      "position": "DEF",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 483067,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 63,
-      "ppg": 4.5,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 5,
-      "positionRank": 9
-    },
-    {
-      "id": 346,
-      "name": "Calvert-Lewin",
-      "position": "FWD",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 177815,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-05T18:30:07.960444Z",
-      "points": 62,
-      "ppg": 4.4,
-      "goals": 6,
-      "assists": 2,
-      "cleanSheets": 6,
-      "bonus": 8,
       "positionRank": 6
     },
     {
@@ -592,6 +570,28 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 5,
+      "positionRank": 9
+    },
+    {
+      "id": 555,
+      "name": "Silva",
+      "position": "DEF",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 483067,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 62,
+      "ppg": 4.4,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 4,
       "positionRank": 10
     },
     {
@@ -768,7 +768,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 3,
-      "positionRank": 13
+      "positionRank": 14
     },
     {
       "id": 31,
@@ -812,7 +812,7 @@
       "assists": 2,
       "cleanSheets": 6,
       "bonus": 3,
-      "positionRank": 14
+      "positionRank": 15
     },
     {
       "id": 15,
@@ -1673,6 +1673,28 @@
       "positionRank": 29
     },
     {
+      "id": 599,
+      "name": "Elvedi",
+      "position": "DEF",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 173774,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-25T17:00:10.080582Z",
+      "points": 45,
+      "ppg": 3.8,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 3,
+      "bonus": 2,
+      "positionRank": 30
+    },
+    {
       "id": 566,
       "name": "Horníček",
       "position": "GKP",
@@ -1758,7 +1780,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 30
+      "positionRank": 31
     },
     {
       "id": 460,
@@ -1781,28 +1803,6 @@
       "cleanSheets": 4,
       "bonus": 3,
       "positionRank": 37
-    },
-    {
-      "id": 599,
-      "name": "Elvedi",
-      "position": "DEF",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 173774,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-25T17:00:10.080582Z",
-      "points": 43,
-      "ppg": 3.6,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 3,
-      "bonus": 0,
-      "positionRank": 31
     },
     {
       "id": 316,
@@ -3364,6 +3364,28 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
+      "positionRank": 32
+    },
+    {
+      "id": 223,
+      "name": "Mateta",
+      "position": "FWD",
+      "club": "Crystal Palace",
+      "clubShort": "CRY",
+      "clubCode": 31,
+      "teamId": 8,
+      "photoCode": 231747,
+      "owner": "kellett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-31T18:00:09.547671Z",
+      "points": 18,
+      "ppg": 3,
+      "goals": 2,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 4,
       "positionRank": 31
     },
     {
@@ -3408,29 +3430,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 132
-    },
-    {
-      "id": 223,
-      "name": "Mateta",
-      "position": "FWD",
-      "club": "Crystal Palace",
-      "clubShort": "CRY",
-      "clubCode": 31,
-      "teamId": 8,
-      "photoCode": 231747,
-      "owner": "kellett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-31T18:00:09.547671Z",
-      "points": 15,
-      "ppg": 2.5,
-      "goals": 2,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 1,
-      "positionRank": 32
+      "positionRank": 131
     },
     {
       "id": 440,
@@ -3646,13 +3646,13 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-08-22T17:30:07.668197Z",
-      "points": 57,
-      "ppg": 4.1,
+      "points": 59,
+      "ppg": 4.2,
       "goals": 1,
       "assists": 0,
       "cleanSheets": 5,
-      "bonus": 3,
-      "positionRank": 15
+      "bonus": 5,
+      "positionRank": 13
     },
     {
       "id": 502,
@@ -6094,6 +6094,28 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
+      "positionRank": 95
+    },
+    {
+      "id": 153,
+      "name": "Disasi",
+      "position": "DEF",
+      "club": "Crystal Palace",
+      "clubShort": "CRY",
+      "clubCode": 31,
+      "teamId": 8,
+      "photoCode": 220362,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-29T16:30:05.229660Z",
+      "points": 18,
+      "ppg": 2,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 0,
+      "bonus": 2,
       "positionRank": 94
     },
     {
@@ -6116,7 +6138,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 95
+      "positionRank": 96
     },
     {
       "id": 17,
@@ -6251,28 +6273,6 @@
       "positionRank": 127
     },
     {
-      "id": 618,
-      "name": "Cho",
-      "position": "MID",
-      "club": "Hull City",
-      "clubShort": "HUL",
-      "clubCode": 88,
-      "teamId": 11,
-      "photoCode": 490884,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-16T17:30:09.623338Z",
-      "points": 17,
-      "ppg": 1.5,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 1,
-      "positionRank": 129
-    },
-    {
       "id": 417,
       "name": "Dalot",
       "position": "DEF",
@@ -6292,7 +6292,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 97
+      "positionRank": 98
     },
     {
       "id": 209,
@@ -6336,7 +6336,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 96
+      "positionRank": 97
     },
     {
       "id": 614,
@@ -6358,7 +6358,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 134
+      "positionRank": 133
     },
     {
       "id": 516,
@@ -6380,7 +6380,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 133
+      "positionRank": 132
     },
     {
       "id": 616,
@@ -6402,29 +6402,29 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 135
+      "positionRank": 134
     },
     {
-      "id": 153,
-      "name": "Disasi",
-      "position": "DEF",
-      "club": "Crystal Palace",
-      "clubShort": "CRY",
-      "clubCode": 31,
-      "teamId": 8,
-      "photoCode": 220362,
+      "id": 618,
+      "name": "Cho",
+      "position": "MID",
+      "club": "Hull City",
+      "clubShort": "HUL",
+      "clubCode": 88,
+      "teamId": 11,
+      "photoCode": 490884,
       "owner": null,
       "status": "a",
       "chanceOfPlaying": 100,
       "news": null,
-      "newsAdded": "2026-11-29T16:30:05.229660Z",
+      "newsAdded": "2026-10-16T17:30:09.623338Z",
       "points": 16,
-      "ppg": 1.8,
-      "goals": 0,
-      "assists": 1,
+      "ppg": 1.5,
+      "goals": 1,
+      "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 98
+      "positionRank": 135
     },
     {
       "id": 655,
@@ -6468,7 +6468,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 130
+      "positionRank": 129
     },
     {
       "id": 471,
@@ -6512,7 +6512,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 131
+      "positionRank": 130
     },
     {
       "id": 100,
@@ -6757,6 +6757,28 @@
       "positionRank": 104
     },
     {
+      "id": 636,
+      "name": "Osorio",
+      "position": "MID",
+      "club": "Crystal Palace",
+      "clubShort": "CRY",
+      "clubCode": 31,
+      "teamId": 8,
+      "photoCode": 533646,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 14,
+      "ppg": 2,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 0,
+      "bonus": 1,
+      "positionRank": 144
+    },
+    {
       "id": 498,
       "name": "Senesi",
       "position": "DEF",
@@ -6867,28 +6889,6 @@
       "positionRank": 21
     },
     {
-      "id": 289,
-      "name": "Crooks",
-      "position": "MID",
-      "club": "Hull City",
-      "clubShort": "HUL",
-      "clubCode": 88,
-      "teamId": 11,
-      "photoCode": 101282,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 75,
-      "news": null,
-      "newsAdded": "2026-12-04T18:30:05.945586Z",
-      "points": 13,
-      "ppg": 1.3,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 2,
-      "bonus": 1,
-      "positionRank": 144
-    },
-    {
       "id": 340,
       "name": "Gelhardt",
       "position": "MID",
@@ -6977,28 +6977,6 @@
       "positionRank": 150
     },
     {
-      "id": 636,
-      "name": "Osorio",
-      "position": "MID",
-      "club": "Crystal Palace",
-      "clubShort": "CRY",
-      "clubCode": 31,
-      "teamId": 8,
-      "photoCode": 533646,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 13,
-      "ppg": 1.9,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 151
-    },
-    {
       "id": 548,
       "name": "Rigg",
       "position": "MID",
@@ -7085,6 +7063,28 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 152
+    },
+    {
+      "id": 289,
+      "name": "Crooks",
+      "position": "MID",
+      "club": "Hull City",
+      "clubShort": "HUL",
+      "clubCode": 88,
+      "teamId": 11,
+      "photoCode": 101282,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 75,
+      "news": null,
+      "newsAdded": "2026-12-04T18:30:05.945586Z",
+      "points": 12,
+      "ppg": 1.2,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 2,
+      "bonus": 0,
+      "positionRank": 151
     },
     {
       "id": 589,
@@ -14919,5 +14919,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-05T15:21:30.902Z"
+  "generatedAt": "2026-12-05T15:22:39.084Z"
 }
