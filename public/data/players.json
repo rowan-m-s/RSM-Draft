@@ -58,12 +58,12 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 81,
-      "ppg": 5.8,
+      "points": 80,
+      "ppg": 5.7,
       "goals": 6,
       "assists": 1,
       "cleanSheets": 4,
-      "bonus": 20,
+      "bonus": 19,
       "positionRank": 1
     },
     {
@@ -177,6 +177,28 @@
       "positionRank": 4
     },
     {
+      "id": 60,
+      "name": "Hill",
+      "position": "DEF",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 463981,
+      "owner": "jls",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 72,
+      "ppg": 5.1,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 5,
+      "bonus": 10,
+      "positionRank": 3
+    },
+    {
       "id": 379,
       "name": "Isak",
       "position": "FWD",
@@ -196,28 +218,6 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 16,
-      "positionRank": 3
-    },
-    {
-      "id": 60,
-      "name": "Hill",
-      "position": "DEF",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 463981,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 71,
-      "ppg": 5.1,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 5,
-      "bonus": 9,
       "positionRank": 3
     },
     {
@@ -3646,12 +3646,12 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-08-22T17:30:07.668197Z",
-      "points": 58,
+      "points": 57,
       "ppg": 4.1,
       "goals": 1,
       "assists": 0,
       "cleanSheets": 5,
-      "bonus": 4,
+      "bonus": 3,
       "positionRank": 15
     },
     {
@@ -14919,5 +14919,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-05T15:23:47.443Z"
+  "generatedAt": "2026-12-05T15:27:13.708Z"
 }
