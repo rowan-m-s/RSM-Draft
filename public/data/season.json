@@ -3,9 +3,9 @@
     {
       "key": "paddy",
       "rank": 1,
-      "total": 647,
-      "gw": 41,
-      "month": 90,
+      "total": 648,
+      "gw": 42,
+      "month": 91,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -19,7 +19,7 @@
     },
     {
       "key": "wood",
-      "rank": 1,
+      "rank": 2,
       "total": 647,
       "gw": 44,
       "month": 77,
@@ -193,21 +193,19 @@
   "seasonPrize": 110,
   "leader": {
     "keys": [
-      "paddy",
-      "wood"
+      "paddy"
     ],
-    "total": 647,
+    "total": 648,
     "since": 13,
     "sinceByKey": {
-      "paddy": 13,
-      "wood": null
+      "paddy": 13
     },
     "asOf": 14,
     "weeks": 1,
-    "displaced": null,
+    "displaced": "wood",
     "changed": true
   },
-  "generatedAt": "2026-12-06T15:10:23.157Z",
+  "generatedAt": "2026-12-06T15:13:47.912Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
