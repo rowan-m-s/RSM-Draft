@@ -771,28 +771,6 @@
       "positionRank": 12
     },
     {
-      "id": 31,
-      "name": "Konsa",
-      "position": "DEF",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 199798,
-      "owner": "wood",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-05T20:30:09.025008Z",
-      "points": 61,
-      "ppg": 5.1,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 8,
-      "positionRank": 13
-    },
-    {
       "id": 166,
       "name": "N.Jackson",
       "position": "FWD",
@@ -813,6 +791,28 @@
       "cleanSheets": 3,
       "bonus": 12,
       "positionRank": 7
+    },
+    {
+      "id": 31,
+      "name": "Konsa",
+      "position": "DEF",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 199798,
+      "owner": "wood",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-05T20:30:09.025008Z",
+      "points": 60,
+      "ppg": 5,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 7,
+      "positionRank": 13
     },
     {
       "id": 8,
@@ -1010,7 +1010,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 9,
-      "positionRank": 18
+      "positionRank": 19
     },
     {
       "id": 82,
@@ -1033,6 +1033,28 @@
       "cleanSheets": 5,
       "bonus": 2,
       "positionRank": 7
+    },
+    {
+      "id": 13,
+      "name": "Rice",
+      "position": "MID",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 204480,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-29T16:30:05.064448Z",
+      "points": 56,
+      "ppg": 4.3,
+      "goals": 0,
+      "assists": 5,
+      "cleanSheets": 7,
+      "bonus": 8,
+      "positionRank": 17
     },
     {
       "id": 529,
@@ -1076,7 +1098,7 @@
       "assists": 2,
       "cleanSheets": 3,
       "bonus": 6,
-      "positionRank": 17
+      "positionRank": 18
     },
     {
       "id": 356,
@@ -1165,28 +1187,6 @@
       "cleanSheets": 4,
       "bonus": 8,
       "positionRank": 20
-    },
-    {
-      "id": 13,
-      "name": "Rice",
-      "position": "MID",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 204480,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-29T16:30:05.064448Z",
-      "points": 55,
-      "ppg": 4.2,
-      "goals": 0,
-      "assists": 5,
-      "cleanSheets": 7,
-      "bonus": 7,
-      "positionRank": 19
     },
     {
       "id": 98,
@@ -2707,28 +2707,6 @@
       "positionRank": 61
     },
     {
-      "id": 515,
-      "name": "Maddison",
-      "position": "MID",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 172780,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-24T19:00:10.113555Z",
-      "points": 33,
-      "ppg": 3.7,
-      "goals": 3,
-      "assists": 0,
-      "cleanSheets": 2,
-      "bonus": 6,
-      "positionRank": 81
-    },
-    {
       "id": 552,
       "name": "Brobbey",
       "position": "FWD",
@@ -2770,7 +2748,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 4,
-      "positionRank": 83
+      "positionRank": 82
     },
     {
       "id": 37,
@@ -2793,6 +2771,28 @@
       "cleanSheets": 2,
       "bonus": 1,
       "positionRank": 63
+    },
+    {
+      "id": 515,
+      "name": "Maddison",
+      "position": "MID",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 172780,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-24T19:00:10.113555Z",
+      "points": 32,
+      "ppg": 3.6,
+      "goals": 3,
+      "assists": 0,
+      "cleanSheets": 2,
+      "bonus": 5,
+      "positionRank": 85
     },
     {
       "id": 401,
@@ -4796,7 +4796,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 5,
-      "positionRank": 82
+      "positionRank": 81
     },
     {
       "id": 572,
@@ -4840,7 +4840,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 84
+      "positionRank": 83
     },
     {
       "id": 483,
@@ -4862,7 +4862,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 85
+      "positionRank": 84
     },
     {
       "id": 176,
@@ -14963,5 +14963,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-06T17:12:04.018Z"
+  "generatedAt": "2026-12-06T17:14:21.629Z"
 }
