@@ -815,28 +815,6 @@
       "positionRank": 7
     },
     {
-      "id": 13,
-      "name": "Rice",
-      "position": "MID",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 204480,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-29T16:30:05.064448Z",
-      "points": 61,
-      "ppg": 4.7,
-      "goals": 0,
-      "assists": 6,
-      "cleanSheets": 7,
-      "bonus": 9,
-      "positionRank": 15
-    },
-    {
       "id": 8,
       "name": "Calafiori",
       "position": "DEF",
@@ -879,6 +857,28 @@
       "cleanSheets": 7,
       "bonus": 9,
       "positionRank": 16
+    },
+    {
+      "id": 13,
+      "name": "Rice",
+      "position": "MID",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 204480,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-29T16:30:05.064448Z",
+      "points": 60,
+      "ppg": 4.6,
+      "goals": 0,
+      "assists": 6,
+      "cleanSheets": 7,
+      "bonus": 8,
+      "positionRank": 15
     },
     {
       "id": 362,
@@ -14963,5 +14963,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-06T18:10:37.498Z"
+  "generatedAt": "2026-12-06T18:17:23.118Z"
 }
