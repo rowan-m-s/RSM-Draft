@@ -89,28 +89,6 @@
       "positionRank": 1
     },
     {
-      "id": 4,
-      "name": "Gabriel",
-      "position": "DEF",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 226597,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 80,
-      "ppg": 5.7,
-      "goals": 2,
-      "assists": 0,
-      "cleanSheets": 7,
-      "bonus": 7,
-      "positionRank": 3
-    },
-    {
       "id": 109,
       "name": "Verbruggen",
       "position": "GKP",
@@ -131,6 +109,28 @@
       "cleanSheets": 9,
       "bonus": 11,
       "positionRank": 1
+    },
+    {
+      "id": 4,
+      "name": "Gabriel",
+      "position": "DEF",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 226597,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 79,
+      "ppg": 5.6,
+      "goals": 2,
+      "assists": 0,
+      "cleanSheets": 7,
+      "bonus": 6,
+      "positionRank": 3
     },
     {
       "id": 68,
@@ -793,6 +793,28 @@
       "positionRank": 7
     },
     {
+      "id": 13,
+      "name": "Rice",
+      "position": "MID",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 204480,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-29T16:30:05.064448Z",
+      "points": 61,
+      "ppg": 4.7,
+      "goals": 0,
+      "assists": 6,
+      "cleanSheets": 7,
+      "bonus": 9,
+      "positionRank": 15
+    },
+    {
       "id": 8,
       "name": "Calafiori",
       "position": "DEF",
@@ -856,7 +878,7 @@
       "assists": 1,
       "cleanSheets": 7,
       "bonus": 9,
-      "positionRank": 15
+      "positionRank": 16
     },
     {
       "id": 362,
@@ -966,7 +988,7 @@
       "assists": 5,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 16
+      "positionRank": 17
     },
     {
       "id": 350,
@@ -1035,28 +1057,6 @@
       "positionRank": 7
     },
     {
-      "id": 13,
-      "name": "Rice",
-      "position": "MID",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 204480,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-29T16:30:05.064448Z",
-      "points": 56,
-      "ppg": 4.3,
-      "goals": 0,
-      "assists": 5,
-      "cleanSheets": 7,
-      "bonus": 7,
-      "positionRank": 17
-    },
-    {
       "id": 529,
       "name": "Roefs",
       "position": "GKP",
@@ -1120,7 +1120,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 19
+      "positionRank": 18
     },
     {
       "id": 580,
@@ -3668,13 +3668,13 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-10-19T22:30:08.861525Z",
-      "points": 57,
-      "ppg": 4.4,
+      "points": 56,
+      "ppg": 4.3,
       "goals": 0,
       "assists": 4,
       "cleanSheets": 4,
-      "bonus": 6,
-      "positionRank": 18
+      "bonus": 5,
+      "positionRank": 19
     },
     {
       "id": 211,
@@ -14963,5 +14963,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-06T18:03:50.341Z"
+  "generatedAt": "2026-12-06T18:04:58.398Z"
 }
