@@ -111,6 +111,28 @@
       "positionRank": 1
     },
     {
+      "id": 4,
+      "name": "Gabriel",
+      "position": "DEF",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 226597,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 79,
+      "ppg": 5.6,
+      "goals": 2,
+      "assists": 0,
+      "cleanSheets": 7,
+      "bonus": 6,
+      "positionRank": 3
+    },
+    {
       "id": 68,
       "name": "Tavernier",
       "position": "MID",
@@ -175,28 +197,6 @@
       "cleanSheets": 7,
       "bonus": 12,
       "positionRank": 2
-    },
-    {
-      "id": 4,
-      "name": "Gabriel",
-      "position": "DEF",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 226597,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 78,
-      "ppg": 5.6,
-      "goals": 2,
-      "assists": 0,
-      "cleanSheets": 7,
-      "bonus": 5,
-      "positionRank": 3
     },
     {
       "id": 453,
@@ -815,6 +815,28 @@
       "positionRank": 7
     },
     {
+      "id": 13,
+      "name": "Rice",
+      "position": "MID",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 204480,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-29T16:30:05.064448Z",
+      "points": 61,
+      "ppg": 4.7,
+      "goals": 0,
+      "assists": 6,
+      "cleanSheets": 7,
+      "bonus": 9,
+      "positionRank": 15
+    },
+    {
       "id": 8,
       "name": "Calafiori",
       "position": "DEF",
@@ -857,28 +879,6 @@
       "cleanSheets": 7,
       "bonus": 9,
       "positionRank": 16
-    },
-    {
-      "id": 13,
-      "name": "Rice",
-      "position": "MID",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 204480,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-29T16:30:05.064448Z",
-      "points": 60,
-      "ppg": 4.6,
-      "goals": 0,
-      "assists": 6,
-      "cleanSheets": 7,
-      "bonus": 8,
-      "positionRank": 15
     },
     {
       "id": 362,
@@ -2682,7 +2682,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 4,
-      "positionRank": 75
+      "positionRank": 76
     },
     {
       "id": 515,
@@ -2704,7 +2704,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 5,
-      "positionRank": 76
+      "positionRank": 77
     },
     {
       "id": 389,
@@ -3668,12 +3668,12 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-10-19T22:30:08.861525Z",
-      "points": 58,
-      "ppg": 4.5,
+      "points": 57,
+      "ppg": 4.4,
       "goals": 0,
       "assists": 4,
       "cleanSheets": 4,
-      "bonus": 7,
+      "bonus": 6,
       "positionRank": 18
     },
     {
@@ -4491,6 +4491,28 @@
       "positionRank": 70
     },
     {
+      "id": 522,
+      "name": "Gray",
+      "position": "MID",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 547701,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 35,
+      "ppg": 2.7,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 3,
+      "bonus": 0,
+      "positionRank": 73
+    },
+    {
       "id": 486,
       "name": "McAtee",
       "position": "MID",
@@ -4620,7 +4642,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 74
+      "positionRank": 75
     },
     {
       "id": 54,
@@ -4642,29 +4664,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 6,
-      "positionRank": 73
-    },
-    {
-      "id": 522,
-      "name": "Gray",
-      "position": "MID",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 547701,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 34,
-      "ppg": 2.8,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 0,
-      "positionRank": 77
+      "positionRank": 74
     },
     {
       "id": 619,
@@ -14963,5 +14963,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-06T18:18:31.244Z"
+  "generatedAt": "2026-12-06T18:20:47.323Z"
 }

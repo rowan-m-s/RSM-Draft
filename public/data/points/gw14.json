@@ -2199,7 +2199,7 @@
         "components": []
       },
       "4": {
-        "total": 8,
+        "total": 9,
         "components": [
           {
             "stat": "minutes",
@@ -2212,6 +2212,12 @@
             "name": "Goals scored",
             "value": 1,
             "points": 6
+          },
+          {
+            "stat": "bonus",
+            "name": "Bonus",
+            "value": 1,
+            "points": 1
           }
         ]
       },
@@ -2250,7 +2256,7 @@
         "components": []
       },
       "13": {
-        "total": 6,
+        "total": 7,
         "components": [
           {
             "stat": "minutes",
@@ -2267,8 +2273,8 @@
           {
             "stat": "bonus",
             "name": "Bonus",
-            "value": 1,
-            "points": 1
+            "value": 2,
+            "points": 2
           }
         ]
       },
@@ -2474,5 +2480,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-06T18:19:39.196Z"
+  "generatedAt": "2026-12-06T18:20:47.323Z"
 }
