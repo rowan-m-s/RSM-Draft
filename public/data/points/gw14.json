@@ -2385,7 +2385,7 @@
         ]
       },
       "515": {
-        "total": 3,
+        "total": 0,
         "components": [
           {
             "stat": "minutes",
@@ -2394,10 +2394,10 @@
             "points": 1
           },
           {
-            "stat": "bonus",
-            "name": "Bonus",
-            "value": 2,
-            "points": 2
+            "stat": "yellow_cards",
+            "name": "Yellow cards",
+            "value": 1,
+            "points": -1
           }
         ]
       },
@@ -2418,5 +2418,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-06T16:59:37.621Z"
+  "generatedAt": "2026-12-06T17:00:45.546Z"
 }
