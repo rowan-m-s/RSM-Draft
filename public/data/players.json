@@ -3455,6 +3455,28 @@
       "positionRank": 34
     },
     {
+      "id": 25,
+      "name": "Gyökeres",
+      "position": "FWD",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 224117,
+      "owner": "rushy",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 15,
+      "ppg": 1.4,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 2,
+      "bonus": 0,
+      "positionRank": 35
+    },
+    {
       "id": 582,
       "name": "Madjo",
       "position": "FWD",
@@ -3474,28 +3496,6 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 2,
-      "positionRank": 35
-    },
-    {
-      "id": 25,
-      "name": "Gyökeres",
-      "position": "FWD",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 224117,
-      "owner": "rushy",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 14,
-      "ppg": 1.4,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 2,
-      "bonus": 0,
       "positionRank": 36
     },
     {
@@ -6226,7 +6226,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 127
+      "positionRank": 128
     },
     {
       "id": 203,
@@ -6249,6 +6249,28 @@
       "cleanSheets": 1,
       "bonus": 0,
       "positionRank": 96
+    },
+    {
+      "id": 17,
+      "name": "Merino",
+      "position": "MID",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 195384,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 19,
+      "ppg": 1.4,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 2,
+      "bonus": 0,
+      "positionRank": 127
     },
     {
       "id": 224,
@@ -6336,7 +6358,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 128
+      "positionRank": 129
     },
     {
       "id": 46,
@@ -6403,28 +6425,6 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 99
-    },
-    {
-      "id": 17,
-      "name": "Merino",
-      "position": "MID",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 195384,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 18,
-      "ppg": 1.4,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 2,
-      "bonus": 0,
-      "positionRank": 129
     },
     {
       "id": 33,
@@ -7920,6 +7920,28 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
+      "positionRank": 124
+    },
+    {
+      "id": 9,
+      "name": "Hincapie",
+      "position": "DEF",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 448104,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-12T15:00:07.550884Z",
+      "points": 9,
+      "ppg": 1.1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
       "positionRank": 123
     },
     {
@@ -7964,7 +7986,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 124
+      "positionRank": 125
     },
     {
       "id": 131,
@@ -8009,28 +8031,6 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 127
-    },
-    {
-      "id": 9,
-      "name": "Hincapie",
-      "position": "DEF",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 448104,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-12T15:00:07.550884Z",
-      "points": 8,
-      "ppg": 1.1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 125
     },
     {
       "id": 231,
@@ -14963,5 +14963,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-06T17:49:08.615Z"
+  "generatedAt": "2026-12-06T17:52:31.125Z"
 }
