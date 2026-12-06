@@ -1091,7 +1091,7 @@
         "components": []
       },
       "230": {
-        "total": 4,
+        "total": 6,
         "components": [
           {
             "stat": "minutes",
@@ -1110,6 +1110,12 @@
             "name": "Goals conceded",
             "value": 2,
             "points": -1
+          },
+          {
+            "stat": "defensive_contribution",
+            "name": "Defensive Contribution",
+            "value": 10,
+            "points": 2
           }
         ]
       },
@@ -1720,7 +1726,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 85,
+            "value": 87,
             "points": 2
           }
         ]
@@ -1731,7 +1737,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 85,
+            "value": 87,
             "points": 2
           }
         ]
@@ -1742,7 +1748,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 85,
+            "value": 87,
             "points": 2
           }
         ]
@@ -1764,7 +1770,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 85,
+            "value": 87,
             "points": 2
           },
           {
@@ -1818,7 +1824,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 85,
+            "value": 87,
             "points": 2
           },
           {
@@ -1847,7 +1853,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 85,
+            "value": 87,
             "points": 2
           },
           {
@@ -1901,7 +1907,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 85,
+            "value": 87,
             "points": 2
           }
         ]
@@ -2263,5 +2269,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-06T15:51:15.819Z"
+  "generatedAt": "2026-12-06T15:53:30.254Z"
 }
