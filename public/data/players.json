@@ -614,6 +614,28 @@
       "assists": 4,
       "cleanSheets": 1,
       "bonus": 9,
+      "positionRank": 14
+    },
+    {
+      "id": 236,
+      "name": "Dewsbury-Hall",
+      "position": "MID",
+      "club": "Everton",
+      "clubShort": "EVE",
+      "clubCode": 11,
+      "teamId": 9,
+      "photoCode": 215413,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 62,
+      "ppg": 4.4,
+      "goals": 3,
+      "assists": 2,
+      "cleanSheets": 4,
+      "bonus": 11,
       "positionRank": 13
     },
     {
@@ -725,28 +747,6 @@
       "cleanSheets": 5,
       "bonus": 4,
       "positionRank": 11
-    },
-    {
-      "id": 236,
-      "name": "Dewsbury-Hall",
-      "position": "MID",
-      "club": "Everton",
-      "clubShort": "EVE",
-      "clubCode": 11,
-      "teamId": 9,
-      "photoCode": 215413,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 61,
-      "ppg": 4.4,
-      "goals": 3,
-      "assists": 2,
-      "cleanSheets": 4,
-      "bonus": 10,
-      "positionRank": 14
     },
     {
       "id": 449,
@@ -1629,6 +1629,28 @@
       "positionRank": 10
     },
     {
+      "id": 250,
+      "name": "Leno",
+      "position": "GKP",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 80201,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 47,
+      "ppg": 3.4,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 3,
+      "bonus": 4,
+      "positionRank": 9
+    },
+    {
       "id": 237,
       "name": "Ndiaye",
       "position": "MID",
@@ -1673,28 +1695,6 @@
       "positionRank": 32
     },
     {
-      "id": 250,
-      "name": "Leno",
-      "position": "GKP",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 80201,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 46,
-      "ppg": 3.3,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 4,
-      "positionRank": 10
-    },
-    {
       "id": 57,
       "name": "Petrović",
       "position": "GKP",
@@ -1714,7 +1714,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 9
+      "positionRank": 10
     },
     {
       "id": 61,
@@ -2069,28 +2069,6 @@
       "positionRank": 41
     },
     {
-      "id": 271,
-      "name": "Muniz",
-      "position": "FWD",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 244042,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 42,
-      "ppg": 3.5,
-      "goals": 4,
-      "assists": 1,
-      "cleanSheets": 0,
-      "bonus": 8,
-      "positionRank": 13
-    },
-    {
       "id": 597,
       "name": "Suzuki",
       "position": "GKP",
@@ -2133,6 +2111,28 @@
       "cleanSheets": 4,
       "bonus": 0,
       "positionRank": 46
+    },
+    {
+      "id": 271,
+      "name": "Muniz",
+      "position": "FWD",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 244042,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 41,
+      "ppg": 3.4,
+      "goals": 4,
+      "assists": 1,
+      "cleanSheets": 0,
+      "bonus": 7,
+      "positionRank": 13
     },
     {
       "id": 397,
@@ -14963,5 +14963,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-06T15:20:35.009Z"
+  "generatedAt": "2026-12-06T15:22:52.018Z"
 }
