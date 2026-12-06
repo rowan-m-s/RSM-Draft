@@ -771,6 +771,28 @@
       "positionRank": 12
     },
     {
+      "id": 31,
+      "name": "Konsa",
+      "position": "DEF",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 199798,
+      "owner": "wood",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-05T20:30:09.025008Z",
+      "points": 61,
+      "ppg": 5.1,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 8,
+      "positionRank": 13
+    },
+    {
       "id": 166,
       "name": "N.Jackson",
       "position": "FWD",
@@ -791,28 +813,6 @@
       "cleanSheets": 3,
       "bonus": 12,
       "positionRank": 7
-    },
-    {
-      "id": 31,
-      "name": "Konsa",
-      "position": "DEF",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 199798,
-      "owner": "wood",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-05T20:30:09.025008Z",
-      "points": 60,
-      "ppg": 5,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 7,
-      "positionRank": 13
     },
     {
       "id": 8,
@@ -2132,7 +2132,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 48
+      "positionRank": 47
     },
     {
       "id": 397,
@@ -2154,7 +2154,7 @@
       "assists": 3,
       "cleanSheets": 4,
       "bonus": 2,
-      "positionRank": 50
+      "positionRank": 49
     },
     {
       "id": 367,
@@ -4007,28 +4007,6 @@
       "positionRank": 39
     },
     {
-      "id": 455,
-      "name": "Tonali",
-      "position": "MID",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 432422,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-21T16:30:05.729405Z",
-      "points": 42,
-      "ppg": 3.2,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 5,
-      "bonus": 2,
-      "positionRank": 47
-    },
-    {
       "id": 264,
       "name": "Bobb",
       "position": "MID",
@@ -4048,7 +4026,7 @@
       "assists": 1,
       "cleanSheets": 7,
       "bonus": 4,
-      "positionRank": 49
+      "positionRank": 48
     },
     {
       "id": 579,
@@ -4092,6 +4070,28 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 3,
+      "positionRank": 50
+    },
+    {
+      "id": 455,
+      "name": "Tonali",
+      "position": "MID",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 432422,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-21T16:30:05.729405Z",
+      "points": 41,
+      "ppg": 3.2,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 5,
+      "bonus": 2,
       "positionRank": 51
     },
     {
@@ -14963,5 +14963,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-06T17:10:55.974Z"
+  "generatedAt": "2026-12-06T17:12:04.018Z"
 }
