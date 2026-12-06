@@ -155,6 +155,28 @@
       "positionRank": 3
     },
     {
+      "id": 453,
+      "name": "Barnes",
+      "position": "MID",
+      "club": "Newcastle",
+      "clubShort": "NEW",
+      "clubCode": 4,
+      "teamId": 17,
+      "photoCode": 201666,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 78,
+      "ppg": 5.6,
+      "goals": 6,
+      "assists": 3,
+      "cleanSheets": 3,
+      "bonus": 9,
+      "positionRank": 4
+    },
+    {
       "id": 79,
       "name": "Evanilson",
       "position": "FWD",
@@ -175,28 +197,6 @@
       "cleanSheets": 7,
       "bonus": 12,
       "positionRank": 2
-    },
-    {
-      "id": 453,
-      "name": "Barnes",
-      "position": "MID",
-      "club": "Newcastle",
-      "clubShort": "NEW",
-      "clubCode": 4,
-      "teamId": 17,
-      "photoCode": 201666,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 77,
-      "ppg": 5.5,
-      "goals": 6,
-      "assists": 3,
-      "cleanSheets": 3,
-      "bonus": 8,
-      "positionRank": 4
     },
     {
       "id": 571,
@@ -1453,28 +1453,6 @@
       "positionRank": 27
     },
     {
-      "id": 533,
-      "name": "Mukiele",
-      "position": "DEF",
-      "club": "Sunderland",
-      "clubShort": "SUN",
-      "clubCode": 56,
-      "teamId": 20,
-      "photoCode": 200834,
-      "owner": "dj",
-      "status": "a",
-      "chanceOfPlaying": 75,
-      "news": null,
-      "newsAdded": "2026-12-02T21:30:06.432169Z",
-      "points": 50,
-      "ppg": 4.2,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 4,
-      "bonus": 3,
-      "positionRank": 29
-    },
-    {
       "id": 10,
       "name": "White",
       "position": "DEF",
@@ -1539,6 +1517,28 @@
       "cleanSheets": 6,
       "bonus": 7,
       "positionRank": 9
+    },
+    {
+      "id": 533,
+      "name": "Mukiele",
+      "position": "DEF",
+      "club": "Sunderland",
+      "clubShort": "SUN",
+      "clubCode": 56,
+      "teamId": 20,
+      "photoCode": 200834,
+      "owner": "dj",
+      "status": "a",
+      "chanceOfPlaying": 75,
+      "news": null,
+      "newsAdded": "2026-12-02T21:30:06.432169Z",
+      "points": 49,
+      "ppg": 4.1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 2,
+      "positionRank": 29
     },
     {
       "id": 336,
@@ -2198,7 +2198,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 43
+      "positionRank": 42
     },
     {
       "id": 67,
@@ -2264,7 +2264,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 46
+      "positionRank": 45
     },
     {
       "id": 640,
@@ -4051,28 +4051,6 @@
       "positionRank": 49
     },
     {
-      "id": 539,
-      "name": "O'Nien",
-      "position": "DEF",
-      "club": "Sunderland",
-      "clubShort": "SUN",
-      "clubCode": 56,
-      "teamId": 20,
-      "photoCode": 167512,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 41,
-      "ppg": 4.6,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 4,
-      "bonus": 2,
-      "positionRank": 42
-    },
-    {
       "id": 455,
       "name": "Tonali",
       "position": "MID",
@@ -4136,7 +4114,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 1,
-      "positionRank": 45
+      "positionRank": 44
     },
     {
       "id": 556,
@@ -4183,6 +4161,28 @@
       "positionRank": 53
     },
     {
+      "id": 539,
+      "name": "O'Nien",
+      "position": "DEF",
+      "club": "Sunderland",
+      "clubShort": "SUN",
+      "clubCode": 56,
+      "teamId": 20,
+      "photoCode": 167512,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 40,
+      "ppg": 4.4,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 4,
+      "bonus": 1,
+      "positionRank": 46
+    },
+    {
       "id": 304,
       "name": "O'Shea",
       "position": "DEF",
@@ -4202,7 +4202,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 44
+      "positionRank": 43
     },
     {
       "id": 282,
@@ -9331,6 +9331,28 @@
       "positionRank": 143
     },
     {
+      "id": 668,
+      "name": "Tutierov",
+      "position": "MID",
+      "club": "Sunderland",
+      "clubShort": "SUN",
+      "clubCode": 56,
+      "teamId": 20,
+      "photoCode": 604211,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 3,
+      "ppg": 1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 206
+    },
+    {
       "id": 641,
       "name": "Ansah",
       "position": "FWD",
@@ -9438,7 +9460,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 209
+      "positionRank": 210
     },
     {
       "id": 395,
@@ -9482,7 +9504,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 210
+      "positionRank": 211
     },
     {
       "id": 285,
@@ -9526,7 +9548,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 211
+      "positionRank": 212
     },
     {
       "id": 126,
@@ -9548,7 +9570,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 207
+      "positionRank": 208
     },
     {
       "id": 527,
@@ -9614,7 +9636,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 208
+      "positionRank": 209
     },
     {
       "id": 76,
@@ -9636,29 +9658,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 206
-    },
-    {
-      "id": 668,
-      "name": "Tutierov",
-      "position": "MID",
-      "club": "Sunderland",
-      "clubShort": "SUN",
-      "clubCode": 56,
-      "teamId": 20,
-      "photoCode": 604211,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 2,
-      "ppg": 1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 212
+      "positionRank": 207
     },
     {
       "id": 321,
@@ -14963,5 +14963,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-06T15:47:51.225Z"
+  "generatedAt": "2026-12-06T15:48:59.242Z"
 }
