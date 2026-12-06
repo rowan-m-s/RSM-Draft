@@ -2484,7 +2484,7 @@
       "assists": 4,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 66
+      "positionRank": 67
     },
     {
       "id": 12,
@@ -2528,7 +2528,7 @@
       "assists": 3,
       "cleanSheets": 1,
       "bonus": 4,
-      "positionRank": 68
+      "positionRank": 69
     },
     {
       "id": 553,
@@ -2594,7 +2594,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 4,
-      "positionRank": 67
+      "positionRank": 68
     },
     {
       "id": 167,
@@ -4315,6 +4315,28 @@
       "positionRank": 63
     },
     {
+      "id": 452,
+      "name": "Bruno G.",
+      "position": "MID",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 208706,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-04T14:00:08.328779Z",
+      "points": 37,
+      "ppg": 3.1,
+      "goals": 2,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 5,
+      "positionRank": 66
+    },
+    {
       "id": 474,
       "name": "Jair Cunha",
       "position": "DEF",
@@ -4401,28 +4423,6 @@
       "cleanSheets": 3,
       "bonus": 3,
       "positionRank": 53
-    },
-    {
-      "id": 452,
-      "name": "Bruno G.",
-      "position": "MID",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 208706,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-04T14:00:08.328779Z",
-      "points": 36,
-      "ppg": 3,
-      "goals": 2,
-      "assists": 0,
-      "cleanSheets": 4,
-      "bonus": 4,
-      "positionRank": 69
     },
     {
       "id": 204,
@@ -14963,5 +14963,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-06T17:40:06.707Z"
+  "generatedAt": "2026-12-06T17:41:14.901Z"
 }
