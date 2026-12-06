@@ -3,8 +3,8 @@
     {
       "key": "paddy",
       "rank": 1,
-      "total": 658,
-      "gw": 52,
+      "total": 606,
+      "gw": 49,
       "month": 101,
       "kochCount": 1,
       "motmCount": 1,
@@ -20,8 +20,8 @@
     {
       "key": "wood",
       "rank": 2,
-      "total": 650,
-      "gw": 47,
+      "total": 603,
+      "gw": 33,
       "month": 80,
       "kochCount": 1,
       "motmCount": 1,
@@ -37,8 +37,8 @@
     {
       "key": "bennett",
       "rank": 3,
-      "total": 635,
-      "gw": 39,
+      "total": 596,
+      "gw": 35,
       "month": 74,
       "kochCount": 0,
       "motmCount": 1,
@@ -54,9 +54,9 @@
     {
       "key": "rowan",
       "rank": 4,
-      "total": 616,
-      "gw": 39,
-      "month": 85,
+      "total": 577,
+      "gw": 46,
+      "month": 87,
       "kochCount": 2,
       "motmCount": 1,
       "forfeits": 10,
@@ -64,15 +64,15 @@
       "balance": 5,
       "topPerformer": {
         "playerName": "Van Hecke",
-        "points": 70,
+        "points": 72,
         "managerKey": "rowan"
       }
     },
     {
       "key": "jason",
       "rank": 5,
-      "total": 582,
-      "gw": 39,
+      "total": 543,
+      "gw": 33,
       "month": 72,
       "kochCount": 2,
       "motmCount": 0,
@@ -88,9 +88,9 @@
     {
       "key": "rushy",
       "rank": 6,
-      "total": 547,
-      "gw": 30,
-      "month": 67,
+      "total": 517,
+      "gw": 37,
+      "month": 68,
       "kochCount": 0,
       "motmCount": 0,
       "forfeits": 0,
@@ -105,9 +105,9 @@
     {
       "key": "jls",
       "rank": 7,
-      "total": 534,
-      "gw": 25,
-      "month": 71,
+      "total": 509,
+      "gw": 46,
+      "month": 73,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -120,27 +120,10 @@
       }
     },
     {
-      "key": "wallis",
-      "rank": 8,
-      "total": 530,
-      "gw": 40,
-      "month": 71,
-      "kochCount": 3,
-      "motmCount": 0,
-      "forfeits": 15,
-      "potsWon": 0,
-      "balance": -15,
-      "topPerformer": {
-        "playerName": "Gabriel",
-        "points": 80,
-        "managerKey": "wallis"
-      }
-    },
-    {
       "key": "dj",
-      "rank": 9,
-      "total": 525,
-      "gw": 26,
+      "rank": 8,
+      "total": 499,
+      "gw": 38,
       "month": 64,
       "kochCount": 2,
       "motmCount": 0,
@@ -154,10 +137,44 @@
       }
     },
     {
-      "key": "kellett",
+      "key": "ollie",
+      "rank": 9,
+      "total": 494,
+      "gw": 24,
+      "month": 43,
+      "kochCount": 3,
+      "motmCount": 0,
+      "forfeits": 15,
+      "potsWon": 0,
+      "balance": -15,
+      "topPerformer": {
+        "playerName": "Raya",
+        "points": 66,
+        "managerKey": "ollie"
+      }
+    },
+    {
+      "key": "wallis",
       "rank": 10,
-      "total": 516,
-      "gw": 30,
+      "total": 490,
+      "gw": 31,
+      "month": 71,
+      "kochCount": 3,
+      "motmCount": 0,
+      "forfeits": 15,
+      "potsWon": 0,
+      "balance": -15,
+      "topPerformer": {
+        "playerName": "Gabriel",
+        "points": 80,
+        "managerKey": "wallis"
+      }
+    },
+    {
+      "key": "kellett",
+      "rank": 11,
+      "total": 486,
+      "gw": 47,
       "month": 77,
       "kochCount": 1,
       "motmCount": 0,
@@ -169,26 +186,9 @@
         "points": 95,
         "managerKey": "kellett"
       }
-    },
-    {
-      "key": "ollie",
-      "rank": 11,
-      "total": 510,
-      "gw": 16,
-      "month": 40,
-      "kochCount": 2,
-      "motmCount": 0,
-      "forfeits": 10,
-      "potsWon": 0,
-      "balance": -10,
-      "topPerformer": {
-        "playerName": "Raya",
-        "points": 66,
-        "managerKey": "ollie"
-      }
     }
   ],
-  "latestSettledGameweek": 13,
+  "latestSettledGameweek": 14,
   "currentMonth": "2026-12",
   "seasonPrize": 110,
   "leader": {
@@ -201,11 +201,11 @@
       "paddy": 13
     },
     "asOf": 14,
-    "weeks": 1,
+    "weeks": 2,
     "displaced": "wood",
-    "changed": true
+    "changed": false
   },
-  "generatedAt": "2026-12-06T18:21:55.443Z",
+  "generatedAt": "2026-12-06T23:49:00.420Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
@@ -271,6 +271,6 @@
     "rowan": 2,
     "jason": 2,
     "dj": 2,
-    "ollie": 2
+    "ollie": 3
   }
 }
