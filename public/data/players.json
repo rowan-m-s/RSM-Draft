@@ -309,28 +309,6 @@
       "positionRank": 3
     },
     {
-      "id": 40,
-      "name": "Rogers",
-      "position": "MID",
-      "club": "Chelsea",
-      "clubShort": "CHE",
-      "clubCode": 8,
-      "teamId": 6,
-      "photoCode": 244850,
-      "owner": "rushy",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 74,
-      "ppg": 4.9,
-      "goals": 6,
-      "assists": 2,
-      "cleanSheets": 3,
-      "bonus": 6,
-      "positionRank": 5
-    },
-    {
       "id": 571,
       "name": "Tzolakis",
       "position": "GKP",
@@ -351,6 +329,28 @@
       "cleanSheets": 5,
       "bonus": 12,
       "positionRank": 3
+    },
+    {
+      "id": 40,
+      "name": "Rogers",
+      "position": "MID",
+      "club": "Chelsea",
+      "clubShort": "CHE",
+      "clubCode": 8,
+      "teamId": 6,
+      "photoCode": 244850,
+      "owner": "rushy",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 73,
+      "ppg": 4.9,
+      "goals": 6,
+      "assists": 2,
+      "cleanSheets": 3,
+      "bonus": 5,
+      "positionRank": 5
     },
     {
       "id": 249,
@@ -1114,13 +1114,13 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 56,
-      "ppg": 5.1,
+      "points": 57,
+      "ppg": 4.8,
       "goals": 5,
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 9,
-      "positionRank": 21
+      "positionRank": 20
     },
     {
       "id": 502,
@@ -1186,7 +1186,7 @@
       "assists": 2,
       "cleanSheets": 3,
       "bonus": 6,
-      "positionRank": 20
+      "positionRank": 21
     },
     {
       "id": 356,
@@ -14963,5 +14963,5 @@
     "bonus": 20,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-12T19:15:57.329Z"
+  "generatedAt": "2026-12-12T19:17:05.714Z"
 }
