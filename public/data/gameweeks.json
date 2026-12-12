@@ -2639,15 +2639,15 @@
       "confirmExpectedUtc": "2026-12-15T20:00:00.000Z",
       "revealFromUtc": "2026-12-15T00:10:00.000Z",
       "scores": {
-        "rushy": 5,
+        "rushy": 3,
         "kellett": 5,
-        "wallis": 4,
+        "wallis": 2,
         "jls": 0,
         "paddy": 3,
-        "bennett": 2,
+        "bennett": 5,
         "wood": 0,
         "rowan": 2,
-        "jason": 6,
+        "jason": 7,
         "dj": 2,
         "ollie": 6
       },
@@ -2655,8 +2655,8 @@
       "charged": 0,
       "topPerformerByManager": {
         "rushy": {
-          "playerName": "Wirtz",
-          "points": 3,
+          "playerName": "Burn",
+          "points": 1,
           "managerKey": "rushy"
         },
         "kellett": {
@@ -2666,7 +2666,7 @@
         },
         "wallis": {
           "playerName": "Justin",
-          "points": 3,
+          "points": 1,
           "managerKey": "wallis"
         },
         "jls": {
@@ -2680,8 +2680,8 @@
           "managerKey": "paddy"
         },
         "bennett": {
-          "playerName": "Araujo",
-          "points": 1,
+          "playerName": "Isak",
+          "points": 4,
           "managerKey": "bennett"
         },
         "wood": {
@@ -2696,7 +2696,7 @@
         },
         "jason": {
           "playerName": "Trafford",
-          "points": 3,
+          "points": 4,
           "managerKey": "jason"
         },
         "dj": {
@@ -2724,10 +2724,10 @@
           "element": 82
         },
         "wallis": {
-          "playerName": "Muniz",
+          "playerName": "Justin",
           "points": 1,
           "managerKey": "wallis",
-          "element": 271
+          "element": 332
         },
         "jls": null,
         "paddy": {
@@ -3358,5 +3358,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-12T15:23:14.007Z"
+  "generatedAt": "2026-12-12T15:24:22.427Z"
 }
