@@ -14,12 +14,12 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-10-19T13:00:10.543876Z",
-      "points": 96,
-      "ppg": 6.4,
-      "goals": 12,
+      "points": 103,
+      "ppg": 6.9,
+      "goals": 13,
       "assists": 0,
       "cleanSheets": 4,
-      "bonus": 19,
+      "bonus": 22,
       "positionRank": 1
     },
     {
@@ -460,7 +460,7 @@
       "assists": 2,
       "cleanSheets": 4,
       "bonus": 13,
-      "positionRank": 8
+      "positionRank": 7
     },
     {
       "id": 60,
@@ -507,28 +507,6 @@
       "positionRank": 6
     },
     {
-      "id": 156,
-      "name": "Neto",
-      "position": "MID",
-      "club": "Chelsea",
-      "clubShort": "CHE",
-      "clubCode": 8,
-      "teamId": 6,
-      "photoCode": 247632,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 69,
-      "ppg": 4.6,
-      "goals": 3,
-      "assists": 5,
-      "cleanSheets": 3,
-      "bonus": 11,
-      "positionRank": 6
-    },
-    {
       "id": 183,
       "name": "Rudoni",
       "position": "MID",
@@ -548,7 +526,7 @@
       "assists": 3,
       "cleanSheets": 3,
       "bonus": 7,
-      "positionRank": 7
+      "positionRank": 6
     },
     {
       "id": 426,
@@ -593,6 +571,28 @@
       "cleanSheets": 6,
       "bonus": 5,
       "positionRank": 9
+    },
+    {
+      "id": 156,
+      "name": "Neto",
+      "position": "MID",
+      "club": "Chelsea",
+      "clubShort": "CHE",
+      "clubCode": 8,
+      "teamId": 6,
+      "photoCode": 247632,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 68,
+      "ppg": 4.5,
+      "goals": 3,
+      "assists": 5,
+      "cleanSheets": 3,
+      "bonus": 10,
+      "positionRank": 8
     },
     {
       "id": 1,
@@ -2025,28 +2025,6 @@
       "positionRank": 39
     },
     {
-      "id": 149,
-      "name": "Colwill",
-      "position": "DEF",
-      "club": "Chelsea",
-      "clubShort": "CHE",
-      "clubCode": 8,
-      "teamId": 6,
-      "photoCode": 460028,
-      "owner": "kellett",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 43,
-      "ppg": 3.1,
-      "goals": 2,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 3,
-      "positionRank": 40
-    },
-    {
       "id": 367,
       "name": "Gakpo",
       "position": "MID",
@@ -2088,7 +2066,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 2,
-      "positionRank": 42
+      "positionRank": 41
     },
     {
       "id": 194,
@@ -2132,7 +2110,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 45
+      "positionRank": 44
     },
     {
       "id": 271,
@@ -2245,6 +2223,28 @@
       "positionRank": 14
     },
     {
+      "id": 149,
+      "name": "Colwill",
+      "position": "DEF",
+      "club": "Chelsea",
+      "clubShort": "CHE",
+      "clubCode": 8,
+      "teamId": 6,
+      "photoCode": 460028,
+      "owner": "kellett",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 40,
+      "ppg": 2.9,
+      "goals": 2,
+      "assists": 0,
+      "cleanSheets": 3,
+      "bonus": 0,
+      "positionRank": 47
+    },
+    {
       "id": 91,
       "name": "Pinnock",
       "position": "DEF",
@@ -2264,7 +2264,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 47
+      "positionRank": 46
     },
     {
       "id": 67,
@@ -4048,7 +4048,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 41
+      "positionRank": 40
     },
     {
       "id": 210,
@@ -4092,7 +4092,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 1,
-      "positionRank": 44
+      "positionRank": 43
     },
     {
       "id": 579,
@@ -4136,7 +4136,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 43
+      "positionRank": 42
     },
     {
       "id": 455,
@@ -4202,7 +4202,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 1,
-      "positionRank": 46
+      "positionRank": 45
     },
     {
       "id": 432,
@@ -14955,13 +14955,13 @@
     "chanceOfPlaying": 100,
     "news": null,
     "newsAdded": "2026-10-19T13:00:10.543876Z",
-    "points": 96,
-    "ppg": 6.4,
-    "goals": 12,
+    "points": 103,
+    "ppg": 6.9,
+    "goals": 13,
     "assists": 0,
     "cleanSheets": 4,
-    "bonus": 19,
+    "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-12T18:38:30.394Z"
+  "generatedAt": "2026-12-12T18:46:24.595Z"
 }
