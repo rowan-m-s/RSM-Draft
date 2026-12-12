@@ -2639,24 +2639,24 @@
       "confirmExpectedUtc": "2026-12-15T20:00:00.000Z",
       "revealFromUtc": "2026-12-15T00:10:00.000Z",
       "scores": {
-        "rushy": 20,
-        "kellett": 27,
+        "rushy": 28,
+        "kellett": 26,
         "wallis": 14,
-        "jls": 9,
+        "jls": 7,
         "paddy": 20,
         "bennett": 10,
-        "wood": 6,
+        "wood": 4,
         "rowan": 7,
         "jason": 38,
-        "dj": 7,
+        "dj": 6,
         "ollie": 15
       },
       "kochKeys": [],
       "charged": 0,
       "topPerformerByManager": {
         "rushy": {
-          "playerName": "Van den Berg",
-          "points": 8,
+          "playerName": "Rogers",
+          "points": 10,
           "managerKey": "rushy"
         },
         "kellett": {
@@ -2671,7 +2671,7 @@
         },
         "jls": {
           "playerName": "Doku",
-          "points": 7,
+          "points": 6,
           "managerKey": "jls"
         },
         "paddy": {
@@ -2686,7 +2686,7 @@
         },
         "wood": {
           "playerName": "Donnarumma",
-          "points": 2,
+          "points": 1,
           "managerKey": "wood"
         },
         "rowan": {
@@ -2700,7 +2700,7 @@
           "managerKey": "jason"
         },
         "dj": {
-          "playerName": "Guéhi",
+          "playerName": "Enciso",
           "points": 2,
           "managerKey": "dj"
         },
@@ -2712,10 +2712,10 @@
       },
       "scapegoatByManager": {
         "rushy": {
-          "playerName": "Rogers",
-          "points": 2,
+          "playerName": "Wirtz",
+          "points": 3,
           "managerKey": "rushy",
-          "element": 40
+          "element": 366
         },
         "kellett": {
           "playerName": "Osula",
@@ -2731,7 +2731,7 @@
         },
         "jls": {
           "playerName": "Khusanov",
-          "points": 2,
+          "points": 1,
           "managerKey": "jls",
           "element": 393
         },
@@ -2779,7 +2779,7 @@
         }
       },
       "kochGraphicByManager": {
-        "rushy": 244850,
+        "rushy": null,
         "kellett": null,
         "wallis": null,
         "jls": null,
@@ -3368,5 +3368,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-12T19:04:36.048Z"
+  "generatedAt": "2026-12-12T19:09:07.529Z"
 }
