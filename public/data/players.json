@@ -5060,7 +5060,7 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 0,
-      "positionRank": 93
+      "positionRank": 94
     },
     {
       "id": 595,
@@ -5085,6 +5085,28 @@
       "positionRank": 72
     },
     {
+      "id": 157,
+      "name": "Estêvão",
+      "position": "MID",
+      "club": "Chelsea",
+      "clubShort": "CHE",
+      "clubCode": 8,
+      "teamId": 6,
+      "photoCode": 624773,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 30,
+      "ppg": 2.5,
+      "goals": 2,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 5,
+      "positionRank": 93
+    },
+    {
       "id": 119,
       "name": "Costinha",
       "position": "DEF",
@@ -5105,28 +5127,6 @@
       "cleanSheets": 4,
       "bonus": 0,
       "positionRank": 73
-    },
-    {
-      "id": 157,
-      "name": "Estêvão",
-      "position": "MID",
-      "club": "Chelsea",
-      "clubShort": "CHE",
-      "clubCode": 8,
-      "teamId": 6,
-      "photoCode": 624773,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 29,
-      "ppg": 2.6,
-      "goals": 2,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 5,
-      "positionRank": 94
     },
     {
       "id": 232,
@@ -7282,7 +7282,29 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 112
+      "positionRank": 113
+    },
+    {
+      "id": 144,
+      "name": "Gusto",
+      "position": "DEF",
+      "club": "Chelsea",
+      "clubShort": "CHE",
+      "clubCode": 8,
+      "teamId": 6,
+      "photoCode": 482609,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-29T22:00:09.886054Z",
+      "points": 12,
+      "ppg": 1.1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 110
     },
     {
       "id": 186,
@@ -7370,7 +7392,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 111
+      "positionRank": 112
     },
     {
       "id": 461,
@@ -7436,7 +7458,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 110
+      "positionRank": 111
     },
     {
       "id": 84,
@@ -7458,7 +7480,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 113
+      "positionRank": 114
     },
     {
       "id": 501,
@@ -7547,28 +7569,6 @@
       "cleanSheets": 1,
       "bonus": 0,
       "positionRank": 164
-    },
-    {
-      "id": 144,
-      "name": "Gusto",
-      "position": "DEF",
-      "club": "Chelsea",
-      "clubShort": "CHE",
-      "clubCode": 8,
-      "teamId": 6,
-      "photoCode": 482609,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-29T22:00:09.886054Z",
-      "points": 11,
-      "ppg": 1.1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 114
     },
     {
       "id": 318,
@@ -14963,5 +14963,5 @@
     "bonus": 21,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-12T19:10:16.295Z"
+  "generatedAt": "2026-12-12T19:11:24.501Z"
 }
