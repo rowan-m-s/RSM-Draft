@@ -353,28 +353,6 @@
       "positionRank": 3
     },
     {
-      "id": 156,
-      "name": "Neto",
-      "position": "MID",
-      "club": "Chelsea",
-      "clubShort": "CHE",
-      "clubCode": 8,
-      "teamId": 6,
-      "photoCode": 247632,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 73,
-      "ppg": 4.9,
-      "goals": 3,
-      "assists": 6,
-      "cleanSheets": 3,
-      "bonus": 11,
-      "positionRank": 6
-    },
-    {
       "id": 249,
       "name": "Barry",
       "position": "FWD",
@@ -437,6 +415,28 @@
       "goals": 5,
       "assists": 1,
       "cleanSheets": 6,
+      "bonus": 10,
+      "positionRank": 6
+    },
+    {
+      "id": 156,
+      "name": "Neto",
+      "position": "MID",
+      "club": "Chelsea",
+      "clubShort": "CHE",
+      "clubCode": 8,
+      "teamId": 6,
+      "photoCode": 247632,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 72,
+      "ppg": 4.8,
+      "goals": 3,
+      "assists": 6,
+      "cleanSheets": 3,
       "bonus": 10,
       "positionRank": 7
     },
@@ -14963,5 +14963,5 @@
     "bonus": 20,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-12T19:19:22.694Z"
+  "generatedAt": "2026-12-12T19:23:53.418Z"
 }
