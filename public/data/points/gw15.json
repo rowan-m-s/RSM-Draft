@@ -1315,13 +1315,19 @@
         ]
       },
       "391": {
-        "total": 0,
+        "total": 3,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
             "value": 84,
             "points": 2
+          },
+          {
+            "stat": "assists",
+            "name": "Assists",
+            "value": 1,
+            "points": 3
           },
           {
             "stat": "goals_conceded",
@@ -1493,5 +1499,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-12T19:18:14.065Z"
+  "generatedAt": "2026-12-12T19:19:22.694Z"
 }
