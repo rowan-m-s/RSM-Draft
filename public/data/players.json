@@ -67,28 +67,6 @@
       "positionRank": 2
     },
     {
-      "id": 366,
-      "name": "Wirtz",
-      "position": "MID",
-      "club": "Liverpool",
-      "clubShort": "LIV",
-      "clubCode": 14,
-      "teamId": 14,
-      "photoCode": 494595,
-      "owner": "rushy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-25T17:00:09.888666Z",
-      "points": 83,
-      "ppg": 5.5,
-      "goals": 3,
-      "assists": 7,
-      "cleanSheets": 5,
-      "bonus": 14,
-      "positionRank": 1
-    },
-    {
       "id": 124,
       "name": "Groß",
       "position": "MID",
@@ -108,7 +86,7 @@
       "assists": 6,
       "cleanSheets": 9,
       "bonus": 11,
-      "positionRank": 2
+      "positionRank": 1
     },
     {
       "id": 4,
@@ -153,6 +131,28 @@
       "cleanSheets": 9,
       "bonus": 11,
       "positionRank": 1
+    },
+    {
+      "id": 366,
+      "name": "Wirtz",
+      "position": "MID",
+      "club": "Liverpool",
+      "clubShort": "LIV",
+      "clubCode": 14,
+      "teamId": 14,
+      "photoCode": 494595,
+      "owner": "rushy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-25T17:00:09.888666Z",
+      "points": 80,
+      "ppg": 5.3,
+      "goals": 3,
+      "assists": 7,
+      "cleanSheets": 5,
+      "bonus": 11,
+      "positionRank": 2
     },
     {
       "id": 68,
@@ -234,12 +234,12 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-09-27T10:30:09.051435Z",
-      "points": 76,
+      "points": 75,
       "ppg": 5.4,
       "goals": 7,
       "assists": 1,
       "cleanSheets": 6,
-      "bonus": 19,
+      "bonus": 18,
       "positionRank": 3
     },
     {
@@ -397,28 +397,6 @@
       "positionRank": 5
     },
     {
-      "id": 385,
-      "name": "Trafford",
-      "position": "GKP",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 432720,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 70,
-      "ppg": 4.7,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 14,
-      "positionRank": 3
-    },
-    {
       "id": 236,
       "name": "Dewsbury-Hall",
       "position": "MID",
@@ -505,6 +483,28 @@
       "cleanSheets": 3,
       "bonus": 7,
       "positionRank": 6
+    },
+    {
+      "id": 385,
+      "name": "Trafford",
+      "position": "GKP",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 432720,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 69,
+      "ppg": 4.6,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 13,
+      "positionRank": 3
     },
     {
       "id": 426,
@@ -6908,7 +6908,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 152
+      "positionRank": 151
     },
     {
       "id": 289,
@@ -6931,28 +6931,6 @@
       "cleanSheets": 3,
       "bonus": 0,
       "positionRank": 150
-    },
-    {
-      "id": 375,
-      "name": "Nyoni",
-      "position": "MID",
-      "club": "Liverpool",
-      "clubShort": "LIV",
-      "clubCode": 14,
-      "teamId": 14,
-      "photoCode": 591386,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 15,
-      "ppg": 1.2,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 3,
-      "positionRank": 151
     },
     {
       "id": 532,
@@ -7019,6 +6997,28 @@
       "cleanSheets": 1,
       "bonus": 1,
       "positionRank": 104
+    },
+    {
+      "id": 375,
+      "name": "Nyoni",
+      "position": "MID",
+      "club": "Liverpool",
+      "clubShort": "LIV",
+      "clubCode": 14,
+      "teamId": 14,
+      "photoCode": 591386,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 14,
+      "ppg": 1.1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 2,
+      "positionRank": 152
     },
     {
       "id": 498,
@@ -14963,5 +14963,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-12T15:30:05.032Z"
+  "generatedAt": "2026-12-12T15:31:13.389Z"
 }
