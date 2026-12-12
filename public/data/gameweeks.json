@@ -2639,16 +2639,16 @@
       "confirmExpectedUtc": "2026-12-15T20:00:00.000Z",
       "revealFromUtc": "2026-12-15T00:10:00.000Z",
       "scores": {
-        "rushy": 2,
-        "kellett": 0,
-        "wallis": 1,
+        "rushy": 3,
+        "kellett": 2,
+        "wallis": 2,
         "jls": 0,
-        "paddy": 3,
+        "paddy": 4,
         "bennett": 2,
         "wood": 0,
         "rowan": 2,
-        "jason": 3,
-        "dj": 1,
+        "jason": 4,
+        "dj": 2,
         "ollie": 3
       },
       "kochKeys": [],
@@ -2661,7 +2661,7 @@
         },
         "kellett": {
           "playerName": "Kelleher",
-          "points": 0,
+          "points": 1,
           "managerKey": "kellett"
         },
         "wallis": {
@@ -2717,7 +2717,12 @@
           "managerKey": "rushy",
           "element": 448
         },
-        "kellett": null,
+        "kellett": {
+          "playerName": "Kelleher",
+          "points": 1,
+          "managerKey": "kellett",
+          "element": 82
+        },
         "wallis": {
           "playerName": "Justin",
           "points": 1,
@@ -2726,10 +2731,10 @@
         },
         "jls": null,
         "paddy": {
-          "playerName": "Barnes",
+          "playerName": "Affengruber",
           "points": 1,
           "managerKey": "paddy",
-          "element": 453
+          "element": 640
         },
         "bennett": {
           "playerName": "Araujo",
@@ -3353,5 +3358,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-12T15:03:52.254Z"
+  "generatedAt": "2026-12-12T15:05:01.000Z"
 }
