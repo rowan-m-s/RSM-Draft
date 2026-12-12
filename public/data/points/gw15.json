@@ -1303,7 +1303,7 @@
         ]
       },
       "391": {
-        "total": 1,
+        "total": 0,
         "components": [
           {
             "stat": "minutes",
@@ -1315,6 +1315,12 @@
             "stat": "goals_conceded",
             "name": "Goals conceded",
             "value": 2,
+            "points": -1
+          },
+          {
+            "stat": "yellow_cards",
+            "name": "Yellow cards",
+            "value": 1,
             "points": -1
           }
         ]
@@ -1474,5 +1480,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-12T19:12:33.360Z"
+  "generatedAt": "2026-12-12T19:13:41.563Z"
 }
