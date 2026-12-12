@@ -1893,28 +1893,6 @@
       "positionRank": 12
     },
     {
-      "id": 173,
-      "name": "Thomas",
-      "position": "DEF",
-      "club": "Coventry City",
-      "clubShort": "COV",
-      "clubCode": 9,
-      "teamId": 7,
-      "photoCode": 461102,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-24T17:00:09.115906Z",
-      "points": 45,
-      "ppg": 3.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 3,
-      "positionRank": 36
-    },
-    {
       "id": 316,
       "name": "Emersonn",
       "position": "FWD",
@@ -2485,6 +2463,28 @@
       "cleanSheets": 4,
       "bonus": 4,
       "positionRank": 62
+    },
+    {
+      "id": 151,
+      "name": "Acheampong",
+      "position": "DEF",
+      "club": "Chelsea",
+      "clubShort": "CHE",
+      "clubCode": 8,
+      "teamId": 6,
+      "photoCode": 577016,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-08T15:00:09.230933Z",
+      "points": 36,
+      "ppg": 3,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 3,
+      "bonus": 3,
+      "positionRank": 53
     },
     {
       "id": 400,
@@ -3919,6 +3919,28 @@
       "positionRank": 40
     },
     {
+      "id": 173,
+      "name": "Thomas",
+      "position": "DEF",
+      "club": "Coventry City",
+      "clubShort": "COV",
+      "clubCode": 9,
+      "teamId": 7,
+      "photoCode": 461102,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-24T17:00:09.115906Z",
+      "points": 45,
+      "ppg": 3.8,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 3,
+      "bonus": 3,
+      "positionRank": 36
+    },
+    {
       "id": 105,
       "name": "Anthony",
       "position": "MID",
@@ -4445,28 +4467,6 @@
       "cleanSheets": 3,
       "bonus": 3,
       "positionRank": 65
-    },
-    {
-      "id": 151,
-      "name": "Acheampong",
-      "position": "DEF",
-      "club": "Chelsea",
-      "clubShort": "CHE",
-      "clubCode": 8,
-      "teamId": 6,
-      "photoCode": 577016,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-08T15:00:09.230933Z",
-      "points": 36,
-      "ppg": 3,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 3,
-      "bonus": 3,
-      "positionRank": 53
     },
     {
       "id": 204,
@@ -14963,5 +14963,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-12T11:46:48.642Z"
+  "generatedAt": "2026-12-12T13:32:29.979Z"
 }
