@@ -71,9 +71,9 @@
     {
       "key": "jason",
       "rank": 5,
-      "total": 608,
-      "gw": 26,
-      "month": 98,
+      "total": 613,
+      "gw": 31,
+      "month": 103,
       "kochCount": 2,
       "motmCount": 0,
       "forfeits": 10,
@@ -88,9 +88,9 @@
     {
       "key": "rushy",
       "rank": 6,
-      "total": 559,
-      "gw": 11,
-      "month": 79,
+      "total": 564,
+      "gw": 16,
+      "month": 84,
       "kochCount": 0,
       "motmCount": 0,
       "forfeits": 0,
@@ -105,9 +105,9 @@
     {
       "key": "wallis",
       "rank": 7,
-      "total": 537,
-      "gw": 7,
-      "month": 78,
+      "total": 538,
+      "gw": 8,
+      "month": 79,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -137,11 +137,28 @@
       }
     },
     {
-      "key": "dj",
+      "key": "kellett",
       "rank": 9,
-      "total": 528,
-      "gw": 3,
-      "month": 67,
+      "total": 530,
+      "gw": 14,
+      "month": 91,
+      "kochCount": 1,
+      "motmCount": 0,
+      "forfeits": 5,
+      "potsWon": 0,
+      "balance": -5,
+      "topPerformer": {
+        "playerName": "Haaland",
+        "points": 95,
+        "managerKey": "kellett"
+      }
+    },
+    {
+      "key": "dj",
+      "rank": 10,
+      "total": 529,
+      "gw": 4,
+      "month": 68,
       "kochCount": 2,
       "motmCount": 0,
       "forfeits": 10,
@@ -155,10 +172,10 @@
     },
     {
       "key": "ollie",
-      "rank": 10,
-      "total": 526,
-      "gw": 13,
-      "month": 56,
+      "rank": 11,
+      "total": 527,
+      "gw": 14,
+      "month": 57,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -168,23 +185,6 @@
         "playerName": "Raya",
         "points": 66,
         "managerKey": "ollie"
-      }
-    },
-    {
-      "key": "kellett",
-      "rank": 11,
-      "total": 522,
-      "gw": 6,
-      "month": 83,
-      "kochCount": 1,
-      "motmCount": 0,
-      "forfeits": 5,
-      "potsWon": 0,
-      "balance": -5,
-      "topPerformer": {
-        "playerName": "Haaland",
-        "points": 95,
-        "managerKey": "kellett"
       }
     }
   ],
@@ -205,7 +205,7 @@
     "displaced": "wood",
     "changed": false
   },
-  "generatedAt": "2026-12-12T16:21:19.100Z",
+  "generatedAt": "2026-12-12T16:23:35.923Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
