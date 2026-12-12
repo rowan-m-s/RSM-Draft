@@ -1183,7 +1183,7 @@
         ]
       },
       "156": {
-        "total": 5,
+        "total": 9,
         "components": [
           {
             "stat": "minutes",
@@ -1194,8 +1194,14 @@
           {
             "stat": "assists",
             "name": "Assists",
+            "value": 2,
+            "points": 6
+          },
+          {
+            "stat": "bonus",
+            "name": "Bonus",
             "value": 1,
-            "points": 3
+            "points": 1
           }
         ]
       },
@@ -1468,5 +1474,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-12T19:09:07.529Z"
+  "generatedAt": "2026-12-12T19:10:16.295Z"
 }
