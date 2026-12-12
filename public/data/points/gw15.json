@@ -453,7 +453,7 @@
           {
             "stat": "defensive_contribution",
             "name": "Defensive Contribution",
-            "value": 10,
+            "value": 11,
             "points": 2
           }
         ]
@@ -567,18 +567,12 @@
         ]
       },
       "449": {
-        "total": 2,
+        "total": 1,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
             "value": 45,
-            "points": 1
-          },
-          {
-            "stat": "bonus",
-            "name": "Bonus",
-            "value": 1,
             "points": 1
           }
         ]
@@ -970,5 +964,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-12T15:47:14.747Z"
+  "generatedAt": "2026-12-12T15:48:23.128Z"
 }
