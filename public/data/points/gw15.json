@@ -1086,7 +1086,7 @@
           {
             "stat": "saves",
             "name": "Saves",
-            "value": 3,
+            "value": 4,
             "points": 1
           }
         ]
@@ -1433,7 +1433,7 @@
         "components": []
       },
       "583": {
-        "total": 1,
+        "total": 0,
         "components": [
           {
             "stat": "minutes",
@@ -1445,6 +1445,12 @@
             "stat": "goals_conceded",
             "name": "Goals conceded",
             "value": 3,
+            "points": -1
+          },
+          {
+            "stat": "yellow_cards",
+            "name": "Yellow cards",
+            "value": 1,
             "points": -1
           }
         ]
@@ -1505,5 +1511,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-12T19:27:15.161Z"
+  "generatedAt": "2026-12-12T19:29:30.088Z"
 }
