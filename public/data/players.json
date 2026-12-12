@@ -2154,7 +2154,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 44
+      "positionRank": 42
     },
     {
       "id": 640,
@@ -2198,7 +2198,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 45
+      "positionRank": 43
     },
     {
       "id": 67,
@@ -2902,7 +2902,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 3,
-      "positionRank": 90
+      "positionRank": 91
     },
     {
       "id": 28,
@@ -3034,7 +3034,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 77
+      "positionRank": 76
     },
     {
       "id": 170,
@@ -3292,8 +3292,8 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 23,
-      "ppg": 2.1,
+      "points": 22,
+      "ppg": 2,
       "goals": 0,
       "assists": 0,
       "cleanSheets": 0,
@@ -3474,7 +3474,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 1,
-      "positionRank": 34
+      "positionRank": 35
     },
     {
       "id": 25,
@@ -3496,7 +3496,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 35
+      "positionRank": 36
     },
     {
       "id": 582,
@@ -3518,7 +3518,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 2,
-      "positionRank": 36
+      "positionRank": 37
     },
     {
       "id": 78,
@@ -4139,28 +4139,6 @@
       "positionRank": 50
     },
     {
-      "id": 305,
-      "name": "Davis",
-      "position": "DEF",
-      "club": "Ipswich Town",
-      "clubShort": "IPS",
-      "clubCode": 40,
-      "teamId": 12,
-      "photoCode": 455084,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-21T17:00:05.582448Z",
-      "points": 41,
-      "ppg": 2.7,
-      "goals": 3,
-      "assists": 2,
-      "cleanSheets": 0,
-      "bonus": 1,
-      "positionRank": 43
-    },
-    {
       "id": 556,
       "name": "M.Sangaré",
       "position": "MID",
@@ -4227,26 +4205,26 @@
       "positionRank": 52
     },
     {
-      "id": 304,
-      "name": "O'Shea",
+      "id": 305,
+      "name": "Davis",
       "position": "DEF",
       "club": "Ipswich Town",
       "clubShort": "IPS",
       "clubCode": 40,
       "teamId": 12,
-      "photoCode": 216616,
+      "photoCode": 455084,
       "owner": null,
       "status": "a",
-      "chanceOfPlaying": null,
+      "chanceOfPlaying": 100,
       "news": null,
-      "newsAdded": null,
-      "points": 41,
+      "newsAdded": "2026-11-21T17:00:05.582448Z",
+      "points": 40,
       "ppg": 2.7,
-      "goals": 1,
-      "assists": 0,
+      "goals": 3,
+      "assists": 2,
       "cleanSheets": 0,
-      "bonus": 3,
-      "positionRank": 42
+      "bonus": 1,
+      "positionRank": 45
     },
     {
       "id": 539,
@@ -4269,6 +4247,28 @@
       "cleanSheets": 4,
       "bonus": 1,
       "positionRank": 48
+    },
+    {
+      "id": 304,
+      "name": "O'Shea",
+      "position": "DEF",
+      "club": "Ipswich Town",
+      "clubShort": "IPS",
+      "clubCode": 40,
+      "teamId": 12,
+      "photoCode": 216616,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 40,
+      "ppg": 2.7,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 3,
+      "positionRank": 44
     },
     {
       "id": 536,
@@ -4513,28 +4513,6 @@
       "positionRank": 56
     },
     {
-      "id": 592,
-      "name": "Ouattara",
-      "position": "DEF",
-      "club": "Ipswich Town",
-      "clubShort": "IPS",
-      "clubCode": 40,
-      "teamId": 12,
-      "photoCode": 572584,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 36,
-      "ppg": 2.4,
-      "goals": 1,
-      "assists": 3,
-      "cleanSheets": 0,
-      "bonus": 2,
-      "positionRank": 57
-    },
-    {
       "id": 202,
       "name": "Richards",
       "position": "DEF",
@@ -4643,6 +4621,28 @@
       "cleanSheets": 2,
       "bonus": 1,
       "positionRank": 58
+    },
+    {
+      "id": 592,
+      "name": "Ouattara",
+      "position": "DEF",
+      "club": "Ipswich Town",
+      "clubShort": "IPS",
+      "clubCode": 40,
+      "teamId": 12,
+      "photoCode": 572584,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 35,
+      "ppg": 2.3,
+      "goals": 1,
+      "assists": 3,
+      "cleanSheets": 0,
+      "bonus": 2,
+      "positionRank": 57
     },
     {
       "id": 280,
@@ -4865,6 +4865,28 @@
       "positionRank": 85
     },
     {
+      "id": 457,
+      "name": "J.Murphy",
+      "position": "MID",
+      "club": "Newcastle",
+      "clubShort": "NEW",
+      "clubCode": 4,
+      "teamId": 17,
+      "photoCode": 114243,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 32,
+      "ppg": 2.3,
+      "goals": 1,
+      "assists": 3,
+      "cleanSheets": 1,
+      "bonus": 3,
+      "positionRank": 87
+    },
+    {
       "id": 339,
       "name": "Longstaff",
       "position": "MID",
@@ -4906,7 +4928,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 87
+      "positionRank": 88
     },
     {
       "id": 176,
@@ -4950,7 +4972,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 88
+      "positionRank": 89
     },
     {
       "id": 175,
@@ -4994,7 +5016,7 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 0,
-      "positionRank": 91
+      "positionRank": 92
     },
     {
       "id": 96,
@@ -5016,7 +5038,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 3,
-      "positionRank": 89
+      "positionRank": 90
     },
     {
       "id": 595,
@@ -5082,28 +5104,6 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 5,
-      "positionRank": 92
-    },
-    {
-      "id": 457,
-      "name": "J.Murphy",
-      "position": "MID",
-      "club": "Newcastle",
-      "clubShort": "NEW",
-      "clubCode": 4,
-      "teamId": 17,
-      "photoCode": 114243,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 29,
-      "ppg": 2.1,
-      "goals": 1,
-      "assists": 2,
-      "cleanSheets": 1,
-      "bonus": 3,
       "positionRank": 93
     },
     {
@@ -5214,28 +5214,6 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 76
-    },
-    {
-      "id": 259,
-      "name": "Diop",
-      "position": "DEF",
-      "club": "Ipswich Town",
-      "clubShort": "IPS",
-      "clubCode": 40,
-      "teamId": 12,
-      "photoCode": 219924,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 27,
-      "ppg": 1.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
       "positionRank": 75
     },
     {
@@ -5281,6 +5259,28 @@
       "cleanSheets": 3,
       "bonus": 2,
       "positionRank": 96
+    },
+    {
+      "id": 259,
+      "name": "Diop",
+      "position": "DEF",
+      "club": "Ipswich Town",
+      "clubShort": "IPS",
+      "clubCode": 40,
+      "teamId": 12,
+      "photoCode": 219924,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 26,
+      "ppg": 1.7,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 77
     },
     {
       "id": 415,
@@ -6449,6 +6449,28 @@
       "positionRank": 99
     },
     {
+      "id": 649,
+      "name": "Fernandez-Pardo",
+      "position": "FWD",
+      "club": "Newcastle",
+      "clubShort": "NEW",
+      "clubCode": 4,
+      "teamId": 17,
+      "photoCode": 613221,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-29T14:30:06.094566Z",
+      "points": 18,
+      "ppg": 2.3,
+      "goals": 2,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 34
+    },
+    {
       "id": 33,
       "name": "Mings",
       "position": "DEF",
@@ -6933,28 +6955,6 @@
       "positionRank": 106
     },
     {
-      "id": 649,
-      "name": "Fernandez-Pardo",
-      "position": "FWD",
-      "club": "Newcastle",
-      "clubShort": "NEW",
-      "clubCode": 4,
-      "teamId": 17,
-      "photoCode": 613221,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-29T14:30:06.094566Z",
-      "points": 14,
-      "ppg": 1.8,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 38
-    },
-    {
       "id": 585,
       "name": "Herrington",
       "position": "DEF",
@@ -7084,7 +7084,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 37
+      "positionRank": 38
     },
     {
       "id": 320,
@@ -8162,7 +8162,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 130
+      "positionRank": 129
     },
     {
       "id": 74,
@@ -8206,7 +8206,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 129
+      "positionRank": 128
     },
     {
       "id": 543,
@@ -8229,28 +8229,6 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 181
-    },
-    {
-      "id": 306,
-      "name": "Greaves",
-      "position": "DEF",
-      "club": "Ipswich Town",
-      "clubShort": "IPS",
-      "clubCode": 40,
-      "teamId": 12,
-      "photoCode": 449429,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 7,
-      "ppg": 0.9,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 128
     },
     {
       "id": 42,
@@ -8404,7 +8382,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 131
+      "positionRank": 130
     },
     {
       "id": 650,
@@ -8471,6 +8449,28 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 133
+    },
+    {
+      "id": 306,
+      "name": "Greaves",
+      "position": "DEF",
+      "club": "Ipswich Town",
+      "clubShort": "IPS",
+      "clubCode": 40,
+      "teamId": 12,
+      "photoCode": 449429,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 6,
+      "ppg": 0.8,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 131
     },
     {
       "id": 343,
@@ -14963,5 +14963,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-12T15:08:25.090Z"
+  "generatedAt": "2026-12-12T15:09:33.813Z"
 }
