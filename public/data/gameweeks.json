@@ -2616,21 +2616,21 @@
       "tradesUtc": "2026-12-10T13:30:00Z",
       "month": "2026-12",
       "finished": false,
-      "started": false,
-      "scoresProvisional": false,
+      "started": true,
+      "scoresProvisional": true,
       "kochReady": false,
       "yetByManager": {
-        "rushy": 11,
-        "kellett": 11,
-        "wallis": 11,
-        "jls": 11,
-        "paddy": 11,
-        "bennett": 11,
+        "rushy": 8,
+        "kellett": 8,
+        "wallis": 9,
+        "jls": 9,
+        "paddy": 7,
+        "bennett": 9,
         "wood": 11,
-        "rowan": 11,
-        "jason": 11,
-        "dj": 11,
-        "ollie": 11
+        "rowan": 8,
+        "jason": 5,
+        "dj": 8,
+        "ollie": 8
       },
       "fixturesRemaining": true,
       "dataChecked": false,
@@ -2638,13 +2638,25 @@
       "confirmed": false,
       "confirmExpectedUtc": "2026-12-15T20:00:00.000Z",
       "revealFromUtc": "2026-12-15T00:10:00.000Z",
-      "scores": {},
+      "scores": {
+        "rushy": 2,
+        "kellett": 0,
+        "wallis": 1,
+        "jls": 0,
+        "paddy": 3,
+        "bennett": 2,
+        "wood": 0,
+        "rowan": 2,
+        "jason": 3,
+        "dj": 1,
+        "ollie": 3
+      },
       "kochKeys": [],
       "charged": 0,
       "topPerformerByManager": {
         "rushy": {
-          "playerName": "Tzolakis",
-          "points": 0,
+          "playerName": "Burn",
+          "points": 1,
           "managerKey": "rushy"
         },
         "kellett": {
@@ -2653,8 +2665,8 @@
           "managerKey": "kellett"
         },
         "wallis": {
-          "playerName": "Lammens",
-          "points": 0,
+          "playerName": "Justin",
+          "points": 1,
           "managerKey": "wallis"
         },
         "jls": {
@@ -2663,13 +2675,13 @@
           "managerKey": "jls"
         },
         "paddy": {
-          "playerName": "Roefs",
-          "points": 0,
+          "playerName": "Muharemović",
+          "points": 1,
           "managerKey": "paddy"
         },
         "bennett": {
-          "playerName": "Kinsky",
-          "points": 0,
+          "playerName": "Araujo",
+          "points": 1,
           "managerKey": "bennett"
         },
         "wood": {
@@ -2678,38 +2690,78 @@
           "managerKey": "wood"
         },
         "rowan": {
-          "playerName": "Pickford",
-          "points": 0,
+          "playerName": "Szoboszlai",
+          "points": 1,
           "managerKey": "rowan"
         },
         "jason": {
           "playerName": "Trafford",
-          "points": 0,
+          "points": 1,
           "managerKey": "jason"
         },
         "dj": {
-          "playerName": "Suzuki",
-          "points": 0,
+          "playerName": "Enciso",
+          "points": 1,
           "managerKey": "dj"
         },
         "ollie": {
-          "playerName": "Raya",
-          "points": 0,
+          "playerName": "Jacquet",
+          "points": 1,
           "managerKey": "ollie"
         }
       },
       "scapegoatByManager": {
-        "rushy": null,
+        "rushy": {
+          "playerName": "Burn",
+          "points": 1,
+          "managerKey": "rushy",
+          "element": 448
+        },
         "kellett": null,
-        "wallis": null,
+        "wallis": {
+          "playerName": "Justin",
+          "points": 1,
+          "managerKey": "wallis",
+          "element": 332
+        },
         "jls": null,
-        "paddy": null,
-        "bennett": null,
+        "paddy": {
+          "playerName": "Barnes",
+          "points": 1,
+          "managerKey": "paddy",
+          "element": 453
+        },
+        "bennett": {
+          "playerName": "Araujo",
+          "points": 1,
+          "managerKey": "bennett",
+          "element": 580
+        },
         "wood": null,
-        "rowan": null,
-        "jason": null,
-        "dj": null,
-        "ollie": null
+        "rowan": {
+          "playerName": "Gakpo",
+          "points": 1,
+          "managerKey": "rowan",
+          "element": 367
+        },
+        "jason": {
+          "playerName": "Hall",
+          "points": 1,
+          "managerKey": "jason",
+          "element": 449
+        },
+        "dj": {
+          "playerName": "Enciso",
+          "points": 1,
+          "managerKey": "dj",
+          "element": 591
+        },
+        "ollie": {
+          "playerName": "Emersonn",
+          "points": 1,
+          "managerKey": "ollie",
+          "element": 316
+        }
       },
       "kochGraphicByManager": {
         "rushy": null,
@@ -2720,7 +2772,7 @@
         "bennett": null,
         "wood": null,
         "rowan": null,
-        "jason": null,
+        "jason": 487838,
         "dj": null,
         "ollie": null
       }
@@ -3301,5 +3353,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-12T13:32:29.979Z"
+  "generatedAt": "2026-12-12T15:03:52.254Z"
 }
