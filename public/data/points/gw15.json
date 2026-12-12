@@ -1086,7 +1086,7 @@
           {
             "stat": "saves",
             "name": "Saves",
-            "value": 5,
+            "value": 4,
             "points": 1
           }
         ]
@@ -1150,7 +1150,7 @@
         ]
       },
       "151": {
-        "total": 1,
+        "total": 3,
         "components": [
           {
             "stat": "minutes",
@@ -1163,11 +1163,17 @@
             "name": "Goals conceded",
             "value": 3,
             "points": -1
+          },
+          {
+            "stat": "defensive_contribution",
+            "name": "Defensive Contribution",
+            "value": 10,
+            "points": 2
           }
         ]
       },
       "154": {
-        "total": 7,
+        "total": 8,
         "components": [
           {
             "stat": "minutes",
@@ -1180,6 +1186,12 @@
             "name": "Goals scored",
             "value": 1,
             "points": 5
+          },
+          {
+            "stat": "bonus",
+            "name": "Bonus",
+            "value": 1,
+            "points": 1
           }
         ]
       },
@@ -1511,5 +1523,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-12T19:31:45.347Z"
+  "generatedAt": "2026-12-12T19:32:53.787Z"
 }
