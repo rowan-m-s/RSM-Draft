@@ -80,8 +80,8 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-11-29T15:30:06.190202Z",
-      "points": 91,
-      "ppg": 6.1,
+      "points": 93,
+      "ppg": 6.2,
       "goals": 1,
       "assists": 2,
       "cleanSheets": 10,
@@ -837,6 +837,28 @@
       "positionRank": 15
     },
     {
+      "id": 555,
+      "name": "Silva",
+      "position": "DEF",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 483067,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 65,
+      "ppg": 4.3,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 4,
+      "positionRank": 13
+    },
+    {
       "id": 350,
       "name": "A.Becker",
       "position": "GKP",
@@ -901,28 +923,6 @@
       "cleanSheets": 7,
       "bonus": 9,
       "positionRank": 16
-    },
-    {
-      "id": 555,
-      "name": "Silva",
-      "position": "DEF",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 483067,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 63,
-      "ppg": 4.2,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 4,
-      "positionRank": 14
     },
     {
       "id": 428,
@@ -3652,7 +3652,7 @@
       "assists": 0,
       "cleanSheets": 6,
       "bonus": 2,
-      "positionRank": 13
+      "positionRank": 14
     },
     {
       "id": 114,
@@ -15029,5 +15029,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-13T15:24:23.826Z"
+  "generatedAt": "2026-12-13T15:27:47.859Z"
 }
