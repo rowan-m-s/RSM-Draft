@@ -995,19 +995,13 @@
     },
     "144": {
       "198": {
-        "total": 10,
+        "total": 5,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 79,
+            "value": 81,
             "points": 2
-          },
-          {
-            "stat": "clean_sheets",
-            "name": "Clean sheets",
-            "value": 1,
-            "points": 4
           },
           {
             "stat": "saves",
@@ -1018,25 +1012,19 @@
           {
             "stat": "bonus",
             "name": "Bonus",
-            "value": 2,
-            "points": 2
+            "value": 1,
+            "points": 1
           }
         ]
       },
       "211": {
-        "total": 4,
+        "total": 3,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 79,
+            "value": 81,
             "points": 2
-          },
-          {
-            "stat": "clean_sheets",
-            "name": "Clean sheets",
-            "value": 1,
-            "points": 1
           },
           {
             "stat": "yellow_cards",
@@ -1062,7 +1050,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 79,
+            "value": 81,
             "points": 2
           },
           {
@@ -1085,7 +1073,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 79,
+            "value": 81,
             "points": 2
           },
           {
@@ -1102,19 +1090,25 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 79,
+            "value": 81,
             "points": 2
           }
         ]
       },
       "427": {
-        "total": 1,
+        "total": 6,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 79,
+            "value": 81,
             "points": 2
+          },
+          {
+            "stat": "goals_scored",
+            "name": "Goals scored",
+            "value": 1,
+            "points": 5
           },
           {
             "stat": "yellow_cards",
@@ -2528,5 +2522,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-13T20:37:21.065Z"
+  "generatedAt": "2026-12-13T20:39:35.894Z"
 }
