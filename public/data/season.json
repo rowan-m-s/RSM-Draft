@@ -52,6 +52,23 @@
       }
     },
     {
+      "key": "rowan",
+      "rank": 4,
+      "total": 633,
+      "gw": 15,
+      "month": 102,
+      "kochCount": 2,
+      "motmCount": 1,
+      "forfeits": 10,
+      "potsWon": 15,
+      "balance": 5,
+      "topPerformer": {
+        "playerName": "Van Hecke",
+        "points": 72,
+        "managerKey": "rowan"
+      }
+    },
+    {
       "key": "jason",
       "rank": 4,
       "total": 633,
@@ -66,23 +83,6 @@
         "playerName": "Cunha",
         "points": 62,
         "managerKey": "jason"
-      }
-    },
-    {
-      "key": "rowan",
-      "rank": 5,
-      "total": 632,
-      "gw": 14,
-      "month": 101,
-      "kochCount": 2,
-      "motmCount": 1,
-      "forfeits": 10,
-      "potsWon": 15,
-      "balance": 5,
-      "topPerformer": {
-        "playerName": "Van Hecke",
-        "points": 72,
-        "managerKey": "rowan"
       }
     },
     {
@@ -105,9 +105,9 @@
     {
       "key": "wallis",
       "rank": 7,
-      "total": 553,
-      "gw": 23,
-      "month": 94,
+      "total": 552,
+      "gw": 22,
+      "month": 93,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -156,9 +156,9 @@
     {
       "key": "ollie",
       "rank": 10,
-      "total": 536,
-      "gw": 23,
-      "month": 66,
+      "total": 539,
+      "gw": 26,
+      "month": 69,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -205,7 +205,7 @@
     "displaced": "wood",
     "changed": false
   },
-  "generatedAt": "2026-12-13T14:48:50.256Z",
+  "generatedAt": "2026-12-13T14:49:59.353Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
