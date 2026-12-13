@@ -441,6 +441,28 @@
       "positionRank": 3
     },
     {
+      "id": 166,
+      "name": "N.Jackson",
+      "position": "FWD",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 517052,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 73,
+      "ppg": 5.2,
+      "goals": 8,
+      "assists": 1,
+      "cleanSheets": 3,
+      "bonus": 15,
+      "positionRank": 5
+    },
+    {
       "id": 346,
       "name": "Calvert-Lewin",
       "position": "FWD",
@@ -460,7 +482,7 @@
       "assists": 2,
       "cleanSheets": 7,
       "bonus": 11,
-      "positionRank": 5
+      "positionRank": 6
     },
     {
       "id": 112,
@@ -639,28 +661,6 @@
       "positionRank": 7
     },
     {
-      "id": 166,
-      "name": "N.Jackson",
-      "position": "FWD",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 517052,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 69,
-      "ppg": 4.9,
-      "goals": 7,
-      "assists": 1,
-      "cleanSheets": 3,
-      "bonus": 15,
-      "positionRank": 6
-    },
-    {
       "id": 426,
       "name": "B.Fernandes",
       "position": "MID",
@@ -815,6 +815,28 @@
       "positionRank": 11
     },
     {
+      "id": 53,
+      "name": "Manzambi",
+      "position": "MID",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 614071,
+      "owner": "rushy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-12T13:00:05.872260Z",
+      "points": 66,
+      "ppg": 5.5,
+      "goals": 3,
+      "assists": 5,
+      "cleanSheets": 2,
+      "bonus": 11,
+      "positionRank": 15
+    },
+    {
       "id": 8,
       "name": "Calafiori",
       "position": "DEF",
@@ -856,7 +878,7 @@
       "assists": 5,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 15
+      "positionRank": 16
     },
     {
       "id": 555,
@@ -925,28 +947,6 @@
       "positionRank": 15
     },
     {
-      "id": 53,
-      "name": "Manzambi",
-      "position": "MID",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 614071,
-      "owner": "rushy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-12T13:00:05.872260Z",
-      "points": 63,
-      "ppg": 5.3,
-      "goals": 3,
-      "assists": 4,
-      "cleanSheets": 2,
-      "bonus": 11,
-      "positionRank": 17
-    },
-    {
       "id": 13,
       "name": "Rice",
       "position": "MID",
@@ -966,7 +966,7 @@
       "assists": 6,
       "cleanSheets": 7,
       "bonus": 9,
-      "positionRank": 16
+      "positionRank": 17
     },
     {
       "id": 428,
@@ -15029,5 +15029,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-13T17:40:11.851Z"
+  "generatedAt": "2026-12-13T17:43:34.411Z"
 }
