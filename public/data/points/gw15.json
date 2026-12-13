@@ -995,12 +995,12 @@
     },
     "144": {
       "198": {
-        "total": 8,
+        "total": 9,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 74,
+            "value": 75,
             "points": 2
           },
           {
@@ -1012,8 +1012,8 @@
           {
             "stat": "saves",
             "name": "Saves",
-            "value": 5,
-            "points": 1
+            "value": 6,
+            "points": 2
           },
           {
             "stat": "bonus",
@@ -1024,12 +1024,12 @@
         ]
       },
       "211": {
-        "total": 2,
+        "total": 4,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 74,
+            "value": 75,
             "points": 2
           },
           {
@@ -1043,6 +1043,12 @@
             "name": "Yellow cards",
             "value": 1,
             "points": -1
+          },
+          {
+            "stat": "defensive_contribution",
+            "name": "Defensive Contribution",
+            "value": 12,
+            "points": 2
           }
         ]
       },
@@ -1056,7 +1062,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 74,
+            "value": 75,
             "points": 2
           },
           {
@@ -1079,7 +1085,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 74,
+            "value": 75,
             "points": 2
           },
           {
@@ -1096,7 +1102,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 74,
+            "value": 75,
             "points": 2
           }
         ]
@@ -1107,7 +1113,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 74,
+            "value": 75,
             "points": 2
           },
           {
@@ -2522,5 +2528,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-13T20:32:50.398Z"
+  "generatedAt": "2026-12-13T20:33:58.384Z"
 }
