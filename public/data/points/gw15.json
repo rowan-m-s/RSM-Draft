@@ -1000,7 +1000,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 26,
+            "value": 27,
             "points": 1
           },
           {
@@ -1017,7 +1017,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 26,
+            "value": 27,
             "points": 1
           },
           {
@@ -1038,18 +1038,35 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 26,
+            "value": 27,
             "points": 1
           }
         ]
       },
       "412": {
+        "total": 4,
+        "components": [
+          {
+            "stat": "minutes",
+            "name": "Minutes played",
+            "value": 27,
+            "points": 1
+          },
+          {
+            "stat": "bonus",
+            "name": "Bonus",
+            "value": 3,
+            "points": 3
+          }
+        ]
+      },
+      "426": {
         "total": 2,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 26,
+            "value": 27,
             "points": 1
           },
           {
@@ -1060,30 +1077,13 @@
           }
         ]
       },
-      "426": {
-        "total": 3,
-        "components": [
-          {
-            "stat": "minutes",
-            "name": "Minutes played",
-            "value": 26,
-            "points": 1
-          },
-          {
-            "stat": "bonus",
-            "name": "Bonus",
-            "value": 2,
-            "points": 2
-          }
-        ]
-      },
       "427": {
         "total": 1,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 26,
+            "value": 27,
             "points": 1
           }
         ]
@@ -1102,7 +1102,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 26,
+            "value": 27,
             "points": 1
           }
         ]
@@ -2492,5 +2492,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-13T19:28:12.262Z"
+  "generatedAt": "2026-12-13T19:29:20.315Z"
 }
