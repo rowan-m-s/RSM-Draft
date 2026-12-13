@@ -243,6 +243,28 @@
       "positionRank": 4
     },
     {
+      "id": 60,
+      "name": "Hill",
+      "position": "DEF",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 463981,
+      "owner": "jls",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 77,
+      "ppg": 5.1,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 5,
+      "bonus": 8,
+      "positionRank": 5
+    },
+    {
       "id": 385,
       "name": "Trafford",
       "position": "GKP",
@@ -284,7 +306,7 @@
       "assists": 1,
       "cleanSheets": 8,
       "bonus": 7,
-      "positionRank": 5
+      "positionRank": 6
     },
     {
       "id": 379,
@@ -416,7 +438,7 @@
       "assists": 0,
       "cleanSheets": 6,
       "bonus": 7,
-      "positionRank": 6
+      "positionRank": 7
     },
     {
       "id": 449,
@@ -438,7 +460,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 9,
-      "positionRank": 7
+      "positionRank": 8
     },
     {
       "id": 86,
@@ -504,28 +526,6 @@
       "assists": 2,
       "cleanSheets": 4,
       "bonus": 13,
-      "positionRank": 8
-    },
-    {
-      "id": 60,
-      "name": "Hill",
-      "position": "DEF",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 463981,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 70,
-      "ppg": 4.7,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 5,
-      "bonus": 7,
       "positionRank": 8
     },
     {
@@ -1057,28 +1057,6 @@
       "positionRank": 19
     },
     {
-      "id": 26,
-      "name": "Havertz",
-      "position": "FWD",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 219847,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-24T22:00:09.120308Z",
-      "points": 59,
-      "ppg": 3.9,
-      "goals": 5,
-      "assists": 1,
-      "cleanSheets": 6,
-      "bonus": 10,
-      "positionRank": 8
-    },
-    {
       "id": 88,
       "name": "Kayode",
       "position": "DEF",
@@ -1121,6 +1099,28 @@
       "cleanSheets": 6,
       "bonus": 2,
       "positionRank": 7
+    },
+    {
+      "id": 26,
+      "name": "Havertz",
+      "position": "FWD",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 219847,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-24T22:00:09.120308Z",
+      "points": 58,
+      "ppg": 3.9,
+      "goals": 5,
+      "assists": 1,
+      "cleanSheets": 6,
+      "bonus": 9,
+      "positionRank": 8
     },
     {
       "id": 399,
@@ -1475,6 +1475,28 @@
       "positionRank": 9
     },
     {
+      "id": 70,
+      "name": "Kluivert",
+      "position": "MID",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 222683,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-29T16:30:05.093527Z",
+      "points": 52,
+      "ppg": 4.3,
+      "goals": 3,
+      "assists": 3,
+      "cleanSheets": 6,
+      "bonus": 5,
+      "positionRank": 31
+    },
+    {
       "id": 138,
       "name": "Kostoulas",
       "position": "FWD",
@@ -1516,7 +1538,7 @@
       "assists": 3,
       "cleanSheets": 0,
       "bonus": 6,
-      "positionRank": 31
+      "positionRank": 32
     },
     {
       "id": 533,
@@ -1582,7 +1604,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 5,
-      "positionRank": 34
+      "positionRank": 35
     },
     {
       "id": 331,
@@ -1626,7 +1648,7 @@
       "assists": 2,
       "cleanSheets": 6,
       "bonus": 4,
-      "positionRank": 33
+      "positionRank": 34
     },
     {
       "id": 45,
@@ -1648,7 +1670,7 @@
       "assists": 4,
       "cleanSheets": 2,
       "bonus": 5,
-      "positionRank": 32
+      "positionRank": 33
     },
     {
       "id": 233,
@@ -1692,7 +1714,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 4,
-      "positionRank": 35
+      "positionRank": 36
     },
     {
       "id": 155,
@@ -1737,28 +1759,6 @@
       "cleanSheets": 6,
       "bonus": 3,
       "positionRank": 33
-    },
-    {
-      "id": 70,
-      "name": "Kluivert",
-      "position": "MID",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 222683,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-29T16:30:05.093527Z",
-      "points": 48,
-      "ppg": 4,
-      "goals": 3,
-      "assists": 2,
-      "cleanSheets": 6,
-      "bonus": 4,
-      "positionRank": 36
     },
     {
       "id": 445,
@@ -2949,28 +2949,6 @@
       "positionRank": 90
     },
     {
-      "id": 554,
-      "name": "Tzolis",
-      "position": "MID",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 439509,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-02T15:00:11.091226Z",
-      "points": 31,
-      "ppg": 2.8,
-      "goals": 0,
-      "assists": 3,
-      "cleanSheets": 4,
-      "bonus": 3,
-      "positionRank": 93
-    },
-    {
       "id": 387,
       "name": "O'Reilly",
       "position": "DEF",
@@ -3035,6 +3013,28 @@
       "cleanSheets": 3,
       "bonus": 3,
       "positionRank": 21
+    },
+    {
+      "id": 554,
+      "name": "Tzolis",
+      "position": "MID",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 439509,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-02T15:00:11.091226Z",
+      "points": 29,
+      "ppg": 2.6,
+      "goals": 0,
+      "assists": 3,
+      "cleanSheets": 4,
+      "bonus": 1,
+      "positionRank": 95
     },
     {
       "id": 170,
@@ -5060,7 +5060,7 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 0,
-      "positionRank": 95
+      "positionRank": 94
     },
     {
       "id": 595,
@@ -5104,7 +5104,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 5,
-      "positionRank": 94
+      "positionRank": 93
     },
     {
       "id": 119,
@@ -15029,5 +15029,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-13T14:33:02.204Z"
+  "generatedAt": "2026-12-13T14:34:10.085Z"
 }
