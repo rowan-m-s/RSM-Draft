@@ -707,7 +707,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 10,
+            "value": 14,
             "points": 1
           }
         ]
@@ -718,7 +718,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 10,
+            "value": 14,
             "points": 1
           }
         ]
@@ -728,13 +728,19 @@
         "components": []
       },
       "45": {
-        "total": 1,
+        "total": 4,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 10,
+            "value": 14,
             "points": 1
+          },
+          {
+            "stat": "assists",
+            "name": "Assists",
+            "value": 1,
+            "points": 3
           }
         ]
       },
@@ -744,7 +750,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 10,
+            "value": 14,
             "points": 1
           }
         ]
@@ -759,7 +765,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 10,
+            "value": 14,
             "points": 1
           }
         ]
@@ -770,7 +776,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 10,
+            "value": 14,
             "points": 1
           }
         ]
@@ -781,19 +787,25 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 10,
+            "value": 14,
             "points": 1
           }
         ]
       },
       "166": {
-        "total": 1,
+        "total": 5,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 10,
+            "value": 14,
             "points": 1
+          },
+          {
+            "stat": "goals_scored",
+            "name": "Goals scored",
+            "value": 1,
+            "points": 4
           }
         ]
       },
@@ -803,7 +815,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 10,
+            "value": 14,
             "points": 1
           }
         ]
@@ -814,7 +826,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 10,
+            "value": 14,
             "points": 1
           }
         ]
@@ -833,7 +845,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 10,
+            "value": 14,
             "points": 1
           }
         ]
@@ -2265,5 +2277,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-13T16:43:00.193Z"
+  "generatedAt": "2026-12-13T16:46:24.133Z"
 }

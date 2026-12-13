@@ -793,6 +793,28 @@
       "positionRank": 11
     },
     {
+      "id": 166,
+      "name": "N.Jackson",
+      "position": "FWD",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 517052,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 66,
+      "ppg": 4.7,
+      "goals": 7,
+      "assists": 1,
+      "cleanSheets": 3,
+      "bonus": 12,
+      "positionRank": 7
+    },
+    {
       "id": 8,
       "name": "Calafiori",
       "position": "DEF",
@@ -967,28 +989,6 @@
       "cleanSheets": 5,
       "bonus": 7,
       "positionRank": 16
-    },
-    {
-      "id": 166,
-      "name": "N.Jackson",
-      "position": "FWD",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 517052,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 62,
-      "ppg": 4.4,
-      "goals": 6,
-      "assists": 1,
-      "cleanSheets": 3,
-      "bonus": 12,
-      "positionRank": 7
     },
     {
       "id": 391,
@@ -1384,7 +1384,7 @@
       "assists": 4,
       "cleanSheets": 2,
       "bonus": 9,
-      "positionRank": 26
+      "positionRank": 27
     },
     {
       "id": 427,
@@ -1406,7 +1406,29 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 5,
-      "positionRank": 28
+      "positionRank": 29
+    },
+    {
+      "id": 45,
+      "name": "McGinn",
+      "position": "MID",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 122806,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 54,
+      "ppg": 3.6,
+      "goals": 2,
+      "assists": 5,
+      "cleanSheets": 2,
+      "bonus": 5,
+      "positionRank": 26
     },
     {
       "id": 388,
@@ -1494,7 +1516,7 @@
       "assists": 5,
       "cleanSheets": 3,
       "bonus": 1,
-      "positionRank": 29
+      "positionRank": 30
     },
     {
       "id": 566,
@@ -1561,28 +1583,6 @@
       "cleanSheets": 0,
       "bonus": 6,
       "positionRank": 32
-    },
-    {
-      "id": 45,
-      "name": "McGinn",
-      "position": "MID",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 122806,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 51,
-      "ppg": 3.4,
-      "goals": 2,
-      "assists": 4,
-      "cleanSheets": 2,
-      "bonus": 5,
-      "positionRank": 31
     },
     {
       "id": 542,
@@ -3718,7 +3718,7 @@
       "assists": 4,
       "cleanSheets": 5,
       "bonus": 5,
-      "positionRank": 27
+      "positionRank": 28
     },
     {
       "id": 481,
@@ -3740,7 +3740,7 @@
       "assists": 2,
       "cleanSheets": 4,
       "bonus": 6,
-      "positionRank": 30
+      "positionRank": 31
     },
     {
       "id": 114,
@@ -15029,5 +15029,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-13T16:40:44.469Z"
+  "generatedAt": "2026-12-13T16:46:24.133Z"
 }
