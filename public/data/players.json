@@ -3160,12 +3160,12 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-09-12T14:00:09.378740Z",
-      "points": 27,
-      "ppg": 2.7,
+      "points": 28,
+      "ppg": 2.8,
       "goals": 0,
       "assists": 0,
       "cleanSheets": 1,
-      "bonus": 1,
+      "bonus": 2,
       "positionRank": 19
     },
     {
@@ -3188,7 +3188,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 2,
-      "positionRank": 101
+      "positionRank": 100
     },
     {
       "id": 464,
@@ -5261,28 +5261,6 @@
       "positionRank": 77
     },
     {
-      "id": 636,
-      "name": "Osorio",
-      "position": "MID",
-      "club": "Crystal Palace",
-      "clubShort": "CRY",
-      "clubCode": 31,
-      "teamId": 8,
-      "photoCode": 533646,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 28,
-      "ppg": 3.5,
-      "goals": 0,
-      "assists": 5,
-      "cleanSheets": 2,
-      "bonus": 2,
-      "positionRank": 99
-    },
-    {
       "id": 415,
       "name": "Dorgu",
       "position": "MID",
@@ -5302,7 +5280,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 2,
-      "positionRank": 102
+      "positionRank": 101
     },
     {
       "id": 551,
@@ -5324,6 +5302,28 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
+      "positionRank": 102
+    },
+    {
+      "id": 636,
+      "name": "Osorio",
+      "position": "MID",
+      "club": "Crystal Palace",
+      "clubShort": "CRY",
+      "clubCode": 31,
+      "teamId": 8,
+      "photoCode": 533646,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 27,
+      "ppg": 3.4,
+      "goals": 0,
+      "assists": 5,
+      "cleanSheets": 2,
+      "bonus": 1,
       "positionRank": 103
     },
     {
@@ -5346,7 +5346,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 100
+      "positionRank": 99
     },
     {
       "id": 153,
@@ -15029,5 +15029,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-13T20:33:58.384Z"
+  "generatedAt": "2026-12-13T20:35:06.785Z"
 }
