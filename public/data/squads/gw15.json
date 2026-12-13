@@ -446,7 +446,7 @@
         "starter": true,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 6
+        "points": 5
       },
       {
         "element": 440,
@@ -1056,7 +1056,7 @@
         "starter": true,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 10
+        "points": 9
       },
       {
         "element": 553,
@@ -1252,7 +1252,7 @@
         "starter": true,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 6
+        "points": 8
       },
       {
         "element": 503,
@@ -2130,7 +2130,7 @@
       "photoCode": 503037,
       "status": "d",
       "chanceOfPlaying": 100,
-      "news": "Thigh injury - 75% chance of playing",
+      "news": "Hamstring injury - 50% chance of playing",
       "newsAdded": "2026-12-12T18:00:05.679898Z"
     },
     "183": {
@@ -2884,10 +2884,10 @@
       "clubShort": "NEW",
       "clubCode": 4,
       "photoCode": 449434,
-      "status": "a",
+      "status": "d",
       "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-14T20:00:09.505598Z"
+      "news": "Illness - 75% chance of playing",
+      "newsAdded": "2026-12-12T21:00:05.776843Z"
     },
     "460": {
       "name": "Willock",
@@ -2896,10 +2896,10 @@
       "clubShort": "NEW",
       "clubCode": 4,
       "photoCode": 200089,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null
+      "status": "d",
+      "chanceOfPlaying": 75,
+      "news": "Illness - 75% chance of playing",
+      "newsAdded": "2026-12-12T21:00:05.788155Z"
     },
     "464": {
       "name": "Wissa",
@@ -3334,5 +3334,5 @@
       "newsAdded": null
     }
   },
-  "generatedAt": "2026-12-12T19:44:14.149Z"
+  "generatedAt": "2026-12-13T07:14:56.928Z"
 }

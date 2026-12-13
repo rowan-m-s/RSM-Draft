@@ -613,7 +613,7 @@
         ]
       },
       "445": {
-        "total": 6,
+        "total": 8,
         "components": [
           {
             "stat": "minutes",
@@ -626,6 +626,12 @@
             "name": "Clean sheets",
             "value": 1,
             "points": 4
+          },
+          {
+            "stat": "defensive_contribution",
+            "name": "Defensive Contribution",
+            "value": 10,
+            "points": 2
           }
         ]
       },
@@ -653,7 +659,7 @@
           {
             "stat": "defensive_contribution",
             "name": "Defensive Contribution",
-            "value": 23,
+            "value": 24,
             "points": 2
           }
         ]
@@ -1167,7 +1173,7 @@
           {
             "stat": "defensive_contribution",
             "name": "Defensive Contribution",
-            "value": 11,
+            "value": 12,
             "points": 2
           }
         ]
@@ -1201,13 +1207,13 @@
           {
             "stat": "defensive_contribution",
             "name": "Defensive Contribution",
-            "value": 16,
+            "value": 15,
             "points": 2
           }
         ]
       },
       "156": {
-        "total": 10,
+        "total": 9,
         "components": [
           {
             "stat": "minutes",
@@ -1224,8 +1230,8 @@
           {
             "stat": "bonus",
             "name": "Bonus",
-            "value": 2,
-            "points": 2
+            "value": 1,
+            "points": 1
           }
         ]
       },
@@ -1395,7 +1401,7 @@
         ]
       },
       "400": {
-        "total": 6,
+        "total": 5,
         "components": [
           {
             "stat": "minutes",
@@ -1408,12 +1414,6 @@
             "name": "Assists",
             "value": 1,
             "points": 3
-          },
-          {
-            "stat": "bonus",
-            "name": "Bonus",
-            "value": 1,
-            "points": 1
           }
         ]
       },
@@ -1517,5 +1517,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-12T19:50:58.441Z"
+  "generatedAt": "2026-12-13T07:14:56.928Z"
 }
