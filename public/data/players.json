@@ -23,28 +23,6 @@
       "positionRank": 1
     },
     {
-      "id": 115,
-      "name": "De Cuyper",
-      "position": "DEF",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 465730,
-      "owner": "wood",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 91,
-      "ppg": 6.1,
-      "goals": 2,
-      "assists": 4,
-      "cleanSheets": 9,
-      "bonus": 10,
-      "positionRank": 1
-    },
-    {
       "id": 124,
       "name": "Groß",
       "position": "MID",
@@ -64,6 +42,28 @@
       "assists": 6,
       "cleanSheets": 9,
       "bonus": 14,
+      "positionRank": 1
+    },
+    {
+      "id": 115,
+      "name": "De Cuyper",
+      "position": "DEF",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 465730,
+      "owner": "wood",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 90,
+      "ppg": 6,
+      "goals": 2,
+      "assists": 4,
+      "cleanSheets": 9,
+      "bonus": 9,
       "positionRank": 1
     },
     {
@@ -2729,6 +2729,28 @@
       "positionRank": 63
     },
     {
+      "id": 552,
+      "name": "Brobbey",
+      "position": "FWD",
+      "club": "Sunderland",
+      "clubShort": "SUN",
+      "clubCode": 56,
+      "teamId": 20,
+      "photoCode": 441264,
+      "owner": "wood",
+      "status": "a",
+      "chanceOfPlaying": 75,
+      "news": null,
+      "newsAdded": "2026-11-10T11:30:10.818854Z",
+      "points": 33,
+      "ppg": 3.7,
+      "goals": 3,
+      "assists": 1,
+      "cleanSheets": 3,
+      "bonus": 3,
+      "positionRank": 20
+    },
+    {
       "id": 448,
       "name": "Burn",
       "position": "DEF",
@@ -2815,28 +2837,6 @@
       "cleanSheets": 4,
       "bonus": 2,
       "positionRank": 19
-    },
-    {
-      "id": 552,
-      "name": "Brobbey",
-      "position": "FWD",
-      "club": "Sunderland",
-      "clubShort": "SUN",
-      "clubCode": 56,
-      "teamId": 20,
-      "photoCode": 441264,
-      "owner": "wood",
-      "status": "a",
-      "chanceOfPlaying": 75,
-      "news": null,
-      "newsAdded": "2026-11-10T11:30:10.818854Z",
-      "points": 32,
-      "ppg": 4,
-      "goals": 3,
-      "assists": 1,
-      "cleanSheets": 3,
-      "bonus": 3,
-      "positionRank": 20
     },
     {
       "id": 393,
@@ -15029,5 +15029,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-13T15:05:06.212Z"
+  "generatedAt": "2026-12-13T15:06:14.782Z"
 }
