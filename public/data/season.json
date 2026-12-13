@@ -3,9 +3,9 @@
     {
       "key": "paddy",
       "rank": 1,
-      "total": 686,
-      "gw": 28,
-      "month": 129,
+      "total": 688,
+      "gw": 30,
+      "month": 131,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -20,9 +20,9 @@
     {
       "key": "wood",
       "rank": 2,
-      "total": 655,
-      "gw": 5,
-      "month": 85,
+      "total": 659,
+      "gw": 9,
+      "month": 89,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -30,16 +30,16 @@
       "balance": 25,
       "topPerformer": {
         "playerName": "De Cuyper",
-        "points": 89,
+        "points": 90,
         "managerKey": "wood"
       }
     },
     {
       "key": "bennett",
       "rank": 3,
-      "total": 645,
-      "gw": 10,
-      "month": 84,
+      "total": 649,
+      "gw": 14,
+      "month": 88,
       "kochCount": 0,
       "motmCount": 1,
       "forfeits": 0,
@@ -47,16 +47,16 @@
       "balance": 25,
       "topPerformer": {
         "playerName": "Tavernier",
-        "points": 79,
+        "points": 80,
         "managerKey": "bennett"
       }
     },
     {
       "key": "rowan",
       "rank": 4,
-      "total": 625,
-      "gw": 7,
-      "month": 94,
+      "total": 629,
+      "gw": 11,
+      "month": 98,
       "kochCount": 2,
       "motmCount": 1,
       "forfeits": 10,
@@ -71,9 +71,9 @@
     {
       "key": "jason",
       "rank": 5,
-      "total": 624,
-      "gw": 42,
-      "month": 114,
+      "total": 625,
+      "gw": 43,
+      "month": 115,
       "kochCount": 2,
       "motmCount": 0,
       "forfeits": 10,
@@ -105,9 +105,9 @@
     {
       "key": "wallis",
       "rank": 7,
-      "total": 544,
-      "gw": 14,
-      "month": 85,
+      "total": 547,
+      "gw": 17,
+      "month": 88,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -115,16 +115,16 @@
       "balance": -15,
       "topPerformer": {
         "playerName": "Gabriel",
-        "points": 80,
+        "points": 81,
         "managerKey": "wallis"
       }
     },
     {
       "key": "jls",
-      "rank": 8,
-      "total": 542,
-      "gw": 6,
-      "month": 79,
+      "rank": 7,
+      "total": 547,
+      "gw": 11,
+      "month": 84,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -139,9 +139,9 @@
     {
       "key": "kellett",
       "rank": 9,
-      "total": 540,
-      "gw": 24,
-      "month": 101,
+      "total": 542,
+      "gw": 26,
+      "month": 103,
       "kochCount": 1,
       "motmCount": 0,
       "forfeits": 5,
@@ -154,8 +154,25 @@
       }
     },
     {
-      "key": "dj",
+      "key": "ollie",
       "rank": 10,
+      "total": 532,
+      "gw": 19,
+      "month": 62,
+      "kochCount": 3,
+      "motmCount": 0,
+      "forfeits": 15,
+      "potsWon": 0,
+      "balance": -15,
+      "topPerformer": {
+        "playerName": "Raya",
+        "points": 67,
+        "managerKey": "ollie"
+      }
+    },
+    {
+      "key": "dj",
+      "rank": 11,
       "total": 531,
       "gw": 6,
       "month": 70,
@@ -169,23 +186,6 @@
         "points": 56,
         "managerKey": "dj"
       }
-    },
-    {
-      "key": "ollie",
-      "rank": 11,
-      "total": 530,
-      "gw": 17,
-      "month": 60,
-      "kochCount": 3,
-      "motmCount": 0,
-      "forfeits": 15,
-      "potsWon": 0,
-      "balance": -15,
-      "topPerformer": {
-        "playerName": "Jacquet",
-        "points": 67,
-        "managerKey": "ollie"
-      }
     }
   ],
   "latestSettledGameweek": 14,
@@ -195,7 +195,7 @@
     "keys": [
       "paddy"
     ],
-    "total": 686,
+    "total": 688,
     "since": 13,
     "sinceByKey": {
       "paddy": 13
@@ -205,7 +205,7 @@
     "displaced": "wood",
     "changed": false
   },
-  "generatedAt": "2026-12-13T12:17:27.266Z",
+  "generatedAt": "2026-12-13T14:03:36.225Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
@@ -249,7 +249,7 @@
     "leaderMonth": {
       "rushy": 244850,
       "kellett": 223094,
-      "wallis": 440993,
+      "wallis": 226597,
       "jls": 248875,
       "paddy": 177815,
       "bennett": 204480,
@@ -257,7 +257,7 @@
       "rowan": 586309,
       "jason": 430871,
       "dj": 502500,
-      "ollie": 446008
+      "ollie": 154561
     }
   },
   "kochCount": {
