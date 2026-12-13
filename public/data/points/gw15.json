@@ -49,13 +49,19 @@
         ]
       },
       "8": {
-        "total": 1,
+        "total": 4,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
             "value": 52,
             "points": 1
+          },
+          {
+            "stat": "assists",
+            "name": "Assists",
+            "value": 1,
+            "points": 3
           }
         ]
       },
@@ -2021,5 +2027,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-13T15:10:47.178Z"
+  "generatedAt": "2026-12-13T15:11:55.041Z"
 }
