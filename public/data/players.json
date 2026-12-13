@@ -636,6 +636,28 @@
       "assists": 4,
       "cleanSheets": 5,
       "bonus": 12,
+      "positionRank": 7
+    },
+    {
+      "id": 166,
+      "name": "N.Jackson",
+      "position": "FWD",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 517052,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 69,
+      "ppg": 4.9,
+      "goals": 7,
+      "assists": 1,
+      "cleanSheets": 3,
+      "bonus": 15,
       "positionRank": 6
     },
     {
@@ -791,28 +813,6 @@
       "cleanSheets": 5,
       "bonus": 1,
       "positionRank": 11
-    },
-    {
-      "id": 166,
-      "name": "N.Jackson",
-      "position": "FWD",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 517052,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 66,
-      "ppg": 4.7,
-      "goals": 7,
-      "assists": 1,
-      "cleanSheets": 3,
-      "bonus": 12,
-      "positionRank": 7
     },
     {
       "id": 8,
@@ -1013,6 +1013,28 @@
       "positionRank": 17
     },
     {
+      "id": 53,
+      "name": "Manzambi",
+      "position": "MID",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 614071,
+      "owner": "rushy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-12T13:00:05.872260Z",
+      "points": 61,
+      "ppg": 5.1,
+      "goals": 3,
+      "assists": 4,
+      "cleanSheets": 2,
+      "bonus": 11,
+      "positionRank": 18
+    },
+    {
       "id": 95,
       "name": "O.Dango",
       "position": "MID",
@@ -1032,7 +1054,7 @@
       "assists": 5,
       "cleanSheets": 5,
       "bonus": 8,
-      "positionRank": 18
+      "positionRank": 19
     },
     {
       "id": 230,
@@ -1121,28 +1143,6 @@
       "cleanSheets": 6,
       "bonus": 8,
       "positionRank": 8
-    },
-    {
-      "id": 53,
-      "name": "Manzambi",
-      "position": "MID",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 614071,
-      "owner": "rushy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-12T13:00:05.872260Z",
-      "points": 59,
-      "ppg": 4.9,
-      "goals": 3,
-      "assists": 4,
-      "cleanSheets": 2,
-      "bonus": 9,
-      "positionRank": 19
     },
     {
       "id": 399,
@@ -1299,6 +1299,28 @@
       "positionRank": 20
     },
     {
+      "id": 45,
+      "name": "McGinn",
+      "position": "MID",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 122806,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 55,
+      "ppg": 3.7,
+      "goals": 2,
+      "assists": 5,
+      "cleanSheets": 2,
+      "bonus": 6,
+      "positionRank": 24
+    },
+    {
       "id": 368,
       "name": "Szoboszlai",
       "position": "MID",
@@ -1318,7 +1340,7 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 6,
-      "positionRank": 26
+      "positionRank": 27
     },
     {
       "id": 229,
@@ -1362,7 +1384,7 @@
       "assists": 4,
       "cleanSheets": 3,
       "bonus": 8,
-      "positionRank": 24
+      "positionRank": 25
     },
     {
       "id": 534,
@@ -1407,28 +1429,6 @@
       "cleanSheets": 0,
       "bonus": 5,
       "positionRank": 29
-    },
-    {
-      "id": 45,
-      "name": "McGinn",
-      "position": "MID",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 122806,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 54,
-      "ppg": 3.6,
-      "goals": 2,
-      "assists": 5,
-      "cleanSheets": 2,
-      "bonus": 5,
-      "positionRank": 27
     },
     {
       "id": 388,
@@ -3696,7 +3696,7 @@
       "assists": 3,
       "cleanSheets": 6,
       "bonus": 0,
-      "positionRank": 25
+      "positionRank": 26
     },
     {
       "id": 105,
@@ -15029,5 +15029,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-13T16:50:55.803Z"
+  "generatedAt": "2026-12-13T16:53:11.835Z"
 }
