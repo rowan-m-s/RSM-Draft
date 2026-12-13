@@ -18,8 +18,25 @@
       }
     },
     {
-      "key": "bennett",
+      "key": "wood",
       "rank": 2,
+      "total": 677,
+      "gw": 27,
+      "month": 107,
+      "kochCount": 1,
+      "motmCount": 1,
+      "forfeits": 5,
+      "potsWon": 30,
+      "balance": 25,
+      "topPerformer": {
+        "playerName": "De Cuyper",
+        "points": 91,
+        "managerKey": "wood"
+      }
+    },
+    {
+      "key": "bennett",
+      "rank": 3,
       "total": 676,
       "gw": 41,
       "month": 115,
@@ -32,23 +49,6 @@
         "playerName": "Tavernier",
         "points": 81,
         "managerKey": "bennett"
-      }
-    },
-    {
-      "key": "wood",
-      "rank": 3,
-      "total": 674,
-      "gw": 24,
-      "month": 104,
-      "kochCount": 1,
-      "motmCount": 1,
-      "forfeits": 5,
-      "potsWon": 30,
-      "balance": 25,
-      "topPerformer": {
-        "playerName": "De Cuyper",
-        "points": 91,
-        "managerKey": "wood"
       }
     },
     {
@@ -139,9 +139,9 @@
     {
       "key": "ollie",
       "rank": 9,
-      "total": 558,
-      "gw": 45,
-      "month": 88,
+      "total": 559,
+      "gw": 46,
+      "month": 89,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -205,7 +205,7 @@
     "displaced": "wood",
     "changed": false
   },
-  "generatedAt": "2026-12-13T19:16:53.754Z",
+  "generatedAt": "2026-12-13T19:23:39.358Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
@@ -257,7 +257,7 @@
       "rowan": 586309,
       "jason": 184029,
       "dj": 502500,
-      "ollie": 154561
+      "ollie": 446008
     }
   },
   "kochCount": {
