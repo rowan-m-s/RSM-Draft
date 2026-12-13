@@ -350,7 +350,7 @@
       "assists": 2,
       "cleanSheets": 4,
       "bonus": 10,
-      "positionRank": 3
+      "positionRank": 4
     },
     {
       "id": 127,
@@ -394,7 +394,29 @@
       "assists": 1,
       "cleanSheets": 7,
       "bonus": 16,
-      "positionRank": 4
+      "positionRank": 5
+    },
+    {
+      "id": 166,
+      "name": "N.Jackson",
+      "position": "FWD",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 517052,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 74,
+      "ppg": 5.3,
+      "goals": 8,
+      "assists": 1,
+      "cleanSheets": 4,
+      "bonus": 15,
+      "positionRank": 3
     },
     {
       "id": 40,
@@ -439,28 +461,6 @@
       "cleanSheets": 5,
       "bonus": 12,
       "positionRank": 3
-    },
-    {
-      "id": 166,
-      "name": "N.Jackson",
-      "position": "FWD",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 517052,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 73,
-      "ppg": 5.2,
-      "goals": 8,
-      "assists": 1,
-      "cleanSheets": 3,
-      "bonus": 15,
-      "positionRank": 5
     },
     {
       "id": 346,
@@ -526,7 +526,7 @@
       "assists": 2,
       "cleanSheets": 4,
       "bonus": 13,
-      "positionRank": 10
+      "positionRank": 11
     },
     {
       "id": 449,
@@ -595,6 +595,28 @@
       "positionRank": 9
     },
     {
+      "id": 183,
+      "name": "Rudoni",
+      "position": "MID",
+      "club": "Coventry City",
+      "clubShort": "COV",
+      "clubCode": 9,
+      "teamId": 7,
+      "photoCode": 480457,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-07-23T12:01:23.481435Z",
+      "points": 71,
+      "ppg": 4.7,
+      "goals": 4,
+      "assists": 3,
+      "cleanSheets": 3,
+      "bonus": 7,
+      "positionRank": 10
+    },
+    {
       "id": 1,
       "name": "Raya",
       "position": "GKP",
@@ -615,28 +637,6 @@
       "cleanSheets": 7,
       "bonus": 6,
       "positionRank": 4
-    },
-    {
-      "id": 183,
-      "name": "Rudoni",
-      "position": "MID",
-      "club": "Coventry City",
-      "clubShort": "COV",
-      "clubCode": 9,
-      "teamId": 7,
-      "photoCode": 480457,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-07-23T12:01:23.481435Z",
-      "points": 70,
-      "ppg": 4.7,
-      "goals": 4,
-      "assists": 3,
-      "cleanSheets": 3,
-      "bonus": 7,
-      "positionRank": 11
     },
     {
       "id": 295,
@@ -1230,7 +1230,29 @@
       "assists": 1,
       "cleanSheets": 9,
       "bonus": 4,
-      "positionRank": 23
+      "positionRank": 24
+    },
+    {
+      "id": 45,
+      "name": "McGinn",
+      "position": "MID",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 122806,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 56,
+      "ppg": 3.7,
+      "goals": 2,
+      "assists": 5,
+      "cleanSheets": 3,
+      "bonus": 5,
+      "positionRank": 22
     },
     {
       "id": 502,
@@ -1274,7 +1296,7 @@
       "assists": 2,
       "cleanSheets": 3,
       "bonus": 6,
-      "positionRank": 22
+      "positionRank": 23
     },
     {
       "id": 356,
@@ -1297,28 +1319,6 @@
       "cleanSheets": 5,
       "bonus": 1,
       "positionRank": 20
-    },
-    {
-      "id": 45,
-      "name": "McGinn",
-      "position": "MID",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 122806,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 55,
-      "ppg": 3.7,
-      "goals": 2,
-      "assists": 5,
-      "cleanSheets": 2,
-      "bonus": 6,
-      "positionRank": 24
     },
     {
       "id": 368,
@@ -1761,6 +1761,28 @@
       "positionRank": 37
     },
     {
+      "id": 597,
+      "name": "Suzuki",
+      "position": "GKP",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 433969,
+      "owner": "dj",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 48,
+      "ppg": 3.4,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 5,
+      "positionRank": 10
+    },
+    {
       "id": 445,
       "name": "Thiaw",
       "position": "DEF",
@@ -1824,7 +1846,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 4,
-      "positionRank": 12
+      "positionRank": 13
     },
     {
       "id": 57,
@@ -1846,7 +1868,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 10
+      "positionRank": 11
     },
     {
       "id": 226,
@@ -1868,7 +1890,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 2,
-      "positionRank": 11
+      "positionRank": 12
     },
     {
       "id": 167,
@@ -1912,7 +1934,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 13
+      "positionRank": 14
     },
     {
       "id": 61,
@@ -2000,7 +2022,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 6,
-      "positionRank": 12
+      "positionRank": 13
     },
     {
       "id": 469,
@@ -2025,6 +2047,50 @@
       "positionRank": 40
     },
     {
+      "id": 194,
+      "name": "Thomas-Asante",
+      "position": "FWD",
+      "club": "Coventry City",
+      "clubShort": "COV",
+      "clubCode": 9,
+      "teamId": 7,
+      "photoCode": 230730,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 45,
+      "ppg": 3,
+      "goals": 2,
+      "assists": 3,
+      "cleanSheets": 3,
+      "bonus": 3,
+      "positionRank": 12
+    },
+    {
+      "id": 47,
+      "name": "Kamara",
+      "position": "MID",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 226944,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-07-23T12:01:23.337269Z",
+      "points": 44,
+      "ppg": 3.1,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 5,
+      "bonus": 0,
+      "positionRank": 48
+    },
+    {
       "id": 512,
       "name": "Kudus",
       "position": "MID",
@@ -2044,29 +2110,7 @@
       "assists": 3,
       "cleanSheets": 5,
       "bonus": 5,
-      "positionRank": 48
-    },
-    {
-      "id": 194,
-      "name": "Thomas-Asante",
-      "position": "FWD",
-      "club": "Coventry City",
-      "clubShort": "COV",
-      "clubCode": 9,
-      "teamId": 7,
-      "photoCode": 230730,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 44,
-      "ppg": 2.9,
-      "goals": 2,
-      "assists": 3,
-      "cleanSheets": 3,
-      "bonus": 3,
-      "positionRank": 13
+      "positionRank": 49
     },
     {
       "id": 367,
@@ -2088,7 +2132,7 @@
       "assists": 3,
       "cleanSheets": 5,
       "bonus": 5,
-      "positionRank": 50
+      "positionRank": 51
     },
     {
       "id": 358,
@@ -2111,28 +2155,6 @@
       "cleanSheets": 5,
       "bonus": 2,
       "positionRank": 42
-    },
-    {
-      "id": 597,
-      "name": "Suzuki",
-      "position": "GKP",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 433969,
-      "owner": "dj",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 43,
-      "ppg": 3.1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 5,
-      "positionRank": 14
     },
     {
       "id": 640,
@@ -2199,28 +2221,6 @@
       "cleanSheets": 2,
       "bonus": 6,
       "positionRank": 15
-    },
-    {
-      "id": 47,
-      "name": "Kamara",
-      "position": "MID",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 226944,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-07-23T12:01:23.337269Z",
-      "points": 42,
-      "ppg": 3,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 4,
-      "bonus": 0,
-      "positionRank": 52
     },
     {
       "id": 271,
@@ -2311,6 +2311,28 @@
       "positionRank": 60
     },
     {
+      "id": 91,
+      "name": "Pinnock",
+      "position": "DEF",
+      "club": "Coventry City",
+      "clubShort": "COV",
+      "clubCode": 9,
+      "teamId": 7,
+      "photoCode": 231065,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 41,
+      "ppg": 2.9,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 2,
+      "bonus": 0,
+      "positionRank": 46
+    },
+    {
       "id": 106,
       "name": "Thiago",
       "position": "FWD",
@@ -2333,26 +2355,26 @@
       "positionRank": 16
     },
     {
-      "id": 91,
-      "name": "Pinnock",
-      "position": "DEF",
+      "id": 110,
+      "name": "Rushworth",
+      "position": "GKP",
       "club": "Coventry City",
       "clubShort": "COV",
       "clubCode": 9,
       "teamId": 7,
-      "photoCode": 231065,
-      "owner": "bennett",
+      "photoCode": 472739,
+      "owner": "paddy",
       "status": "a",
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
       "points": 40,
-      "ppg": 2.9,
+      "ppg": 2.7,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "cleanSheets": 2,
-      "bonus": 0,
-      "positionRank": 48
+      "bonus": 2,
+      "positionRank": 15
     },
     {
       "id": 69,
@@ -2485,28 +2507,6 @@
       "cleanSheets": 4,
       "bonus": 4,
       "positionRank": 63
-    },
-    {
-      "id": 110,
-      "name": "Rushworth",
-      "position": "GKP",
-      "club": "Coventry City",
-      "clubShort": "COV",
-      "clubCode": 9,
-      "teamId": 7,
-      "photoCode": 472739,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 39,
-      "ppg": 2.6,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 2,
-      "bonus": 2,
-      "positionRank": 15
     },
     {
       "id": 64,
@@ -2902,7 +2902,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 67
+      "positionRank": 68
     },
     {
       "id": 37,
@@ -2968,7 +2968,29 @@
       "assists": 2,
       "cleanSheets": 1,
       "bonus": 2,
-      "positionRank": 66
+      "positionRank": 67
+    },
+    {
+      "id": 36,
+      "name": "Maatsen",
+      "position": "DEF",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 441302,
+      "owner": "kellett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-12T18:00:08.729468Z",
+      "points": 30,
+      "ppg": 2.5,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 3,
+      "bonus": 2,
+      "positionRank": 70
     },
     {
       "id": 387,
@@ -2990,7 +3012,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 71
+      "positionRank": 72
     },
     {
       "id": 499,
@@ -3012,7 +3034,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 72
+      "positionRank": 73
     },
     {
       "id": 465,
@@ -3166,7 +3188,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 80
+      "positionRank": 81
     },
     {
       "id": 5,
@@ -3188,7 +3210,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 79
+      "positionRank": 80
     },
     {
       "id": 583,
@@ -3210,7 +3232,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 86
+      "positionRank": 88
     },
     {
       "id": 491,
@@ -3276,7 +3298,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 85
+      "positionRank": 87
     },
     {
       "id": 125,
@@ -3299,28 +3321,6 @@
       "cleanSheets": 3,
       "bonus": 0,
       "positionRank": 28
-    },
-    {
-      "id": 36,
-      "name": "Maatsen",
-      "position": "DEF",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 441302,
-      "owner": "kellett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-12T18:00:08.729468Z",
-      "points": 22,
-      "ppg": 1.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 2,
-      "bonus": 1,
-      "positionRank": 87
     },
     {
       "id": 300,
@@ -3408,7 +3408,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 94
+      "positionRank": 95
     },
     {
       "id": 238,
@@ -3938,7 +3938,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 38
+      "positionRank": 39
     },
     {
       "id": 214,
@@ -3961,6 +3961,28 @@
       "cleanSheets": 1,
       "bonus": 1,
       "positionRank": 40
+    },
+    {
+      "id": 173,
+      "name": "Thomas",
+      "position": "DEF",
+      "club": "Coventry City",
+      "clubShort": "COV",
+      "clubCode": 9,
+      "teamId": 7,
+      "photoCode": 461102,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-24T17:00:09.115906Z",
+      "points": 46,
+      "ppg": 3.5,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 3,
+      "bonus": 3,
+      "positionRank": 38
     },
     {
       "id": 556,
@@ -4029,28 +4051,6 @@
       "positionRank": 44
     },
     {
-      "id": 173,
-      "name": "Thomas",
-      "position": "DEF",
-      "club": "Coventry City",
-      "clubShort": "COV",
-      "clubCode": 9,
-      "teamId": 7,
-      "photoCode": 461102,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-24T17:00:09.115906Z",
-      "points": 45,
-      "ppg": 3.5,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 3,
-      "positionRank": 39
-    },
-    {
       "id": 43,
       "name": "Tielemans",
       "position": "MID",
@@ -4092,7 +4092,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 51
+      "positionRank": 52
     },
     {
       "id": 254,
@@ -4136,7 +4136,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 49
+      "positionRank": 50
     },
     {
       "id": 257,
@@ -4290,7 +4290,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 1,
-      "positionRank": 46
+      "positionRank": 47
     },
     {
       "id": 432,
@@ -4334,7 +4334,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 47
+      "positionRank": 48
     },
     {
       "id": 159,
@@ -4601,6 +4601,28 @@
       "positionRank": 75
     },
     {
+      "id": 656,
+      "name": "Mfuni",
+      "position": "DEF",
+      "club": "Coventry City",
+      "clubShort": "COV",
+      "clubCode": 9,
+      "teamId": 7,
+      "photoCode": 566213,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 36,
+      "ppg": 3.6,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 2,
+      "bonus": 1,
+      "positionRank": 59
+    },
+    {
       "id": 204,
       "name": "Mitchell",
       "position": "DEF",
@@ -4711,28 +4733,6 @@
       "positionRank": 77
     },
     {
-      "id": 656,
-      "name": "Mfuni",
-      "position": "DEF",
-      "club": "Coventry City",
-      "clubShort": "COV",
-      "clubCode": 9,
-      "teamId": 7,
-      "photoCode": 566213,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 35,
-      "ppg": 3.5,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 2,
-      "bonus": 1,
-      "positionRank": 60
-    },
-    {
       "id": 592,
       "name": "Ouattara",
       "position": "DEF",
@@ -4752,7 +4752,7 @@
       "assists": 3,
       "cleanSheets": 0,
       "bonus": 2,
-      "positionRank": 59
+      "positionRank": 60
     },
     {
       "id": 244,
@@ -4931,6 +4931,28 @@
       "positionRank": 89
     },
     {
+      "id": 176,
+      "name": "Dasilva",
+      "position": "DEF",
+      "club": "Coventry City",
+      "clubShort": "COV",
+      "clubCode": 9,
+      "teamId": 7,
+      "photoCode": 173878,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 32,
+      "ppg": 2.5,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 1,
+      "bonus": 3,
+      "positionRank": 66
+    },
+    {
       "id": 101,
       "name": "Henderson",
       "position": "MID",
@@ -4951,28 +4973,6 @@
       "cleanSheets": 1,
       "bonus": 3,
       "positionRank": 90
-    },
-    {
-      "id": 176,
-      "name": "Dasilva",
-      "position": "DEF",
-      "club": "Coventry City",
-      "clubShort": "COV",
-      "clubCode": 9,
-      "teamId": 7,
-      "photoCode": 173878,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 31,
-      "ppg": 2.4,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 1,
-      "bonus": 3,
-      "positionRank": 68
     },
     {
       "id": 525,
@@ -5019,6 +5019,28 @@
       "positionRank": 92
     },
     {
+      "id": 175,
+      "name": "van Ewijk",
+      "position": "DEF",
+      "club": "Coventry City",
+      "clubShort": "COV",
+      "clubCode": 9,
+      "teamId": 7,
+      "photoCode": 451284,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-19T16:00:09.486751Z",
+      "points": 31,
+      "ppg": 2.2,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 1,
+      "bonus": 0,
+      "positionRank": 69
+    },
+    {
       "id": 632,
       "name": "Andrés",
       "position": "MID",
@@ -5038,7 +5060,7 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 0,
-      "positionRank": 95
+      "positionRank": 96
     },
     {
       "id": 119,
@@ -5060,7 +5082,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 69
+      "positionRank": 71
     },
     {
       "id": 595,
@@ -5082,7 +5104,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 4,
-      "positionRank": 73
+      "positionRank": 74
     },
     {
       "id": 157,
@@ -5107,26 +5129,26 @@
       "positionRank": 94
     },
     {
-      "id": 175,
-      "name": "van Ewijk",
-      "position": "DEF",
+      "id": 185,
+      "name": "Sakamoto",
+      "position": "MID",
       "club": "Coventry City",
       "clubShort": "COV",
       "clubCode": 9,
       "teamId": 7,
-      "photoCode": 451284,
+      "photoCode": 501459,
       "owner": null,
       "status": "a",
-      "chanceOfPlaying": 100,
+      "chanceOfPlaying": null,
       "news": null,
-      "newsAdded": "2026-09-19T16:00:09.486751Z",
+      "newsAdded": null,
       "points": 30,
-      "ppg": 2.1,
-      "goals": 0,
-      "assists": 1,
+      "ppg": 2.7,
+      "goals": 2,
+      "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 70
+      "positionRank": 95
     },
     {
       "id": 232,
@@ -5148,29 +5170,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 74
-    },
-    {
-      "id": 185,
-      "name": "Sakamoto",
-      "position": "MID",
-      "club": "Coventry City",
-      "clubShort": "COV",
-      "clubCode": 9,
-      "teamId": 7,
-      "photoCode": 501459,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 29,
-      "ppg": 2.6,
-      "goals": 2,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 0,
-      "positionRank": 96
+      "positionRank": 75
     },
     {
       "id": 447,
@@ -5192,7 +5192,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 75
+      "positionRank": 76
     },
     {
       "id": 75,
@@ -5258,7 +5258,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 76
+      "positionRank": 77
     },
     {
       "id": 551,
@@ -5371,6 +5371,28 @@
       "positionRank": 103
     },
     {
+      "id": 631,
+      "name": "Mbaye",
+      "position": "MID",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 638987,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 26,
+      "ppg": 2.2,
+      "goals": 1,
+      "assists": 2,
+      "cleanSheets": 1,
+      "bonus": 1,
+      "positionRank": 105
+    },
+    {
       "id": 644,
       "name": "Thomas",
       "position": "MID",
@@ -5390,7 +5412,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 106
+      "positionRank": 107
     },
     {
       "id": 635,
@@ -5412,7 +5434,7 @@
       "assists": 2,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 105
+      "positionRank": 106
     },
     {
       "id": 614,
@@ -5434,7 +5456,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 111
+      "positionRank": 112
     },
     {
       "id": 259,
@@ -5456,7 +5478,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 78
+      "positionRank": 79
     },
     {
       "id": 315,
@@ -5478,7 +5500,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 108
+      "positionRank": 109
     },
     {
       "id": 398,
@@ -5500,7 +5522,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 109
+      "positionRank": 110
     },
     {
       "id": 247,
@@ -5522,7 +5544,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 107
+      "positionRank": 108
     },
     {
       "id": 148,
@@ -5544,7 +5566,7 @@
       "assists": 3,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 77
+      "positionRank": 78
     },
     {
       "id": 608,
@@ -5566,7 +5588,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 110
+      "positionRank": 111
     },
     {
       "id": 240,
@@ -5588,7 +5610,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 113
+      "positionRank": 115
     },
     {
       "id": 588,
@@ -5610,7 +5632,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 84
+      "positionRank": 86
     },
     {
       "id": 200,
@@ -5632,29 +5654,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 81
-    },
-    {
-      "id": 631,
-      "name": "Mbaye",
-      "position": "MID",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 638987,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 24,
-      "ppg": 2,
-      "goals": 1,
-      "assists": 2,
-      "cleanSheets": 0,
-      "bonus": 1,
-      "positionRank": 117
+      "positionRank": 83
     },
     {
       "id": 541,
@@ -5676,7 +5676,29 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 83
+      "positionRank": 85
+    },
+    {
+      "id": 33,
+      "name": "Mings",
+      "position": "DEF",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 149484,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-06T10:00:05.141137Z",
+      "points": 24,
+      "ppg": 3.4,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 3,
+      "bonus": 1,
+      "positionRank": 82
     },
     {
       "id": 570,
@@ -5698,7 +5720,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 1,
-      "positionRank": 115
+      "positionRank": 117
     },
     {
       "id": 577,
@@ -5720,7 +5742,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 116
+      "positionRank": 118
     },
     {
       "id": 514,
@@ -5742,7 +5764,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 114
+      "positionRank": 116
     },
     {
       "id": 256,
@@ -5764,7 +5786,29 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 82
+      "positionRank": 84
+    },
+    {
+      "id": 188,
+      "name": "Torp",
+      "position": "MID",
+      "club": "Coventry City",
+      "clubShort": "COV",
+      "clubCode": 9,
+      "teamId": 7,
+      "photoCode": 226965,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 24,
+      "ppg": 2.2,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 1,
+      "bonus": 0,
+      "positionRank": 114
     },
     {
       "id": 102,
@@ -5786,7 +5830,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 1,
-      "positionRank": 112
+      "positionRank": 113
     },
     {
       "id": 598,
@@ -5833,28 +5877,6 @@
       "positionRank": 119
     },
     {
-      "id": 188,
-      "name": "Torp",
-      "position": "MID",
-      "club": "Coventry City",
-      "clubShort": "COV",
-      "clubCode": 9,
-      "teamId": 7,
-      "photoCode": 226965,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 23,
-      "ppg": 2.1,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 1,
-      "bonus": 0,
-      "positionRank": 118
-    },
-    {
       "id": 337,
       "name": "Aaronson",
       "position": "MID",
@@ -5896,7 +5918,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 89
+      "positionRank": 90
     },
     {
       "id": 417,
@@ -5918,7 +5940,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 90
+      "positionRank": 91
     },
     {
       "id": 649,
@@ -5984,7 +6006,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 88
+      "positionRank": 89
     },
     {
       "id": 71,
@@ -6028,7 +6050,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 92
+      "positionRank": 93
     },
     {
       "id": 145,
@@ -6050,7 +6072,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 2,
-      "positionRank": 91
+      "positionRank": 92
     },
     {
       "id": 589,
@@ -6116,7 +6138,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 93
+      "positionRank": 94
     },
     {
       "id": 260,
@@ -6204,7 +6226,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 95
+      "positionRank": 96
     },
     {
       "id": 347,
@@ -6248,7 +6270,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 96
+      "positionRank": 97
     },
     {
       "id": 604,
@@ -6359,28 +6381,6 @@
       "cleanSheets": 2,
       "bonus": 0,
       "positionRank": 129
-    },
-    {
-      "id": 33,
-      "name": "Mings",
-      "position": "DEF",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 149484,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-06T10:00:05.141137Z",
-      "points": 19,
-      "ppg": 2.7,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 2,
-      "bonus": 1,
-      "positionRank": 97
     },
     {
       "id": 224,
@@ -6823,6 +6823,28 @@
       "positionRank": 147
     },
     {
+      "id": 630,
+      "name": "Harwood-Bellis",
+      "position": "DEF",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 245719,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 16,
+      "ppg": 2.7,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 2,
+      "bonus": 1,
+      "positionRank": 103
+    },
+    {
       "id": 241,
       "name": "McNeil",
       "position": "MID",
@@ -7018,7 +7040,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 106
+      "positionRank": 107
     },
     {
       "id": 585,
@@ -7040,7 +7062,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 107
+      "positionRank": 108
     },
     {
       "id": 381,
@@ -7084,7 +7106,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 104
+      "positionRank": 105
     },
     {
       "id": 498,
@@ -7106,7 +7128,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 105
+      "positionRank": 106
     },
     {
       "id": 269,
@@ -7128,7 +7150,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 103
+      "positionRank": 104
     },
     {
       "id": 462,
@@ -7260,7 +7282,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 108
+      "positionRank": 109
     },
     {
       "id": 490,
@@ -7326,7 +7348,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 115
+      "positionRank": 116
     },
     {
       "id": 501,
@@ -7348,7 +7370,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 114
+      "positionRank": 115
     },
     {
       "id": 144,
@@ -7370,7 +7392,29 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 111
+      "positionRank": 112
+    },
+    {
+      "id": 584,
+      "name": "Hamer",
+      "position": "MID",
+      "club": "Coventry City",
+      "clubShort": "COV",
+      "clubCode": 9,
+      "teamId": 7,
+      "photoCode": 196100,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 12,
+      "ppg": 1.1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 163
     },
     {
       "id": 186,
@@ -7414,7 +7458,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 109
+      "positionRank": 110
     },
     {
       "id": 430,
@@ -7458,7 +7502,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 113
+      "positionRank": 114
     },
     {
       "id": 461,
@@ -7502,7 +7546,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 110
+      "positionRank": 111
     },
     {
       "id": 420,
@@ -7524,7 +7568,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 112
+      "positionRank": 113
     },
     {
       "id": 84,
@@ -7546,7 +7590,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 116
+      "positionRank": 117
     },
     {
       "id": 620,
@@ -7568,7 +7612,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 118
+      "positionRank": 119
     },
     {
       "id": 371,
@@ -7590,7 +7634,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 164
+      "positionRank": 165
     },
     {
       "id": 613,
@@ -7612,51 +7656,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 117
-    },
-    {
-      "id": 584,
-      "name": "Hamer",
-      "position": "MID",
-      "club": "Coventry City",
-      "clubShort": "COV",
-      "clubCode": 9,
-      "teamId": 7,
-      "photoCode": 196100,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 11,
-      "ppg": 1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 167
-    },
-    {
-      "id": 630,
-      "name": "Harwood-Bellis",
-      "position": "DEF",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 245719,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 11,
-      "ppg": 1.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 1,
-      "positionRank": 119
+      "positionRank": 118
     },
     {
       "id": 318,
@@ -7678,7 +7678,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 163
+      "positionRank": 164
     },
     {
       "id": 429,
@@ -7700,7 +7700,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 166
+      "positionRank": 167
     },
     {
       "id": 403,
@@ -7722,7 +7722,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 165
+      "positionRank": 166
     },
     {
       "id": 195,
@@ -15029,5 +15029,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-13T17:50:20.891Z"
+  "generatedAt": "2026-12-13T17:53:45.103Z"
 }
