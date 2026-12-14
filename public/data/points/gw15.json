@@ -1376,7 +1376,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 8,
+            "value": 9,
             "points": 1
           }
         ]
@@ -1409,12 +1409,12 @@
         "components": []
       },
       "496": {
-        "total": -1,
+        "total": 0,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 76,
+            "value": 77,
             "points": 2
           },
           {
@@ -1428,6 +1428,12 @@
             "name": "Own goals",
             "value": 1,
             "points": -2
+          },
+          {
+            "stat": "saves",
+            "name": "Saves",
+            "value": 3,
+            "points": 1
           }
         ]
       },
@@ -1437,7 +1443,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 76,
+            "value": 77,
             "points": 2
           },
           {
@@ -1471,7 +1477,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 76,
+            "value": 77,
             "points": 2
           },
           {
@@ -1488,7 +1494,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 76,
+            "value": 77,
             "points": 2
           }
         ]
@@ -1499,7 +1505,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 76,
+            "value": 77,
             "points": 2
           }
         ]
@@ -1510,7 +1516,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 76,
+            "value": 77,
             "points": 2
           }
         ]
@@ -1521,7 +1527,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 76,
+            "value": 77,
             "points": 2
           },
           {
@@ -2652,5 +2658,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-14T21:37:19.471Z"
+  "generatedAt": "2026-12-14T21:38:28.207Z"
 }
