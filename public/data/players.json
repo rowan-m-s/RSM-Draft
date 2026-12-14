@@ -375,28 +375,6 @@
       "positionRank": 4
     },
     {
-      "id": 127,
-      "name": "Gomez",
-      "position": "MID",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 514254,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 74,
-      "ppg": 4.9,
-      "goals": 2,
-      "assists": 5,
-      "cleanSheets": 10,
-      "bonus": 3,
-      "positionRank": 7
-    },
-    {
       "id": 379,
       "name": "Isak",
       "position": "FWD",
@@ -461,6 +439,28 @@
       "cleanSheets": 5,
       "bonus": 12,
       "positionRank": 3
+    },
+    {
+      "id": 127,
+      "name": "Gomez",
+      "position": "MID",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 514254,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 73,
+      "ppg": 4.9,
+      "goals": 2,
+      "assists": 5,
+      "cleanSheets": 10,
+      "bonus": 2,
+      "positionRank": 7
     },
     {
       "id": 346,
@@ -1013,6 +1013,28 @@
       "positionRank": 16
     },
     {
+      "id": 230,
+      "name": "Branthwaite",
+      "position": "DEF",
+      "club": "Everton",
+      "clubShort": "EVE",
+      "clubCode": 11,
+      "teamId": 9,
+      "photoCode": 480455,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-05T16:57:40.272082Z",
+      "points": 61,
+      "ppg": 4.4,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 4,
+      "bonus": 3,
+      "positionRank": 17
+    },
+    {
       "id": 391,
       "name": "Gvardiol",
       "position": "DEF",
@@ -1032,7 +1054,7 @@
       "assists": 6,
       "cleanSheets": 3,
       "bonus": 6,
-      "positionRank": 17
+      "positionRank": 18
     },
     {
       "id": 95,
@@ -1079,28 +1101,6 @@
       "positionRank": 20
     },
     {
-      "id": 230,
-      "name": "Branthwaite",
-      "position": "DEF",
-      "club": "Everton",
-      "clubShort": "EVE",
-      "clubCode": 11,
-      "teamId": 9,
-      "photoCode": 480455,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-05T16:57:40.272082Z",
-      "points": 59,
-      "ppg": 4.2,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 4,
-      "bonus": 3,
-      "positionRank": 19
-    },
-    {
       "id": 88,
       "name": "Kayode",
       "position": "DEF",
@@ -1120,7 +1120,7 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 1,
-      "positionRank": 18
+      "positionRank": 19
     },
     {
       "id": 496,
@@ -3279,28 +3279,6 @@
       "positionRank": 90
     },
     {
-      "id": 198,
-      "name": "Henderson",
-      "position": "GKP",
-      "club": "Crystal Palace",
-      "clubShort": "CRY",
-      "clubCode": 31,
-      "teamId": 8,
-      "photoCode": 172649,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-12T14:00:09.378740Z",
-      "points": 23,
-      "ppg": 2.3,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 1,
-      "positionRank": 19
-    },
-    {
       "id": 491,
       "name": "Igor Jesus",
       "position": "FWD",
@@ -3343,6 +3321,28 @@
       "cleanSheets": 3,
       "bonus": 0,
       "positionRank": 28
+    },
+    {
+      "id": 198,
+      "name": "Henderson",
+      "position": "GKP",
+      "club": "Crystal Palace",
+      "clubShort": "CRY",
+      "clubCode": 31,
+      "teamId": 8,
+      "photoCode": 172649,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-12T14:00:09.378740Z",
+      "points": 22,
+      "ppg": 2.2,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 19
     },
     {
       "id": 300,
@@ -8724,9 +8724,9 @@
       "teamId": 16,
       "photoCode": 606745,
       "owner": null,
-      "status": "d",
+      "status": "a",
       "chanceOfPlaying": 100,
-      "news": "Concussion - 75% chance of playing",
+      "news": null,
       "newsAdded": "2026-12-13T20:30:06.295758Z",
       "points": 5,
       "ppg": 0.6,
@@ -10517,6 +10517,28 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 211
+    },
+    {
+      "id": 683,
+      "name": "Armer",
+      "position": "DEF",
+      "club": "Man Utd",
+      "clubShort": "MUN",
+      "clubCode": 1,
+      "teamId": 16,
+      "photoCode": 576622,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 0,
+      "ppg": 0,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 223
     },
     {
       "id": 495,
@@ -15029,5 +15051,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-13T21:02:01.550Z"
+  "generatedAt": "2026-12-14T00:24:41.623Z"
 }
