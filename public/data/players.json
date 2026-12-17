@@ -2234,7 +2234,7 @@
       "owner": "jason",
       "status": "d",
       "chanceOfPlaying": 100,
-      "news": "Hamstring injury - 75% chance of playing",
+      "news": "Hamstring injury - 50% chance of playing",
       "newsAdded": "2026-12-13T16:30:05.980255Z",
       "points": 42,
       "ppg": 3.2,
@@ -6700,10 +6700,10 @@
       "teamId": 20,
       "photoCode": 554197,
       "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
+      "status": "d",
+      "chanceOfPlaying": 75,
+      "news": "Unspecified injury - 75% chance of playing",
+      "newsAdded": "2026-12-17T06:00:06.941588Z",
       "points": 18,
       "ppg": 1.8,
       "goals": 0,
@@ -6854,9 +6854,9 @@
       "teamId": 20,
       "photoCode": 549912,
       "owner": null,
-      "status": "d",
-      "chanceOfPlaying": 75,
-      "news": "Hamstring injury - 75% chance of playing",
+      "status": "i",
+      "chanceOfPlaying": 0,
+      "news": "Hamstring injury - Expected back 16 Jan",
       "newsAdded": "2026-12-13T15:00:06.260755Z",
       "points": 17,
       "ppg": 1.9,
@@ -15051,5 +15051,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-17T01:40:11.785Z"
+  "generatedAt": "2026-12-17T09:08:15.147Z"
 }
