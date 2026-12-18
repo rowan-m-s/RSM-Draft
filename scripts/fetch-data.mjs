@@ -28,6 +28,7 @@ import {
   buildMonths,
   buildPlayers,
   buildPreviewSquads,
+  sumElementStats,
   readElementStats,
   buildSeason,
   buildSquad,
@@ -752,7 +753,12 @@ async function main() {
         managerKeys: managers.map((m) => m.key),
         ownerByElementId,
         positionOf,
-        // The same XI and bench split as the most recent week with picks.
+        // XI picked on season points, summed the same way as the Players page.
+        pointsOf: (() => {
+          const totals = sumElementStats(Object.values(perGw).map((record) => record.elementStats ?? {}))
+          return (id) => totals[id]?.points ?? 0
+        })(),
+        // Only used to tell whether any week has been played yet.
         lastSquads: Object.values(perGw).sort((a, b) => b.event - a.event)[0]?.squads ?? {},
       }),
       elementPoints: {},

@@ -278,7 +278,7 @@ export function Squad() {
               {isDraft
                 ? 'XI inferred from draft order, not an official lineup'
                 : isPreview
-                  ? 'squad as it stands, XI locks at the deadline'
+                  ? 'XI picked on season points, locks at the deadline'
                   : anyStarted
                     ? 'points once a player’s match kicks off'
                     : 'fixtures shown, the week has not kicked off'}

@@ -87,30 +87,69 @@ export function yetToPlay({ record, fixtures, event, teamOfElement }) {
 
 /**
  * The next gameweek's squads before its deadline: each manager's current
- * fifteen, assuming the same XI and bench split as the most recent
- * gameweek's picks. Players picked up since then go on the bench; players
- * who left simply drop out, and no replacement XI is invented. With no
- * played week to copy, all fifteen show as the squad. Addendum 02 §6
- * amended: the week is browsable for its fixtures, clearly provisional.
+ * fifteen, with a provisional XI picked on season points. Draft has no picks
+ * for a week until its deadline passes, and copying last week's XI left a
+ * gap for every player sold, with new signings stuck on the bench (eight on
+ * the pitch after three transfers). So the XI is rebuilt from scratch:
+ *
+ *   - the formation minimums first: the best keeper, the best three
+ *     defenders, two midfielders and one forward;
+ *   - then the four best of the remaining outfielders, whatever their
+ *     position, up to FPL's maximums of five DEF, five MID and three FWD.
+ *
+ * "Best" is most season points, ties broken by element id so the result is
+ * stable. The bench is the other keeper, then outfielders by points.
+ * With no played week yet (before GW1) points mean nothing, so all fifteen
+ * show as the squad. Addendum 02 §6 amended: the week is browsable for its
+ * fixtures, clearly provisional.
  */
-export function buildPreviewSquads({ managerKeys, ownerByElementId, positionOf, lastSquads = {} }) {
+export function buildPreviewSquads({ managerKeys, ownerByElementId, positionOf, pointsOf = () => 0, lastSquads = {} }) {
   const ORDER = { GKP: 0, DEF: 1, MID: 2, FWD: 3 }
+  const MIN = { GKP: 1, DEF: 3, MID: 2, FWD: 1 }
+  const MAX = { GKP: 1, DEF: 5, MID: 5, FWD: 3 }
   const byPosition = (a, b) => (ORDER[positionOf(a)] ?? 9) - (ORDER[positionOf(b)] ?? 9) || a - b
+  const byPoints = (a, b) => (pointsOf(b) ?? 0) - (pointsOf(a) ?? 0) || a - b
+  const hasPlayedWeek = Object.keys(lastSquads).length > 0
   const owned = {}
   for (const key of managerKeys) owned[key] = new Set()
   for (const [elementId, owner] of ownerByElementId) owned[owner]?.add(elementId)
 
   return Object.fromEntries(
     managerKeys.map((key) => {
-      const previous = (lastSquads[key] ?? []).filter((p) => owned[key].has(p.element))
-      const carried = new Set(previous.map((p) => p.element))
-      const additions = [...owned[key]].filter((id) => !carried.has(id)).sort(byPosition)
-      const picks = [
-        // Last week's picks, in their order, keeping who started and who sat.
-        ...previous.map((p) => ({ element: p.element, starter: Boolean(p.starter) })),
-        // Newly acquired players join the bench until their manager says otherwise.
-        ...additions.map((element) => ({ element, starter: previous.length === 0 })),
-      ]
+      const squad = [...owned[key]]
+      let picks
+      if (!hasPlayedWeek) {
+        picks = squad.sort(byPosition).map((element) => ({ element, starter: true }))
+      } else {
+        const ranked = [...squad].sort(byPoints)
+        const xi = new Set()
+        const count = { GKP: 0, DEF: 0, MID: 0, FWD: 0 }
+        const take = (element) => {
+          xi.add(element)
+          count[positionOf(element)]++
+        }
+        // Formation minimums, best first within each position.
+        for (const position of ['GKP', 'DEF', 'MID', 'FWD']) {
+          ranked.filter((e) => positionOf(e) === position).slice(0, MIN[position]).forEach(take)
+        }
+        // The remaining places to the highest scorers, within the maximums.
+        for (const element of ranked) {
+          if (xi.size >= 11) break
+          const position = positionOf(element)
+          if (xi.has(element) || !(position in MAX) || count[position] >= MAX[position]) continue
+          take(element)
+        }
+        // On the pitch: keeper, defence, midfield, attack; best first in each line.
+        const starters = ranked
+          .filter((e) => xi.has(e))
+          .sort((a, b) => (ORDER[positionOf(a)] ?? 9) - (ORDER[positionOf(b)] ?? 9) || byPoints(a, b))
+        const benchKeepers = ranked.filter((e) => !xi.has(e) && positionOf(e) === 'GKP')
+        const benchOutfield = ranked.filter((e) => !xi.has(e) && positionOf(e) !== 'GKP')
+        picks = [
+          ...starters.map((element) => ({ element, starter: true })),
+          ...[...benchKeepers, ...benchOutfield].map((element) => ({ element, starter: false })),
+        ]
+      }
       return [key, picks.map((p, i) => ({ ...p, position: i + 1, subbedOn: false, subbedOff: false }))]
     })
   )

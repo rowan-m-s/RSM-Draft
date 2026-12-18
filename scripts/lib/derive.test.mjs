@@ -1120,31 +1120,67 @@ describe('yetToPlay', () => {
 })
 
 describe('buildPreviewSquads', () => {
-  const positionOf = (id) => ({ 10: 'FWD', 11: 'GKP', 12: 'DEF', 13: 'MID', 14: 'MID' })[id]
+  // A full fifteen: 2 GKP, 5 DEF, 5 MID, 3 FWD, ids banded by position.
+  const POS = { 1: 'GKP', 2: 'GKP' }
+  for (const id of [11, 12, 13, 14, 15]) POS[id] = 'DEF'
+  for (const id of [21, 22, 23, 24, 25]) POS[id] = 'MID'
+  for (const id of [31, 32, 33]) POS[id] = 'FWD'
+  const positionOf = (id) => POS[id]
+  const ownAll = (key) => new Map(Object.keys(POS).map((id) => [Number(id), key]))
+  const played = { a: [{ element: 1, position: 1, starter: true }] }
+  const build = (points) =>
+    buildPreviewSquads({
+      managerKeys: ['a'],
+      ownerByElementId: ownAll('a'),
+      positionOf,
+      pointsOf: (id) => points[id] ?? 0,
+      lastSquads: played,
+    }).a
+  const split = (picks) => [picks.filter((p) => p.starter).map((p) => p.element), picks.filter((p) => !p.starter).map((p) => p.element)]
 
-  it('keeps the most recent gameweek’s XI and bench split, new signings on the bench', () => {
-    const ownerByElementId = new Map([
-      [11, 'a'],
-      [12, 'a'],
-      [14, 'a'], // picked up since last week
-      [13, 'b'],
+  it('picks the XI on season points: formation minimums, then the best of the rest', () => {
+    const points = { 1: 40, 2: 50, 11: 30, 12: 5, 13: 20, 14: 25, 15: 1, 21: 90, 22: 80, 23: 70, 24: 2, 25: 3, 31: 60, 32: 55, 33: 4 }
+    const [starters, bench] = split(build(points))
+    expect(starters).toEqual([2, 11, 14, 13, 12, 21, 22, 23, 31, 32, 33])
+    // Other keeper first, then outfielders by points.
+    expect(bench).toEqual([1, 25, 24, 15])
+  })
+
+  it('always fields eleven with the minimum per position, however few points a line has', () => {
+    const points = { 1: 10, 21: 90, 22: 90, 23: 90, 24: 90, 25: 90, 31: 100, 32: 100, 33: 100 }
+    const picks = build(points)
+    const [starters] = split(picks)
+    expect(starters).toHaveLength(11)
+    const formation = ['DEF', 'MID', 'FWD'].map((pos) => starters.filter((id) => POS[id] === pos).length)
+    expect(formation).toEqual([3, 4, 3])
+    expect(picks.map((p) => p.position)).toEqual([...Array(15)].map((_, i) => i + 1))
+  })
+
+  it('ignores who started last week: a new signing with more points goes straight in', () => {
+    const lastSquads = { a: Object.keys(POS).map((id, i) => ({ element: Number(id), position: i + 1, starter: Number(id) !== 33 })) }
+    const squads = buildPreviewSquads({
+      managerKeys: ['a'],
+      ownerByElementId: ownAll('a'),
+      positionOf,
+      pointsOf: (id) => (id === 33 ? 200 : 1),
+      lastSquads,
+    })
+    expect(squads.a.find((p) => p.element === 33).starter).toBe(true)
+  })
+
+  it('shows the whole squad, keeper first, before any week has been played', () => {
+    const squads = buildPreviewSquads({
+      managerKeys: ['b'],
+      ownerByElementId: new Map([
+        [31, 'b'],
+        [1, 'b'],
+      ]),
+      positionOf,
+    })
+    expect(squads.b.map((p) => [p.element, p.starter])).toEqual([
+      [1, true],
+      [31, true],
     ])
-    const lastSquads = {
-      a: [
-        { element: 11, position: 1, starter: true },
-        { element: 10, position: 2, starter: true }, // sold since: drops out
-        { element: 12, position: 12, starter: false },
-      ],
-    }
-    const squads = buildPreviewSquads({ managerKeys: ['a', 'b'], ownerByElementId, positionOf, lastSquads })
-    expect(squads.a.map((p) => [p.element, p.starter])).toEqual([
-      [11, true],
-      [12, false],
-      [14, false],
-    ])
-    expect(squads.a.map((p) => p.position)).toEqual([1, 2, 3])
-    // No played week to copy for b: the whole squad shows, keeper first.
-    expect(squads.b.map((p) => [p.element, p.starter])).toEqual([[13, true]])
   })
 })
 
