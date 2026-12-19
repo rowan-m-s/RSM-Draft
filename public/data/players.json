@@ -4346,10 +4346,10 @@
       "teamId": 10,
       "photoCode": 169528,
       "owner": null,
-      "status": "a",
+      "status": "s",
       "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-09T11:30:11.109085Z",
+      "news": "Suspended until 30 Dec",
+      "newsAdded": "2026-12-19T16:00:06.510309Z",
       "points": 41,
       "ppg": 2.7,
       "goals": 0,
@@ -6820,7 +6820,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 147
+      "positionRank": 148
     },
     {
       "id": 100,
@@ -6864,7 +6864,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 150
+      "positionRank": 151
     },
     {
       "id": 638,
@@ -6886,7 +6886,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 151
+      "positionRank": 152
     },
     {
       "id": 241,
@@ -6908,7 +6908,29 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 148
+      "positionRank": 149
+    },
+    {
+      "id": 104,
+      "name": "Onyeka",
+      "position": "MID",
+      "club": "Coventry City",
+      "clubShort": "COV",
+      "clubCode": 9,
+      "teamId": 7,
+      "photoCode": 428580,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-05T09:00:09.236330Z",
+      "points": 17,
+      "ppg": 1.5,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 0,
+      "positionRank": 147
     },
     {
       "id": 549,
@@ -6930,7 +6952,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 149
+      "positionRank": 150
     },
     {
       "id": 440,
@@ -7019,28 +7041,6 @@
       "cleanSheets": 1,
       "bonus": 0,
       "positionRank": 153
-    },
-    {
-      "id": 104,
-      "name": "Onyeka",
-      "position": "MID",
-      "club": "Coventry City",
-      "clubShort": "COV",
-      "clubCode": 9,
-      "teamId": 7,
-      "photoCode": 428580,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-05T09:00:09.236330Z",
-      "points": 16,
-      "ppg": 1.6,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 0,
-      "positionRank": 152
     },
     {
       "id": 520,
@@ -15051,5 +15051,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-19T15:50:38.309Z"
+  "generatedAt": "2026-12-19T16:04:02.991Z"
 }
