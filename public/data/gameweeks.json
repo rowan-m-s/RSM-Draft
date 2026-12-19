@@ -2825,16 +2825,16 @@
       "confirmExpectedUtc": "2026-12-22T20:00:00.000Z",
       "revealFromUtc": "2026-12-22T00:10:00.000Z",
       "scores": {
-        "rushy": 3,
+        "rushy": 4,
         "kellett": 12,
-        "wallis": 14,
-        "jls": 16,
-        "paddy": 24,
-        "bennett": 12,
-        "wood": 9,
+        "wallis": 24,
+        "jls": 30,
+        "paddy": 44,
+        "bennett": 17,
+        "wood": 20,
         "rowan": 16,
-        "jason": 9,
-        "dj": 14,
+        "jason": 16,
+        "dj": 19,
         "ollie": 2
       },
       "kochKeys": [],
@@ -2851,8 +2851,8 @@
           "managerKey": "kellett"
         },
         "wallis": {
-          "playerName": "Smith",
-          "points": 6,
+          "playerName": "Justin",
+          "points": 8,
           "managerKey": "wallis"
         },
         "jls": {
@@ -2872,7 +2872,7 @@
         },
         "wood": {
           "playerName": "Gvardiol",
-          "points": 6,
+          "points": 12,
           "managerKey": "wood"
         },
         "rowan": {
@@ -2910,34 +2910,34 @@
           "element": 82
         },
         "wallis": {
-          "playerName": "Justin",
-          "points": 1,
+          "playerName": "Anthony",
+          "points": 2,
           "managerKey": "wallis",
-          "element": 332
+          "element": 105
         },
         "jls": {
-          "playerName": "Bogle",
-          "points": 1,
+          "playerName": "Ajer",
+          "points": 2,
           "managerKey": "jls",
-          "element": 330
+          "element": 87
         },
         "paddy": {
-          "playerName": "Affengruber",
-          "points": 1,
+          "playerName": "Calvert-Lewin",
+          "points": 2,
           "managerKey": "paddy",
-          "element": 640
+          "element": 346
         },
         "bennett": {
-          "playerName": "Elvedi",
-          "points": 0,
+          "playerName": "Rudoni",
+          "points": 2,
           "managerKey": "bennett",
-          "element": 599
+          "element": 183
         },
         "wood": {
-          "playerName": "Donnarumma",
-          "points": 1,
+          "playerName": "Evanilson",
+          "points": 2,
           "managerKey": "wood",
-          "element": 384
+          "element": 79
         },
         "rowan": {
           "playerName": "Schade",
@@ -2952,10 +2952,10 @@
           "element": 88
         },
         "dj": {
-          "playerName": "Guéhi",
+          "playerName": "Rayan",
           "points": 1,
           "managerKey": "dj",
-          "element": 388
+          "element": 67
         },
         "ollie": {
           "playerName": "Thiaw",
@@ -3529,5 +3529,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-19T16:23:23.727Z"
+  "generatedAt": "2026-12-19T16:24:31.962Z"
 }

@@ -3,9 +3,9 @@
     {
       "key": "paddy",
       "rank": 1,
-      "total": 724,
-      "gw": 24,
-      "month": 167,
+      "total": 744,
+      "gw": 44,
+      "month": 187,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -18,28 +18,11 @@
       }
     },
     {
-      "key": "bennett",
-      "rank": 2,
-      "total": 691,
-      "gw": 12,
-      "month": 130,
-      "kochCount": 0,
-      "motmCount": 1,
-      "forfeits": 0,
-      "potsWon": 25,
-      "balance": 25,
-      "topPerformer": {
-        "playerName": "Tavernier",
-        "points": 84,
-        "managerKey": "bennett"
-      }
-    },
-    {
       "key": "wood",
-      "rank": 3,
-      "total": 686,
-      "gw": 9,
-      "month": 116,
+      "rank": 2,
+      "total": 697,
+      "gw": 20,
+      "month": 127,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -52,11 +35,28 @@
       }
     },
     {
+      "key": "bennett",
+      "rank": 3,
+      "total": 696,
+      "gw": 17,
+      "month": 135,
+      "kochCount": 0,
+      "motmCount": 1,
+      "forfeits": 0,
+      "potsWon": 25,
+      "balance": 25,
+      "topPerformer": {
+        "playerName": "Tavernier",
+        "points": 84,
+        "managerKey": "bennett"
+      }
+    },
+    {
       "key": "jason",
       "rank": 4,
-      "total": 666,
-      "gw": 9,
-      "month": 156,
+      "total": 673,
+      "gw": 16,
+      "month": 163,
       "kochCount": 2,
       "motmCount": 0,
       "forfeits": 10,
@@ -88,9 +88,9 @@
     {
       "key": "rushy",
       "rank": 6,
-      "total": 604,
-      "gw": 3,
-      "month": 124,
+      "total": 605,
+      "gw": 4,
+      "month": 125,
       "kochCount": 0,
       "motmCount": 0,
       "forfeits": 0,
@@ -105,9 +105,9 @@
     {
       "key": "wallis",
       "rank": 7,
-      "total": 589,
-      "gw": 14,
-      "month": 130,
+      "total": 599,
+      "gw": 24,
+      "month": 140,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -120,8 +120,25 @@
       }
     },
     {
+      "key": "jls",
+      "rank": 7,
+      "total": 599,
+      "gw": 30,
+      "month": 136,
+      "kochCount": 3,
+      "motmCount": 0,
+      "forfeits": 15,
+      "potsWon": 0,
+      "balance": -15,
+      "topPerformer": {
+        "playerName": "Bogle",
+        "points": 61,
+        "managerKey": "jls"
+      }
+    },
+    {
       "key": "kellett",
-      "rank": 8,
+      "rank": 9,
       "total": 586,
       "gw": 12,
       "month": 147,
@@ -137,25 +154,25 @@
       }
     },
     {
-      "key": "jls",
-      "rank": 9,
-      "total": 585,
-      "gw": 16,
-      "month": 122,
-      "kochCount": 3,
+      "key": "dj",
+      "rank": 10,
+      "total": 573,
+      "gw": 19,
+      "month": 112,
+      "kochCount": 2,
       "motmCount": 0,
-      "forfeits": 15,
+      "forfeits": 10,
       "potsWon": 0,
-      "balance": -15,
+      "balance": -10,
       "topPerformer": {
-        "playerName": "Bogle",
-        "points": 54,
-        "managerKey": "jls"
+        "playerName": "Schade",
+        "points": 56,
+        "managerKey": "dj"
       }
     },
     {
       "key": "ollie",
-      "rank": 10,
+      "rank": 11,
       "total": 570,
       "gw": 2,
       "month": 100,
@@ -169,23 +186,6 @@
         "points": 68,
         "managerKey": "ollie"
       }
-    },
-    {
-      "key": "dj",
-      "rank": 11,
-      "total": 568,
-      "gw": 14,
-      "month": 107,
-      "kochCount": 2,
-      "motmCount": 0,
-      "forfeits": 10,
-      "potsWon": 0,
-      "balance": -10,
-      "topPerformer": {
-        "playerName": "Schade",
-        "points": 56,
-        "managerKey": "dj"
-      }
     }
   ],
   "latestSettledGameweek": 15,
@@ -195,7 +195,7 @@
     "keys": [
       "paddy"
     ],
-    "total": 724,
+    "total": 744,
     "since": 13,
     "sinceByKey": {
       "paddy": 13
@@ -205,7 +205,7 @@
     "displaced": "wood",
     "changed": false
   },
-  "generatedAt": "2026-12-19T16:23:23.727Z",
+  "generatedAt": "2026-12-19T16:24:31.962Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
@@ -249,7 +249,7 @@
     "leaderMonth": {
       "rushy": 244850,
       "kellett": 231747,
-      "wallis": 226597,
+      "wallis": 440993,
       "jls": 248875,
       "paddy": 177815,
       "bennett": 204480,
