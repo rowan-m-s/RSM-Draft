@@ -2832,7 +2832,7 @@
         "paddy": 18,
         "bennett": 0,
         "wood": 0,
-        "rowan": 0,
+        "rowan": 1,
         "jason": 5,
         "dj": 11,
         "ollie": 2
@@ -2876,8 +2876,8 @@
           "managerKey": "wood"
         },
         "rowan": {
-          "playerName": "Pickford",
-          "points": 0,
+          "playerName": "Schade",
+          "points": 1,
           "managerKey": "rowan"
         },
         "jason": {
@@ -2929,7 +2929,12 @@
         },
         "bennett": null,
         "wood": null,
-        "rowan": null,
+        "rowan": {
+          "playerName": "Schade",
+          "points": 1,
+          "managerKey": "rowan",
+          "element": 94
+        },
         "jason": {
           "playerName": "Kayode",
           "points": 0,
@@ -3514,5 +3519,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-19T13:51:45.092Z"
+  "generatedAt": "2026-12-19T13:54:02.012Z"
 }
