@@ -768,7 +768,7 @@
       "assists": 4,
       "cleanSheets": 2,
       "bonus": 10,
-      "positionRank": 14
+      "positionRank": 15
     },
     {
       "id": 362,
@@ -791,6 +791,28 @@
       "cleanSheets": 6,
       "bonus": 3,
       "positionRank": 12
+    },
+    {
+      "id": 95,
+      "name": "O.Dango",
+      "position": "MID",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 533463,
+      "owner": "kellett",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 67,
+      "ppg": 4.2,
+      "goals": 3,
+      "assists": 5,
+      "cleanSheets": 5,
+      "bonus": 8,
+      "positionRank": 14
     },
     {
       "id": 8,
@@ -834,7 +856,7 @@
       "assists": 5,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 15
+      "positionRank": 16
     },
     {
       "id": 53,
@@ -856,7 +878,7 @@
       "assists": 5,
       "cleanSheets": 2,
       "bonus": 10,
-      "positionRank": 16
+      "positionRank": 17
     },
     {
       "id": 555,
@@ -944,7 +966,7 @@
       "assists": 6,
       "cleanSheets": 7,
       "bonus": 9,
-      "positionRank": 17
+      "positionRank": 18
     },
     {
       "id": 428,
@@ -989,28 +1011,6 @@
       "cleanSheets": 5,
       "bonus": 7,
       "positionRank": 16
-    },
-    {
-      "id": 95,
-      "name": "O.Dango",
-      "position": "MID",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 533463,
-      "owner": "kellett",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 62,
-      "ppg": 3.9,
-      "goals": 2,
-      "assists": 5,
-      "cleanSheets": 5,
-      "bonus": 8,
-      "positionRank": 18
     },
     {
       "id": 230,
@@ -2110,7 +2110,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 6,
-      "positionRank": 13
+      "positionRank": 14
     },
     {
       "id": 469,
@@ -2157,6 +2157,28 @@
       "positionRank": 50
     },
     {
+      "id": 106,
+      "name": "Thiago",
+      "position": "FWD",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 502500,
+      "owner": "dj",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-08T14:30:09.097484Z",
+      "points": 45,
+      "ppg": 3.5,
+      "goals": 3,
+      "assists": 4,
+      "cleanSheets": 4,
+      "bonus": 6,
+      "positionRank": 12
+    },
+    {
       "id": 194,
       "name": "Thomas-Asante",
       "position": "FWD",
@@ -2176,7 +2198,7 @@
       "assists": 3,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 12
+      "positionRank": 13
     },
     {
       "id": 367,
@@ -2353,28 +2375,6 @@
       "cleanSheets": 4,
       "bonus": 2,
       "positionRank": 56
-    },
-    {
-      "id": 106,
-      "name": "Thiago",
-      "position": "FWD",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 502500,
-      "owner": "dj",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-08T14:30:09.097484Z",
-      "points": 42,
-      "ppg": 3.2,
-      "goals": 3,
-      "assists": 3,
-      "cleanSheets": 4,
-      "bonus": 6,
-      "positionRank": 14
     },
     {
       "id": 400,
@@ -15051,5 +15051,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-19T12:32:25.596Z"
+  "generatedAt": "2026-12-19T12:36:58.979Z"
 }
