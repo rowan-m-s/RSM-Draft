@@ -2825,15 +2825,15 @@
       "confirmExpectedUtc": "2026-12-22T20:00:00.000Z",
       "revealFromUtc": "2026-12-22T00:10:00.000Z",
       "scores": {
-        "rushy": 4,
-        "kellett": 7,
+        "rushy": 3,
+        "kellett": 4,
         "wallis": 1,
-        "jls": 1,
-        "paddy": 8,
+        "jls": 0,
+        "paddy": 12,
         "bennett": 0,
         "wood": 0,
         "rowan": 0,
-        "jason": 6,
+        "jason": 4,
         "dj": 5,
         "ollie": 1
       },
@@ -2847,7 +2847,7 @@
         },
         "kellett": {
           "playerName": "O.Dango",
-          "points": 9,
+          "points": 7,
           "managerKey": "kellett"
         },
         "wallis": {
@@ -2856,13 +2856,13 @@
           "managerKey": "wallis"
         },
         "jls": {
-          "playerName": "Ajer",
-          "points": 1,
+          "playerName": "Verbruggen",
+          "points": 0,
           "managerKey": "jls"
         },
         "paddy": {
           "playerName": "Barnes",
-          "points": 8,
+          "points": 12,
           "managerKey": "paddy"
         },
         "bennett": {
@@ -2882,7 +2882,7 @@
         },
         "jason": {
           "playerName": "Hall",
-          "points": 5,
+          "points": 4,
           "managerKey": "jason"
         },
         "dj": {
@@ -2899,13 +2899,13 @@
       "scapegoatByManager": {
         "rushy": {
           "playerName": "Van den Berg",
-          "points": 1,
+          "points": 0,
           "managerKey": "rushy",
           "element": 85
         },
         "kellett": {
           "playerName": "Kelleher",
-          "points": -2,
+          "points": -3,
           "managerKey": "kellett",
           "element": 82
         },
@@ -2917,13 +2917,13 @@
         },
         "jls": {
           "playerName": "Ajer",
-          "points": 1,
+          "points": 0,
           "managerKey": "jls",
           "element": 87
         },
         "paddy": {
           "playerName": "Barnes",
-          "points": 8,
+          "points": 12,
           "managerKey": "paddy",
           "element": 453
         },
@@ -2932,7 +2932,7 @@
         "rowan": null,
         "jason": {
           "playerName": "Kayode",
-          "points": 1,
+          "points": 0,
           "managerKey": "jason",
           "element": 88
         },
@@ -3514,5 +3514,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-19T13:17:53.805Z"
+  "generatedAt": "2026-12-19T13:39:14.685Z"
 }
