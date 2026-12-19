@@ -969,12 +969,18 @@
     },
     "157": {
       "112": {
-        "total": 2,
+        "total": 4,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 70,
+            "value": 71,
+            "points": 2
+          },
+          {
+            "stat": "defensive_contribution",
+            "name": "Defensive Contribution",
+            "value": 10,
             "points": 2
           }
         ]
@@ -985,7 +991,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 70,
+            "value": 71,
             "points": 2
           },
           {
@@ -1006,7 +1012,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 70,
+            "value": 71,
             "points": 2
           },
           {
@@ -1023,7 +1029,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 70,
+            "value": 71,
             "points": 2
           },
           {
@@ -1040,7 +1046,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 70,
+            "value": 71,
             "points": 2
           },
           {
@@ -1057,7 +1063,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 70,
+            "value": 71,
             "points": 2
           },
           {
@@ -1080,7 +1086,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 70,
+            "value": 71,
             "points": 2
           }
         ]
@@ -1091,7 +1097,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 70,
+            "value": 71,
             "points": 2
           }
         ]
@@ -1101,8 +1107,15 @@
         "components": []
       },
       "401": {
-        "total": 0,
-        "components": []
+        "total": 1,
+        "components": [
+          {
+            "stat": "minutes",
+            "name": "Minutes played",
+            "value": 1,
+            "points": 1
+          }
+        ]
       },
       "496": {
         "total": 4,
@@ -1110,7 +1123,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 70,
+            "value": 71,
             "points": 2
           },
           {
@@ -1133,7 +1146,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 70,
+            "value": 71,
             "points": 2
           }
         ]
@@ -1155,7 +1168,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 70,
+            "value": 71,
             "points": 2
           }
         ]
@@ -1166,7 +1179,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 70,
+            "value": 71,
             "points": 2
           },
           {
@@ -1189,7 +1202,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 70,
+            "value": 71,
             "points": 2
           },
           {
@@ -1212,7 +1225,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 70,
+            "value": 71,
             "points": 2
           }
         ]
@@ -1223,7 +1236,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 70,
+            "value": 71,
             "points": 2
           }
         ]
@@ -1234,7 +1247,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 70,
+            "value": 71,
             "points": 2
           }
         ]
@@ -1583,5 +1596,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-19T18:58:00.471Z"
+  "generatedAt": "2026-12-19T18:59:09.636Z"
 }
