@@ -969,6 +969,28 @@
       "positionRank": 6
     },
     {
+      "id": 496,
+      "name": "Kinsky",
+      "position": "GKP",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 485055,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 63,
+      "ppg": 3.9,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 6,
+      "bonus": 5,
+      "positionRank": 7
+    },
+    {
       "id": 13,
       "name": "Rice",
       "position": "MID",
@@ -1055,28 +1077,6 @@
       "cleanSheets": 4,
       "bonus": 3,
       "positionRank": 19
-    },
-    {
-      "id": 496,
-      "name": "Kinsky",
-      "position": "GKP",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 485055,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 61,
-      "ppg": 3.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 6,
-      "bonus": 3,
-      "positionRank": 7
     },
     {
       "id": 399,
@@ -2242,7 +2242,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 46
+      "positionRank": 45
     },
     {
       "id": 400,
@@ -2333,28 +2333,6 @@
       "positionRank": 15
     },
     {
-      "id": 503,
-      "name": "Van de Ven",
-      "position": "DEF",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 491279,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-21T15:00:07.610517Z",
-      "points": 44,
-      "ppg": 3.1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 5,
-      "positionRank": 45
-    },
-    {
       "id": 91,
       "name": "Pinnock",
       "position": "DEF",
@@ -2374,7 +2352,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 47
+      "positionRank": 46
     },
     {
       "id": 67,
@@ -2419,6 +2397,28 @@
       "cleanSheets": 4,
       "bonus": 2,
       "positionRank": 57
+    },
+    {
+      "id": 503,
+      "name": "Van de Ven",
+      "position": "DEF",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 491279,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-21T15:00:07.610517Z",
+      "points": 43,
+      "ppg": 3.1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 4,
+      "positionRank": 47
     },
     {
       "id": 239,
@@ -4029,28 +4029,6 @@
       "positionRank": 46
     },
     {
-      "id": 455,
-      "name": "Tonali",
-      "position": "MID",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 432422,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-14T20:30:05.733564Z",
-      "points": 46,
-      "ppg": 3.3,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 5,
-      "bonus": 5,
-      "positionRank": 49
-    },
-    {
       "id": 73,
       "name": "Adams",
       "position": "MID",
@@ -4070,7 +4048,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 50
+      "positionRank": 49
     },
     {
       "id": 257,
@@ -4095,6 +4073,28 @@
       "positionRank": 42
     },
     {
+      "id": 455,
+      "name": "Tonali",
+      "position": "MID",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 432422,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-14T20:30:05.733564Z",
+      "points": 45,
+      "ppg": 3.2,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 5,
+      "bonus": 4,
+      "positionRank": 51
+    },
+    {
       "id": 210,
       "name": "Wharton",
       "position": "MID",
@@ -4114,7 +4114,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 51
+      "positionRank": 50
     },
     {
       "id": 579,
@@ -15051,5 +15051,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-19T17:57:59.310Z"
+  "generatedAt": "2026-12-19T18:04:58.212Z"
 }
