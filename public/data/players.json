@@ -124,12 +124,12 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-10-25T17:00:09.888666Z",
-      "points": 88,
-      "ppg": 5.5,
+      "points": 87,
+      "ppg": 5.4,
       "goals": 3,
       "assists": 8,
       "cleanSheets": 6,
-      "bonus": 12,
+      "bonus": 11,
       "positionRank": 3
     },
     {
@@ -969,6 +969,28 @@
       "positionRank": 6
     },
     {
+      "id": 496,
+      "name": "Kinsky",
+      "position": "GKP",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 485055,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 63,
+      "ppg": 3.9,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 6,
+      "bonus": 3,
+      "positionRank": 7
+    },
+    {
       "id": 13,
       "name": "Rice",
       "position": "MID",
@@ -1011,28 +1033,6 @@
       "cleanSheets": 1,
       "bonus": 9,
       "positionRank": 19
-    },
-    {
-      "id": 496,
-      "name": "Kinsky",
-      "position": "GKP",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 485055,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 62,
-      "ppg": 3.9,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 6,
-      "bonus": 2,
-      "positionRank": 7
     },
     {
       "id": 31,
@@ -15051,5 +15051,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-19T18:53:23.357Z"
+  "generatedAt": "2026-12-19T18:55:42.700Z"
 }
