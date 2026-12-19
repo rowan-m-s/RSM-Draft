@@ -137,8 +137,25 @@
       }
     },
     {
-      "key": "ollie",
+      "key": "jls",
       "rank": 9,
+      "total": 571,
+      "gw": 2,
+      "month": 108,
+      "kochCount": 3,
+      "motmCount": 0,
+      "forfeits": 15,
+      "potsWon": 0,
+      "balance": -15,
+      "topPerformer": {
+        "playerName": "Bogle",
+        "points": 53,
+        "managerKey": "jls"
+      }
+    },
+    {
+      "key": "ollie",
+      "rank": 10,
       "total": 570,
       "gw": 2,
       "month": 100,
@@ -151,23 +168,6 @@
         "playerName": "Raya",
         "points": 68,
         "managerKey": "ollie"
-      }
-    },
-    {
-      "key": "jls",
-      "rank": 10,
-      "total": 569,
-      "gw": 0,
-      "month": 106,
-      "kochCount": 3,
-      "motmCount": 0,
-      "forfeits": 15,
-      "potsWon": 0,
-      "balance": -15,
-      "topPerformer": {
-        "playerName": "Bogle",
-        "points": 53,
-        "managerKey": "jls"
       }
     },
     {
@@ -205,7 +205,7 @@
     "displaced": "wood",
     "changed": false
   },
-  "generatedAt": "2026-12-19T14:16:45.546Z",
+  "generatedAt": "2026-12-19T14:24:42.060Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
