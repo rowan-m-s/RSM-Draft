@@ -54,9 +54,9 @@
     {
       "key": "jason",
       "rank": 4,
-      "total": 661,
-      "gw": 4,
-      "month": 151,
+      "total": 660,
+      "gw": 3,
+      "month": 150,
       "kochCount": 2,
       "motmCount": 0,
       "forfeits": 10,
@@ -88,9 +88,9 @@
     {
       "key": "rushy",
       "rank": 6,
-      "total": 604,
-      "gw": 3,
-      "month": 124,
+      "total": 603,
+      "gw": 2,
+      "month": 123,
       "kochCount": 0,
       "motmCount": 0,
       "forfeits": 0,
@@ -105,9 +105,9 @@
     {
       "key": "kellett",
       "rank": 7,
-      "total": 578,
-      "gw": 4,
-      "month": 139,
+      "total": 577,
+      "gw": 3,
+      "month": 138,
       "kochCount": 1,
       "motmCount": 0,
       "forfeits": 5,
@@ -137,23 +137,6 @@
       }
     },
     {
-      "key": "jls",
-      "rank": 9,
-      "total": 569,
-      "gw": 0,
-      "month": 106,
-      "kochCount": 3,
-      "motmCount": 0,
-      "forfeits": 15,
-      "potsWon": 0,
-      "balance": -15,
-      "topPerformer": {
-        "playerName": "Bogle",
-        "points": 53,
-        "managerKey": "jls"
-      }
-    },
-    {
       "key": "ollie",
       "rank": 9,
       "total": 569,
@@ -171,11 +154,28 @@
       }
     },
     {
+      "key": "jls",
+      "rank": 10,
+      "total": 568,
+      "gw": -1,
+      "month": 105,
+      "kochCount": 3,
+      "motmCount": 0,
+      "forfeits": 15,
+      "potsWon": 0,
+      "balance": -15,
+      "topPerformer": {
+        "playerName": "Bogle",
+        "points": 53,
+        "managerKey": "jls"
+      }
+    },
+    {
       "key": "dj",
       "rank": 11,
-      "total": 559,
-      "gw": 5,
-      "month": 98,
+      "total": 563,
+      "gw": 9,
+      "month": 102,
       "kochCount": 2,
       "motmCount": 0,
       "forfeits": 10,
@@ -205,7 +205,7 @@
     "displaced": "wood",
     "changed": false
   },
-  "generatedAt": "2026-12-19T13:48:20.153Z",
+  "generatedAt": "2026-12-19T13:49:28.768Z",
   "graphics": {
     "koch": {
       "rushy": 244850,

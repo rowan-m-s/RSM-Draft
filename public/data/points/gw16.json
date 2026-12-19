@@ -172,7 +172,7 @@
     },
     "153": {
       "82": {
-        "total": -3,
+        "total": -4,
         "components": [
           {
             "stat": "minutes",
@@ -183,8 +183,8 @@
           {
             "stat": "goals_conceded",
             "name": "Goals conceded",
-            "value": 3,
-            "points": -1
+            "value": 4,
+            "points": -2
           },
           {
             "stat": "red_cards",
@@ -195,7 +195,7 @@
         ]
       },
       "85": {
-        "total": 0,
+        "total": -1,
         "components": [
           {
             "stat": "minutes",
@@ -206,8 +206,8 @@
           {
             "stat": "goals_conceded",
             "name": "Goals conceded",
-            "value": 3,
-            "points": -1
+            "value": 4,
+            "points": -2
           }
         ]
       },
@@ -223,7 +223,7 @@
         ]
       },
       "87": {
-        "total": 0,
+        "total": -1,
         "components": [
           {
             "stat": "minutes",
@@ -234,13 +234,13 @@
           {
             "stat": "goals_conceded",
             "name": "Goals conceded",
-            "value": 3,
-            "points": -1
+            "value": 4,
+            "points": -2
           }
         ]
       },
       "88": {
-        "total": 0,
+        "total": -1,
         "components": [
           {
             "stat": "minutes",
@@ -251,8 +251,8 @@
           {
             "stat": "goals_conceded",
             "name": "Goals conceded",
-            "value": 3,
-            "points": -1
+            "value": 4,
+            "points": -2
           }
         ]
       },
@@ -413,13 +413,19 @@
         ]
       },
       "649": {
-        "total": 1,
+        "total": 5,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
             "value": 57,
             "points": 1
+          },
+          {
+            "stat": "goals_scored",
+            "name": "Goals scored",
+            "value": 1,
+            "points": 4
           }
         ]
       }
@@ -863,5 +869,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-19T13:48:20.153Z"
+  "generatedAt": "2026-12-19T13:49:28.768Z"
 }
