@@ -934,25 +934,13 @@
     },
     "158": {
       "155": {
-        "total": 9,
+        "total": 1,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
             "value": 45,
             "points": 1
-          },
-          {
-            "stat": "goals_scored",
-            "name": "Goals scored",
-            "value": 1,
-            "points": 5
-          },
-          {
-            "stat": "bonus",
-            "name": "Bonus",
-            "value": 3,
-            "points": 3
           }
         ]
       },
@@ -1002,13 +990,25 @@
         "components": []
       },
       "391": {
-        "total": 1,
+        "total": 6,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
             "value": 45,
             "points": 1
+          },
+          {
+            "stat": "assists",
+            "name": "Assists",
+            "value": 1,
+            "points": 3
+          },
+          {
+            "stat": "bonus",
+            "name": "Bonus",
+            "value": 2,
+            "points": 2
           }
         ]
       },
@@ -1050,7 +1050,7 @@
         ]
       },
       "411": {
-        "total": 4,
+        "total": 8,
         "components": [
           {
             "stat": "minutes",
@@ -1059,9 +1059,15 @@
             "points": 1
           },
           {
-            "stat": "assists",
-            "name": "Assists",
+            "stat": "goals_scored",
+            "name": "Goals scored",
             "value": 1,
+            "points": 4
+          },
+          {
+            "stat": "bonus",
+            "name": "Bonus",
+            "value": 3,
             "points": 3
           }
         ]
@@ -1078,18 +1084,12 @@
         ]
       },
       "571": {
-        "total": 2,
+        "total": 1,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
             "value": 45,
-            "points": 1
-          },
-          {
-            "stat": "saves",
-            "name": "Saves",
-            "value": 3,
             "points": 1
           }
         ]
@@ -1200,5 +1200,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-19T15:49:30.130Z"
+  "generatedAt": "2026-12-19T15:50:38.309Z"
 }
