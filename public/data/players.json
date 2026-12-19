@@ -89,6 +89,28 @@
       "positionRank": 2
     },
     {
+      "id": 453,
+      "name": "Barnes",
+      "position": "MID",
+      "club": "Newcastle",
+      "clubShort": "NEW",
+      "clubCode": 4,
+      "teamId": 17,
+      "photoCode": 201666,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 88,
+      "ppg": 5.5,
+      "goals": 7,
+      "assists": 3,
+      "cleanSheets": 4,
+      "bonus": 10,
+      "positionRank": 2
+    },
+    {
       "id": 571,
       "name": "Tzolakis",
       "position": "GKP",
@@ -174,29 +196,7 @@
       "assists": 7,
       "cleanSheets": 6,
       "bonus": 11,
-      "positionRank": 2
-    },
-    {
-      "id": 453,
-      "name": "Barnes",
-      "position": "MID",
-      "club": "Newcastle",
-      "clubShort": "NEW",
-      "clubCode": 4,
-      "teamId": 17,
-      "photoCode": 201666,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 81,
-      "ppg": 5.1,
-      "goals": 6,
-      "assists": 3,
-      "cleanSheets": 4,
-      "bonus": 8,
-      "positionRank": 4
+      "positionRank": 3
     },
     {
       "id": 166,
@@ -240,7 +240,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 17,
-      "positionRank": 3
+      "positionRank": 4
     },
     {
       "id": 79,
@@ -1890,7 +1890,7 @@
       "assists": 3,
       "cleanSheets": 1,
       "bonus": 9,
-      "positionRank": 11
+      "positionRank": 10
     },
     {
       "id": 250,
@@ -1957,28 +1957,6 @@
       "cleanSheets": 4,
       "bonus": 2,
       "positionRank": 12
-    },
-    {
-      "id": 106,
-      "name": "Thiago",
-      "position": "FWD",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 502500,
-      "owner": "dj",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-08T14:30:09.097484Z",
-      "points": 47,
-      "ppg": 3.6,
-      "goals": 3,
-      "assists": 4,
-      "cleanSheets": 4,
-      "bonus": 8,
-      "positionRank": 10
     },
     {
       "id": 452,
@@ -2089,6 +2067,28 @@
       "cleanSheets": 5,
       "bonus": 5,
       "positionRank": 47
+    },
+    {
+      "id": 106,
+      "name": "Thiago",
+      "position": "FWD",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 502500,
+      "owner": "dj",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-08T14:30:09.097484Z",
+      "points": 46,
+      "ppg": 3.5,
+      "goals": 3,
+      "assists": 4,
+      "cleanSheets": 4,
+      "bonus": 7,
+      "positionRank": 11
     },
     {
       "id": 61,
@@ -7040,7 +7040,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 155
+      "positionRank": 154
     },
     {
       "id": 585,
@@ -7063,28 +7063,6 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 104
-    },
-    {
-      "id": 458,
-      "name": "Joelinton",
-      "position": "MID",
-      "club": "Newcastle",
-      "clubShort": "NEW",
-      "clubCode": 4,
-      "teamId": 17,
-      "photoCode": 180974,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-05T16:57:40.468946Z",
-      "points": 15,
-      "ppg": 2.1,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 2,
-      "bonus": 1,
-      "positionRank": 154
     },
     {
       "id": 582,
@@ -7153,6 +7131,28 @@
       "positionRank": 109
     },
     {
+      "id": 458,
+      "name": "Joelinton",
+      "position": "MID",
+      "club": "Newcastle",
+      "clubShort": "NEW",
+      "clubCode": 4,
+      "teamId": 17,
+      "photoCode": 180974,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-05T16:57:40.468946Z",
+      "points": 14,
+      "ppg": 2,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 2,
+      "bonus": 0,
+      "positionRank": 157
+    },
+    {
       "id": 381,
       "name": "Koumas",
       "position": "MID",
@@ -7172,7 +7172,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 156
+      "positionRank": 155
     },
     {
       "id": 450,
@@ -7216,7 +7216,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 157
+      "positionRank": 156
     },
     {
       "id": 643,
@@ -15051,5 +15051,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-19T13:04:15.547Z"
+  "generatedAt": "2026-12-19T13:05:24.259Z"
 }
