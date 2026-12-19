@@ -2088,7 +2088,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 6,
-      "positionRank": 49
+      "positionRank": 50
     },
     {
       "id": 167,
@@ -2132,7 +2132,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 48
+      "positionRank": 49
     },
     {
       "id": 106,
@@ -3963,6 +3963,28 @@
       "positionRank": 44
     },
     {
+      "id": 73,
+      "name": "Adams",
+      "position": "MID",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 200785,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-15T16:30:07.029928Z",
+      "points": 47,
+      "ppg": 2.9,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 2,
+      "positionRank": 45
+    },
+    {
       "id": 556,
       "name": "M.Sangaré",
       "position": "MID",
@@ -3982,7 +4004,7 @@
       "assists": 2,
       "cleanSheets": 4,
       "bonus": 3,
-      "positionRank": 46
+      "positionRank": 47
     },
     {
       "id": 460,
@@ -4004,7 +4026,7 @@
       "assists": 2,
       "cleanSheets": 4,
       "bonus": 3,
-      "positionRank": 45
+      "positionRank": 46
     },
     {
       "id": 43,
@@ -4026,29 +4048,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 47
-    },
-    {
-      "id": 73,
-      "name": "Adams",
-      "position": "MID",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 200785,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-15T16:30:07.029928Z",
-      "points": 45,
-      "ppg": 2.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 0,
-      "positionRank": 50
+      "positionRank": 48
     },
     {
       "id": 257,
@@ -5182,10 +5182,10 @@
       "teamId": 17,
       "photoCode": 463726,
       "owner": null,
-      "status": "a",
+      "status": "d",
       "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-06T15:00:05.854343Z",
+      "news": "Hamstring injury - 75% chance of playing",
+      "newsAdded": "2026-12-19T21:30:07.421023Z",
       "points": 30,
       "ppg": 2.5,
       "goals": 0,
@@ -15051,5 +15051,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-19T19:34:48.872Z"
+  "generatedAt": "2026-12-19T23:40:55.440Z"
 }
