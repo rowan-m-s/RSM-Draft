@@ -199,28 +199,6 @@
       "positionRank": 3
     },
     {
-      "id": 330,
-      "name": "Bogle",
-      "position": "DEF",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 226182,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-28T16:30:05.673310Z",
-      "points": 83,
-      "ppg": 5.5,
-      "goals": 2,
-      "assists": 1,
-      "cleanSheets": 9,
-      "bonus": 9,
-      "positionRank": 5
-    },
-    {
       "id": 385,
       "name": "Trafford",
       "position": "GKP",
@@ -241,6 +219,28 @@
       "cleanSheets": 7,
       "bonus": 14,
       "positionRank": 2
+    },
+    {
+      "id": 330,
+      "name": "Bogle",
+      "position": "DEF",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 226182,
+      "owner": "jls",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-28T16:30:05.673310Z",
+      "points": 82,
+      "ppg": 5.5,
+      "goals": 2,
+      "assists": 1,
+      "cleanSheets": 9,
+      "bonus": 8,
+      "positionRank": 6
     },
     {
       "id": 79,
@@ -284,7 +284,7 @@
       "assists": 0,
       "cleanSheets": 7,
       "bonus": 7,
-      "positionRank": 6
+      "positionRank": 5
     },
     {
       "id": 109,
@@ -410,12 +410,12 @@
       "chanceOfPlaying": 75,
       "news": null,
       "newsAdded": "2026-12-17T15:30:05.741703Z",
-      "points": 76,
-      "ppg": 4.8,
+      "points": 75,
+      "ppg": 4.7,
       "goals": 1,
       "assists": 0,
       "cleanSheets": 7,
-      "bonus": 7,
+      "bonus": 6,
       "positionRank": 9
     },
     {
@@ -15051,5 +15051,5 @@
     "bonus": 21,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-19T16:27:58.057Z"
+  "generatedAt": "2026-12-19T16:29:06.235Z"
 }
