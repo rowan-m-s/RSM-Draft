@@ -172,13 +172,19 @@
     },
     "153": {
       "82": {
-        "total": 1,
+        "total": -2,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 31,
+            "value": 30,
             "points": 1
+          },
+          {
+            "stat": "red_cards",
+            "name": "Red cards",
+            "value": 1,
+            "points": -3
           }
         ]
       },
@@ -809,5 +815,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-19T13:01:58.700Z"
+  "generatedAt": "2026-12-19T13:03:07.004Z"
 }
