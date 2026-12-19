@@ -287,6 +287,28 @@
       "positionRank": 4
     },
     {
+      "id": 449,
+      "name": "Hall",
+      "position": "DEF",
+      "club": "Newcastle",
+      "clubShort": "NEW",
+      "clubCode": 4,
+      "teamId": 17,
+      "photoCode": 487838,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-21T19:30:06.216627Z",
+      "points": 78,
+      "ppg": 4.9,
+      "goals": 1,
+      "assists": 2,
+      "cleanSheets": 4,
+      "bonus": 9,
+      "positionRank": 5
+    },
+    {
       "id": 60,
       "name": "Hill",
       "position": "DEF",
@@ -306,7 +328,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 7,
-      "positionRank": 5
+      "positionRank": 6
     },
     {
       "id": 385,
@@ -329,28 +351,6 @@
       "cleanSheets": 6,
       "bonus": 14,
       "positionRank": 3
-    },
-    {
-      "id": 449,
-      "name": "Hall",
-      "position": "DEF",
-      "club": "Newcastle",
-      "clubShort": "NEW",
-      "clubCode": 4,
-      "teamId": 17,
-      "photoCode": 487838,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-21T19:30:06.216627Z",
-      "points": 76,
-      "ppg": 4.8,
-      "goals": 1,
-      "assists": 2,
-      "cleanSheets": 4,
-      "bonus": 9,
-      "positionRank": 6
     },
     {
       "id": 330,
@@ -2971,6 +2971,28 @@
       "positionRank": 67
     },
     {
+      "id": 464,
+      "name": "Wissa",
+      "position": "FWD",
+      "club": "Newcastle",
+      "clubShort": "NEW",
+      "clubCode": 4,
+      "teamId": 17,
+      "photoCode": 216646,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 31,
+      "ppg": 2.1,
+      "goals": 2,
+      "assists": 1,
+      "cleanSheets": 2,
+      "bonus": 3,
+      "positionRank": 22
+    },
+    {
       "id": 387,
       "name": "O'Reilly",
       "position": "DEF",
@@ -3034,7 +3056,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 4,
-      "positionRank": 23
+      "positionRank": 24
     },
     {
       "id": 412,
@@ -3100,29 +3122,7 @@
       "assists": 2,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 22
-    },
-    {
-      "id": 464,
-      "name": "Wissa",
-      "position": "FWD",
-      "club": "Newcastle",
-      "clubShort": "NEW",
-      "clubCode": 4,
-      "teamId": 17,
-      "photoCode": 216646,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 26,
-      "ppg": 1.7,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 2,
-      "bonus": 2,
-      "positionRank": 26
+      "positionRank": 23
     },
     {
       "id": 32,
@@ -5302,7 +5302,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 5,
-      "positionRank": 24
+      "positionRank": 25
     },
     {
       "id": 569,
@@ -5324,7 +5324,7 @@
       "assists": 0,
       "cleanSheets": 6,
       "bonus": 0,
-      "positionRank": 25
+      "positionRank": 26
     },
     {
       "id": 637,
@@ -15051,5 +15051,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-19T14:15:37.098Z"
+  "generatedAt": "2026-12-19T14:16:45.546Z"
 }
