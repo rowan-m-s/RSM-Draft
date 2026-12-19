@@ -353,6 +353,28 @@
       "positionRank": 6
     },
     {
+      "id": 449,
+      "name": "Hall",
+      "position": "DEF",
+      "club": "Newcastle",
+      "clubShort": "NEW",
+      "clubCode": 4,
+      "teamId": 17,
+      "photoCode": 487838,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-21T19:30:06.216627Z",
+      "points": 75,
+      "ppg": 4.7,
+      "goals": 1,
+      "assists": 2,
+      "cleanSheets": 4,
+      "bonus": 9,
+      "positionRank": 7
+    },
+    {
       "id": 15,
       "name": "Ødegaard",
       "position": "MID",
@@ -507,28 +529,6 @@
       "positionRank": 7
     },
     {
-      "id": 449,
-      "name": "Hall",
-      "position": "DEF",
-      "club": "Newcastle",
-      "clubShort": "NEW",
-      "clubCode": 4,
-      "teamId": 17,
-      "photoCode": 487838,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-21T19:30:06.216627Z",
-      "points": 72,
-      "ppg": 4.5,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 4,
-      "bonus": 9,
-      "positionRank": 9
-    },
-    {
       "id": 86,
       "name": "Lewis-Potter",
       "position": "MID",
@@ -570,7 +570,7 @@
       "assists": 0,
       "cleanSheets": 6,
       "bonus": 7,
-      "positionRank": 7
+      "positionRank": 8
     },
     {
       "id": 426,
@@ -3652,7 +3652,7 @@
       "assists": 0,
       "cleanSheets": 7,
       "bonus": 3,
-      "positionRank": 8
+      "positionRank": 9
     },
     {
       "id": 286,
@@ -15051,5 +15051,5 @@
     "bonus": 19,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-19T13:05:24.259Z"
+  "generatedAt": "2026-12-19T13:06:32.525Z"
 }
