@@ -2802,21 +2802,21 @@
       "tradesUtc": "2026-12-17T11:00:00Z",
       "month": "2026-12",
       "finished": false,
-      "started": false,
-      "scoresProvisional": false,
+      "started": true,
+      "scoresProvisional": true,
       "kochReady": false,
       "yetByManager": {
-        "rushy": 11,
-        "kellett": 11,
-        "wallis": 11,
-        "jls": 11,
-        "paddy": 11,
+        "rushy": 9,
+        "kellett": 8,
+        "wallis": 10,
+        "jls": 10,
+        "paddy": 10,
         "bennett": 11,
         "wood": 11,
-        "rowan": 11,
-        "jason": 11,
-        "dj": 11,
-        "ollie": 11
+        "rowan": 10,
+        "jason": 9,
+        "dj": 9,
+        "ollie": 10
       },
       "fixturesRemaining": true,
       "dataChecked": false,
@@ -2824,7 +2824,19 @@
       "confirmed": false,
       "confirmExpectedUtc": "2026-12-22T20:00:00.000Z",
       "revealFromUtc": "2026-12-22T00:10:00.000Z",
-      "scores": {},
+      "scores": {
+        "rushy": 2,
+        "kellett": 2,
+        "wallis": 1,
+        "jls": 1,
+        "paddy": 1,
+        "bennett": 0,
+        "wood": 0,
+        "rowan": 0,
+        "jason": 2,
+        "dj": 2,
+        "ollie": 1
+      },
       "kochKeys": [],
       "charged": 0,
       "topPerformerByManager": {
@@ -3502,5 +3514,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-19T12:32:25.596Z"
+  "generatedAt": "2026-12-19T12:34:42.495Z"
 }
