@@ -776,7 +776,7 @@
           {
             "stat": "goals_conceded",
             "name": "Goals conceded",
-            "value": 2,
+            "value": 3,
             "points": -1
           },
           {
@@ -809,7 +809,7 @@
         ]
       },
       "330": {
-        "total": 9,
+        "total": 7,
         "components": [
           {
             "stat": "minutes",
@@ -826,8 +826,8 @@
           {
             "stat": "bonus",
             "name": "Bonus",
-            "value": 3,
-            "points": 3
+            "value": 1,
+            "points": 1
           }
         ]
       },
@@ -849,7 +849,7 @@
         ]
       },
       "332": {
-        "total": 7,
+        "total": 6,
         "components": [
           {
             "stat": "minutes",
@@ -862,12 +862,6 @@
             "name": "Clean sheets",
             "value": 1,
             "points": 4
-          },
-          {
-            "stat": "bonus",
-            "name": "Bonus",
-            "value": 1,
-            "points": 1
           }
         ]
       },
@@ -893,7 +887,7 @@
         "components": []
       },
       "346": {
-        "total": 7,
+        "total": 11,
         "components": [
           {
             "stat": "minutes",
@@ -904,8 +898,8 @@
           {
             "stat": "goals_scored",
             "name": "Goals scored",
-            "value": 1,
-            "points": 4
+            "value": 2,
+            "points": 8
           },
           {
             "stat": "penalties_missed",
@@ -922,7 +916,7 @@
         ]
       },
       "385": {
-        "total": 7,
+        "total": 6,
         "components": [
           {
             "stat": "minutes",
@@ -935,12 +929,6 @@
             "name": "Clean sheets",
             "value": 1,
             "points": 4
-          },
-          {
-            "stat": "bonus",
-            "name": "Bonus",
-            "value": 1,
-            "points": 1
           }
         ]
       },
@@ -1404,5 +1392,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-19T16:57:15.997Z"
+  "generatedAt": "2026-12-19T16:58:25.588Z"
 }
