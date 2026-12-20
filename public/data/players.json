@@ -23,6 +23,50 @@
       "positionRank": 1
     },
     {
+      "id": 124,
+      "name": "Groß",
+      "position": "MID",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 60307,
+      "owner": "wood",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 102,
+      "ppg": 6.4,
+      "goals": 6,
+      "assists": 6,
+      "cleanSheets": 10,
+      "bonus": 16,
+      "positionRank": 1
+    },
+    {
+      "id": 115,
+      "name": "De Cuyper",
+      "position": "DEF",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 465730,
+      "owner": "wood",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 100,
+      "ppg": 6.3,
+      "goals": 2,
+      "assists": 5,
+      "cleanSheets": 10,
+      "bonus": 9,
+      "positionRank": 1
+    },
+    {
       "id": 453,
       "name": "Barnes",
       "position": "MID",
@@ -42,50 +86,6 @@
       "assists": 4,
       "cleanSheets": 4,
       "bonus": 11,
-      "positionRank": 1
-    },
-    {
-      "id": 115,
-      "name": "De Cuyper",
-      "position": "DEF",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 465730,
-      "owner": "wood",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 97,
-      "ppg": 6.1,
-      "goals": 2,
-      "assists": 4,
-      "cleanSheets": 10,
-      "bonus": 9,
-      "positionRank": 1
-    },
-    {
-      "id": 124,
-      "name": "Groß",
-      "position": "MID",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 60307,
-      "owner": "wood",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 95,
-      "ppg": 5.9,
-      "goals": 5,
-      "assists": 6,
-      "cleanSheets": 10,
-      "bonus": 14,
       "positionRank": 2
     },
     {
@@ -991,28 +991,6 @@
       "positionRank": 18
     },
     {
-      "id": 114,
-      "name": "Boscagli",
-      "position": "DEF",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 204120,
-      "owner": "kellett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-29T15:30:05.876023Z",
-      "points": 63,
-      "ppg": 4.5,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 9,
-      "bonus": 3,
-      "positionRank": 19
-    },
-    {
       "id": 82,
       "name": "Kelleher",
       "position": "GKP",
@@ -1057,6 +1035,28 @@
       "positionRank": 19
     },
     {
+      "id": 114,
+      "name": "Boscagli",
+      "position": "DEF",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 204120,
+      "owner": "kellett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-29T15:30:05.876023Z",
+      "points": 62,
+      "ppg": 4.4,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 9,
+      "bonus": 2,
+      "positionRank": 20
+    },
+    {
       "id": 428,
       "name": "Cunha",
       "position": "MID",
@@ -1098,7 +1098,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 7,
-      "positionRank": 20
+      "positionRank": 19
     },
     {
       "id": 496,
@@ -2792,7 +2792,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 4,
-      "positionRank": 87
+      "positionRank": 86
     },
     {
       "id": 123,
@@ -2880,7 +2880,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 4,
-      "positionRank": 89
+      "positionRank": 88
     },
     {
       "id": 393,
@@ -4843,28 +4843,6 @@
       "positionRank": 64
     },
     {
-      "id": 244,
-      "name": "Armstrong",
-      "position": "MID",
-      "club": "Everton",
-      "clubShort": "EVE",
-      "clubCode": 11,
-      "teamId": 9,
-      "photoCode": 609873,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-17T08:30:08.942299Z",
-      "points": 35,
-      "ppg": 2.2,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 4,
-      "bonus": 0,
-      "positionRank": 84
-    },
-    {
       "id": 313,
       "name": "Clarke",
       "position": "MID",
@@ -4884,7 +4862,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 85
+      "positionRank": 84
     },
     {
       "id": 339,
@@ -4906,7 +4884,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 3,
-      "positionRank": 86
+      "positionRank": 85
     },
     {
       "id": 486,
@@ -4928,7 +4906,29 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 1,
-      "positionRank": 88
+      "positionRank": 87
+    },
+    {
+      "id": 244,
+      "name": "Armstrong",
+      "position": "MID",
+      "club": "Everton",
+      "clubShort": "EVE",
+      "clubCode": 11,
+      "teamId": 9,
+      "photoCode": 609873,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-17T08:30:08.942299Z",
+      "points": 34,
+      "ppg": 2.1,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 4,
+      "bonus": 0,
+      "positionRank": 89
     },
     {
       "id": 525,
@@ -15051,5 +15051,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-20T15:27:50.445Z"
+  "generatedAt": "2026-12-20T15:28:58.753Z"
 }
