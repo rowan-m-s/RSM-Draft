@@ -23,6 +23,28 @@
       "positionRank": 1
     },
     {
+      "id": 124,
+      "name": "Groß",
+      "position": "MID",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 60307,
+      "owner": "wood",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 101,
+      "ppg": 6.3,
+      "goals": 6,
+      "assists": 6,
+      "cleanSheets": 10,
+      "bonus": 15,
+      "positionRank": 1
+    },
+    {
       "id": 115,
       "name": "De Cuyper",
       "position": "DEF",
@@ -42,28 +64,6 @@
       "assists": 5,
       "cleanSheets": 10,
       "bonus": 9,
-      "positionRank": 1
-    },
-    {
-      "id": 124,
-      "name": "Groß",
-      "position": "MID",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 60307,
-      "owner": "wood",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 100,
-      "ppg": 6.3,
-      "goals": 6,
-      "assists": 6,
-      "cleanSheets": 10,
-      "bonus": 14,
       "positionRank": 1
     },
     {
@@ -991,28 +991,6 @@
       "positionRank": 18
     },
     {
-      "id": 114,
-      "name": "Boscagli",
-      "position": "DEF",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 204120,
-      "owner": "kellett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-29T15:30:05.876023Z",
-      "points": 63,
-      "ppg": 4.5,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 9,
-      "bonus": 3,
-      "positionRank": 19
-    },
-    {
       "id": 82,
       "name": "Kelleher",
       "position": "GKP",
@@ -1057,6 +1035,28 @@
       "positionRank": 19
     },
     {
+      "id": 114,
+      "name": "Boscagli",
+      "position": "DEF",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 204120,
+      "owner": "kellett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-29T15:30:05.876023Z",
+      "points": 62,
+      "ppg": 4.4,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 9,
+      "bonus": 2,
+      "positionRank": 20
+    },
+    {
       "id": 428,
       "name": "Cunha",
       "position": "MID",
@@ -1098,7 +1098,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 7,
-      "positionRank": 20
+      "positionRank": 19
     },
     {
       "id": 496,
@@ -5371,6 +5371,28 @@
       "positionRank": 102
     },
     {
+      "id": 259,
+      "name": "Diop",
+      "position": "DEF",
+      "club": "Ipswich Town",
+      "clubShort": "IPS",
+      "clubCode": 40,
+      "teamId": 12,
+      "photoCode": 219924,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 28,
+      "ppg": 1.8,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 77
+    },
+    {
       "id": 170,
       "name": "Emegha",
       "position": "FWD",
@@ -5412,7 +5434,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 78
+      "positionRank": 79
     },
     {
       "id": 471,
@@ -5434,7 +5456,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 3,
-      "positionRank": 77
+      "positionRank": 78
     },
     {
       "id": 551,
@@ -5591,28 +5613,6 @@
       "positionRank": 82
     },
     {
-      "id": 259,
-      "name": "Diop",
-      "position": "DEF",
-      "club": "Ipswich Town",
-      "clubShort": "IPS",
-      "clubCode": 40,
-      "teamId": 12,
-      "photoCode": 219924,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 26,
-      "ppg": 1.6,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 80
-    },
-    {
       "id": 153,
       "name": "Disasi",
       "position": "DEF",
@@ -5632,7 +5632,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 79
+      "positionRank": 80
     },
     {
       "id": 315,
@@ -15051,5 +15051,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-20T15:38:06.160Z"
+  "generatedAt": "2026-12-20T15:39:14.897Z"
 }
