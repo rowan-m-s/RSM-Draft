@@ -190,12 +190,12 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 86,
+      "points": 87,
       "ppg": 5.4,
       "goals": 2,
       "assists": 1,
       "cleanSheets": 7,
-      "bonus": 7,
+      "bonus": 8,
       "positionRank": 3
     },
     {
@@ -1475,28 +1475,6 @@
       "positionRank": 30
     },
     {
-      "id": 10,
-      "name": "White",
-      "position": "DEF",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 198869,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-20T19:30:08.247780Z",
-      "points": 57,
-      "ppg": 5.7,
-      "goals": 0,
-      "assists": 4,
-      "cleanSheets": 5,
-      "bonus": 7,
-      "positionRank": 27
-    },
-    {
       "id": 105,
       "name": "Anthony",
       "position": "MID",
@@ -1605,6 +1583,28 @@
       "cleanSheets": 5,
       "bonus": 1,
       "positionRank": 29
+    },
+    {
+      "id": 10,
+      "name": "White",
+      "position": "DEF",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 198869,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-20T19:30:08.247780Z",
+      "points": 56,
+      "ppg": 5.6,
+      "goals": 0,
+      "assists": 4,
+      "cleanSheets": 5,
+      "bonus": 6,
+      "positionRank": 27
     },
     {
       "id": 167,
@@ -15051,5 +15051,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-20T17:09:03.651Z"
+  "generatedAt": "2026-12-20T17:12:26.384Z"
 }
