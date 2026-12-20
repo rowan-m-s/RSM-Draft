@@ -1723,13 +1723,19 @@
         ]
       },
       "230": {
-        "total": 1,
+        "total": 3,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
             "value": 50,
             "points": 1
+          },
+          {
+            "stat": "defensive_contribution",
+            "name": "Defensive Contribution",
+            "value": 10,
+            "points": 2
           }
         ]
       },
@@ -1855,7 +1861,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 53,
+            "value": 54,
             "points": 1
           }
         ]
@@ -1866,7 +1872,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 53,
+            "value": 54,
             "points": 1
           },
           {
@@ -1889,7 +1895,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 53,
+            "value": 54,
             "points": 1
           }
         ]
@@ -1900,7 +1906,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 53,
+            "value": 54,
             "points": 1
           },
           {
@@ -1917,7 +1923,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 53,
+            "value": 54,
             "points": 1
           },
           {
@@ -1934,7 +1940,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 53,
+            "value": 54,
             "points": 1
           },
           {
@@ -1951,7 +1957,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 53,
+            "value": 54,
             "points": 1
           },
           {
@@ -1976,5 +1982,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-20T15:14:07.898Z"
+  "generatedAt": "2026-12-20T15:15:19.015Z"
 }
