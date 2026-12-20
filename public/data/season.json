@@ -18,25 +18,8 @@
       }
     },
     {
-      "key": "wood",
-      "rank": 2,
-      "total": 707,
-      "gw": 30,
-      "month": 137,
-      "kochCount": 1,
-      "motmCount": 1,
-      "forfeits": 5,
-      "potsWon": 30,
-      "balance": 25,
-      "topPerformer": {
-        "playerName": "De Cuyper",
-        "points": 101,
-        "managerKey": "wood"
-      }
-    },
-    {
       "key": "bennett",
-      "rank": 3,
+      "rank": 2,
       "total": 706,
       "gw": 27,
       "month": 145,
@@ -49,6 +32,23 @@
         "playerName": "Tavernier",
         "points": 84,
         "managerKey": "bennett"
+      }
+    },
+    {
+      "key": "wood",
+      "rank": 2,
+      "total": 706,
+      "gw": 29,
+      "month": 136,
+      "kochCount": 1,
+      "motmCount": 1,
+      "forfeits": 5,
+      "potsWon": 30,
+      "balance": 25,
+      "topPerformer": {
+        "playerName": "De Cuyper",
+        "points": 100,
+        "managerKey": "wood"
       }
     },
     {
@@ -205,7 +205,7 @@
     "displaced": "wood",
     "changed": false
   },
-  "generatedAt": "2026-12-20T15:34:41.347Z",
+  "generatedAt": "2026-12-20T15:35:49.598Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
