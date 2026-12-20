@@ -6955,6 +6955,28 @@
       "positionRank": 150
     },
     {
+      "id": 440,
+      "name": "Zirkzee",
+      "position": "FWD",
+      "club": "Man Utd",
+      "clubShort": "MUN",
+      "clubCode": 1,
+      "teamId": 16,
+      "photoCode": 458249,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 18,
+      "ppg": 1.5,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 1,
+      "positionRank": 35
+    },
+    {
       "id": 100,
       "name": "Carvalho",
       "position": "MID",
@@ -7107,28 +7129,6 @@
       "cleanSheets": 3,
       "bonus": 0,
       "positionRank": 155
-    },
-    {
-      "id": 440,
-      "name": "Zirkzee",
-      "position": "FWD",
-      "club": "Man Utd",
-      "clubShort": "MUN",
-      "clubCode": 1,
-      "teamId": 16,
-      "photoCode": 458249,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 17,
-      "ppg": 1.5,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 1,
-      "positionRank": 35
     },
     {
       "id": 520,
@@ -15051,5 +15051,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-20T18:15:52.004Z"
+  "generatedAt": "2026-12-20T18:20:22.561Z"
 }
