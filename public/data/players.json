@@ -727,28 +727,6 @@
       "positionRank": 12
     },
     {
-      "id": 480,
-      "name": "Gibbs-White",
-      "position": "MID",
-      "club": "Nott'm Forest",
-      "clubShort": "NFO",
-      "clubCode": 17,
-      "teamId": 18,
-      "photoCode": 222531,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-16T17:30:09.546992Z",
-      "points": 70,
-      "ppg": 4.7,
-      "goals": 3,
-      "assists": 4,
-      "cleanSheets": 2,
-      "bonus": 11,
-      "positionRank": 14
-    },
-    {
       "id": 362,
       "name": "Jacquet",
       "position": "DEF",
@@ -769,6 +747,28 @@
       "cleanSheets": 6,
       "bonus": 3,
       "positionRank": 12
+    },
+    {
+      "id": 480,
+      "name": "Gibbs-White",
+      "position": "MID",
+      "club": "Nott'm Forest",
+      "clubShort": "NFO",
+      "clubCode": 17,
+      "teamId": 18,
+      "photoCode": 222531,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-16T17:30:09.546992Z",
+      "points": 69,
+      "ppg": 4.6,
+      "goals": 3,
+      "assists": 4,
+      "cleanSheets": 2,
+      "bonus": 10,
+      "positionRank": 14
     },
     {
       "id": 87,
@@ -1824,7 +1824,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 5,
-      "positionRank": 43
+      "positionRank": 44
     },
     {
       "id": 268,
@@ -1846,7 +1846,7 @@
       "assists": 2,
       "cleanSheets": 6,
       "bonus": 4,
-      "positionRank": 40
+      "positionRank": 41
     },
     {
       "id": 512,
@@ -1868,7 +1868,7 @@
       "assists": 4,
       "cleanSheets": 5,
       "bonus": 5,
-      "positionRank": 42
+      "positionRank": 43
     },
     {
       "id": 233,
@@ -3831,6 +3831,28 @@
       "positionRank": 37
     },
     {
+      "id": 567,
+      "name": "Schlager",
+      "position": "MID",
+      "club": "Nott'm Forest",
+      "clubShort": "NFO",
+      "clubCode": 17,
+      "teamId": 18,
+      "photoCode": 204561,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-15T17:00:06.045512Z",
+      "points": 52,
+      "ppg": 3.3,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 2,
+      "bonus": 0,
+      "positionRank": 39
+    },
+    {
       "id": 261,
       "name": "Iwobi",
       "position": "MID",
@@ -3850,29 +3872,7 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 7,
-      "positionRank": 39
-    },
-    {
-      "id": 567,
-      "name": "Schlager",
-      "position": "MID",
-      "club": "Nott'm Forest",
-      "clubShort": "NFO",
-      "clubCode": 17,
-      "teamId": 18,
-      "photoCode": 204561,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-15T17:00:06.045512Z",
-      "points": 50,
-      "ppg": 3.1,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 2,
-      "bonus": 0,
-      "positionRank": 44
+      "positionRank": 40
     },
     {
       "id": 290,
@@ -3894,7 +3894,7 @@
       "assists": 2,
       "cleanSheets": 7,
       "bonus": 2,
-      "positionRank": 41
+      "positionRank": 42
     },
     {
       "id": 173,
@@ -6150,10 +6150,10 @@
       "teamId": 8,
       "photoCode": 651426,
       "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
+      "status": "d",
+      "chanceOfPlaying": 75,
+      "news": "Illness - 75% chance of playing",
+      "newsAdded": "2026-12-20T20:00:06.296055Z",
       "points": 23,
       "ppg": 1.9,
       "goals": 0,
@@ -10827,6 +10827,28 @@
       "positionRank": 280
     },
     {
+      "id": 684,
+      "name": "Benetton",
+      "position": "GKP",
+      "club": "Crystal Palace",
+      "clubShort": "CRY",
+      "clubCode": 31,
+      "teamId": 8,
+      "photoCode": 697694,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 0,
+      "ppg": 0,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 78
+    },
+    {
       "id": 623,
       "name": "Bentley",
       "position": "GKP",
@@ -13533,6 +13555,28 @@
       "positionRank": 275
     },
     {
+      "id": 685,
+      "name": "Munro",
+      "position": "DEF",
+      "club": "Man Utd",
+      "clubShort": "MUN",
+      "clubCode": 1,
+      "teamId": 16,
+      "photoCode": 606713,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 0,
+      "ppg": 0,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 224
+    },
+    {
       "id": 681,
       "name": "Ndiaye",
       "position": "DEF",
@@ -14853,6 +14897,28 @@
       "positionRank": 239
     },
     {
+      "id": 686,
+      "name": "Whittaker",
+      "position": "MID",
+      "club": "Sunderland",
+      "clubShort": "SUN",
+      "clubCode": 56,
+      "teamId": 20,
+      "photoCode": 570929,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 0,
+      "ppg": 0,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 304
+    },
+    {
       "id": 172,
       "name": "Wilson",
       "position": "GKP",
@@ -15051,5 +15117,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-20T18:26:02.727Z"
+  "generatedAt": "2026-12-20T20:58:38.859Z"
 }
