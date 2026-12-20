@@ -23,6 +23,41 @@
         "components": []
       },
       "4": {
+        "total": 3,
+        "components": [
+          {
+            "stat": "minutes",
+            "name": "Minutes played",
+            "value": 45,
+            "points": 1
+          },
+          {
+            "stat": "assists",
+            "name": "Assists",
+            "value": 1,
+            "points": 3
+          },
+          {
+            "stat": "yellow_cards",
+            "name": "Yellow cards",
+            "value": 1,
+            "points": -1
+          }
+        ]
+      },
+      "5": {
+        "total": 0,
+        "components": []
+      },
+      "6": {
+        "total": 0,
+        "components": []
+      },
+      "8": {
+        "total": 0,
+        "components": []
+      },
+      "10": {
         "total": 5,
         "components": [
           {
@@ -42,35 +77,6 @@
             "name": "Bonus",
             "value": 1,
             "points": 1
-          }
-        ]
-      },
-      "5": {
-        "total": 0,
-        "components": []
-      },
-      "6": {
-        "total": 0,
-        "components": []
-      },
-      "8": {
-        "total": 0,
-        "components": []
-      },
-      "10": {
-        "total": 4,
-        "components": [
-          {
-            "stat": "minutes",
-            "name": "Minutes played",
-            "value": 45,
-            "points": 1
-          },
-          {
-            "stat": "assists",
-            "name": "Assists",
-            "value": 1,
-            "points": 3
           }
         ]
       },
@@ -217,7 +223,7 @@
         ]
       },
       "554": {
-        "total": 9,
+        "total": 8,
         "components": [
           {
             "stat": "minutes",
@@ -230,6 +236,12 @@
             "name": "Goals scored",
             "value": 1,
             "points": 5
+          },
+          {
+            "stat": "yellow_cards",
+            "name": "Yellow cards",
+            "value": 1,
+            "points": -1
           },
           {
             "stat": "bonus",
@@ -2317,5 +2329,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-20T17:16:59.740Z"
+  "generatedAt": "2026-12-20T17:18:08.674Z"
 }
