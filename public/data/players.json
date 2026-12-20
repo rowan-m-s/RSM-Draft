@@ -177,26 +177,26 @@
       "positionRank": 4
     },
     {
-      "id": 4,
-      "name": "Gabriel",
-      "position": "DEF",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 226597,
-      "owner": "wallis",
+      "id": 426,
+      "name": "B.Fernandes",
+      "position": "MID",
+      "club": "Man Utd",
+      "clubShort": "MUN",
+      "clubCode": 1,
+      "teamId": 16,
+      "photoCode": 141746,
+      "owner": "wood",
       "status": "a",
-      "chanceOfPlaying": null,
+      "chanceOfPlaying": 100,
       "news": null,
-      "newsAdded": null,
+      "newsAdded": "2026-11-27T13:00:06.141043Z",
       "points": 85,
-      "ppg": 5.3,
-      "goals": 2,
-      "assists": 1,
-      "cleanSheets": 7,
-      "bonus": 7,
-      "positionRank": 3
+      "ppg": 5.7,
+      "goals": 7,
+      "assists": 4,
+      "cleanSheets": 0,
+      "bonus": 10,
+      "positionRank": 5
     },
     {
       "id": 334,
@@ -218,6 +218,28 @@
       "assists": 2,
       "cleanSheets": 7,
       "bonus": 3,
+      "positionRank": 3
+    },
+    {
+      "id": 4,
+      "name": "Gabriel",
+      "position": "DEF",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 226597,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 84,
+      "ppg": 5.3,
+      "goals": 2,
+      "assists": 1,
+      "cleanSheets": 7,
+      "bonus": 7,
       "positionRank": 4
     },
     {
@@ -240,7 +262,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 17,
-      "positionRank": 5
+      "positionRank": 6
     },
     {
       "id": 571,
@@ -395,28 +417,6 @@
       "cleanSheets": 4,
       "bonus": 15,
       "positionRank": 4
-    },
-    {
-      "id": 426,
-      "name": "B.Fernandes",
-      "position": "MID",
-      "club": "Man Utd",
-      "clubShort": "MUN",
-      "clubCode": 1,
-      "teamId": 16,
-      "photoCode": 141746,
-      "owner": "wood",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-27T13:00:06.141043Z",
-      "points": 79,
-      "ppg": 5.3,
-      "goals": 6,
-      "assists": 4,
-      "cleanSheets": 0,
-      "bonus": 9,
-      "positionRank": 6
     },
     {
       "id": 449,
@@ -705,28 +705,6 @@
       "positionRank": 12
     },
     {
-      "id": 1,
-      "name": "Raya",
-      "position": "GKP",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 154561,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-21T19:00:05.753960Z",
-      "points": 71,
-      "ppg": 4.4,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 7,
-      "bonus": 6,
-      "positionRank": 4
-    },
-    {
       "id": 480,
       "name": "Gibbs-White",
       "position": "MID",
@@ -769,6 +747,28 @@
       "cleanSheets": 6,
       "bonus": 3,
       "positionRank": 12
+    },
+    {
+      "id": 1,
+      "name": "Raya",
+      "position": "GKP",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 154561,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-21T19:00:05.753960Z",
+      "points": 70,
+      "ppg": 4.4,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 7,
+      "bonus": 6,
+      "positionRank": 4
     },
     {
       "id": 87,
@@ -881,28 +881,6 @@
       "positionRank": 15
     },
     {
-      "id": 26,
-      "name": "Havertz",
-      "position": "FWD",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 219847,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-24T22:00:09.120308Z",
-      "points": 65,
-      "ppg": 4.1,
-      "goals": 6,
-      "assists": 1,
-      "cleanSheets": 6,
-      "bonus": 10,
-      "positionRank": 8
-    },
-    {
       "id": 154,
       "name": "Palmer",
       "position": "MID",
@@ -969,6 +947,28 @@
       "positionRank": 16
     },
     {
+      "id": 26,
+      "name": "Havertz",
+      "position": "FWD",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 219847,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-24T22:00:09.120308Z",
+      "points": 64,
+      "ppg": 4,
+      "goals": 6,
+      "assists": 1,
+      "cleanSheets": 6,
+      "bonus": 9,
+      "positionRank": 8
+    },
+    {
       "id": 53,
       "name": "Manzambi",
       "position": "MID",
@@ -1033,28 +1033,6 @@
       "cleanSheets": 6,
       "bonus": 5,
       "positionRank": 6
-    },
-    {
-      "id": 31,
-      "name": "Konsa",
-      "position": "DEF",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 199798,
-      "owner": "wood",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-05T20:30:09.025008Z",
-      "points": 63,
-      "ppg": 4.8,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 7,
-      "positionRank": 19
     },
     {
       "id": 211,
@@ -1145,6 +1123,28 @@
       "positionRank": 21
     },
     {
+      "id": 31,
+      "name": "Konsa",
+      "position": "DEF",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 199798,
+      "owner": "wood",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-05T20:30:09.025008Z",
+      "points": 62,
+      "ppg": 4.8,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 7,
+      "positionRank": 19
+    },
+    {
       "id": 496,
       "name": "Kinsky",
       "position": "GKP",
@@ -1211,28 +1211,6 @@
       "positionRank": 21
     },
     {
-      "id": 10,
-      "name": "White",
-      "position": "DEF",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 198869,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-20T19:30:08.247780Z",
-      "points": 61,
-      "ppg": 6.1,
-      "goals": 0,
-      "assists": 5,
-      "cleanSheets": 5,
-      "bonus": 8,
-      "positionRank": 22
-    },
-    {
       "id": 399,
       "name": "Cherki",
       "position": "MID",
@@ -1274,7 +1252,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 3,
-      "positionRank": 23
+      "positionRank": 22
     },
     {
       "id": 88,
@@ -1319,6 +1297,28 @@
       "cleanSheets": 4,
       "bonus": 5,
       "positionRank": 25
+    },
+    {
+      "id": 10,
+      "name": "White",
+      "position": "DEF",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 198869,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-20T19:30:08.247780Z",
+      "points": 59,
+      "ppg": 5.9,
+      "goals": 0,
+      "assists": 5,
+      "cleanSheets": 5,
+      "bonus": 7,
+      "positionRank": 23
     },
     {
       "id": 52,
@@ -2575,6 +2575,28 @@
       "positionRank": 70
     },
     {
+      "id": 554,
+      "name": "Tzolis",
+      "position": "MID",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 439509,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-02T15:00:11.091226Z",
+      "points": 40,
+      "ppg": 3.3,
+      "goals": 1,
+      "assists": 4,
+      "cleanSheets": 4,
+      "bonus": 3,
+      "positionRank": 73
+    },
+    {
       "id": 151,
       "name": "Acheampong",
       "position": "DEF",
@@ -2595,28 +2617,6 @@
       "cleanSheets": 3,
       "bonus": 3,
       "positionRank": 57
-    },
-    {
-      "id": 554,
-      "name": "Tzolis",
-      "position": "MID",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 439509,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-02T15:00:11.091226Z",
-      "points": 39,
-      "ppg": 3.3,
-      "goals": 1,
-      "assists": 4,
-      "cleanSheets": 4,
-      "bonus": 2,
-      "positionRank": 76
     },
     {
       "id": 85,
@@ -4576,7 +4576,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 74
+      "positionRank": 75
     },
     {
       "id": 159,
@@ -4598,7 +4598,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 73
+      "positionRank": 74
     },
     {
       "id": 390,
@@ -4642,7 +4642,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 75
+      "positionRank": 76
     },
     {
       "id": 572,
@@ -6999,28 +6999,6 @@
       "positionRank": 155
     },
     {
-      "id": 9,
-      "name": "Hincapie",
-      "position": "DEF",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 448104,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-12T15:00:07.550884Z",
-      "points": 17,
-      "ppg": 1.7,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 104
-    },
-    {
       "id": 343,
       "name": "James",
       "position": "MID",
@@ -7217,6 +7195,28 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 105
+    },
+    {
+      "id": 9,
+      "name": "Hincapie",
+      "position": "DEF",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 448104,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-12T15:00:07.550884Z",
+      "points": 16,
+      "ppg": 1.6,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 104
     },
     {
       "id": 582,
@@ -15051,5 +15051,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-20T17:41:46.400Z"
+  "generatedAt": "2026-12-20T17:44:02.843Z"
 }
