@@ -155,6 +155,28 @@
       "positionRank": 3
     },
     {
+      "id": 4,
+      "name": "Gabriel",
+      "position": "DEF",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 226597,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 88,
+      "ppg": 5.5,
+      "goals": 2,
+      "assists": 1,
+      "cleanSheets": 7,
+      "bonus": 9,
+      "positionRank": 3
+    },
+    {
       "id": 366,
       "name": "Wirtz",
       "position": "MID",
@@ -175,28 +197,6 @@
       "cleanSheets": 6,
       "bonus": 12,
       "positionRank": 4
-    },
-    {
-      "id": 4,
-      "name": "Gabriel",
-      "position": "DEF",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 226597,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 86,
-      "ppg": 5.4,
-      "goals": 2,
-      "assists": 1,
-      "cleanSheets": 7,
-      "bonus": 7,
-      "positionRank": 3
     },
     {
       "id": 334,
@@ -683,6 +683,28 @@
       "positionRank": 11
     },
     {
+      "id": 1,
+      "name": "Raya",
+      "position": "GKP",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 154561,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-21T19:00:05.753960Z",
+      "points": 72,
+      "ppg": 4.5,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 7,
+      "bonus": 7,
+      "positionRank": 4
+    },
+    {
       "id": 156,
       "name": "Neto",
       "position": "MID",
@@ -703,28 +725,6 @@
       "cleanSheets": 3,
       "bonus": 9,
       "positionRank": 12
-    },
-    {
-      "id": 1,
-      "name": "Raya",
-      "position": "GKP",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 154561,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-21T19:00:05.753960Z",
-      "points": 71,
-      "ppg": 4.4,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 7,
-      "bonus": 6,
-      "positionRank": 4
     },
     {
       "id": 480,
@@ -2465,6 +2465,28 @@
       "positionRank": 59
     },
     {
+      "id": 554,
+      "name": "Tzolis",
+      "position": "MID",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 439509,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-02T15:00:11.091226Z",
+      "points": 43,
+      "ppg": 3.6,
+      "goals": 1,
+      "assists": 4,
+      "cleanSheets": 4,
+      "bonus": 5,
+      "positionRank": 61
+    },
+    {
       "id": 628,
       "name": "Barcola",
       "position": "MID",
@@ -2484,7 +2506,7 @@
       "assists": 5,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 63
+      "positionRank": 64
     },
     {
       "id": 553,
@@ -2550,7 +2572,7 @@
       "assists": 3,
       "cleanSheets": 2,
       "bonus": 5,
-      "positionRank": 64
+      "positionRank": 65
     },
     {
       "id": 16,
@@ -2572,29 +2594,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 4,
-      "positionRank": 70
-    },
-    {
-      "id": 554,
-      "name": "Tzolis",
-      "position": "MID",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 439509,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-02T15:00:11.091226Z",
-      "points": 40,
-      "ppg": 3.3,
-      "goals": 1,
-      "assists": 4,
-      "cleanSheets": 4,
-      "bonus": 2,
-      "positionRank": 73
+      "positionRank": 71
     },
     {
       "id": 151,
@@ -4158,7 +4158,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 3,
-      "positionRank": 61
+      "positionRank": 62
     },
     {
       "id": 432,
@@ -4202,7 +4202,7 @@
       "assists": 4,
       "cleanSheets": 2,
       "bonus": 3,
-      "positionRank": 62
+      "positionRank": 63
     },
     {
       "id": 305,
@@ -4290,7 +4290,7 @@
       "assists": 1,
       "cleanSheets": 7,
       "bonus": 4,
-      "positionRank": 65
+      "positionRank": 66
     },
     {
       "id": 280,
@@ -4334,7 +4334,7 @@
       "assists": 4,
       "cleanSheets": 2,
       "bonus": 5,
-      "positionRank": 68
+      "positionRank": 69
     },
     {
       "id": 372,
@@ -4356,7 +4356,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 67
+      "positionRank": 68
     },
     {
       "id": 304,
@@ -4400,7 +4400,7 @@
       "assists": 5,
       "cleanSheets": 2,
       "bonus": 5,
-      "positionRank": 69
+      "positionRank": 70
     },
     {
       "id": 202,
@@ -4444,7 +4444,7 @@
       "assists": 2,
       "cleanSheets": 7,
       "bonus": 0,
-      "positionRank": 66
+      "positionRank": 67
     },
     {
       "id": 244,
@@ -4466,7 +4466,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 72
+      "positionRank": 73
     },
     {
       "id": 54,
@@ -4488,7 +4488,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 6,
-      "positionRank": 71
+      "positionRank": 72
     },
     {
       "id": 474,
@@ -7128,7 +7128,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 158
+      "positionRank": 159
     },
     {
       "id": 634,
@@ -7197,6 +7197,28 @@
       "positionRank": 104
     },
     {
+      "id": 430,
+      "name": "Mount",
+      "position": "MID",
+      "club": "Man Utd",
+      "clubShort": "MUN",
+      "clubCode": 1,
+      "teamId": 16,
+      "photoCode": 184341,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-15T16:00:07.879135Z",
+      "points": 16,
+      "ppg": 1.6,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 1,
+      "positionRank": 158
+    },
+    {
       "id": 582,
       "name": "Madjo",
       "position": "FWD",
@@ -7217,28 +7239,6 @@
       "cleanSheets": 0,
       "bonus": 2,
       "positionRank": 38
-    },
-    {
-      "id": 430,
-      "name": "Mount",
-      "position": "MID",
-      "club": "Man Utd",
-      "clubShort": "MUN",
-      "clubCode": 1,
-      "teamId": 16,
-      "photoCode": 184341,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-15T16:00:07.879135Z",
-      "points": 15,
-      "ppg": 1.5,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 159
     },
     {
       "id": 320,
@@ -15051,5 +15051,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-20T16:39:02.726Z"
+  "generatedAt": "2026-12-20T16:52:03.118Z"
 }
