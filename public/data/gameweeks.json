@@ -2806,17 +2806,17 @@
       "scoresProvisional": true,
       "kochReady": true,
       "yetByManager": {
-        "rushy": 5,
-        "kellett": 1,
-        "wallis": 3,
-        "jls": 3,
-        "paddy": 2,
-        "bennett": 2,
-        "wood": 3,
+        "rushy": 3,
+        "kellett": 0,
+        "wallis": 2,
+        "jls": 1,
+        "paddy": 1,
+        "bennett": 1,
+        "wood": 1,
         "rowan": 1,
-        "jason": 4,
-        "dj": 3,
-        "ollie": 4
+        "jason": 2,
+        "dj": 2,
+        "ollie": 1
       },
       "fixturesRemaining": true,
       "dataChecked": false,
@@ -2827,15 +2827,15 @@
       "scores": {
         "rushy": 11,
         "kellett": 42,
-        "wallis": 43,
-        "jls": 35,
-        "paddy": 56,
-        "bennett": 26,
-        "wood": 34,
+        "wallis": 44,
+        "jls": 36,
+        "paddy": 57,
+        "bennett": 27,
+        "wood": 36,
         "rowan": 37,
-        "jason": 21,
+        "jason": 22,
         "dj": 39,
-        "ollie": 26
+        "ollie": 29
       },
       "kochKeys": [],
       "charged": 0,
@@ -2910,16 +2910,16 @@
           "element": 82
         },
         "wallis": {
-          "playerName": "Anthony",
-          "points": 2,
+          "playerName": "Gabriel",
+          "points": 1,
           "managerKey": "wallis",
-          "element": 105
+          "element": 4
         },
         "jls": {
-          "playerName": "Marmoush",
+          "playerName": "Madueke",
           "points": 1,
           "managerKey": "jls",
-          "element": 401
+          "element": 16
         },
         "paddy": {
           "playerName": "Roefs",
@@ -2928,10 +2928,10 @@
           "element": 529
         },
         "bennett": {
-          "playerName": "Kinsky",
-          "points": 2,
+          "playerName": "Rice",
+          "points": 1,
           "managerKey": "bennett",
-          "element": 496
+          "element": 13
         },
         "wood": {
           "playerName": "O'Nien",
@@ -2967,7 +2967,7 @@
       "kochGraphicByManager": {
         "rushy": null,
         "kellett": null,
-        "wallis": null,
+        "wallis": 226597,
         "jls": null,
         "paddy": null,
         "bennett": null,
@@ -3529,5 +3529,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-20T16:08:45.090Z"
+  "generatedAt": "2026-12-20T16:33:22.299Z"
 }
