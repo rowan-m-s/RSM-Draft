@@ -397,6 +397,28 @@
       "positionRank": 7
     },
     {
+      "id": 127,
+      "name": "Gomez",
+      "position": "MID",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 514254,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 76,
+      "ppg": 4.8,
+      "goals": 2,
+      "assists": 5,
+      "cleanSheets": 10,
+      "bonus": 4,
+      "positionRank": 5
+    },
+    {
       "id": 379,
       "name": "Isak",
       "position": "FWD",
@@ -460,7 +482,7 @@
       "assists": 1,
       "cleanSheets": 7,
       "bonus": 12,
-      "positionRank": 5
+      "positionRank": 6
     },
     {
       "id": 112,
@@ -483,28 +505,6 @@
       "cleanSheets": 6,
       "bonus": 7,
       "positionRank": 8
-    },
-    {
-      "id": 127,
-      "name": "Gomez",
-      "position": "MID",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 514254,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 74,
-      "ppg": 4.6,
-      "goals": 2,
-      "assists": 5,
-      "cleanSheets": 10,
-      "bonus": 2,
-      "positionRank": 7
     },
     {
       "id": 332,
@@ -548,7 +548,7 @@
       "assists": 2,
       "cleanSheets": 3,
       "bonus": 6,
-      "positionRank": 6
+      "positionRank": 7
     },
     {
       "id": 555,
@@ -947,6 +947,28 @@
       "positionRank": 17
     },
     {
+      "id": 211,
+      "name": "Yeremy",
+      "position": "MID",
+      "club": "Crystal Palace",
+      "clubShort": "CRY",
+      "clubCode": 31,
+      "teamId": 8,
+      "photoCode": 488024,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-21T17:30:05.694046Z",
+      "points": 64,
+      "ppg": 4.3,
+      "goals": 3,
+      "assists": 5,
+      "cleanSheets": 3,
+      "bonus": 10,
+      "positionRank": 18
+    },
+    {
       "id": 82,
       "name": "Kelleher",
       "position": "GKP",
@@ -988,7 +1010,7 @@
       "assists": 6,
       "cleanSheets": 7,
       "bonus": 9,
-      "positionRank": 18
+      "positionRank": 19
     },
     {
       "id": 230,
@@ -1055,28 +1077,6 @@
       "cleanSheets": 5,
       "bonus": 7,
       "positionRank": 18
-    },
-    {
-      "id": 211,
-      "name": "Yeremy",
-      "position": "MID",
-      "club": "Crystal Palace",
-      "clubShort": "CRY",
-      "clubCode": 31,
-      "teamId": 8,
-      "photoCode": 488024,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-21T17:30:05.694046Z",
-      "points": 62,
-      "ppg": 4.1,
-      "goals": 3,
-      "assists": 5,
-      "cleanSheets": 3,
-      "bonus": 8,
-      "positionRank": 19
     },
     {
       "id": 496,
@@ -1739,26 +1739,26 @@
       "positionRank": 32
     },
     {
-      "id": 483,
-      "name": "Ndoye",
-      "position": "MID",
-      "club": "Nott'm Forest",
-      "clubShort": "NFO",
-      "clubCode": 17,
-      "teamId": 18,
-      "photoCode": 456512,
-      "owner": "paddy",
+      "id": 113,
+      "name": "F.Kadıoğlu",
+      "position": "DEF",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 231416,
+      "owner": "rowan",
       "status": "a",
       "chanceOfPlaying": 100,
       "news": null,
-      "newsAdded": "2026-10-29T15:00:10.057610Z",
+      "newsAdded": "2026-10-25T17:30:09.883815Z",
       "points": 51,
-      "ppg": 3.4,
-      "goals": 4,
-      "assists": 1,
-      "cleanSheets": 2,
-      "bonus": 5,
-      "positionRank": 38
+      "ppg": 3.9,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 6,
+      "bonus": 4,
+      "positionRank": 33
     },
     {
       "id": 542,
@@ -1780,29 +1780,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 5,
-      "positionRank": 43
-    },
-    {
-      "id": 113,
-      "name": "F.Kadıoğlu",
-      "position": "DEF",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 231416,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-25T17:30:09.883815Z",
-      "points": 50,
-      "ppg": 3.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 6,
-      "bonus": 3,
-      "positionRank": 33
+      "positionRank": 42
     },
     {
       "id": 268,
@@ -1824,7 +1802,7 @@
       "assists": 2,
       "cleanSheets": 6,
       "bonus": 4,
-      "positionRank": 40
+      "positionRank": 39
     },
     {
       "id": 512,
@@ -1846,7 +1824,7 @@
       "assists": 4,
       "cleanSheets": 5,
       "bonus": 5,
-      "positionRank": 42
+      "positionRank": 41
     },
     {
       "id": 233,
@@ -1956,7 +1934,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 4,
-      "positionRank": 44
+      "positionRank": 43
     },
     {
       "id": 57,
@@ -2132,7 +2110,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 6,
-      "positionRank": 52
+      "positionRank": 51
     },
     {
       "id": 47,
@@ -2154,7 +2132,29 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 50
+      "positionRank": 49
+    },
+    {
+      "id": 483,
+      "name": "Ndoye",
+      "position": "MID",
+      "club": "Nott'm Forest",
+      "clubShort": "NFO",
+      "clubCode": 17,
+      "teamId": 18,
+      "photoCode": 456512,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-29T15:00:10.057610Z",
+      "points": 46,
+      "ppg": 3.1,
+      "goals": 3,
+      "assists": 1,
+      "cleanSheets": 2,
+      "bonus": 5,
+      "positionRank": 52
     },
     {
       "id": 106,
@@ -2572,7 +2572,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 56
+      "positionRank": 55
     },
     {
       "id": 16,
@@ -2616,7 +2616,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 3,
-      "positionRank": 55
+      "positionRank": 54
     },
     {
       "id": 149,
@@ -2770,7 +2770,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 4,
-      "positionRank": 81
+      "positionRank": 82
     },
     {
       "id": 401,
@@ -2836,7 +2836,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 4,
-      "positionRank": 84
+      "positionRank": 85
     },
     {
       "id": 393,
@@ -2880,7 +2880,7 @@
       "assists": 4,
       "cleanSheets": 4,
       "bonus": 2,
-      "positionRank": 88
+      "positionRank": 89
     },
     {
       "id": 552,
@@ -3103,6 +3103,28 @@
       "positionRank": 22
     },
     {
+      "id": 300,
+      "name": "Walton",
+      "position": "GKP",
+      "club": "Ipswich Town",
+      "clubShort": "IPS",
+      "clubCode": 40,
+      "teamId": 12,
+      "photoCode": 108813,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 26,
+      "ppg": 2.2,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 3,
+      "positionRank": 19
+    },
+    {
       "id": 598,
       "name": "Cherif",
       "position": "FWD",
@@ -3210,7 +3232,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 87
+      "positionRank": 88
     },
     {
       "id": 34,
@@ -3276,7 +3298,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 19
+      "positionRank": 20
     },
     {
       "id": 491,
@@ -3299,28 +3321,6 @@
       "cleanSheets": 1,
       "bonus": 2,
       "positionRank": 28
-    },
-    {
-      "id": 300,
-      "name": "Walton",
-      "position": "GKP",
-      "club": "Ipswich Town",
-      "clubShort": "IPS",
-      "clubCode": 40,
-      "teamId": 12,
-      "photoCode": 108813,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 23,
-      "ppg": 1.9,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 20
     },
     {
       "id": 125,
@@ -3850,7 +3850,7 @@
       "assists": 3,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 39
+      "positionRank": 38
     },
     {
       "id": 290,
@@ -3872,7 +3872,7 @@
       "assists": 2,
       "cleanSheets": 7,
       "bonus": 2,
-      "positionRank": 41
+      "positionRank": 40
     },
     {
       "id": 173,
@@ -3960,7 +3960,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 45
+      "positionRank": 44
     },
     {
       "id": 73,
@@ -3982,7 +3982,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 2,
-      "positionRank": 46
+      "positionRank": 45
     },
     {
       "id": 556,
@@ -4004,7 +4004,7 @@
       "assists": 2,
       "cleanSheets": 4,
       "bonus": 3,
-      "positionRank": 48
+      "positionRank": 47
     },
     {
       "id": 460,
@@ -4026,7 +4026,7 @@
       "assists": 2,
       "cleanSheets": 4,
       "bonus": 3,
-      "positionRank": 47
+      "positionRank": 46
     },
     {
       "id": 43,
@@ -4048,7 +4048,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 49
+      "positionRank": 48
     },
     {
       "id": 210,
@@ -4070,7 +4070,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 51
+      "positionRank": 50
     },
     {
       "id": 257,
@@ -4227,28 +4227,6 @@
       "positionRank": 48
     },
     {
-      "id": 474,
-      "name": "Jair Cunha",
-      "position": "DEF",
-      "club": "Nott'm Forest",
-      "clubShort": "NFO",
-      "clubCode": 17,
-      "teamId": 18,
-      "photoCode": 575458,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-12T14:00:09.724349Z",
-      "points": 42,
-      "ppg": 3,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 2,
-      "bonus": 1,
-      "positionRank": 50
-    },
-    {
       "id": 432,
       "name": "Mainoo",
       "position": "MID",
@@ -4290,7 +4268,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 51
+      "positionRank": 50
     },
     {
       "id": 264,
@@ -4334,7 +4312,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 52
+      "positionRank": 51
     },
     {
       "id": 457,
@@ -4444,7 +4422,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 54
+      "positionRank": 53
     },
     {
       "id": 254,
@@ -4466,7 +4444,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 53
+      "positionRank": 52
     },
     {
       "id": 222,
@@ -4535,6 +4513,28 @@
       "positionRank": 71
     },
     {
+      "id": 474,
+      "name": "Jair Cunha",
+      "position": "DEF",
+      "club": "Nott'm Forest",
+      "clubShort": "NFO",
+      "clubCode": 17,
+      "teamId": 18,
+      "photoCode": 575458,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-12T14:00:09.724349Z",
+      "points": 39,
+      "ppg": 2.8,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 2,
+      "bonus": 1,
+      "positionRank": 58
+    },
+    {
       "id": 202,
       "name": "Richards",
       "position": "DEF",
@@ -4554,7 +4554,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 57
+      "positionRank": 56
     },
     {
       "id": 390,
@@ -4576,7 +4576,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 58
+      "positionRank": 57
     },
     {
       "id": 656,
@@ -4711,6 +4711,28 @@
       "positionRank": 77
     },
     {
+      "id": 636,
+      "name": "Osorio",
+      "position": "MID",
+      "club": "Crystal Palace",
+      "clubShort": "CRY",
+      "clubCode": 31,
+      "teamId": 8,
+      "photoCode": 533646,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 37,
+      "ppg": 4.1,
+      "goals": 1,
+      "assists": 5,
+      "cleanSheets": 2,
+      "bonus": 5,
+      "positionRank": 79
+    },
+    {
       "id": 242,
       "name": "George",
       "position": "MID",
@@ -4730,7 +4752,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 79
+      "positionRank": 80
     },
     {
       "id": 204,
@@ -4796,7 +4818,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 83
+      "positionRank": 84
     },
     {
       "id": 339,
@@ -4818,7 +4840,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 3,
-      "positionRank": 80
+      "positionRank": 81
     },
     {
       "id": 486,
@@ -4840,7 +4862,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 1,
-      "positionRank": 82
+      "positionRank": 83
     },
     {
       "id": 244,
@@ -4862,7 +4884,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 85
+      "positionRank": 86
     },
     {
       "id": 313,
@@ -4884,7 +4906,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 86
+      "positionRank": 87
     },
     {
       "id": 525,
@@ -4906,29 +4928,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 87
-    },
-    {
-      "id": 636,
-      "name": "Osorio",
-      "position": "MID",
-      "club": "Crystal Palace",
-      "clubShort": "CRY",
-      "clubCode": 31,
-      "teamId": 8,
-      "photoCode": 533646,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 34,
-      "ppg": 3.8,
-      "goals": 1,
-      "assists": 5,
-      "cleanSheets": 2,
-      "bonus": 2,
-      "positionRank": 90
+      "positionRank": 88
     },
     {
       "id": 619,
@@ -4950,7 +4950,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 89
+      "positionRank": 90
     },
     {
       "id": 96,
@@ -5877,6 +5877,28 @@
       "positionRank": 117
     },
     {
+      "id": 153,
+      "name": "Disasi",
+      "position": "DEF",
+      "club": "Crystal Palace",
+      "clubShort": "CRY",
+      "clubCode": 31,
+      "teamId": 8,
+      "photoCode": 220362,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-29T16:30:05.229660Z",
+      "points": 24,
+      "ppg": 2.2,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 0,
+      "bonus": 1,
+      "positionRank": 87
+    },
+    {
       "id": 240,
       "name": "Iroegbunam",
       "position": "MID",
@@ -6051,28 +6073,6 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 90
-    },
-    {
-      "id": 153,
-      "name": "Disasi",
-      "position": "DEF",
-      "club": "Crystal Palace",
-      "clubShort": "CRY",
-      "clubCode": 31,
-      "teamId": 8,
-      "photoCode": 220362,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-29T16:30:05.229660Z",
-      "points": 23,
-      "ppg": 2.1,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 88
     },
     {
       "id": 97,
@@ -15051,5 +15051,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-20T14:21:45.719Z"
+  "generatedAt": "2026-12-20T14:22:54.835Z"
 }
