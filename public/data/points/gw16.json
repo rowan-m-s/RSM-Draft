@@ -116,12 +116,18 @@
         "components": []
       },
       "13": {
-        "total": 2,
+        "total": 4,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
             "value": 90,
+            "points": 2
+          },
+          {
+            "stat": "defensive_contribution",
+            "name": "Defensive Contribution",
+            "value": 12,
             "points": 2
           }
         ]
@@ -2410,5 +2416,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-20T18:21:31.056Z"
+  "generatedAt": "2026-12-20T18:26:02.727Z"
 }
