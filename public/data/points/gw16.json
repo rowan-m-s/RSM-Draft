@@ -1980,13 +1980,19 @@
         ]
       },
       "480": {
-        "total": 2,
+        "total": 3,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
             "value": 90,
             "points": 2
+          },
+          {
+            "stat": "bonus",
+            "name": "Bonus",
+            "value": 1,
+            "points": 1
           }
         ]
       },
@@ -2171,5 +2177,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-20T16:04:14.272Z"
+  "generatedAt": "2026-12-20T16:08:45.090Z"
 }
