@@ -13,7 +13,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 73,
+            "value": 76,
             "points": 2
           },
           {
@@ -40,7 +40,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 73,
+            "value": 76,
             "points": 2
           },
           {
@@ -64,8 +64,15 @@
         ]
       },
       "5": {
-        "total": 0,
-        "components": []
+        "total": 1,
+        "components": [
+          {
+            "stat": "minutes",
+            "name": "Minutes played",
+            "value": 1,
+            "points": 1
+          }
+        ]
       },
       "6": {
         "total": 0,
@@ -81,7 +88,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 73,
+            "value": 74,
             "points": 2
           },
           {
@@ -114,14 +121,21 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 73,
+            "value": 76,
             "points": 2
           }
         ]
       },
       "14": {
-        "total": 0,
-        "components": []
+        "total": 1,
+        "components": [
+          {
+            "stat": "minutes",
+            "name": "Minutes played",
+            "value": 1,
+            "points": 1
+          }
+        ]
       },
       "15": {
         "total": 2,
@@ -129,7 +143,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 73,
+            "value": 76,
             "points": 2
           }
         ]
@@ -140,7 +154,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 73,
+            "value": 74,
             "points": 2
           }
         ]
@@ -155,7 +169,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 73,
+            "value": 76,
             "points": 2
           },
           {
@@ -178,7 +192,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 73,
+            "value": 76,
             "points": 2
           },
           {
@@ -195,7 +209,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 73,
+            "value": 76,
             "points": 2
           },
           {
@@ -218,7 +232,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 73,
+            "value": 76,
             "points": 2
           },
           {
@@ -241,7 +255,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 73,
+            "value": 76,
             "points": 2
           }
         ]
@@ -251,12 +265,12 @@
         "components": []
       },
       "429": {
-        "total": 5,
+        "total": 4,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 73,
+            "value": 76,
             "points": 2
           },
           {
@@ -264,6 +278,12 @@
             "name": "Assists",
             "value": 1,
             "points": 3
+          },
+          {
+            "stat": "yellow_cards",
+            "name": "Yellow cards",
+            "value": 1,
+            "points": -1
           }
         ]
       },
@@ -277,7 +297,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 73,
+            "value": 76,
             "points": 2
           }
         ]
@@ -288,7 +308,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 73,
+            "value": 76,
             "points": 2
           },
           {
@@ -2383,5 +2403,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-20T18:04:30.495Z"
+  "generatedAt": "2026-12-20T18:06:46.673Z"
 }
