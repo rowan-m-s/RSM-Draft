@@ -2021,13 +2021,19 @@
     },
     "160": {
       "198": {
-        "total": 3,
+        "total": 2,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
             "value": 90,
             "points": 2
+          },
+          {
+            "stat": "goals_conceded",
+            "name": "Goals conceded",
+            "value": 2,
+            "points": -1
           },
           {
             "stat": "saves",
@@ -2038,7 +2044,7 @@
         ]
       },
       "211": {
-        "total": 6,
+        "total": 5,
         "components": [
           {
             "stat": "minutes",
@@ -2051,12 +2057,6 @@
             "name": "Assists",
             "value": 1,
             "points": 3
-          },
-          {
-            "stat": "bonus",
-            "name": "Bonus",
-            "value": 1,
-            "points": 1
           }
         ]
       },
@@ -2165,5 +2165,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-20T15:55:11.635Z"
+  "generatedAt": "2026-12-20T15:56:19.907Z"
 }
