@@ -58,12 +58,12 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 94,
-      "ppg": 5.9,
+      "points": 93,
+      "ppg": 5.8,
       "goals": 5,
       "assists": 6,
       "cleanSheets": 9,
-      "bonus": 15,
+      "bonus": 14,
       "positionRank": 2
     },
     {
@@ -133,6 +133,28 @@
       "positionRank": 3
     },
     {
+      "id": 109,
+      "name": "Verbruggen",
+      "position": "GKP",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 489639,
+      "owner": "jls",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 86,
+      "ppg": 5.4,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 9,
+      "bonus": 13,
+      "positionRank": 1
+    },
+    {
       "id": 334,
       "name": "Muharemović",
       "position": "DEF",
@@ -196,7 +218,7 @@
       "assists": 0,
       "cleanSheets": 6,
       "bonus": 15,
-      "positionRank": 1
+      "positionRank": 2
     },
     {
       "id": 346,
@@ -241,28 +263,6 @@
       "cleanSheets": 7,
       "bonus": 14,
       "positionRank": 3
-    },
-    {
-      "id": 109,
-      "name": "Verbruggen",
-      "position": "GKP",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 489639,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 83,
-      "ppg": 5.2,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 9,
-      "bonus": 11,
-      "positionRank": 2
     },
     {
       "id": 330,
@@ -1167,28 +1167,6 @@
       "positionRank": 22
     },
     {
-      "id": 114,
-      "name": "Boscagli",
-      "position": "DEF",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 204120,
-      "owner": "kellett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-29T15:30:05.876023Z",
-      "points": 59,
-      "ppg": 4.2,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 8,
-      "bonus": 4,
-      "positionRank": 21
-    },
-    {
       "id": 88,
       "name": "Kayode",
       "position": "DEF",
@@ -1230,7 +1208,7 @@
       "assists": 4,
       "cleanSheets": 4,
       "bonus": 5,
-      "positionRank": 22
+      "positionRank": 21
     },
     {
       "id": 52,
@@ -1275,6 +1253,28 @@
       "cleanSheets": 5,
       "bonus": 6,
       "positionRank": 26
+    },
+    {
+      "id": 114,
+      "name": "Boscagli",
+      "position": "DEF",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 204120,
+      "owner": "kellett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-29T15:30:05.876023Z",
+      "points": 58,
+      "ppg": 4.1,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 8,
+      "bonus": 3,
+      "positionRank": 22
     },
     {
       "id": 599,
@@ -1761,28 +1761,6 @@
       "positionRank": 32
     },
     {
-      "id": 113,
-      "name": "F.Kadıoğlu",
-      "position": "DEF",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 231416,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-25T17:30:09.883815Z",
-      "points": 51,
-      "ppg": 3.9,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 6,
-      "bonus": 4,
-      "positionRank": 33
-    },
-    {
       "id": 542,
       "name": "E.Le Fée",
       "position": "MID",
@@ -1803,6 +1781,28 @@
       "cleanSheets": 4,
       "bonus": 5,
       "positionRank": 43
+    },
+    {
+      "id": 113,
+      "name": "F.Kadıoğlu",
+      "position": "DEF",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 231416,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-25T17:30:09.883815Z",
+      "points": 50,
+      "ppg": 3.8,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 6,
+      "bonus": 3,
+      "positionRank": 33
     },
     {
       "id": 268,
@@ -15051,5 +15051,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-20T15:11:51.236Z"
+  "generatedAt": "2026-12-20T15:12:59.578Z"
 }
