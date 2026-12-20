@@ -20,9 +20,9 @@
     {
       "key": "bennett",
       "rank": 2,
-      "total": 705,
-      "gw": 26,
-      "month": 144,
+      "total": 706,
+      "gw": 27,
+      "month": 145,
       "kochCount": 0,
       "motmCount": 1,
       "forfeits": 0,
@@ -52,8 +52,25 @@
       }
     },
     {
-      "key": "jason",
+      "key": "rowan",
       "rank": 4,
+      "total": 681,
+      "gw": 40,
+      "month": 150,
+      "kochCount": 3,
+      "motmCount": 1,
+      "forfeits": 15,
+      "potsWon": 15,
+      "balance": 0,
+      "topPerformer": {
+        "playerName": "Van Hecke",
+        "points": 75,
+        "managerKey": "rowan"
+      }
+    },
+    {
+      "key": "jason",
+      "rank": 5,
       "total": 678,
       "gw": 21,
       "month": 168,
@@ -66,23 +83,6 @@
         "playerName": "Ødegaard",
         "points": 75,
         "managerKey": "jason"
-      }
-    },
-    {
-      "key": "rowan",
-      "rank": 5,
-      "total": 672,
-      "gw": 31,
-      "month": 141,
-      "kochCount": 3,
-      "motmCount": 1,
-      "forfeits": 15,
-      "potsWon": 15,
-      "balance": 0,
-      "topPerformer": {
-        "playerName": "Van Hecke",
-        "points": 75,
-        "managerKey": "rowan"
       }
     },
     {
@@ -139,9 +139,9 @@
     {
       "key": "jls",
       "rank": 9,
-      "total": 598,
-      "gw": 29,
-      "month": 135,
+      "total": 599,
+      "gw": 30,
+      "month": 136,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -172,10 +172,10 @@
     },
     {
       "key": "ollie",
-      "rank": 11,
-      "total": 586,
-      "gw": 18,
-      "month": 116,
+      "rank": 10,
+      "total": 593,
+      "gw": 25,
+      "month": 123,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -205,7 +205,7 @@
     "displaced": "wood",
     "changed": false
   },
-  "generatedAt": "2026-12-20T15:23:17.323Z",
+  "generatedAt": "2026-12-20T15:25:34.068Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
