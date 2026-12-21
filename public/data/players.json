@@ -573,28 +573,6 @@
       "positionRank": 8
     },
     {
-      "id": 52,
-      "name": "Alysson",
-      "position": "MID",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 653481,
-      "owner": "dj",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-19T11:30:09.355376Z",
-      "points": 74,
-      "ppg": 4.9,
-      "goals": 8,
-      "assists": 2,
-      "cleanSheets": 2,
-      "bonus": 9,
-      "positionRank": 10
-    },
-    {
       "id": 332,
       "name": "Justin",
       "position": "DEF",
@@ -636,6 +614,28 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 6,
+      "positionRank": 10
+    },
+    {
+      "id": 52,
+      "name": "Alysson",
+      "position": "MID",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 653481,
+      "owner": "dj",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-19T11:30:09.355376Z",
+      "points": 73,
+      "ppg": 4.9,
+      "goals": 8,
+      "assists": 2,
+      "cleanSheets": 2,
+      "bonus": 9,
       "positionRank": 10
     },
     {
@@ -1739,28 +1739,6 @@
       "positionRank": 9
     },
     {
-      "id": 597,
-      "name": "Suzuki",
-      "position": "GKP",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 433969,
-      "owner": "dj",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 54,
-      "ppg": 3.6,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 6,
-      "positionRank": 11
-    },
-    {
       "id": 591,
       "name": "Enciso",
       "position": "MID",
@@ -1781,6 +1759,28 @@
       "cleanSheets": 0,
       "bonus": 6,
       "positionRank": 35
+    },
+    {
+      "id": 597,
+      "name": "Suzuki",
+      "position": "GKP",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 433969,
+      "owner": "dj",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 53,
+      "ppg": 3.5,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 5,
+      "positionRank": 11
     },
     {
       "id": 70,
@@ -3034,7 +3034,29 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 72
+      "positionRank": 73
+    },
+    {
+      "id": 34,
+      "name": "Pau",
+      "position": "DEF",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 244954,
+      "owner": "dj",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-12T18:00:08.712707Z",
+      "points": 31,
+      "ppg": 2.4,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 2,
+      "bonus": 2,
+      "positionRank": 70
     },
     {
       "id": 499,
@@ -3056,7 +3078,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 73
+      "positionRank": 74
     },
     {
       "id": 32,
@@ -3078,28 +3100,6 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 74
-    },
-    {
-      "id": 34,
-      "name": "Pau",
-      "position": "DEF",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 244954,
-      "owner": "dj",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-12T18:00:08.712707Z",
-      "points": 30,
-      "ppg": 2.3,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 2,
-      "bonus": 1,
       "positionRank": 75
     },
     {
@@ -5192,7 +5192,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 70
+      "positionRank": 71
     },
     {
       "id": 213,
@@ -5236,7 +5236,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 71
+      "positionRank": 72
     },
     {
       "id": 595,
@@ -15117,5 +15117,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-21T21:28:14.591Z"
+  "generatedAt": "2026-12-21T21:29:22.675Z"
 }
