@@ -3,9 +3,9 @@
     {
       "key": "paddy",
       "rank": 1,
-      "total": 764,
-      "gw": 64,
-      "month": 207,
+      "total": 765,
+      "gw": 65,
+      "month": 208,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -137,6 +137,23 @@
       }
     },
     {
+      "key": "jls",
+      "rank": 9,
+      "total": 607,
+      "gw": 38,
+      "month": 144,
+      "kochCount": 3,
+      "motmCount": 0,
+      "forfeits": 15,
+      "potsWon": 0,
+      "balance": -15,
+      "topPerformer": {
+        "playerName": "Bogle",
+        "points": 60,
+        "managerKey": "jls"
+      }
+    },
+    {
       "key": "ollie",
       "rank": 9,
       "total": 607,
@@ -154,25 +171,8 @@
       }
     },
     {
-      "key": "jls",
-      "rank": 10,
-      "total": 606,
-      "gw": 37,
-      "month": 143,
-      "kochCount": 3,
-      "motmCount": 0,
-      "forfeits": 15,
-      "potsWon": 0,
-      "balance": -15,
-      "topPerformer": {
-        "playerName": "Bogle",
-        "points": 60,
-        "managerKey": "jls"
-      }
-    },
-    {
       "key": "dj",
-      "rank": 10,
+      "rank": 11,
       "total": 606,
       "gw": 52,
       "month": 145,
@@ -195,7 +195,7 @@
     "keys": [
       "paddy"
     ],
-    "total": 764,
+    "total": 765,
     "since": 13,
     "sinceByKey": {
       "paddy": 13
@@ -205,7 +205,7 @@
     "displaced": "wood",
     "changed": false
   },
-  "generatedAt": "2026-12-21T21:19:16.713Z",
+  "generatedAt": "2026-12-21T21:22:39.085Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
