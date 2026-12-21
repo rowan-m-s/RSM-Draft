@@ -20,9 +20,9 @@
     {
       "key": "wood",
       "rank": 2,
-      "total": 727,
-      "gw": 50,
-      "month": 157,
+      "total": 728,
+      "gw": 51,
+      "month": 158,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -37,9 +37,9 @@
     {
       "key": "bennett",
       "rank": 3,
-      "total": 710,
-      "gw": 31,
-      "month": 149,
+      "total": 711,
+      "gw": 32,
+      "month": 150,
       "kochCount": 0,
       "motmCount": 1,
       "forfeits": 0,
@@ -54,9 +54,9 @@
     {
       "key": "jason",
       "rank": 4,
-      "total": 682,
-      "gw": 25,
-      "month": 172,
+      "total": 684,
+      "gw": 27,
+      "month": 174,
       "kochCount": 2,
       "motmCount": 0,
       "forfeits": 10,
@@ -88,16 +88,16 @@
     {
       "key": "rushy",
       "rank": 6,
-      "total": 624,
-      "gw": 23,
-      "month": 144,
+      "total": 632,
+      "gw": 31,
+      "month": 152,
       "kochCount": 0,
       "motmCount": 0,
       "forfeits": 0,
       "potsWon": 0,
       "balance": 0,
       "topPerformer": {
-        "playerName": "Wirtz",
+        "playerName": "Rogers",
         "points": 76,
         "managerKey": "rushy"
       }
@@ -105,9 +105,9 @@
     {
       "key": "wallis",
       "rank": 7,
-      "total": 621,
-      "gw": 46,
-      "month": 162,
+      "total": 624,
+      "gw": 49,
+      "month": 165,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -137,8 +137,25 @@
       }
     },
     {
-      "key": "jls",
+      "key": "ollie",
       "rank": 9,
+      "total": 607,
+      "gw": 39,
+      "month": 137,
+      "kochCount": 3,
+      "motmCount": 0,
+      "forfeits": 15,
+      "potsWon": 0,
+      "balance": -15,
+      "topPerformer": {
+        "playerName": "Raya",
+        "points": 70,
+        "managerKey": "ollie"
+      }
+    },
+    {
+      "key": "jls",
+      "rank": 10,
       "total": 606,
       "gw": 37,
       "month": 143,
@@ -154,28 +171,11 @@
       }
     },
     {
-      "key": "ollie",
-      "rank": 10,
-      "total": 605,
-      "gw": 37,
-      "month": 135,
-      "kochCount": 3,
-      "motmCount": 0,
-      "forfeits": 15,
-      "potsWon": 0,
-      "balance": -15,
-      "topPerformer": {
-        "playerName": "Raya",
-        "points": 70,
-        "managerKey": "ollie"
-      }
-    },
-    {
       "key": "dj",
-      "rank": 11,
-      "total": 595,
-      "gw": 41,
-      "month": 134,
+      "rank": 10,
+      "total": 606,
+      "gw": 52,
+      "month": 145,
       "kochCount": 2,
       "motmCount": 0,
       "forfeits": 10,
@@ -205,7 +205,7 @@
     "displaced": "wood",
     "changed": false
   },
-  "generatedAt": "2026-12-21T21:10:15.848Z",
+  "generatedAt": "2026-12-21T21:19:16.713Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
@@ -234,7 +234,7 @@
       "ollie": 446008
     },
     "leader": {
-      "rushy": 494595,
+      "rushy": 244850,
       "kellett": 223094,
       "wallis": 226597,
       "jls": 475168,
