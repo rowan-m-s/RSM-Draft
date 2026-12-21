@@ -1210,13 +1210,19 @@
         ]
       },
       "52": {
-        "total": 1,
+        "total": 6,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
             "value": 9,
             "points": 1
+          },
+          {
+            "stat": "goals_scored",
+            "name": "Goals scored",
+            "value": 1,
+            "points": 5
           }
         ]
       },
@@ -2522,5 +2528,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-21T20:09:39.930Z"
+  "generatedAt": "2026-12-21T20:10:47.925Z"
 }
