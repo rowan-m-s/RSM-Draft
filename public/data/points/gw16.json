@@ -1190,7 +1190,7 @@
         ]
       },
       "36": {
-        "total": 6,
+        "total": 8,
         "components": [
           {
             "stat": "minutes",
@@ -1203,6 +1203,12 @@
             "name": "Clean sheets",
             "value": 1,
             "points": 4
+          },
+          {
+            "stat": "defensive_contribution",
+            "name": "Defensive Contribution",
+            "value": 10,
+            "points": 2
           }
         ]
       },
@@ -2674,5 +2680,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-21T21:55:16.045Z"
+  "generatedAt": "2026-12-21T21:59:44.701Z"
 }
