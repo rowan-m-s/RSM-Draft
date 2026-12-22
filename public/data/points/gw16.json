@@ -1,8 +1,8 @@
 {
   "event": 16,
   "started": true,
-  "finished": false,
-  "dataChecked": false,
+  "finished": true,
+  "dataChecked": true,
   "locallyFinalised": true,
   "confirmed": true,
   "byFixture": {
@@ -1184,7 +1184,7 @@
           {
             "stat": "defensive_contribution",
             "name": "Defensive Contribution",
-            "value": 11,
+            "value": 12,
             "points": 2
           }
         ]
@@ -1207,7 +1207,7 @@
           {
             "stat": "defensive_contribution",
             "name": "Defensive Contribution",
-            "value": 10,
+            "value": 11,
             "points": 2
           }
         ]
@@ -2680,5 +2680,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-22T05:38:43.221Z"
+  "generatedAt": "2026-12-22T09:45:15.139Z"
 }
