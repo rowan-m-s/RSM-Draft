@@ -173,7 +173,7 @@
         "points": 0
       },
       {
-        "element": 95,
+        "element": 36,
         "starter": true,
         "position": 6,
         "subbedOn": false,
@@ -181,7 +181,7 @@
         "points": 0
       },
       {
-        "element": 512,
+        "element": 95,
         "starter": true,
         "position": 7,
         "subbedOn": false,
@@ -189,7 +189,7 @@
         "points": 0
       },
       {
-        "element": 336,
+        "element": 512,
         "starter": true,
         "position": 8,
         "subbedOn": false,
@@ -229,7 +229,7 @@
         "points": 0
       },
       {
-        "element": 36,
+        "element": 123,
         "starter": false,
         "position": 13,
         "subbedOn": false,
@@ -237,7 +237,7 @@
         "points": 0
       },
       {
-        "element": 123,
+        "element": 96,
         "starter": false,
         "position": 14,
         "subbedOn": false,
@@ -409,7 +409,7 @@
         "points": 0
       },
       {
-        "element": 393,
+        "element": 239,
         "starter": true,
         "position": 5,
         "subbedOn": false,
@@ -417,7 +417,7 @@
         "points": 0
       },
       {
-        "element": 239,
+        "element": 400,
         "starter": true,
         "position": 6,
         "subbedOn": false,
@@ -425,7 +425,7 @@
         "points": 0
       },
       {
-        "element": 400,
+        "element": 16,
         "starter": true,
         "position": 7,
         "subbedOn": false,
@@ -433,7 +433,7 @@
         "points": 0
       },
       {
-        "element": 16,
+        "element": 636,
         "starter": true,
         "position": 8,
         "subbedOn": false,
@@ -473,7 +473,7 @@
         "points": 0
       },
       {
-        "element": 238,
+        "element": 393,
         "starter": false,
         "position": 13,
         "subbedOn": false,
@@ -481,7 +481,7 @@
         "points": 0
       },
       {
-        "element": 136,
+        "element": 569,
         "starter": false,
         "position": 14,
         "subbedOn": false,
@@ -733,7 +733,7 @@
         "points": 0
       },
       {
-        "element": 91,
+        "element": 328,
         "starter": false,
         "position": 15,
         "subbedOn": false,
@@ -961,7 +961,7 @@
         "points": 0
       },
       {
-        "element": 201,
+        "element": 222,
         "starter": false,
         "position": 13,
         "subbedOn": false,
@@ -969,7 +969,7 @@
         "points": 0
       },
       {
-        "element": 200,
+        "element": 201,
         "starter": false,
         "position": 14,
         "subbedOn": false,
@@ -977,7 +977,7 @@
         "points": 0
       },
       {
-        "element": 380,
+        "element": 200,
         "starter": false,
         "position": 15,
         "subbedOn": false,
@@ -1133,7 +1133,7 @@
         "points": 0
       },
       {
-        "element": 445,
+        "element": 472,
         "starter": true,
         "position": 4,
         "subbedOn": false,
@@ -1141,7 +1141,7 @@
         "points": 0
       },
       {
-        "element": 389,
+        "element": 445,
         "starter": true,
         "position": 5,
         "subbedOn": false,
@@ -1821,18 +1821,6 @@
       "news": null,
       "newsAdded": null
     },
-    "91": {
-      "name": "Pinnock",
-      "position": "DEF",
-      "teamId": 7,
-      "clubShort": "COV",
-      "clubCode": 9,
-      "photoCode": 231065,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null
-    },
     "94": {
       "name": "Schade",
       "position": "MID",
@@ -1856,6 +1844,18 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null
+    },
+    "96": {
+      "name": "Damsgaard",
+      "position": "MID",
+      "teamId": 4,
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "photoCode": 440089,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-03T19:30:08.141728Z"
     },
     "105": {
       "name": "Anthony",
@@ -2012,18 +2012,6 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null
-    },
-    "136": {
-      "name": "Welbeck",
-      "position": "FWD",
-      "teamId": 6,
-      "clubShort": "CHE",
-      "clubCode": 8,
-      "photoCode": 50175,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-20T14:00:07.949090Z"
     },
     "138": {
       "name": "Kostoulas",
@@ -2205,6 +2193,18 @@
       "news": null,
       "newsAdded": "2026-11-21T17:30:05.694046Z"
     },
+    "222": {
+      "name": "Strand Larsen",
+      "position": "FWD",
+      "teamId": 8,
+      "clubShort": "CRY",
+      "clubCode": 31,
+      "photoCode": 247412,
+      "status": "d",
+      "chanceOfPlaying": 100,
+      "news": "Ankle injury - 75% chance of playing",
+      "newsAdded": "2026-12-23T17:30:06.803826Z"
+    },
     "223": {
       "name": "Mateta",
       "position": "FWD",
@@ -2288,18 +2288,6 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null
-    },
-    "238": {
-      "name": "Grealish",
-      "position": "MID",
-      "teamId": 9,
-      "clubShort": "EVE",
-      "clubCode": 11,
-      "photoCode": 114283,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-24T14:30:09.610430Z"
     },
     "239": {
       "name": "Garner",
@@ -2397,6 +2385,18 @@
       "news": null,
       "newsAdded": "2026-08-31T09:30:08.306145Z"
     },
+    "328": {
+      "name": "Struijk",
+      "position": "DEF",
+      "teamId": 5,
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "photoCode": 222694,
+      "status": "a",
+      "chanceOfPlaying": 75,
+      "news": null,
+      "newsAdded": "2026-12-18T16:30:06.447312Z"
+    },
     "330": {
       "name": "Bogle",
       "position": "DEF",
@@ -2444,18 +2444,6 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null
-    },
-    "336": {
-      "name": "Okafor",
-      "position": "MID",
-      "teamId": 13,
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "photoCode": 435997,
-      "status": "d",
-      "chanceOfPlaying": 0,
-      "news": "Thigh injury - 50% chance of playing",
-      "newsAdded": "2026-12-05T19:00:05.944794Z"
     },
     "346": {
       "name": "Calvert-Lewin",
@@ -2565,18 +2553,6 @@
       "news": null,
       "newsAdded": "2026-09-27T10:30:09.051435Z"
     },
-    "380": {
-      "name": "Ekitiké",
-      "position": "FWD",
-      "teamId": 14,
-      "clubShort": "LIV",
-      "clubCode": 14,
-      "photoCode": 510663,
-      "status": "i",
-      "chanceOfPlaying": 0,
-      "news": "Achilles injury - Unknown return date",
-      "newsAdded": "2026-07-23T12:01:23.643771Z"
-    },
     "384": {
       "name": "Donnarumma",
       "position": "GKP",
@@ -2624,18 +2600,6 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-11-07T21:30:08.741792Z"
-    },
-    "389": {
-      "name": "Matheus N.",
-      "position": "DEF",
-      "teamId": 15,
-      "clubShort": "MCI",
-      "clubCode": 43,
-      "photoCode": 465351,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-20T15:30:06.460505Z"
     },
     "391": {
       "name": "Gvardiol",
@@ -2912,6 +2876,18 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-11-16T19:00:05.480350Z"
+    },
+    "472": {
+      "name": "Murillo",
+      "position": "DEF",
+      "teamId": 18,
+      "clubShort": "NFO",
+      "clubCode": 17,
+      "photoCode": 575476,
+      "status": "a",
+      "chanceOfPlaying": 0,
+      "news": null,
+      "newsAdded": "2026-12-13T16:00:05.631403Z"
     },
     "480": {
       "name": "Gibbs-White",
@@ -3201,6 +3177,18 @@
       "news": null,
       "newsAdded": null
     },
+    "569": {
+      "name": "Gonzalo",
+      "position": "FWD",
+      "teamId": 10,
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "photoCode": 551466,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null
+    },
     "571": {
       "name": "Tzolakis",
       "position": "GKP",
@@ -3297,6 +3285,18 @@
       "news": null,
       "newsAdded": "2026-12-05T14:00:06.817305Z"
     },
+    "636": {
+      "name": "Osorio",
+      "position": "MID",
+      "teamId": 8,
+      "clubShort": "CRY",
+      "clubCode": 31,
+      "photoCode": 533646,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null
+    },
     "640": {
       "name": "Affengruber",
       "position": "DEF",
@@ -3334,5 +3334,5 @@
       "newsAdded": "2026-11-29T14:30:06.094566Z"
     }
   },
-  "generatedAt": "2026-12-25T09:46:00.607Z"
+  "generatedAt": "2026-12-25T15:26:05.464Z"
 }
