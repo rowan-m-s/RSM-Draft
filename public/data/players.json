@@ -2188,10 +2188,10 @@
       "teamId": 3,
       "photoCode": 494521,
       "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
+      "status": "s",
+      "chanceOfPlaying": 0,
+      "news": "Suspended until 2 Jan",
+      "newsAdded": "2026-12-26T16:30:06.788154Z",
       "points": 49,
       "ppg": 2.9,
       "goals": 0,
@@ -5701,6 +5701,28 @@
       "positionRank": 84
     },
     {
+      "id": 514,
+      "name": "Tel",
+      "position": "MID",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 511499,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-07T18:30:09.104275Z",
+      "points": 27,
+      "ppg": 2.5,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 3,
+      "bonus": 3,
+      "positionRank": 113
+    },
+    {
       "id": 506,
       "name": "Udogie",
       "position": "DEF",
@@ -5764,7 +5786,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 115
+      "positionRank": 116
     },
     {
       "id": 589,
@@ -5808,7 +5830,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 114
+      "positionRank": 115
     },
     {
       "id": 588,
@@ -5853,28 +5875,6 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 117
-    },
-    {
-      "id": 514,
-      "name": "Tel",
-      "position": "MID",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 511499,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-07T18:30:09.104275Z",
-      "points": 26,
-      "ppg": 2.6,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 3,
-      "positionRank": 116
     },
     {
       "id": 256,
@@ -5940,7 +5940,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 1,
-      "positionRank": 113
+      "positionRank": 114
     },
     {
       "id": 153,
@@ -6138,7 +6138,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 123
+      "positionRank": 124
     },
     {
       "id": 456,
@@ -6160,7 +6160,29 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 2,
-      "positionRank": 124
+      "positionRank": 125
+    },
+    {
+      "id": 97,
+      "name": "Jensen",
+      "position": "MID",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 207283,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-30T12:30:08.176795Z",
+      "points": 24,
+      "ppg": 1.8,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 2,
+      "bonus": 0,
+      "positionRank": 123
     },
     {
       "id": 577,
@@ -6182,7 +6204,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 125
+      "positionRank": 126
     },
     {
       "id": 203,
@@ -6205,28 +6227,6 @@
       "cleanSheets": 1,
       "bonus": 0,
       "positionRank": 97
-    },
-    {
-      "id": 97,
-      "name": "Jensen",
-      "position": "MID",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 207283,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-30T12:30:08.176795Z",
-      "points": 23,
-      "ppg": 1.9,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 2,
-      "bonus": 0,
-      "positionRank": 126
     },
     {
       "id": 611,
@@ -6977,6 +6977,28 @@
       "positionRank": 35
     },
     {
+      "id": 520,
+      "name": "Bergvall",
+      "position": "MID",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 570526,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-27T15:30:06.712878Z",
+      "points": 17,
+      "ppg": 1.9,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 1,
+      "positionRank": 155
+    },
+    {
       "id": 100,
       "name": "Carvalho",
       "position": "MID",
@@ -7018,7 +7040,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 156
+      "positionRank": 157
     },
     {
       "id": 9,
@@ -7062,7 +7084,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 157
+      "positionRank": 158
     },
     {
       "id": 104,
@@ -7106,7 +7128,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 155
+      "positionRank": 156
     },
     {
       "id": 136,
@@ -7129,28 +7151,6 @@
       "cleanSheets": 1,
       "bonus": 0,
       "positionRank": 36
-    },
-    {
-      "id": 520,
-      "name": "Bergvall",
-      "position": "MID",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 570526,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-27T15:30:06.712878Z",
-      "points": 16,
-      "ppg": 2,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 1,
-      "positionRank": 158
     },
     {
       "id": 634,
@@ -7549,6 +7549,28 @@
       "positionRank": 167
     },
     {
+      "id": 620,
+      "name": "Diouf",
+      "position": "DEF",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 613804,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 13,
+      "ppg": 1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 115
+    },
+    {
       "id": 144,
       "name": "Gusto",
       "position": "DEF",
@@ -7615,28 +7637,6 @@
       "positionRank": 40
     },
     {
-      "id": 620,
-      "name": "Diouf",
-      "position": "DEF",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 613804,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 12,
-      "ppg": 1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 120
-    },
-    {
       "id": 613,
       "name": "Hadjam",
       "position": "DEF",
@@ -7656,7 +7656,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 119
+      "positionRank": 120
     },
     {
       "id": 11,
@@ -7678,7 +7678,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 115
+      "positionRank": 116
     },
     {
       "id": 446,
@@ -7700,7 +7700,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 118
+      "positionRank": 119
     },
     {
       "id": 461,
@@ -7744,7 +7744,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 116
+      "positionRank": 117
     },
     {
       "id": 420,
@@ -7766,7 +7766,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 117
+      "positionRank": 118
     },
     {
       "id": 84,
@@ -12970,9 +12970,9 @@
       "teamId": 14,
       "photoCode": 647681,
       "owner": null,
-      "status": "d",
+      "status": "a",
       "chanceOfPlaying": 50,
-      "news": "Knee injury - 50% chance of playing",
+      "news": null,
       "newsAdded": "2026-07-23T12:01:23.596909Z",
       "points": 0,
       "ppg": 0,
@@ -15117,5 +15117,5 @@
     "bonus": 12,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-26T16:32:23.419Z"
+  "generatedAt": "2026-12-26T16:33:31.370Z"
 }
