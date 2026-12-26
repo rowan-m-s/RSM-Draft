@@ -309,6 +309,28 @@
       "positionRank": 4
     },
     {
+      "id": 385,
+      "name": "Trafford",
+      "position": "GKP",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 432720,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 85,
+      "ppg": 5,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 7,
+      "bonus": 14,
+      "positionRank": 2
+    },
+    {
       "id": 68,
       "name": "Tavernier",
       "position": "MID",
@@ -329,28 +351,6 @@
       "cleanSheets": 5,
       "bonus": 17,
       "positionRank": 6
-    },
-    {
-      "id": 385,
-      "name": "Trafford",
-      "position": "GKP",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 432720,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 84,
-      "ppg": 4.9,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 7,
-      "bonus": 14,
-      "positionRank": 2
     },
     {
       "id": 571,
@@ -2223,28 +2223,6 @@
       "positionRank": 14
     },
     {
-      "id": 36,
-      "name": "Maatsen",
-      "position": "DEF",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 441302,
-      "owner": "kellett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-12T18:00:08.729468Z",
-      "points": 45,
-      "ppg": 3.2,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 3,
-      "positionRank": 42
-    },
-    {
       "id": 515,
       "name": "Maddison",
       "position": "MID",
@@ -2286,7 +2264,7 @@
       "assists": 0,
       "cleanSheets": 6,
       "bonus": 0,
-      "positionRank": 43
+      "positionRank": 42
     },
     {
       "id": 640,
@@ -2353,6 +2331,28 @@
       "cleanSheets": 5,
       "bonus": 2,
       "positionRank": 45
+    },
+    {
+      "id": 36,
+      "name": "Maatsen",
+      "position": "DEF",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 441302,
+      "owner": "kellett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-12T18:00:08.729468Z",
+      "points": 44,
+      "ppg": 3.1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 2,
+      "positionRank": 44
     },
     {
       "id": 271,
@@ -4136,7 +4136,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 1,
-      "positionRank": 44
+      "positionRank": 43
     },
     {
       "id": 432,
@@ -15117,5 +15117,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-26T13:58:04.426Z"
+  "generatedAt": "2026-12-26T14:01:24.585Z"
 }
