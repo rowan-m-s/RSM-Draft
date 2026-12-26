@@ -1145,6 +1145,28 @@
       "positionRank": 20
     },
     {
+      "id": 368,
+      "name": "Szoboszlai",
+      "position": "MID",
+      "club": "Liverpool",
+      "clubShort": "LIV",
+      "clubCode": 14,
+      "teamId": 14,
+      "photoCode": 424876,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-17T15:00:08.293301Z",
+      "points": 65,
+      "ppg": 4.3,
+      "goals": 3,
+      "assists": 2,
+      "cleanSheets": 6,
+      "bonus": 9,
+      "positionRank": 20
+    },
+    {
       "id": 580,
       "name": "Araujo",
       "position": "DEF",
@@ -1187,28 +1209,6 @@
       "cleanSheets": 6,
       "bonus": 9,
       "positionRank": 7
-    },
-    {
-      "id": 368,
-      "name": "Szoboszlai",
-      "position": "MID",
-      "club": "Liverpool",
-      "clubShort": "LIV",
-      "clubCode": 14,
-      "teamId": 14,
-      "photoCode": 424876,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-17T15:00:08.293301Z",
-      "points": 64,
-      "ppg": 4.3,
-      "goals": 3,
-      "assists": 2,
-      "cleanSheets": 6,
-      "bonus": 8,
-      "positionRank": 20
     },
     {
       "id": 428,
@@ -5214,7 +5214,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 102
+      "positionRank": 101
     },
     {
       "id": 37,
@@ -5258,28 +5258,6 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 2,
-      "positionRank": 101
-    },
-    {
-      "id": 369,
-      "name": "Ngumoha",
-      "position": "MID",
-      "club": "Liverpool",
-      "clubShort": "LIV",
-      "clubCode": 14,
-      "teamId": 14,
-      "photoCode": 611922,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 32,
-      "ppg": 2.1,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 1,
-      "bonus": 4,
       "positionRank": 100
     },
     {
@@ -5324,7 +5302,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 2,
-      "positionRank": 103
+      "positionRank": 102
     },
     {
       "id": 33,
@@ -5347,6 +5325,28 @@
       "cleanSheets": 4,
       "bonus": 1,
       "positionRank": 76
+    },
+    {
+      "id": 369,
+      "name": "Ngumoha",
+      "position": "MID",
+      "club": "Liverpool",
+      "clubShort": "LIV",
+      "clubCode": 14,
+      "teamId": 14,
+      "photoCode": 611922,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 31,
+      "ppg": 2.1,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 1,
+      "bonus": 3,
+      "positionRank": 103
     },
     {
       "id": 175,
@@ -15117,5 +15117,5 @@
     "bonus": 12,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-26T19:17:40.466Z"
+  "generatedAt": "2026-12-26T19:19:54.866Z"
 }
