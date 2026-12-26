@@ -36,12 +36,12 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 111,
+      "points": 110,
       "ppg": 6.5,
       "goals": 2,
       "assists": 7,
       "cleanSheets": 10,
-      "bonus": 13,
+      "bonus": 12,
       "positionRank": 1
     },
     {
@@ -793,6 +793,28 @@
       "positionRank": 12
     },
     {
+      "id": 138,
+      "name": "Kostoulas",
+      "position": "FWD",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 647850,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 71,
+      "ppg": 4.2,
+      "goals": 5,
+      "assists": 5,
+      "cleanSheets": 7,
+      "bonus": 10,
+      "positionRank": 8
+    },
+    {
       "id": 362,
       "name": "Jacquet",
       "position": "DEF",
@@ -923,28 +945,6 @@
       "cleanSheets": 3,
       "bonus": 6,
       "positionRank": 14
-    },
-    {
-      "id": 138,
-      "name": "Kostoulas",
-      "position": "FWD",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 647850,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 66,
-      "ppg": 3.9,
-      "goals": 4,
-      "assists": 5,
-      "cleanSheets": 7,
-      "bonus": 9,
-      "positionRank": 8
     },
     {
       "id": 154,
@@ -15117,5 +15117,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-26T16:16:30.861Z"
+  "generatedAt": "2026-12-26T16:17:38.715Z"
 }
