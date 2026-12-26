@@ -1591,7 +1591,7 @@
           {
             "stat": "defensive_contribution",
             "name": "Defensive Contribution",
-            "value": 11,
+            "value": 12,
             "points": 2
           }
         ]
@@ -1668,7 +1668,7 @@
         ]
       },
       "566": {
-        "total": 1,
+        "total": 2,
         "components": [
           {
             "stat": "minutes",
@@ -1681,6 +1681,12 @@
             "name": "Goals conceded",
             "value": 2,
             "points": -1
+          },
+          {
+            "stat": "saves",
+            "name": "Saves",
+            "value": 3,
+            "points": 1
           }
         ]
       },
@@ -2001,5 +2007,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-26T21:52:55.271Z"
+  "generatedAt": "2026-12-26T21:54:02.970Z"
 }
