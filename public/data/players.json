@@ -485,28 +485,6 @@
       "positionRank": 5
     },
     {
-      "id": 86,
-      "name": "Lewis-Potter",
-      "position": "MID",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 249231,
-      "owner": "rushy",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 77,
-      "ppg": 4.5,
-      "goals": 5,
-      "assists": 1,
-      "cleanSheets": 6,
-      "bonus": 12,
-      "positionRank": 9
-    },
-    {
       "id": 15,
       "name": "Ødegaard",
       "position": "MID",
@@ -551,6 +529,28 @@
       "positionRank": 6
     },
     {
+      "id": 86,
+      "name": "Lewis-Potter",
+      "position": "MID",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 249231,
+      "owner": "rushy",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 76,
+      "ppg": 4.5,
+      "goals": 5,
+      "assists": 1,
+      "cleanSheets": 6,
+      "bonus": 11,
+      "positionRank": 10
+    },
+    {
       "id": 40,
       "name": "Rogers",
       "position": "MID",
@@ -570,7 +570,7 @@
       "assists": 2,
       "cleanSheets": 3,
       "bonus": 6,
-      "positionRank": 10
+      "positionRank": 9
     },
     {
       "id": 112,
@@ -4601,6 +4601,28 @@
       "positionRank": 57
     },
     {
+      "id": 313,
+      "name": "Clarke",
+      "position": "MID",
+      "club": "Ipswich Town",
+      "clubShort": "IPS",
+      "clubCode": 40,
+      "teamId": 12,
+      "photoCode": 443261,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 39,
+      "ppg": 2.4,
+      "goals": 2,
+      "assists": 2,
+      "cleanSheets": 0,
+      "bonus": 6,
+      "positionRank": 78
+    },
+    {
       "id": 572,
       "name": "Florentino",
       "position": "MID",
@@ -4620,7 +4642,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 78
+      "positionRank": 79
     },
     {
       "id": 161,
@@ -4667,28 +4689,6 @@
       "positionRank": 59
     },
     {
-      "id": 313,
-      "name": "Clarke",
-      "position": "MID",
-      "club": "Ipswich Town",
-      "clubShort": "IPS",
-      "clubCode": 40,
-      "teamId": 12,
-      "photoCode": 443261,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 38,
-      "ppg": 2.4,
-      "goals": 2,
-      "assists": 2,
-      "cleanSheets": 0,
-      "bonus": 5,
-      "positionRank": 81
-    },
-    {
       "id": 54,
       "name": "Gomes",
       "position": "MID",
@@ -4708,7 +4708,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 6,
-      "positionRank": 79
+      "positionRank": 80
     },
     {
       "id": 656,
@@ -4752,7 +4752,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 2,
-      "positionRank": 80
+      "positionRank": 81
     },
     {
       "id": 335,
@@ -9199,6 +9199,28 @@
       "positionRank": 209
     },
     {
+      "id": 661,
+      "name": "Balcombe",
+      "position": "GKP",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 235448,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 3,
+      "ppg": 3,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 2,
+      "positionRank": 24
+    },
+    {
       "id": 594,
       "name": "Gozo",
       "position": "MID",
@@ -9463,28 +9485,6 @@
       "positionRank": 208
     },
     {
-      "id": 661,
-      "name": "Balcombe",
-      "position": "GKP",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 235448,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 2,
-      "ppg": 2,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 1,
-      "positionRank": 25
-    },
-    {
       "id": 248,
       "name": "Beto",
       "position": "FWD",
@@ -9746,7 +9746,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 24
+      "positionRank": 25
     },
     {
       "id": 208,
@@ -15117,5 +15117,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-26T15:30:18.034Z"
+  "generatedAt": "2026-12-26T15:31:25.942Z"
 }
