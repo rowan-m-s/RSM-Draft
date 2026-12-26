@@ -925,28 +925,6 @@
       "positionRank": 5
     },
     {
-      "id": 230,
-      "name": "Branthwaite",
-      "position": "DEF",
-      "club": "Everton",
-      "clubShort": "EVE",
-      "clubCode": 11,
-      "teamId": 9,
-      "photoCode": 480455,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-05T16:57:40.272082Z",
-      "points": 66,
-      "ppg": 4.1,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 4,
-      "bonus": 4,
-      "positionRank": 14
-    },
-    {
       "id": 391,
       "name": "Gvardiol",
       "position": "DEF",
@@ -966,7 +944,7 @@
       "assists": 7,
       "cleanSheets": 3,
       "bonus": 6,
-      "positionRank": 15
+      "positionRank": 14
     },
     {
       "id": 154,
@@ -991,6 +969,28 @@
       "positionRank": 19
     },
     {
+      "id": 230,
+      "name": "Branthwaite",
+      "position": "DEF",
+      "club": "Everton",
+      "clubShort": "EVE",
+      "clubCode": 11,
+      "teamId": 9,
+      "photoCode": 480455,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-05T16:57:40.272082Z",
+      "points": 65,
+      "ppg": 4.1,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 4,
+      "bonus": 3,
+      "positionRank": 16
+    },
+    {
       "id": 8,
       "name": "Calafiori",
       "position": "DEF",
@@ -1010,7 +1010,7 @@
       "assists": 3,
       "cleanSheets": 6,
       "bonus": 3,
-      "positionRank": 16
+      "positionRank": 15
     },
     {
       "id": 26,
@@ -1717,6 +1717,28 @@
       "positionRank": 10
     },
     {
+      "id": 539,
+      "name": "O'Nien",
+      "position": "DEF",
+      "club": "Sunderland",
+      "clubShort": "SUN",
+      "clubCode": 56,
+      "teamId": 20,
+      "photoCode": 167512,
+      "owner": "wood",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 55,
+      "ppg": 4.6,
+      "goals": 1,
+      "assists": 2,
+      "cleanSheets": 4,
+      "bonus": 3,
+      "positionRank": 32
+    },
+    {
       "id": 155,
       "name": "Enzo",
       "position": "MID",
@@ -1846,29 +1868,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 3,
-      "positionRank": 33
-    },
-    {
-      "id": 226,
-      "name": "Pickford",
-      "position": "GKP",
-      "club": "Everton",
-      "clubShort": "EVE",
-      "clubCode": 11,
-      "teamId": 9,
-      "photoCode": 111234,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 53,
-      "ppg": 3.1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 4,
-      "bonus": 5,
-      "positionRank": 12
+      "positionRank": 34
     },
     {
       "id": 483,
@@ -1956,7 +1956,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 4,
-      "positionRank": 34
+      "positionRank": 35
     },
     {
       "id": 542,
@@ -2003,28 +2003,6 @@
       "positionRank": 44
     },
     {
-      "id": 539,
-      "name": "O'Nien",
-      "position": "DEF",
-      "club": "Sunderland",
-      "clubShort": "SUN",
-      "clubCode": 56,
-      "teamId": 20,
-      "photoCode": 167512,
-      "owner": "wood",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 50,
-      "ppg": 4.2,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 4,
-      "bonus": 1,
-      "positionRank": 38
-    },
-    {
       "id": 57,
       "name": "Petrović",
       "position": "GKP",
@@ -2044,6 +2022,28 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 0,
+      "positionRank": 12
+    },
+    {
+      "id": 226,
+      "name": "Pickford",
+      "position": "GKP",
+      "club": "Everton",
+      "clubShort": "EVE",
+      "clubCode": 11,
+      "teamId": 9,
+      "photoCode": 111234,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 50,
+      "ppg": 2.9,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 2,
       "positionRank": 13
     },
     {
@@ -2066,7 +2066,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 37
+      "positionRank": 38
     },
     {
       "id": 384,
@@ -2484,7 +2484,7 @@
       "assists": 5,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 68
+      "positionRank": 67
     },
     {
       "id": 553,
@@ -2550,7 +2550,7 @@
       "assists": 3,
       "cleanSheets": 2,
       "bonus": 5,
-      "positionRank": 67
+      "positionRank": 66
     },
     {
       "id": 16,
@@ -2572,7 +2572,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 4,
-      "positionRank": 69
+      "positionRank": 68
     },
     {
       "id": 636,
@@ -2880,7 +2880,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 4,
-      "positionRank": 89
+      "positionRank": 91
     },
     {
       "id": 14,
@@ -2902,7 +2902,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 4,
-      "positionRank": 88
+      "positionRank": 90
     },
     {
       "id": 401,
@@ -2946,7 +2946,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 3,
-      "positionRank": 92
+      "positionRank": 93
     },
     {
       "id": 393,
@@ -3784,7 +3784,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 32
+      "positionRank": 33
     },
     {
       "id": 261,
@@ -3872,7 +3872,7 @@
       "assists": 2,
       "cleanSheets": 5,
       "bonus": 4,
-      "positionRank": 36
+      "positionRank": 37
     },
     {
       "id": 290,
@@ -3916,7 +3916,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 35
+      "positionRank": 36
     },
     {
       "id": 282,
@@ -4246,7 +4246,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 3,
-      "positionRank": 66
+      "positionRank": 65
     },
     {
       "id": 91,
@@ -4291,28 +4291,6 @@
       "cleanSheets": 5,
       "bonus": 0,
       "positionRank": 49
-    },
-    {
-      "id": 545,
-      "name": "Sadiki",
-      "position": "MID",
-      "club": "Sunderland",
-      "clubShort": "SUN",
-      "clubCode": 56,
-      "teamId": 20,
-      "photoCode": 577669,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-10T21:30:06.667726Z",
-      "points": 43,
-      "ppg": 2.7,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 4,
-      "positionRank": 65
     },
     {
       "id": 345,
@@ -4422,7 +4400,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 70
+      "positionRank": 69
     },
     {
       "id": 264,
@@ -4444,7 +4422,7 @@
       "assists": 1,
       "cleanSheets": 7,
       "bonus": 4,
-      "positionRank": 71
+      "positionRank": 70
     },
     {
       "id": 280,
@@ -4488,7 +4466,7 @@
       "assists": 4,
       "cleanSheets": 2,
       "bonus": 5,
-      "positionRank": 73
+      "positionRank": 72
     },
     {
       "id": 372,
@@ -4510,7 +4488,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 72
+      "positionRank": 71
     },
     {
       "id": 202,
@@ -4533,6 +4511,28 @@
       "cleanSheets": 1,
       "bonus": 0,
       "positionRank": 53
+    },
+    {
+      "id": 545,
+      "name": "Sadiki",
+      "position": "MID",
+      "club": "Sunderland",
+      "clubShort": "SUN",
+      "clubCode": 56,
+      "teamId": 20,
+      "photoCode": 577669,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-10T21:30:06.667726Z",
+      "points": 41,
+      "ppg": 2.6,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 2,
+      "positionRank": 73
     },
     {
       "id": 265,
@@ -4796,6 +4796,28 @@
       "assists": 2,
       "cleanSheets": 7,
       "bonus": 0,
+      "positionRank": 88
+    },
+    {
+      "id": 525,
+      "name": "Fernandes",
+      "position": "MID",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 551226,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 37,
+      "ppg": 2.5,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 5,
+      "bonus": 2,
       "positionRank": 87
     },
     {
@@ -4887,6 +4909,28 @@
       "positionRank": 63
     },
     {
+      "id": 551,
+      "name": "N.Angulo",
+      "position": "MID",
+      "club": "Sunderland",
+      "clubShort": "SUN",
+      "clubCode": 56,
+      "teamId": 20,
+      "photoCode": 536661,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 36,
+      "ppg": 2.3,
+      "goals": 2,
+      "assists": 1,
+      "cleanSheets": 2,
+      "bonus": 3,
+      "positionRank": 89
+    },
+    {
       "id": 592,
       "name": "Ouattara",
       "position": "DEF",
@@ -4907,28 +4951,6 @@
       "cleanSheets": 0,
       "bonus": 2,
       "positionRank": 65
-    },
-    {
-      "id": 525,
-      "name": "Fernandes",
-      "position": "MID",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 551226,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 35,
-      "ppg": 2.3,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 5,
-      "bonus": 0,
-      "positionRank": 91
     },
     {
       "id": 389,
@@ -4972,7 +4994,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 1,
-      "positionRank": 90
+      "positionRank": 92
     },
     {
       "id": 619,
@@ -4994,7 +5016,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 93
+      "positionRank": 94
     },
     {
       "id": 188,
@@ -5016,7 +5038,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 94
+      "positionRank": 95
     },
     {
       "id": 544,
@@ -5038,7 +5060,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 5,
-      "positionRank": 95
+      "positionRank": 96
     },
     {
       "id": 176,
@@ -5082,7 +5104,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 5,
-      "positionRank": 97
+      "positionRank": 98
     },
     {
       "id": 101,
@@ -5104,7 +5126,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 96
+      "positionRank": 97
     },
     {
       "id": 459,
@@ -5126,7 +5148,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 99
+      "positionRank": 100
     },
     {
       "id": 37,
@@ -5170,7 +5192,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 2,
-      "positionRank": 98
+      "positionRank": 99
     },
     {
       "id": 119,
@@ -5214,7 +5236,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 2,
-      "positionRank": 100
+      "positionRank": 101
     },
     {
       "id": 33,
@@ -5324,7 +5346,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 103
+      "positionRank": 104
     },
     {
       "id": 447,
@@ -5368,7 +5390,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 101
+      "positionRank": 102
     },
     {
       "id": 644,
@@ -5390,7 +5412,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 2,
-      "positionRank": 104
+      "positionRank": 105
     },
     {
       "id": 260,
@@ -5412,7 +5434,7 @@
       "assists": 2,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 102
+      "positionRank": 103
     },
     {
       "id": 75,
@@ -5434,7 +5456,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 105
+      "positionRank": 106
     },
     {
       "id": 259,
@@ -5478,7 +5500,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 2,
-      "positionRank": 108
+      "positionRank": 109
     },
     {
       "id": 170,
@@ -5522,7 +5544,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 106
+      "positionRank": 107
     },
     {
       "id": 630,
@@ -5591,28 +5613,6 @@
       "positionRank": 110
     },
     {
-      "id": 551,
-      "name": "N.Angulo",
-      "position": "MID",
-      "club": "Sunderland",
-      "clubShort": "SUN",
-      "clubCode": 56,
-      "teamId": 20,
-      "photoCode": 536661,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 28,
-      "ppg": 1.8,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 2,
-      "bonus": 0,
-      "positionRank": 109
-    },
-    {
       "id": 369,
       "name": "Ngumoha",
       "position": "MID",
@@ -5632,7 +5632,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 2,
-      "positionRank": 107
+      "positionRank": 108
     },
     {
       "id": 247,
@@ -6141,28 +6141,6 @@
       "positionRank": 95
     },
     {
-      "id": 501,
-      "name": "Danso",
-      "position": "DEF",
-      "club": "Sunderland",
-      "clubShort": "SUN",
-      "clubCode": 56,
-      "teamId": 20,
-      "photoCode": 135720,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-21T17:00:05.766153Z",
-      "points": 23,
-      "ppg": 2.3,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 1,
-      "positionRank": 96
-    },
-    {
       "id": 97,
       "name": "Jensen",
       "position": "MID",
@@ -6185,28 +6163,6 @@
       "positionRank": 125
     },
     {
-      "id": 506,
-      "name": "Udogie",
-      "position": "DEF",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 487053,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-19T22:30:08.875960Z",
-      "points": 23,
-      "ppg": 2.1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 2,
-      "bonus": 1,
-      "positionRank": 97
-    },
-    {
       "id": 611,
       "name": "Wan-Bissaka",
       "position": "DEF",
@@ -6226,7 +6182,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 98
+      "positionRank": 96
     },
     {
       "id": 604,
@@ -6292,7 +6248,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 100
+      "positionRank": 98
     },
     {
       "id": 289,
@@ -6315,6 +6271,28 @@
       "cleanSheets": 4,
       "bonus": 0,
       "positionRank": 127
+    },
+    {
+      "id": 501,
+      "name": "Danso",
+      "position": "DEF",
+      "club": "Sunderland",
+      "clubShort": "SUN",
+      "clubCode": 56,
+      "teamId": 20,
+      "photoCode": 135720,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-21T17:00:05.766153Z",
+      "points": 22,
+      "ppg": 2.2,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 0,
+      "positionRank": 100
     },
     {
       "id": 347,
@@ -6358,7 +6336,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 99
+      "positionRank": 97
     },
     {
       "id": 423,
@@ -6379,6 +6357,28 @@
       "goals": 1,
       "assists": 1,
       "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 99
+    },
+    {
+      "id": 506,
+      "name": "Udogie",
+      "position": "DEF",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 487053,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-19T22:30:08.875960Z",
+      "points": 22,
+      "ppg": 2,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 2,
       "bonus": 0,
       "positionRank": 101
     },
@@ -6424,7 +6424,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 132
+      "positionRank": 131
     },
     {
       "id": 71,
@@ -6447,28 +6447,6 @@
       "cleanSheets": 4,
       "bonus": 0,
       "positionRank": 130
-    },
-    {
-      "id": 245,
-      "name": "Dibling",
-      "position": "MID",
-      "club": "Everton",
-      "clubShort": "EVE",
-      "clubCode": 11,
-      "teamId": 9,
-      "photoCode": 496661,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 21,
-      "ppg": 2.3,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 0,
-      "bonus": 1,
-      "positionRank": 131
     },
     {
       "id": 145,
@@ -6537,6 +6515,28 @@
       "positionRank": 138
     },
     {
+      "id": 245,
+      "name": "Dibling",
+      "position": "MID",
+      "club": "Everton",
+      "clubShort": "EVE",
+      "clubCode": 11,
+      "teamId": 9,
+      "photoCode": 496661,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 20,
+      "ppg": 2.2,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 134
+    },
+    {
       "id": 519,
       "name": "Gallagher",
       "position": "MID",
@@ -6578,7 +6578,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 134
+      "positionRank": 133
     },
     {
       "id": 17,
@@ -6600,7 +6600,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 133
+      "positionRank": 132
     },
     {
       "id": 224,
@@ -15117,5 +15117,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-26T15:41:37.417Z"
+  "generatedAt": "2026-12-26T15:42:45.418Z"
 }
