@@ -5393,28 +5393,6 @@
       "positionRank": 104
     },
     {
-      "id": 369,
-      "name": "Ngumoha",
-      "position": "MID",
-      "club": "Liverpool",
-      "clubShort": "LIV",
-      "clubCode": 14,
-      "teamId": 14,
-      "photoCode": 611922,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 30,
-      "ppg": 2,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 1,
-      "bonus": 3,
-      "positionRank": 105
-    },
-    {
       "id": 232,
       "name": "O'Brien",
       "position": "DEF",
@@ -5478,7 +5456,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 106
+      "positionRank": 105
     },
     {
       "id": 267,
@@ -5500,6 +5478,28 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
+      "positionRank": 108
+    },
+    {
+      "id": 369,
+      "name": "Ngumoha",
+      "position": "MID",
+      "club": "Liverpool",
+      "clubShort": "LIV",
+      "clubCode": 14,
+      "teamId": 14,
+      "photoCode": 611922,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 29,
+      "ppg": 1.9,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 1,
+      "bonus": 2,
       "positionRank": 109
     },
     {
@@ -5522,7 +5522,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 107
+      "positionRank": 106
     },
     {
       "id": 506,
@@ -5566,7 +5566,7 @@
       "assists": 2,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 108
+      "positionRank": 107
     },
     {
       "id": 415,
@@ -7307,6 +7307,28 @@
       "positionRank": 161
     },
     {
+      "id": 359,
+      "name": "Gomez",
+      "position": "DEF",
+      "club": "Liverpool",
+      "clubShort": "LIV",
+      "clubCode": 14,
+      "teamId": 14,
+      "photoCode": 171287,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-07-26T08:30:10.078473Z",
+      "points": 14,
+      "ppg": 1.8,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 2,
+      "positionRank": 112
+    },
+    {
       "id": 381,
       "name": "Koumas",
       "position": "MID",
@@ -7348,7 +7370,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 112
+      "positionRank": 113
     },
     {
       "id": 310,
@@ -7436,7 +7458,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 113
+      "positionRank": 114
     },
     {
       "id": 269,
@@ -7568,7 +7590,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 115
+      "positionRank": 116
     },
     {
       "id": 144,
@@ -7590,7 +7612,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 114
+      "positionRank": 115
     },
     {
       "id": 186,
@@ -7637,28 +7659,6 @@
       "positionRank": 40
     },
     {
-      "id": 359,
-      "name": "Gomez",
-      "position": "DEF",
-      "club": "Liverpool",
-      "clubShort": "LIV",
-      "clubCode": 14,
-      "teamId": 14,
-      "photoCode": 171287,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-07-26T08:30:10.078473Z",
-      "points": 12,
-      "ppg": 1.5,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 0,
-      "positionRank": 118
-    },
-    {
       "id": 613,
       "name": "Hadjam",
       "position": "DEF",
@@ -7700,7 +7700,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 116
+      "positionRank": 117
     },
     {
       "id": 318,
@@ -7788,7 +7788,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 117
+      "positionRank": 118
     },
     {
       "id": 420,
@@ -15117,5 +15117,5 @@
     "bonus": 12,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-26T18:01:10.488Z"
+  "generatedAt": "2026-12-26T18:03:28.845Z"
 }
