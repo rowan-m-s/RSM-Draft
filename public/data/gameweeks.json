@@ -3011,49 +3011,49 @@
       "confirmExpectedUtc": "2026-12-28T19:00:00.000Z",
       "revealFromUtc": "2026-12-28T00:00:00.000Z",
       "scores": {
-        "rushy": 0,
-        "kellett": 0,
-        "wallis": 0,
-        "jls": 0,
-        "paddy": 0,
-        "bennett": 0,
+        "rushy": 2,
+        "kellett": 1,
+        "wallis": 2,
+        "jls": 1,
+        "paddy": 2,
+        "bennett": 2,
         "wood": 0,
         "rowan": 0,
-        "jason": 0,
-        "dj": 0,
-        "ollie": 0
+        "jason": 1,
+        "dj": 1,
+        "ollie": 1
       },
       "kochKeys": [],
       "charged": 0,
       "topPerformerByManager": {
         "rushy": {
-          "playerName": "Sels",
-          "points": 0,
+          "playerName": "Cash",
+          "points": 1,
           "managerKey": "rushy"
         },
         "kellett": {
-          "playerName": "Horníček",
-          "points": 0,
+          "playerName": "Maatsen",
+          "points": 1,
           "managerKey": "kellett"
         },
         "wallis": {
-          "playerName": "Martinez",
-          "points": 0,
+          "playerName": "Justin",
+          "points": 1,
           "managerKey": "wallis"
         },
         "jls": {
-          "playerName": "A.Becker",
-          "points": 0,
+          "playerName": "Bogle",
+          "points": 1,
           "managerKey": "jls"
         },
         "paddy": {
-          "playerName": "Roefs",
-          "points": 0,
+          "playerName": "Muharemović",
+          "points": 1,
           "managerKey": "paddy"
         },
         "bennett": {
-          "playerName": "Kinsky",
-          "points": 0,
+          "playerName": "Elvedi",
+          "points": 1,
           "managerKey": "bennett"
         },
         "wood": {
@@ -3068,32 +3068,77 @@
         },
         "jason": {
           "playerName": "Trafford",
-          "points": 0,
+          "points": 1,
           "managerKey": "jason"
         },
         "dj": {
           "playerName": "Suzuki",
-          "points": 0,
+          "points": 1,
           "managerKey": "dj"
         },
         "ollie": {
-          "playerName": "Raya",
-          "points": 0,
+          "playerName": "Kamara",
+          "points": 1,
           "managerKey": "ollie"
         }
       },
       "scapegoatByManager": {
-        "rushy": null,
-        "kellett": null,
-        "wallis": null,
-        "jls": null,
-        "paddy": null,
-        "bennett": null,
+        "rushy": {
+          "playerName": "Cash",
+          "points": 1,
+          "managerKey": "rushy",
+          "element": 32
+        },
+        "kellett": {
+          "playerName": "Maatsen",
+          "points": 1,
+          "managerKey": "kellett",
+          "element": 36
+        },
+        "wallis": {
+          "playerName": "Justin",
+          "points": 1,
+          "managerKey": "wallis",
+          "element": 332
+        },
+        "jls": {
+          "playerName": "Bogle",
+          "points": 1,
+          "managerKey": "jls",
+          "element": 330
+        },
+        "paddy": {
+          "playerName": "Calvert-Lewin",
+          "points": 1,
+          "managerKey": "paddy",
+          "element": 346
+        },
+        "bennett": {
+          "playerName": "Elvedi",
+          "points": 1,
+          "managerKey": "bennett",
+          "element": 599
+        },
         "wood": null,
         "rowan": null,
-        "jason": null,
-        "dj": null,
-        "ollie": null
+        "jason": {
+          "playerName": "Trafford",
+          "points": 1,
+          "managerKey": "jason",
+          "element": 385
+        },
+        "dj": {
+          "playerName": "Suzuki",
+          "points": 1,
+          "managerKey": "dj",
+          "element": 597
+        },
+        "ollie": {
+          "playerName": "Kamara",
+          "points": 1,
+          "managerKey": "ollie",
+          "element": 47
+        }
       },
       "kochGraphicByManager": {
         "rushy": null,
@@ -3635,5 +3680,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-26T12:30:37.369Z"
+  "generatedAt": "2026-12-26T12:33:57.956Z"
 }
