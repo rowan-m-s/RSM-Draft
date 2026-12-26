@@ -1435,7 +1435,7 @@
         ]
       },
       "391": {
-        "total": 4,
+        "total": 6,
         "components": [
           {
             "stat": "minutes",
@@ -1448,6 +1448,12 @@
             "name": "Assists",
             "value": 1,
             "points": 3
+          },
+          {
+            "stat": "bonus",
+            "name": "Bonus",
+            "value": 2,
+            "points": 2
           }
         ]
       },
@@ -1489,7 +1495,7 @@
         ]
       },
       "411": {
-        "total": 5,
+        "total": 8,
         "components": [
           {
             "stat": "minutes",
@@ -1502,6 +1508,12 @@
             "name": "Goals scored",
             "value": 1,
             "points": 4
+          },
+          {
+            "stat": "bonus",
+            "name": "Bonus",
+            "value": 3,
+            "points": 3
           }
         ]
       },
@@ -1900,5 +1912,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-26T20:21:53.036Z"
+  "generatedAt": "2026-12-26T20:23:00.974Z"
 }
