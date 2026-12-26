@@ -1494,13 +1494,19 @@
         ]
       },
       "399": {
-        "total": 1,
+        "total": 0,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
             "value": 9,
             "points": 1
+          },
+          {
+            "stat": "yellow_cards",
+            "name": "Yellow cards",
+            "value": 1,
+            "points": -1
           }
         ]
       },
@@ -2007,5 +2013,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-26T21:54:02.970Z"
+  "generatedAt": "2026-12-26T22:00:42.992Z"
 }
