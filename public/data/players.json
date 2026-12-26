@@ -7263,6 +7263,28 @@
       "positionRank": 109
     },
     {
+      "id": 340,
+      "name": "Gelhardt",
+      "position": "MID",
+      "club": "Hull City",
+      "clubShort": "HUL",
+      "clubCode": 88,
+      "teamId": 11,
+      "photoCode": 462635,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-23T12:00:05.467109Z",
+      "points": 15,
+      "ppg": 1.9,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 1,
+      "positionRank": 160
+    },
+    {
       "id": 359,
       "name": "Gomez",
       "position": "DEF",
@@ -7285,6 +7307,28 @@
       "positionRank": 108
     },
     {
+      "id": 381,
+      "name": "Koumas",
+      "position": "MID",
+      "club": "Liverpool",
+      "clubShort": "LIV",
+      "clubCode": 14,
+      "teamId": 14,
+      "photoCode": 514514,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 15,
+      "ppg": 1.1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 161
+    },
+    {
       "id": 643,
       "name": "Norton-Cuffy",
       "position": "DEF",
@@ -7305,50 +7349,6 @@
       "cleanSheets": 1,
       "bonus": 0,
       "positionRank": 110
-    },
-    {
-      "id": 340,
-      "name": "Gelhardt",
-      "position": "MID",
-      "club": "Hull City",
-      "clubShort": "HUL",
-      "clubCode": 88,
-      "teamId": 11,
-      "photoCode": 462635,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-23T12:00:05.467109Z",
-      "points": 14,
-      "ppg": 2,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 1,
-      "positionRank": 161
-    },
-    {
-      "id": 381,
-      "name": "Koumas",
-      "position": "MID",
-      "club": "Liverpool",
-      "clubShort": "LIV",
-      "clubCode": 14,
-      "teamId": 14,
-      "photoCode": 514514,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 14,
-      "ppg": 1.1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 162
     },
     {
       "id": 450,
@@ -7392,7 +7392,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 160
+      "positionRank": 162
     },
     {
       "id": 207,
@@ -15117,5 +15117,5 @@
     "bonus": 12,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-26T19:16:32.296Z"
+  "generatedAt": "2026-12-26T19:17:40.466Z"
 }
