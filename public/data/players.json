@@ -111,6 +111,28 @@
       "positionRank": 2
     },
     {
+      "id": 166,
+      "name": "N.Jackson",
+      "position": "FWD",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 517052,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 91,
+      "ppg": 5.7,
+      "goals": 10,
+      "assists": 2,
+      "cleanSheets": 5,
+      "bonus": 18,
+      "positionRank": 2
+    },
+    {
       "id": 109,
       "name": "Verbruggen",
       "position": "GKP",
@@ -153,28 +175,6 @@
       "cleanSheets": 11,
       "bonus": 5,
       "positionRank": 3
-    },
-    {
-      "id": 166,
-      "name": "N.Jackson",
-      "position": "FWD",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 517052,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 88,
-      "ppg": 5.5,
-      "goals": 10,
-      "assists": 2,
-      "cleanSheets": 5,
-      "bonus": 15,
-      "positionRank": 2
     },
     {
       "id": 366,
@@ -432,12 +432,12 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-11-12T13:00:05.872260Z",
-      "points": 79,
-      "ppg": 5.6,
+      "points": 81,
+      "ppg": 5.8,
       "goals": 3,
       "assists": 8,
       "cleanSheets": 3,
-      "bonus": 12,
+      "bonus": 14,
       "positionRank": 7
     },
     {
@@ -1252,6 +1252,28 @@
       "assists": 2,
       "cleanSheets": 3,
       "bonus": 9,
+      "positionRank": 24
+    },
+    {
+      "id": 45,
+      "name": "McGinn",
+      "position": "MID",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 122806,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 60,
+      "ppg": 3.5,
+      "goals": 2,
+      "assists": 5,
+      "cleanSheets": 4,
+      "bonus": 6,
       "positionRank": 23
     },
     {
@@ -1340,28 +1362,6 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 1,
-      "positionRank": 24
-    },
-    {
-      "id": 45,
-      "name": "McGinn",
-      "position": "MID",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 122806,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 59,
-      "ppg": 3.5,
-      "goals": 2,
-      "assists": 5,
-      "cleanSheets": 4,
-      "bonus": 5,
       "positionRank": 24
     },
     {
@@ -15117,5 +15117,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-26T12:48:31.204Z"
+  "generatedAt": "2026-12-26T12:52:59.381Z"
 }
