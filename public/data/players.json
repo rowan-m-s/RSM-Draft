@@ -3204,12 +3204,12 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 28,
+      "points": 29,
       "ppg": 2.2,
       "goals": 0,
       "assists": 0,
       "cleanSheets": 1,
-      "bonus": 0,
+      "bonus": 1,
       "positionRank": 19
     },
     {
@@ -3452,7 +3452,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 136
+      "positionRank": 135
     },
     {
       "id": 108,
@@ -6515,28 +6515,6 @@
       "positionRank": 103
     },
     {
-      "id": 77,
-      "name": "Adli",
-      "position": "MID",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 489888,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-15T16:00:07.590566Z",
-      "points": 20,
-      "ppg": 2.2,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 2,
-      "bonus": 2,
-      "positionRank": 134
-    },
-    {
       "id": 616,
       "name": "Bouaddi",
       "position": "MID",
@@ -6556,7 +6534,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 139
+      "positionRank": 138
     },
     {
       "id": 245,
@@ -6578,7 +6556,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 135
+      "positionRank": 134
     },
     {
       "id": 519,
@@ -6600,7 +6578,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 137
+      "positionRank": 136
     },
     {
       "id": 17,
@@ -6666,7 +6644,29 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 138
+      "positionRank": 137
+    },
+    {
+      "id": 77,
+      "name": "Adli",
+      "position": "MID",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 489888,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-15T16:00:07.590566Z",
+      "points": 19,
+      "ppg": 2.1,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 2,
+      "bonus": 2,
+      "positionRank": 139
     },
     {
       "id": 618,
@@ -15117,5 +15117,5 @@
     "bonus": 12,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-26T16:34:39.249Z"
+  "generatedAt": "2026-12-26T16:35:47.193Z"
 }
