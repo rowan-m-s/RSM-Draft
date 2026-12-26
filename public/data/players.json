@@ -2330,7 +2330,7 @@
       "assists": 4,
       "cleanSheets": 1,
       "bonus": 5,
-      "positionRank": 59
+      "positionRank": 58
     },
     {
       "id": 358,
@@ -2396,7 +2396,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 57
+      "positionRank": 56
     },
     {
       "id": 123,
@@ -3628,7 +3628,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 25
+      "positionRank": 26
     }
   ],
   "freeAgents": [
@@ -4139,28 +4139,6 @@
       "positionRank": 55
     },
     {
-      "id": 455,
-      "name": "Tonali",
-      "position": "MID",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 432422,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-14T20:30:05.733564Z",
-      "points": 45,
-      "ppg": 3,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 5,
-      "bonus": 2,
-      "positionRank": 56
-    },
-    {
       "id": 432,
       "name": "Mainoo",
       "position": "MID",
@@ -4180,7 +4158,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 60
+      "positionRank": 59
     },
     {
       "id": 377,
@@ -4202,7 +4180,29 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 58
+      "positionRank": 57
+    },
+    {
+      "id": 455,
+      "name": "Tonali",
+      "position": "MID",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 432422,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-14T20:30:05.733564Z",
+      "points": 44,
+      "ppg": 2.9,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 5,
+      "bonus": 2,
+      "positionRank": 60
     },
     {
       "id": 159,
@@ -9463,6 +9463,28 @@
       "positionRank": 208
     },
     {
+      "id": 661,
+      "name": "Balcombe",
+      "position": "GKP",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 235448,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 2,
+      "ppg": 2,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 1,
+      "positionRank": 25
+    },
+    {
       "id": 248,
       "name": "Beto",
       "position": "FWD",
@@ -9837,28 +9859,6 @@
       "positionRank": 225
     },
     {
-      "id": 661,
-      "name": "Balcombe",
-      "position": "GKP",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 235448,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 1,
-      "ppg": 1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 27
-    },
-    {
       "id": 35,
       "name": "Bogarde",
       "position": "MID",
@@ -10076,7 +10076,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 26
+      "positionRank": 27
     },
     {
       "id": 324,
@@ -15117,5 +15117,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-26T15:37:05.997Z"
+  "generatedAt": "2026-12-26T15:38:14.036Z"
 }
