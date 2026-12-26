@@ -284,7 +284,7 @@
       "assists": 1,
       "cleanSheets": 9,
       "bonus": 8,
-      "positionRank": 5
+      "positionRank": 6
     },
     {
       "id": 346,
@@ -353,6 +353,28 @@
       "positionRank": 2
     },
     {
+      "id": 112,
+      "name": "Van Hecke",
+      "position": "DEF",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 469142,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-14T20:30:05.420710Z",
+      "points": 85,
+      "ppg": 5.3,
+      "goals": 2,
+      "assists": 0,
+      "cleanSheets": 7,
+      "bonus": 9,
+      "positionRank": 5
+    },
+    {
       "id": 60,
       "name": "Hill",
       "position": "DEF",
@@ -372,7 +394,7 @@
       "assists": 2,
       "cleanSheets": 5,
       "bonus": 7,
-      "positionRank": 6
+      "positionRank": 7
     },
     {
       "id": 571,
@@ -441,28 +463,6 @@
       "positionRank": 7
     },
     {
-      "id": 112,
-      "name": "Van Hecke",
-      "position": "DEF",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 469142,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-14T20:30:05.420710Z",
-      "points": 83,
-      "ppg": 5.2,
-      "goals": 2,
-      "assists": 0,
-      "cleanSheets": 7,
-      "bonus": 9,
-      "positionRank": 7
-    },
-    {
       "id": 249,
       "name": "Barry",
       "position": "FWD",
@@ -507,28 +507,6 @@
       "positionRank": 8
     },
     {
-      "id": 87,
-      "name": "Ajer",
-      "position": "DEF",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 191866,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-12T14:30:05.953302Z",
-      "points": 77,
-      "ppg": 4.8,
-      "goals": 2,
-      "assists": 0,
-      "cleanSheets": 6,
-      "bonus": 4,
-      "positionRank": 9
-    },
-    {
       "id": 15,
       "name": "Ødegaard",
       "position": "MID",
@@ -549,6 +527,28 @@
       "cleanSheets": 7,
       "bonus": 12,
       "positionRank": 8
+    },
+    {
+      "id": 87,
+      "name": "Ajer",
+      "position": "DEF",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 191866,
+      "owner": "jls",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-12T14:30:05.953302Z",
+      "points": 76,
+      "ppg": 4.8,
+      "goals": 2,
+      "assists": 0,
+      "cleanSheets": 6,
+      "bonus": 3,
+      "positionRank": 9
     },
     {
       "id": 379,
@@ -1340,7 +1340,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 25
+      "positionRank": 26
     },
     {
       "id": 113,
@@ -1387,6 +1387,28 @@
       "positionRank": 24
     },
     {
+      "id": 539,
+      "name": "O'Nien",
+      "position": "DEF",
+      "club": "Sunderland",
+      "clubShort": "SUN",
+      "clubCode": 56,
+      "teamId": 20,
+      "photoCode": 167512,
+      "owner": "wood",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 61,
+      "ppg": 5.1,
+      "goals": 1,
+      "assists": 2,
+      "cleanSheets": 5,
+      "bonus": 4,
+      "positionRank": 25
+    },
+    {
       "id": 399,
       "name": "Cherki",
       "position": "MID",
@@ -1409,28 +1431,6 @@
       "positionRank": 25
     },
     {
-      "id": 539,
-      "name": "O'Nien",
-      "position": "DEF",
-      "club": "Sunderland",
-      "clubShort": "SUN",
-      "clubCode": 56,
-      "teamId": 20,
-      "photoCode": 167512,
-      "owner": "wood",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 60,
-      "ppg": 5,
-      "goals": 1,
-      "assists": 2,
-      "cleanSheets": 5,
-      "bonus": 3,
-      "positionRank": 28
-    },
-    {
       "id": 229,
       "name": "Tarkowski",
       "position": "DEF",
@@ -1450,7 +1450,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 7,
-      "positionRank": 27
+      "positionRank": 28
     },
     {
       "id": 10,
@@ -1472,7 +1472,7 @@
       "assists": 5,
       "cleanSheets": 5,
       "bonus": 7,
-      "positionRank": 26
+      "positionRank": 27
     },
     {
       "id": 105,
@@ -1629,6 +1629,28 @@
       "positionRank": 30
     },
     {
+      "id": 250,
+      "name": "Leno",
+      "position": "GKP",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 80201,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 56,
+      "ppg": 3.3,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 3,
+      "bonus": 4,
+      "positionRank": 10
+    },
+    {
       "id": 515,
       "name": "Maddison",
       "position": "MID",
@@ -1737,28 +1759,6 @@
       "cleanSheets": 4,
       "bonus": 5,
       "positionRank": 32
-    },
-    {
-      "id": 250,
-      "name": "Leno",
-      "position": "GKP",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 80201,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 55,
-      "ppg": 3.2,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 4,
-      "positionRank": 10
     },
     {
       "id": 155,
@@ -2088,7 +2088,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 38
+      "positionRank": 39
     },
     {
       "id": 503,
@@ -2110,7 +2110,29 @@
       "assists": 0,
       "cleanSheets": 6,
       "bonus": 3,
-      "positionRank": 39
+      "positionRank": 40
+    },
+    {
+      "id": 85,
+      "name": "Van den Berg",
+      "position": "DEF",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 444765,
+      "owner": "rushy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-15T15:30:06.416627Z",
+      "points": 50,
+      "ppg": 4.5,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 6,
+      "positionRank": 36
     },
     {
       "id": 384,
@@ -2176,7 +2198,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 3,
-      "positionRank": 40
+      "positionRank": 41
     },
     {
       "id": 165,
@@ -2221,28 +2243,6 @@
       "cleanSheets": 5,
       "bonus": 6,
       "positionRank": 11
-    },
-    {
-      "id": 85,
-      "name": "Van den Berg",
-      "position": "DEF",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 444765,
-      "owner": "rushy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-15T15:30:06.416627Z",
-      "points": 48,
-      "ppg": 4.4,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 6,
-      "positionRank": 42
     },
     {
       "id": 64,
@@ -3872,7 +3872,7 @@
       "assists": 2,
       "cleanSheets": 5,
       "bonus": 4,
-      "positionRank": 37
+      "positionRank": 38
     },
     {
       "id": 290,
@@ -3916,7 +3916,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 36
+      "positionRank": 37
     },
     {
       "id": 73,
@@ -3960,7 +3960,7 @@
       "assists": 2,
       "cleanSheets": 5,
       "bonus": 4,
-      "positionRank": 41
+      "positionRank": 42
     },
     {
       "id": 336,
@@ -4403,6 +4403,28 @@
       "positionRank": 53
     },
     {
+      "id": 592,
+      "name": "Ouattara",
+      "position": "DEF",
+      "club": "Ipswich Town",
+      "clubShort": "IPS",
+      "clubCode": 40,
+      "teamId": 12,
+      "photoCode": 572584,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 42,
+      "ppg": 2.5,
+      "goals": 1,
+      "assists": 3,
+      "cleanSheets": 1,
+      "bonus": 3,
+      "positionRank": 54
+    },
+    {
       "id": 545,
       "name": "Sadiki",
       "position": "MID",
@@ -4488,7 +4510,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 55
+      "positionRank": 56
     },
     {
       "id": 572,
@@ -4557,28 +4579,6 @@
       "positionRank": 73
     },
     {
-      "id": 592,
-      "name": "Ouattara",
-      "position": "DEF",
-      "club": "Ipswich Town",
-      "clubShort": "IPS",
-      "clubCode": 40,
-      "teamId": 12,
-      "photoCode": 572584,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 41,
-      "ppg": 2.4,
-      "goals": 1,
-      "assists": 3,
-      "cleanSheets": 1,
-      "bonus": 2,
-      "positionRank": 56
-    },
-    {
       "id": 202,
       "name": "Richards",
       "position": "DEF",
@@ -4598,7 +4598,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 54
+      "positionRank": 55
     },
     {
       "id": 474,
@@ -5786,7 +5786,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 2,
-      "positionRank": 117
+      "positionRank": 118
     },
     {
       "id": 184,
@@ -5831,6 +5831,28 @@
       "cleanSheets": 1,
       "bonus": 0,
       "positionRank": 88
+    },
+    {
+      "id": 563,
+      "name": "Maeda",
+      "position": "MID",
+      "club": "Ipswich Town",
+      "clubShort": "IPS",
+      "clubCode": 40,
+      "teamId": 12,
+      "photoCode": 442967,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 26,
+      "ppg": 1.9,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 117
     },
     {
       "id": 514,
@@ -5896,7 +5918,7 @@
       "assists": 2,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 118
+      "positionRank": 119
     },
     {
       "id": 102,
@@ -5963,28 +5985,6 @@
       "cleanSheets": 2,
       "bonus": 2,
       "positionRank": 90
-    },
-    {
-      "id": 563,
-      "name": "Maeda",
-      "position": "MID",
-      "club": "Ipswich Town",
-      "clubShort": "IPS",
-      "clubCode": 40,
-      "teamId": 12,
-      "photoCode": 442967,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 25,
-      "ppg": 1.9,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 119
     },
     {
       "id": 418,
@@ -15117,5 +15117,5 @@
     "bonus": 12,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-26T16:25:34.881Z"
+  "generatedAt": "2026-12-26T16:26:42.630Z"
 }
