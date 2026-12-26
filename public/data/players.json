@@ -124,11 +124,11 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 91,
-      "ppg": 5.7,
+      "points": 92,
+      "ppg": 5.8,
       "goals": 10,
       "assists": 2,
-      "cleanSheets": 5,
+      "cleanSheets": 6,
       "bonus": 18,
       "positionRank": 2
     },
@@ -221,28 +221,6 @@
       "positionRank": 5
     },
     {
-      "id": 4,
-      "name": "Gabriel",
-      "position": "DEF",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 226597,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 85,
-      "ppg": 5.3,
-      "goals": 2,
-      "assists": 1,
-      "cleanSheets": 7,
-      "bonus": 7,
-      "positionRank": 3
-    },
-    {
       "id": 334,
       "name": "Muharemović",
       "position": "DEF",
@@ -256,13 +234,13 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 85,
-      "ppg": 5,
+      "points": 86,
+      "ppg": 5.1,
       "goals": 0,
       "assists": 2,
       "cleanSheets": 7,
       "bonus": 3,
-      "positionRank": 4
+      "positionRank": 3
     },
     {
       "id": 330,
@@ -278,7 +256,7 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-11-28T16:30:05.673310Z",
-      "points": 84,
+      "points": 85,
       "ppg": 5.3,
       "goals": 2,
       "assists": 1,
@@ -300,13 +278,35 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-12-17T15:30:05.764040Z",
-      "points": 84,
-      "ppg": 4.9,
+      "points": 85,
+      "ppg": 5,
       "goals": 9,
       "assists": 2,
       "cleanSheets": 8,
       "bonus": 14,
       "positionRank": 3
+    },
+    {
+      "id": 4,
+      "name": "Gabriel",
+      "position": "DEF",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 226597,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 85,
+      "ppg": 5.3,
+      "goals": 2,
+      "assists": 1,
+      "cleanSheets": 7,
+      "bonus": 7,
+      "positionRank": 4
     },
     {
       "id": 68,
@@ -331,6 +331,28 @@
       "positionRank": 6
     },
     {
+      "id": 385,
+      "name": "Trafford",
+      "position": "GKP",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 432720,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 84,
+      "ppg": 4.9,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 7,
+      "bonus": 14,
+      "positionRank": 2
+    },
+    {
       "id": 571,
       "name": "Tzolakis",
       "position": "GKP",
@@ -350,28 +372,6 @@
       "assists": 0,
       "cleanSheets": 6,
       "bonus": 15,
-      "positionRank": 2
-    },
-    {
-      "id": 385,
-      "name": "Trafford",
-      "position": "GKP",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 432720,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 83,
-      "ppg": 4.9,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 7,
-      "bonus": 14,
       "positionRank": 3
     },
     {
@@ -432,12 +432,12 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-11-12T13:00:05.872260Z",
-      "points": 81,
-      "ppg": 5.8,
+      "points": 82,
+      "ppg": 5.9,
       "goals": 3,
       "assists": 8,
-      "cleanSheets": 3,
-      "bonus": 14,
+      "cleanSheets": 4,
+      "bonus": 13,
       "positionRank": 7
     },
     {
@@ -551,6 +551,28 @@
       "positionRank": 9
     },
     {
+      "id": 332,
+      "name": "Justin",
+      "position": "DEF",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 220627,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-17T15:30:05.741703Z",
+      "points": 75,
+      "ppg": 4.4,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 7,
+      "bonus": 5,
+      "positionRank": 9
+    },
+    {
       "id": 112,
       "name": "Van Hecke",
       "position": "DEF",
@@ -571,28 +593,6 @@
       "cleanSheets": 6,
       "bonus": 7,
       "positionRank": 8
-    },
-    {
-      "id": 332,
-      "name": "Justin",
-      "position": "DEF",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 220627,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-17T15:30:05.741703Z",
-      "points": 74,
-      "ppg": 4.4,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 7,
-      "bonus": 5,
-      "positionRank": 9
     },
     {
       "id": 555,
@@ -1233,6 +1233,50 @@
       "positionRank": 9
     },
     {
+      "id": 45,
+      "name": "McGinn",
+      "position": "MID",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 122806,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 61,
+      "ppg": 3.6,
+      "goals": 2,
+      "assists": 5,
+      "cleanSheets": 5,
+      "bonus": 5,
+      "positionRank": 23
+    },
+    {
+      "id": 597,
+      "name": "Suzuki",
+      "position": "GKP",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 433969,
+      "owner": "dj",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 61,
+      "ppg": 3.8,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 6,
+      "bonus": 6,
+      "positionRank": 8
+    },
+    {
       "id": 399,
       "name": "Cherki",
       "position": "MID",
@@ -1252,7 +1296,7 @@
       "assists": 2,
       "cleanSheets": 3,
       "bonus": 9,
-      "positionRank": 23
+      "positionRank": 24
     },
     {
       "id": 533,
@@ -1299,6 +1343,28 @@
       "positionRank": 22
     },
     {
+      "id": 599,
+      "name": "Elvedi",
+      "position": "DEF",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 173774,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-25T17:00:10.080582Z",
+      "points": 59,
+      "ppg": 3.9,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 5,
+      "bonus": 1,
+      "positionRank": 26
+    },
+    {
       "id": 88,
       "name": "Kayode",
       "position": "DEF",
@@ -1318,28 +1384,6 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 1,
-      "positionRank": 24
-    },
-    {
-      "id": 45,
-      "name": "McGinn",
-      "position": "MID",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 122806,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 59,
-      "ppg": 3.5,
-      "goals": 2,
-      "assists": 5,
-      "cleanSheets": 4,
-      "bonus": 5,
       "positionRank": 24
     },
     {
@@ -1387,28 +1431,6 @@
       "positionRank": 27
     },
     {
-      "id": 599,
-      "name": "Elvedi",
-      "position": "DEF",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 173774,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-25T17:00:10.080582Z",
-      "points": 58,
-      "ppg": 3.9,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 5,
-      "bonus": 1,
-      "positionRank": 27
-    },
-    {
       "id": 367,
       "name": "Gakpo",
       "position": "MID",
@@ -1450,7 +1472,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 9,
-      "positionRank": 8
+      "positionRank": 9
     },
     {
       "id": 229,
@@ -1472,7 +1494,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 7,
-      "positionRank": 26
+      "positionRank": 27
     },
     {
       "id": 94,
@@ -1583,28 +1605,6 @@
       "cleanSheets": 4,
       "bonus": 1,
       "positionRank": 33
-    },
-    {
-      "id": 597,
-      "name": "Suzuki",
-      "position": "GKP",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 433969,
-      "owner": "dj",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 56,
-      "ppg": 3.5,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 6,
-      "positionRank": 9
     },
     {
       "id": 356,
@@ -1849,6 +1849,28 @@
       "positionRank": 38
     },
     {
+      "id": 47,
+      "name": "Kamara",
+      "position": "MID",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 226944,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-07-23T12:01:23.337269Z",
+      "points": 51,
+      "ppg": 3.2,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 7,
+      "bonus": 0,
+      "positionRank": 40
+    },
+    {
       "id": 542,
       "name": "E.Le Fée",
       "position": "MID",
@@ -1869,28 +1891,6 @@
       "cleanSheets": 4,
       "bonus": 5,
       "positionRank": 45
-    },
-    {
-      "id": 47,
-      "name": "Kamara",
-      "position": "MID",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 226944,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-07-23T12:01:23.337269Z",
-      "points": 50,
-      "ppg": 3.1,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 6,
-      "bonus": 0,
-      "positionRank": 41
     },
     {
       "id": 268,
@@ -2223,6 +2223,28 @@
       "positionRank": 14
     },
     {
+      "id": 36,
+      "name": "Maatsen",
+      "position": "DEF",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 441302,
+      "owner": "kellett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-12T18:00:08.729468Z",
+      "points": 45,
+      "ppg": 3.2,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 3,
+      "positionRank": 42
+    },
+    {
       "id": 515,
       "name": "Maddison",
       "position": "MID",
@@ -2242,7 +2264,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 7,
-      "positionRank": 54
+      "positionRank": 55
     },
     {
       "id": 64,
@@ -2264,7 +2286,7 @@
       "assists": 0,
       "cleanSheets": 6,
       "bonus": 0,
-      "positionRank": 42
+      "positionRank": 43
     },
     {
       "id": 640,
@@ -2286,7 +2308,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 46
+      "positionRank": 47
     },
     {
       "id": 400,
@@ -2330,7 +2352,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 2,
-      "positionRank": 44
+      "positionRank": 45
     },
     {
       "id": 271,
@@ -2374,7 +2396,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 3,
-      "positionRank": 45
+      "positionRank": 46
     },
     {
       "id": 67,
@@ -2418,7 +2440,7 @@
       "assists": 3,
       "cleanSheets": 4,
       "bonus": 2,
-      "positionRank": 62
+      "positionRank": 63
     },
     {
       "id": 628,
@@ -2572,7 +2594,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 54
+      "positionRank": 55
     },
     {
       "id": 222,
@@ -2617,28 +2639,6 @@
       "cleanSheets": 4,
       "bonus": 2,
       "positionRank": 73
-    },
-    {
-      "id": 36,
-      "name": "Maatsen",
-      "position": "DEF",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 441302,
-      "owner": "kellett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-12T18:00:08.729468Z",
-      "points": 39,
-      "ppg": 2.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 4,
-      "bonus": 2,
-      "positionRank": 57
     },
     {
       "id": 85,
@@ -2817,6 +2817,28 @@
       "positionRank": 62
     },
     {
+      "id": 32,
+      "name": "Cash",
+      "position": "DEF",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 199796,
+      "owner": "rushy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-15T10:30:05.648897Z",
+      "points": 35,
+      "ppg": 2.5,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 4,
+      "bonus": 0,
+      "positionRank": 65
+    },
+    {
       "id": 454,
       "name": "Elanga",
       "position": "MID",
@@ -2924,7 +2946,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 67
+      "positionRank": 68
     },
     {
       "id": 552,
@@ -3012,7 +3034,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 1,
-      "positionRank": 68
+      "positionRank": 69
     },
     {
       "id": 412,
@@ -3056,7 +3078,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 73
+      "positionRank": 75
     },
     {
       "id": 499,
@@ -3078,29 +3100,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 74
-    },
-    {
-      "id": 32,
-      "name": "Cash",
-      "position": "DEF",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 199796,
-      "owner": "rushy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-15T10:30:05.648897Z",
-      "points": 30,
-      "ppg": 2.1,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 3,
-      "bonus": 0,
-      "positionRank": 75
+      "positionRank": 76
     },
     {
       "id": 649,
@@ -3188,7 +3188,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 82
+      "positionRank": 83
     },
     {
       "id": 598,
@@ -3232,7 +3232,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 85
+      "positionRank": 86
     },
     {
       "id": 464,
@@ -3276,7 +3276,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 93
+      "positionRank": 94
     },
     {
       "id": 198,
@@ -3342,7 +3342,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 91
+      "positionRank": 92
     },
     {
       "id": 125,
@@ -3850,7 +3850,7 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 7,
-      "positionRank": 40
+      "positionRank": 41
     },
     {
       "id": 290,
@@ -4095,6 +4095,28 @@
       "positionRank": 52
     },
     {
+      "id": 41,
+      "name": "Buendía",
+      "position": "MID",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 195546,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 46,
+      "ppg": 3.1,
+      "goals": 1,
+      "assists": 4,
+      "cleanSheets": 3,
+      "bonus": 3,
+      "positionRank": 54
+    },
+    {
       "id": 257,
       "name": "Bassey",
       "position": "DEF",
@@ -4114,29 +4136,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 1,
-      "positionRank": 43
-    },
-    {
-      "id": 41,
-      "name": "Buendía",
-      "position": "MID",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 195546,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 44,
-      "ppg": 2.9,
-      "goals": 1,
-      "assists": 4,
-      "cleanSheets": 2,
-      "bonus": 3,
-      "positionRank": 55
+      "positionRank": 44
     },
     {
       "id": 432,
@@ -4246,7 +4246,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 3,
-      "positionRank": 63
+      "positionRank": 64
     },
     {
       "id": 91,
@@ -4268,7 +4268,29 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 47
+      "positionRank": 48
+    },
+    {
+      "id": 345,
+      "name": "Tanaka",
+      "position": "MID",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 248056,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 43,
+      "ppg": 2.7,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 7,
+      "bonus": 0,
+      "positionRank": 62
     },
     {
       "id": 305,
@@ -4290,7 +4312,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 1,
-      "positionRank": 49
+      "positionRank": 50
     },
     {
       "id": 116,
@@ -4312,7 +4334,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 48
+      "positionRank": 49
     },
     {
       "id": 536,
@@ -4334,29 +4356,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 50
-    },
-    {
-      "id": 345,
-      "name": "Tanaka",
-      "position": "MID",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 248056,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 42,
-      "ppg": 2.6,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 7,
-      "bonus": 0,
-      "positionRank": 64
+      "positionRank": 51
     },
     {
       "id": 264,
@@ -4400,7 +4400,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 52
+      "positionRank": 53
     },
     {
       "id": 457,
@@ -4466,7 +4466,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 53
+      "positionRank": 54
     },
     {
       "id": 202,
@@ -4488,7 +4488,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 51
+      "positionRank": 52
     },
     {
       "id": 244,
@@ -4532,7 +4532,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 1,
-      "positionRank": 56
+      "positionRank": 57
     },
     {
       "id": 254,
@@ -4554,7 +4554,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 55
+      "positionRank": 56
     },
     {
       "id": 265,
@@ -4796,6 +4796,28 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
+      "positionRank": 84
+    },
+    {
+      "id": 339,
+      "name": "Longstaff",
+      "position": "MID",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 180135,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 37,
+      "ppg": 2.8,
+      "goals": 2,
+      "assists": 1,
+      "cleanSheets": 5,
+      "bonus": 3,
       "positionRank": 83
     },
     {
@@ -4819,28 +4841,6 @@
       "cleanSheets": 7,
       "bonus": 0,
       "positionRank": 85
-    },
-    {
-      "id": 339,
-      "name": "Longstaff",
-      "position": "MID",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 180135,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 36,
-      "ppg": 2.8,
-      "goals": 2,
-      "assists": 1,
-      "cleanSheets": 5,
-      "bonus": 3,
-      "positionRank": 84
     },
     {
       "id": 204,
@@ -4906,7 +4906,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 2,
-      "positionRank": 65
+      "positionRank": 66
     },
     {
       "id": 486,
@@ -4950,7 +4950,7 @@
       "assists": 3,
       "cleanSheets": 0,
       "bonus": 2,
-      "positionRank": 66
+      "positionRank": 67
     },
     {
       "id": 525,
@@ -5060,7 +5060,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 70
+      "positionRank": 71
     },
     {
       "id": 157,
@@ -5148,7 +5148,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 1,
-      "positionRank": 69
+      "positionRank": 70
     },
     {
       "id": 405,
@@ -5192,7 +5192,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 71
+      "positionRank": 73
     },
     {
       "id": 213,
@@ -5217,6 +5217,28 @@
       "positionRank": 100
     },
     {
+      "id": 33,
+      "name": "Mings",
+      "position": "DEF",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 149484,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-06T10:00:05.141137Z",
+      "points": 31,
+      "ppg": 3.4,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 1,
+      "positionRank": 72
+    },
+    {
       "id": 175,
       "name": "van Ewijk",
       "position": "DEF",
@@ -5236,7 +5258,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 72
+      "positionRank": 74
     },
     {
       "id": 595,
@@ -5258,7 +5280,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 4,
-      "positionRank": 77
+      "positionRank": 78
     },
     {
       "id": 232,
@@ -5280,7 +5302,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 76
+      "positionRank": 77
     },
     {
       "id": 447,
@@ -5302,7 +5324,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 78
+      "positionRank": 79
     },
     {
       "id": 644,
@@ -5324,6 +5346,28 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 2,
+      "positionRank": 102
+    },
+    {
+      "id": 260,
+      "name": "Wilson",
+      "position": "MID",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 153682,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-18T13:30:09.626858Z",
+      "points": 29,
+      "ppg": 1.9,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 4,
+      "bonus": 0,
       "positionRank": 101
     },
     {
@@ -5368,7 +5412,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 102
+      "positionRank": 103
     },
     {
       "id": 415,
@@ -5415,6 +5459,28 @@
       "positionRank": 25
     },
     {
+      "id": 630,
+      "name": "Harwood-Bellis",
+      "position": "DEF",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 245719,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 28,
+      "ppg": 3.5,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 1,
+      "positionRank": 80
+    },
+    {
       "id": 637,
       "name": "Maitland-Niles",
       "position": "DEF",
@@ -5434,7 +5500,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 79
+      "positionRank": 81
     },
     {
       "id": 551,
@@ -5500,28 +5566,6 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 103
-    },
-    {
-      "id": 260,
-      "name": "Wilson",
-      "position": "MID",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 153682,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-18T13:30:09.626858Z",
-      "points": 28,
-      "ppg": 1.9,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 4,
-      "bonus": 0,
       "positionRank": 104
     },
     {
@@ -5544,7 +5588,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 80
+      "positionRank": 82
     },
     {
       "id": 315,
@@ -5610,7 +5654,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 83
+      "positionRank": 84
     },
     {
       "id": 398,
@@ -5720,7 +5764,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 84
+      "positionRank": 85
     },
     {
       "id": 267,
@@ -5743,28 +5787,6 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 113
-    },
-    {
-      "id": 33,
-      "name": "Mings",
-      "position": "DEF",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 149484,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-06T10:00:05.141137Z",
-      "points": 26,
-      "ppg": 2.9,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 1,
-      "positionRank": 81
     },
     {
       "id": 514,
@@ -5830,7 +5852,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 87
+      "positionRank": 88
     },
     {
       "id": 148,
@@ -5852,7 +5874,7 @@
       "assists": 3,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 86
+      "positionRank": 87
     },
     {
       "id": 563,
@@ -5896,7 +5918,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 89
+      "positionRank": 90
     },
     {
       "id": 541,
@@ -5918,7 +5940,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 90
+      "positionRank": 91
     },
     {
       "id": 256,
@@ -5940,7 +5962,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 88
+      "positionRank": 89
     },
     {
       "id": 608,
@@ -6006,7 +6028,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 92
+      "positionRank": 93
     },
     {
       "id": 240,
@@ -6116,28 +6138,6 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 94
-    },
-    {
-      "id": 630,
-      "name": "Harwood-Bellis",
-      "position": "DEF",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 245719,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 23,
-      "ppg": 2.9,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 1,
       "positionRank": 95
     },
     {
@@ -6182,7 +6182,29 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 1,
-      "positionRank": 127
+      "positionRank": 128
+    },
+    {
+      "id": 46,
+      "name": "Barkley",
+      "position": "MID",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 88894,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-16T17:30:09.276181Z",
+      "points": 22,
+      "ppg": 1.5,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 2,
+      "bonus": 0,
+      "positionRank": 126
     },
     {
       "id": 327,
@@ -6226,7 +6248,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 126
+      "positionRank": 127
     },
     {
       "id": 93,
@@ -6314,7 +6336,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 128
+      "positionRank": 129
     },
     {
       "id": 516,
@@ -6336,7 +6358,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 130
+      "positionRank": 131
     },
     {
       "id": 71,
@@ -6358,7 +6380,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 129
+      "positionRank": 130
     },
     {
       "id": 501,
@@ -6471,28 +6493,6 @@
       "positionRank": 103
     },
     {
-      "id": 46,
-      "name": "Barkley",
-      "position": "MID",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 88894,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-16T17:30:09.276181Z",
-      "points": 20,
-      "ppg": 1.3,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 0,
-      "positionRank": 132
-    },
-    {
       "id": 616,
       "name": "Bouaddi",
       "position": "MID",
@@ -6578,7 +6578,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 131
+      "positionRank": 132
     },
     {
       "id": 224,
@@ -8253,6 +8253,28 @@
       "positionRank": 183
     },
     {
+      "id": 647,
+      "name": "Bard",
+      "position": "DEF",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 437497,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 8,
+      "ppg": 1.1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 132
+    },
+    {
       "id": 266,
       "name": "Cairney",
       "position": "MID",
@@ -8473,28 +8495,6 @@
       "positionRank": 186
     },
     {
-      "id": 647,
-      "name": "Bard",
-      "position": "DEF",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 437497,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 7,
-      "ppg": 1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 135
-    },
-    {
       "id": 416,
       "name": "De Ligt",
       "position": "DEF",
@@ -8514,7 +8514,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 134
+      "positionRank": 135
     },
     {
       "id": 62,
@@ -8536,7 +8536,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 132
+      "positionRank": 133
     },
     {
       "id": 650,
@@ -8580,7 +8580,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 133
+      "positionRank": 134
     },
     {
       "id": 564,
@@ -9438,7 +9438,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 214
+      "positionRank": 215
     },
     {
       "id": 248,
@@ -9507,6 +9507,28 @@
       "positionRank": 150
     },
     {
+      "id": 344,
+      "name": "Gruev",
+      "position": "MID",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 486520,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-14T23:00:06.272027Z",
+      "points": 2,
+      "ppg": 0.7,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 211
+    },
+    {
       "id": 651,
       "name": "J.Angulo",
       "position": "FWD",
@@ -9570,7 +9592,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 212
+      "positionRank": 213
     },
     {
       "id": 378,
@@ -9592,7 +9614,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 211
+      "positionRank": 212
     },
     {
       "id": 645,
@@ -9614,7 +9636,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 215
+      "positionRank": 216
     },
     {
       "id": 126,
@@ -9768,7 +9790,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 213
+      "positionRank": 214
     },
     {
       "id": 535,
@@ -9834,7 +9856,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 217
+      "positionRank": 218
     },
     {
       "id": 622,
@@ -9923,28 +9945,6 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 54
-    },
-    {
-      "id": 344,
-      "name": "Gruev",
-      "position": "MID",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 486520,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-14T23:00:06.272027Z",
-      "points": 1,
-      "ppg": 0.3,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 220
     },
     {
       "id": 89,
@@ -10076,7 +10076,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 219
+      "positionRank": 220
     },
     {
       "id": 612,
@@ -10186,7 +10186,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 216
+      "positionRank": 217
     },
     {
       "id": 573,
@@ -10296,7 +10296,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 218
+      "positionRank": 219
     },
     {
       "id": 38,
@@ -15117,5 +15117,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-26T13:47:57.151Z"
+  "generatedAt": "2026-12-26T13:50:11.213Z"
 }
