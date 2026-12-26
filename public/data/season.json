@@ -103,25 +103,8 @@
       }
     },
     {
-      "key": "wallis",
-      "rank": 7,
-      "total": 626,
-      "gw": 2,
-      "month": 167,
-      "kochCount": 3,
-      "motmCount": 0,
-      "forfeits": 15,
-      "potsWon": 0,
-      "balance": -15,
-      "topPerformer": {
-        "playerName": "Vuskovic",
-        "points": 87,
-        "managerKey": "wallis"
-      }
-    },
-    {
       "key": "kellett",
-      "rank": 8,
+      "rank": 7,
       "total": 625,
       "gw": 1,
       "month": 186,
@@ -134,6 +117,23 @@
         "playerName": "Haaland",
         "points": 114,
         "managerKey": "kellett"
+      }
+    },
+    {
+      "key": "wallis",
+      "rank": 7,
+      "total": 625,
+      "gw": 1,
+      "month": 166,
+      "kochCount": 3,
+      "motmCount": 0,
+      "forfeits": 15,
+      "potsWon": 0,
+      "balance": -15,
+      "topPerformer": {
+        "playerName": "Vuskovic",
+        "points": 87,
+        "managerKey": "wallis"
       }
     },
     {
@@ -205,7 +205,7 @@
     "displaced": "wood",
     "changed": false
   },
-  "generatedAt": "2026-12-26T13:04:18.250Z",
+  "generatedAt": "2026-12-26T13:06:32.645Z",
   "graphics": {
     "koch": {
       "rushy": 244850,

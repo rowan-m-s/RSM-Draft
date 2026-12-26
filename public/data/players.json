@@ -1252,28 +1252,6 @@
       "assists": 2,
       "cleanSheets": 3,
       "bonus": 9,
-      "positionRank": 24
-    },
-    {
-      "id": 45,
-      "name": "McGinn",
-      "position": "MID",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 122806,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 60,
-      "ppg": 3.5,
-      "goals": 2,
-      "assists": 5,
-      "cleanSheets": 4,
-      "bonus": 6,
       "positionRank": 23
     },
     {
@@ -1340,6 +1318,28 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 1,
+      "positionRank": 24
+    },
+    {
+      "id": 45,
+      "name": "McGinn",
+      "position": "MID",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 122806,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 59,
+      "ppg": 3.5,
+      "goals": 2,
+      "assists": 5,
+      "cleanSheets": 4,
+      "bonus": 5,
       "positionRank": 24
     },
     {
@@ -6317,6 +6317,28 @@
       "positionRank": 128
     },
     {
+      "id": 46,
+      "name": "Barkley",
+      "position": "MID",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 88894,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-16T17:30:09.276181Z",
+      "points": 21,
+      "ppg": 1.4,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 1,
+      "positionRank": 129
+    },
+    {
       "id": 516,
       "name": "Bentancur",
       "position": "MID",
@@ -6336,7 +6358,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 130
+      "positionRank": 131
     },
     {
       "id": 71,
@@ -6358,7 +6380,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 129
+      "positionRank": 130
     },
     {
       "id": 501,
@@ -6471,28 +6493,6 @@
       "positionRank": 103
     },
     {
-      "id": 46,
-      "name": "Barkley",
-      "position": "MID",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 88894,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-16T17:30:09.276181Z",
-      "points": 20,
-      "ppg": 1.3,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 0,
-      "positionRank": 132
-    },
-    {
       "id": 616,
       "name": "Bouaddi",
       "position": "MID",
@@ -6578,7 +6578,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 131
+      "positionRank": 132
     },
     {
       "id": 224,
@@ -15117,5 +15117,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-26T13:04:18.250Z"
+  "generatedAt": "2026-12-26T13:06:32.645Z"
 }
