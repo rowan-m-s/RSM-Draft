@@ -52,8 +52,25 @@
       }
     },
     {
-      "key": "jason",
+      "key": "rowan",
       "rank": 4,
+      "total": 707,
+      "gw": 28,
+      "month": 176,
+      "kochCount": 3,
+      "motmCount": 1,
+      "forfeits": 15,
+      "potsWon": 15,
+      "balance": 0,
+      "topPerformer": {
+        "playerName": "Van Hecke",
+        "points": 84,
+        "managerKey": "rowan"
+      }
+    },
+    {
+      "key": "jason",
+      "rank": 5,
       "total": 706,
       "gw": 21,
       "month": 196,
@@ -66,23 +83,6 @@
         "playerName": "Ødegaard",
         "points": 77,
         "managerKey": "jason"
-      }
-    },
-    {
-      "key": "rowan",
-      "rank": 5,
-      "total": 702,
-      "gw": 23,
-      "month": 171,
-      "kochCount": 3,
-      "motmCount": 1,
-      "forfeits": 15,
-      "potsWon": 15,
-      "balance": 0,
-      "topPerformer": {
-        "playerName": "Van Hecke",
-        "points": 84,
-        "managerKey": "rowan"
       }
     },
     {
@@ -205,7 +205,7 @@
     "displaced": "wood",
     "changed": false
   },
-  "generatedAt": "2026-12-26T17:31:50.166Z",
+  "generatedAt": "2026-12-26T18:18:10.347Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
