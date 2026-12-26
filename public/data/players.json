@@ -155,6 +155,28 @@
       "positionRank": 3
     },
     {
+      "id": 166,
+      "name": "N.Jackson",
+      "position": "FWD",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 517052,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 88,
+      "ppg": 5.5,
+      "goals": 10,
+      "assists": 2,
+      "cleanSheets": 5,
+      "bonus": 15,
+      "positionRank": 2
+    },
+    {
       "id": 366,
       "name": "Wirtz",
       "position": "MID",
@@ -263,28 +285,6 @@
       "cleanSheets": 8,
       "bonus": 14,
       "positionRank": 3
-    },
-    {
-      "id": 166,
-      "name": "N.Jackson",
-      "position": "FWD",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 517052,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 84,
-      "ppg": 5.3,
-      "goals": 9,
-      "assists": 2,
-      "cleanSheets": 5,
-      "bonus": 15,
-      "positionRank": 2
     },
     {
       "id": 68,
@@ -419,6 +419,28 @@
       "positionRank": 6
     },
     {
+      "id": 53,
+      "name": "Manzambi",
+      "position": "MID",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 614071,
+      "owner": "rushy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-12T13:00:05.872260Z",
+      "points": 79,
+      "ppg": 5.6,
+      "goals": 3,
+      "assists": 8,
+      "cleanSheets": 3,
+      "bonus": 12,
+      "positionRank": 7
+    },
+    {
       "id": 449,
       "name": "Hall",
       "position": "DEF",
@@ -460,7 +482,7 @@
       "assists": 1,
       "cleanSheets": 7,
       "bonus": 12,
-      "positionRank": 7
+      "positionRank": 8
     },
     {
       "id": 249,
@@ -507,28 +529,6 @@
       "positionRank": 6
     },
     {
-      "id": 53,
-      "name": "Manzambi",
-      "position": "MID",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 614071,
-      "owner": "rushy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-12T13:00:05.872260Z",
-      "points": 76,
-      "ppg": 5.4,
-      "goals": 3,
-      "assists": 7,
-      "cleanSheets": 3,
-      "bonus": 12,
-      "positionRank": 9
-    },
-    {
       "id": 40,
       "name": "Rogers",
       "position": "MID",
@@ -548,7 +548,7 @@
       "assists": 2,
       "cleanSheets": 3,
       "bonus": 6,
-      "positionRank": 8
+      "positionRank": 9
     },
     {
       "id": 332,
@@ -15117,5 +15117,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-26T12:33:57.956Z"
+  "generatedAt": "2026-12-26T12:48:31.204Z"
 }
