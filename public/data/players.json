@@ -529,28 +529,6 @@
       "positionRank": 8
     },
     {
-      "id": 87,
-      "name": "Ajer",
-      "position": "DEF",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 191866,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-12T14:30:05.953302Z",
-      "points": 76,
-      "ppg": 4.8,
-      "goals": 2,
-      "assists": 0,
-      "cleanSheets": 6,
-      "bonus": 3,
-      "positionRank": 9
-    },
-    {
       "id": 379,
       "name": "Isak",
       "position": "FWD",
@@ -636,6 +614,28 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 6,
+      "positionRank": 9
+    },
+    {
+      "id": 87,
+      "name": "Ajer",
+      "position": "DEF",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 191866,
+      "owner": "jls",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-12T14:30:05.953302Z",
+      "points": 75,
+      "ppg": 4.7,
+      "goals": 2,
+      "assists": 0,
+      "cleanSheets": 6,
+      "bonus": 2,
       "positionRank": 10
     },
     {
@@ -2443,6 +2443,28 @@
       "positionRank": 50
     },
     {
+      "id": 553,
+      "name": "Isidor",
+      "position": "FWD",
+      "club": "Sunderland",
+      "clubShort": "SUN",
+      "clubCode": 56,
+      "teamId": 20,
+      "photoCode": 437505,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": 75,
+      "news": null,
+      "newsAdded": "2026-12-13T16:30:05.980255Z",
+      "points": 43,
+      "ppg": 3.1,
+      "goals": 3,
+      "assists": 2,
+      "cleanSheets": 2,
+      "bonus": 6,
+      "positionRank": 16
+    },
+    {
       "id": 36,
       "name": "Maatsen",
       "position": "DEF",
@@ -2529,28 +2551,6 @@
       "cleanSheets": 5,
       "bonus": 1,
       "positionRank": 69
-    },
-    {
-      "id": 553,
-      "name": "Isidor",
-      "position": "FWD",
-      "club": "Sunderland",
-      "clubShort": "SUN",
-      "clubCode": 56,
-      "teamId": 20,
-      "photoCode": 437505,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": 75,
-      "news": null,
-      "newsAdded": "2026-12-13T16:30:05.980255Z",
-      "points": 42,
-      "ppg": 3.2,
-      "goals": 3,
-      "assists": 2,
-      "cleanSheets": 2,
-      "bonus": 6,
-      "positionRank": 16
     },
     {
       "id": 110,
@@ -15117,5 +15117,5 @@
     "bonus": 12,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-26T16:33:31.370Z"
+  "generatedAt": "2026-12-26T16:34:39.249Z"
 }
