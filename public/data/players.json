@@ -284,7 +284,7 @@
       "assists": 1,
       "cleanSheets": 9,
       "bonus": 8,
-      "positionRank": 6
+      "positionRank": 5
     },
     {
       "id": 346,
@@ -353,28 +353,6 @@
       "positionRank": 2
     },
     {
-      "id": 112,
-      "name": "Van Hecke",
-      "position": "DEF",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 469142,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-14T20:30:05.420710Z",
-      "points": 85,
-      "ppg": 5.3,
-      "goals": 2,
-      "assists": 0,
-      "cleanSheets": 7,
-      "bonus": 9,
-      "positionRank": 5
-    },
-    {
       "id": 60,
       "name": "Hill",
       "position": "DEF",
@@ -394,7 +372,7 @@
       "assists": 2,
       "cleanSheets": 5,
       "bonus": 7,
-      "positionRank": 7
+      "positionRank": 6
     },
     {
       "id": 571,
@@ -417,6 +395,28 @@
       "cleanSheets": 6,
       "bonus": 15,
       "positionRank": 3
+    },
+    {
+      "id": 112,
+      "name": "Van Hecke",
+      "position": "DEF",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 469142,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-14T20:30:05.420710Z",
+      "points": 84,
+      "ppg": 5.3,
+      "goals": 2,
+      "assists": 0,
+      "cleanSheets": 7,
+      "bonus": 8,
+      "positionRank": 7
     },
     {
       "id": 79,
@@ -881,6 +881,28 @@
       "positionRank": 17
     },
     {
+      "id": 496,
+      "name": "Kinsky",
+      "position": "GKP",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 485055,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 69,
+      "ppg": 4.1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 7,
+      "bonus": 4,
+      "positionRank": 5
+    },
+    {
       "id": 95,
       "name": "O.Dango",
       "position": "MID",
@@ -923,28 +945,6 @@
       "cleanSheets": 6,
       "bonus": 4,
       "positionRank": 15
-    },
-    {
-      "id": 496,
-      "name": "Kinsky",
-      "position": "GKP",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 485055,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 67,
-      "ppg": 3.9,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 7,
-      "bonus": 2,
-      "positionRank": 5
     },
     {
       "id": 13,
@@ -2682,29 +2682,7 @@
       "assists": 4,
       "cleanSheets": 4,
       "bonus": 2,
-      "positionRank": 77
-    },
-    {
-      "id": 499,
-      "name": "Pedro Porro",
-      "position": "DEF",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 441164,
-      "owner": "rushy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-19T12:00:08.823872Z",
-      "points": 39,
-      "ppg": 3.3,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 4,
-      "bonus": 5,
-      "positionRank": 61
+      "positionRank": 78
     },
     {
       "id": 526,
@@ -2748,7 +2726,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 62
+      "positionRank": 61
     },
     {
       "id": 223,
@@ -2771,6 +2749,28 @@
       "cleanSheets": 2,
       "bonus": 7,
       "positionRank": 19
+    },
+    {
+      "id": 499,
+      "name": "Pedro Porro",
+      "position": "DEF",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 441164,
+      "owner": "rushy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-19T12:00:08.823872Z",
+      "points": 38,
+      "ppg": 3.2,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 4,
+      "bonus": 4,
+      "positionRank": 62
     },
     {
       "id": 467,
@@ -3204,12 +3204,12 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 29,
+      "points": 28,
       "ppg": 2.2,
       "goals": 0,
       "assists": 0,
       "cleanSheets": 1,
-      "bonus": 1,
+      "bonus": 0,
       "positionRank": 19
     },
     {
@@ -4315,6 +4315,28 @@
       "positionRank": 66
     },
     {
+      "id": 592,
+      "name": "Ouattara",
+      "position": "DEF",
+      "club": "Ipswich Town",
+      "clubShort": "IPS",
+      "clubCode": 40,
+      "teamId": 12,
+      "photoCode": 572584,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 43,
+      "ppg": 2.5,
+      "goals": 1,
+      "assists": 3,
+      "cleanSheets": 1,
+      "bonus": 4,
+      "positionRank": 53
+    },
+    {
       "id": 91,
       "name": "Pinnock",
       "position": "DEF",
@@ -4400,28 +4422,6 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 53
-    },
-    {
-      "id": 592,
-      "name": "Ouattara",
-      "position": "DEF",
-      "club": "Ipswich Town",
-      "clubShort": "IPS",
-      "clubCode": 40,
-      "teamId": 12,
-      "photoCode": 572584,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 42,
-      "ppg": 2.5,
-      "goals": 1,
-      "assists": 3,
-      "cleanSheets": 1,
-      "bonus": 3,
       "positionRank": 54
     },
     {
@@ -4623,6 +4623,28 @@
       "positionRank": 59
     },
     {
+      "id": 551,
+      "name": "N.Angulo",
+      "position": "MID",
+      "club": "Sunderland",
+      "clubShort": "SUN",
+      "clubCode": 56,
+      "teamId": 20,
+      "photoCode": 536661,
+      "owner": null,
+      "status": "s",
+      "chanceOfPlaying": 0,
+      "news": "Suspended until 2 Jan",
+      "newsAdded": "2026-12-26T16:00:06.739632Z",
+      "points": 40,
+      "ppg": 2.5,
+      "goals": 2,
+      "assists": 1,
+      "cleanSheets": 3,
+      "bonus": 3,
+      "positionRank": 77
+    },
+    {
       "id": 254,
       "name": "Robinson",
       "position": "DEF",
@@ -4664,7 +4686,7 @@
       "assists": 2,
       "cleanSheets": 8,
       "bonus": 0,
-      "positionRank": 79
+      "positionRank": 80
     },
     {
       "id": 161,
@@ -4686,7 +4708,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 78
+      "positionRank": 79
     },
     {
       "id": 390,
@@ -4730,7 +4752,7 @@
       "assists": 2,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 83
+      "positionRank": 84
     },
     {
       "id": 242,
@@ -4752,7 +4774,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 82
+      "positionRank": 83
     },
     {
       "id": 54,
@@ -4774,7 +4796,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 6,
-      "positionRank": 80
+      "positionRank": 81
     },
     {
       "id": 656,
@@ -4799,28 +4821,6 @@
       "positionRank": 63
     },
     {
-      "id": 551,
-      "name": "N.Angulo",
-      "position": "MID",
-      "club": "Sunderland",
-      "clubShort": "SUN",
-      "clubCode": 56,
-      "teamId": 20,
-      "photoCode": 536661,
-      "owner": null,
-      "status": "s",
-      "chanceOfPlaying": 0,
-      "news": "Suspended until 2 Jan",
-      "newsAdded": "2026-12-26T16:00:06.739632Z",
-      "points": 38,
-      "ppg": 2.4,
-      "goals": 2,
-      "assists": 1,
-      "cleanSheets": 3,
-      "bonus": 3,
-      "positionRank": 85
-    },
-    {
       "id": 185,
       "name": "Sakamoto",
       "position": "MID",
@@ -4840,7 +4840,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 2,
-      "positionRank": 81
+      "positionRank": 82
     },
     {
       "id": 335,
@@ -4862,7 +4862,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 84
+      "positionRank": 85
     },
     {
       "id": 525,
@@ -15117,5 +15117,5 @@
     "bonus": 12,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-26T16:27:50.562Z"
+  "generatedAt": "2026-12-26T16:28:59.654Z"
 }
