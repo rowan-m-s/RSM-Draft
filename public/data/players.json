@@ -784,12 +784,12 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-12-12T14:30:05.953302Z",
-      "points": 70,
+      "points": 71,
       "ppg": 4.4,
       "goals": 2,
       "assists": 0,
       "cleanSheets": 5,
-      "bonus": 2,
+      "bonus": 3,
       "positionRank": 12
     },
     {
@@ -5500,7 +5500,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 2,
-      "positionRank": 109
+      "positionRank": 110
     },
     {
       "id": 170,
@@ -5544,7 +5544,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 107
+      "positionRank": 108
     },
     {
       "id": 630,
@@ -5610,7 +5610,7 @@
       "assists": 2,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 110
+      "positionRank": 111
     },
     {
       "id": 369,
@@ -5632,7 +5632,29 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 2,
-      "positionRank": 108
+      "positionRank": 109
+    },
+    {
+      "id": 102,
+      "name": "Yarmoliuk",
+      "position": "MID",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 508395,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-12T17:30:05.296008Z",
+      "points": 28,
+      "ppg": 2,
+      "goals": 1,
+      "assists": 2,
+      "cleanSheets": 2,
+      "bonus": 3,
+      "positionRank": 107
     },
     {
       "id": 247,
@@ -5654,7 +5676,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 111
+      "positionRank": 112
     },
     {
       "id": 267,
@@ -5676,7 +5698,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 112
+      "positionRank": 113
     },
     {
       "id": 417,
@@ -5853,28 +5875,6 @@
       "cleanSheets": 1,
       "bonus": 0,
       "positionRank": 118
-    },
-    {
-      "id": 102,
-      "name": "Yarmoliuk",
-      "position": "MID",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 508395,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-12T17:30:05.296008Z",
-      "points": 26,
-      "ppg": 1.9,
-      "goals": 1,
-      "assists": 2,
-      "cleanSheets": 2,
-      "bonus": 1,
-      "positionRank": 113
     },
     {
       "id": 153,
@@ -15117,5 +15117,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-26T15:48:25.958Z"
+  "generatedAt": "2026-12-26T15:49:33.796Z"
 }
