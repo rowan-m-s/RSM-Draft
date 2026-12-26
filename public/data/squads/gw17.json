@@ -921,7 +921,7 @@
         "points": 0
       },
       {
-        "element": 452,
+        "element": 628,
         "starter": true,
         "position": 8,
         "subbedOn": false,
@@ -929,7 +929,7 @@
         "points": 0
       },
       {
-        "element": 628,
+        "element": 249,
         "starter": true,
         "position": 9,
         "subbedOn": false,
@@ -937,7 +937,7 @@
         "points": 0
       },
       {
-        "element": 249,
+        "element": 295,
         "starter": true,
         "position": 10,
         "subbedOn": false,
@@ -945,7 +945,7 @@
         "points": 0
       },
       {
-        "element": 295,
+        "element": 222,
         "starter": true,
         "position": 11,
         "subbedOn": false,
@@ -961,7 +961,7 @@
         "points": 0
       },
       {
-        "element": 222,
+        "element": 201,
         "starter": false,
         "position": 13,
         "subbedOn": false,
@@ -969,7 +969,7 @@
         "points": 0
       },
       {
-        "element": 201,
+        "element": 200,
         "starter": false,
         "position": 14,
         "subbedOn": false,
@@ -977,7 +977,7 @@
         "points": 0
       },
       {
-        "element": 200,
+        "element": 375,
         "starter": false,
         "position": 15,
         "subbedOn": false,
@@ -2541,6 +2541,18 @@
       "news": null,
       "newsAdded": "2026-10-17T15:00:08.293301Z"
     },
+    "375": {
+      "name": "Nyoni",
+      "position": "MID",
+      "teamId": 14,
+      "clubShort": "LIV",
+      "clubCode": 14,
+      "photoCode": 591386,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null
+    },
     "379": {
       "name": "Isak",
       "position": "FWD",
@@ -2792,18 +2804,6 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-11-21T19:30:06.216627Z"
-    },
-    "452": {
-      "name": "Bruno G.",
-      "position": "MID",
-      "teamId": 1,
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "photoCode": 208706,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-04T14:00:08.328779Z"
     },
     "453": {
       "name": "Barnes",
@@ -3334,5 +3334,5 @@
       "newsAdded": "2026-11-29T14:30:06.094566Z"
     }
   },
-  "generatedAt": "2026-12-26T09:18:19.748Z"
+  "generatedAt": "2026-12-26T10:33:47.252Z"
 }
