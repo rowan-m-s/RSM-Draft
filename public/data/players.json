@@ -5503,6 +5503,28 @@
       "positionRank": 81
     },
     {
+      "id": 631,
+      "name": "Mbaye",
+      "position": "MID",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 638987,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 28,
+      "ppg": 2,
+      "goals": 1,
+      "assists": 2,
+      "cleanSheets": 1,
+      "bonus": 1,
+      "positionRank": 109
+    },
+    {
       "id": 551,
       "name": "N.Angulo",
       "position": "MID",
@@ -5610,28 +5632,6 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 109
-    },
-    {
-      "id": 631,
-      "name": "Mbaye",
-      "position": "MID",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 638987,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 27,
-      "ppg": 2.1,
-      "goals": 1,
-      "assists": 2,
-      "cleanSheets": 1,
-      "bonus": 1,
       "positionRank": 110
     },
     {
@@ -6163,6 +6163,28 @@
       "positionRank": 125
     },
     {
+      "id": 611,
+      "name": "Wan-Bissaka",
+      "position": "DEF",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 214590,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-17T19:30:10.120990Z",
+      "points": 23,
+      "ppg": 2.6,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 2,
+      "bonus": 2,
+      "positionRank": 96
+    },
+    {
       "id": 337,
       "name": "Aaronson",
       "position": "MID",
@@ -6226,7 +6248,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 97
+      "positionRank": 98
     },
     {
       "id": 289,
@@ -6270,7 +6292,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 96
+      "positionRank": 97
     },
     {
       "id": 423,
@@ -6292,28 +6314,6 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 98
-    },
-    {
-      "id": 611,
-      "name": "Wan-Bissaka",
-      "position": "DEF",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 214590,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-17T19:30:10.120990Z",
-      "points": 22,
-      "ppg": 2.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 2,
-      "bonus": 2,
       "positionRank": 99
     },
     {
@@ -15117,5 +15117,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-26T13:53:34.801Z"
+  "generatedAt": "2026-12-26T13:56:56.540Z"
 }
