@@ -1629,6 +1629,28 @@
       "positionRank": 31
     },
     {
+      "id": 237,
+      "name": "Ndiaye",
+      "position": "MID",
+      "club": "Man City",
+      "clubShort": "MCI",
+      "clubCode": 43,
+      "teamId": 15,
+      "photoCode": 440993,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 57,
+      "ppg": 3.4,
+      "goals": 1,
+      "assists": 5,
+      "cleanSheets": 4,
+      "bonus": 1,
+      "positionRank": 32
+    },
+    {
       "id": 155,
       "name": "Enzo",
       "position": "MID",
@@ -1648,7 +1670,7 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 3,
-      "positionRank": 33
+      "positionRank": 34
     },
     {
       "id": 331,
@@ -1693,28 +1715,6 @@
       "cleanSheets": 4,
       "bonus": 10,
       "positionRank": 35
-    },
-    {
-      "id": 237,
-      "name": "Ndiaye",
-      "position": "MID",
-      "club": "Man City",
-      "clubShort": "MCI",
-      "clubCode": 43,
-      "teamId": 15,
-      "photoCode": 440993,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 56,
-      "ppg": 3.5,
-      "goals": 1,
-      "assists": 5,
-      "cleanSheets": 4,
-      "bonus": 1,
-      "positionRank": 34
     },
     {
       "id": 356,
@@ -1915,6 +1915,28 @@
       "positionRank": 41
     },
     {
+      "id": 384,
+      "name": "Donnarumma",
+      "position": "GKP",
+      "club": "Man City",
+      "clubShort": "MCI",
+      "clubCode": 43,
+      "teamId": 15,
+      "photoCode": 204936,
+      "owner": "wood",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 52,
+      "ppg": 3.1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 1,
+      "positionRank": 13
+    },
+    {
       "id": 483,
       "name": "Ndoye",
       "position": "MID",
@@ -1957,28 +1979,6 @@
       "cleanSheets": 5,
       "bonus": 0,
       "positionRank": 12
-    },
-    {
-      "id": 384,
-      "name": "Donnarumma",
-      "position": "GKP",
-      "club": "Man City",
-      "clubShort": "MCI",
-      "clubCode": 43,
-      "teamId": 15,
-      "photoCode": 204936,
-      "owner": "wood",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 51,
-      "ppg": 3,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 4,
-      "bonus": 1,
-      "positionRank": 13
     },
     {
       "id": 47,
@@ -3037,6 +3037,28 @@
       "positionRank": 17
     },
     {
+      "id": 387,
+      "name": "O'Reilly",
+      "position": "DEF",
+      "club": "Man City",
+      "clubShort": "MCI",
+      "clubCode": 43,
+      "teamId": 15,
+      "photoCode": 472769,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-19T15:30:09.078291Z",
+      "points": 32,
+      "ppg": 2.3,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 2,
+      "bonus": 2,
+      "positionRank": 76
+    },
+    {
       "id": 34,
       "name": "Pau",
       "position": "DEF",
@@ -3123,28 +3145,6 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 18
-    },
-    {
-      "id": 387,
-      "name": "O'Reilly",
-      "position": "DEF",
-      "club": "Man City",
-      "clubShort": "MCI",
-      "clubCode": 43,
-      "teamId": 15,
-      "photoCode": 472769,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-19T15:30:09.078291Z",
-      "points": 31,
-      "ppg": 2.4,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 2,
-      "bonus": 2,
-      "positionRank": 78
     },
     {
       "id": 569,
@@ -3784,7 +3784,7 @@
       "assists": 3,
       "cleanSheets": 7,
       "bonus": 0,
-      "positionRank": 32
+      "positionRank": 33
     },
     {
       "id": 261,
@@ -5324,7 +5324,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 76
+      "positionRank": 77
     },
     {
       "id": 369,
@@ -5368,7 +5368,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 77
+      "positionRank": 78
     },
     {
       "id": 595,
@@ -15117,5 +15117,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-26T21:21:23.292Z"
+  "generatedAt": "2026-12-26T21:24:45.573Z"
 }
