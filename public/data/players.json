@@ -1189,6 +1189,28 @@
       "positionRank": 22
     },
     {
+      "id": 597,
+      "name": "Suzuki",
+      "position": "GKP",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 433969,
+      "owner": "dj",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 62,
+      "ppg": 3.9,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 6,
+      "bonus": 6,
+      "positionRank": 7
+    },
+    {
       "id": 496,
       "name": "Kinsky",
       "position": "GKP",
@@ -1208,7 +1230,7 @@
       "assists": 0,
       "cleanSheets": 6,
       "bonus": 2,
-      "positionRank": 7
+      "positionRank": 8
     },
     {
       "id": 138,
@@ -1253,28 +1275,6 @@
       "cleanSheets": 5,
       "bonus": 5,
       "positionRank": 23
-    },
-    {
-      "id": 597,
-      "name": "Suzuki",
-      "position": "GKP",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 433969,
-      "owner": "dj",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 61,
-      "ppg": 3.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 6,
-      "bonus": 6,
-      "positionRank": 8
     },
     {
       "id": 399,
@@ -2474,9 +2474,9 @@
       "teamId": 20,
       "photoCode": 437505,
       "owner": "jason",
-      "status": "d",
+      "status": "a",
       "chanceOfPlaying": 75,
-      "news": "Hamstring injury - 75% chance of playing",
+      "news": null,
       "newsAdded": "2026-12-13T16:30:05.980255Z",
       "points": 42,
       "ppg": 3.2,
@@ -3386,7 +3386,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 30
+      "positionRank": 31
     },
     {
       "id": 300,
@@ -6273,6 +6273,28 @@
       "positionRank": 127
     },
     {
+      "id": 347,
+      "name": "Nmecha",
+      "position": "FWD",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 174594,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-11T13:30:06.448669Z",
+      "points": 22,
+      "ppg": 1.5,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 1,
+      "bonus": 0,
+      "positionRank": 30
+    },
+    {
       "id": 93,
       "name": "Schuster",
       "position": "DEF",
@@ -6447,28 +6469,6 @@
       "cleanSheets": 1,
       "bonus": 0,
       "positionRank": 101
-    },
-    {
-      "id": 347,
-      "name": "Nmecha",
-      "position": "FWD",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 174594,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-11T13:30:06.448669Z",
-      "points": 21,
-      "ppg": 1.5,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 1,
-      "bonus": 0,
-      "positionRank": 31
     },
     {
       "id": 506,
@@ -7250,9 +7250,9 @@
       "teamId": 20,
       "photoCode": 223827,
       "owner": null,
-      "status": "i",
+      "status": "a",
       "chanceOfPlaying": 0,
-      "news": "Hamstring injury - Expected back 2 Jan",
+      "news": null,
       "newsAdded": "2026-09-25T21:30:10.370384Z",
       "points": 14,
       "ppg": 2.8,
@@ -15117,5 +15117,5 @@
     "bonus": 22,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-26T14:01:24.585Z"
+  "generatedAt": "2026-12-26T14:03:43.201Z"
 }
