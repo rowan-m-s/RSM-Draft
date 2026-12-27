@@ -3011,15 +3011,15 @@
       "confirmExpectedUtc": "2026-12-28T19:00:00.000Z",
       "revealFromUtc": "2026-12-28T00:00:00.000Z",
       "scores": {
-        "rushy": 35,
+        "rushy": 37,
         "kellett": 61,
-        "wallis": 25,
-        "jls": 38,
+        "wallis": 31,
+        "jls": 39,
         "paddy": 22,
         "bennett": 34,
-        "wood": 35,
-        "rowan": 33,
-        "jason": 28,
+        "wood": 40,
+        "rowan": 38,
+        "jason": 35,
         "dj": 23,
         "ollie": 23
       },
@@ -3037,13 +3037,13 @@
           "managerKey": "kellett"
         },
         "wallis": {
-          "playerName": "Vuskovic",
+          "playerName": "Martinez",
           "points": 8,
           "managerKey": "wallis"
         },
         "jls": {
           "playerName": "João Pedro",
-          "points": 12,
+          "points": 13,
           "managerKey": "jls"
         },
         "paddy": {
@@ -3084,10 +3084,10 @@
       },
       "scapegoatByManager": {
         "rushy": {
-          "playerName": "Rogers",
+          "playerName": "Wirtz",
           "points": 1,
           "managerKey": "rushy",
-          "element": 40
+          "element": 366
         },
         "kellett": {
           "playerName": "O.Dango",
@@ -3120,16 +3120,16 @@
           "element": 229
         },
         "wood": {
-          "playerName": "Chavarria",
+          "playerName": "Evanilson",
           "points": 1,
           "managerKey": "wood",
-          "element": 583
+          "element": 79
         },
         "rowan": {
-          "playerName": "Lacroix",
+          "playerName": "Schade",
           "points": 1,
           "managerKey": "rowan",
-          "element": 200
+          "element": 94
         },
         "jason": {
           "playerName": "Hall",
@@ -3151,7 +3151,7 @@
         }
       },
       "kochGraphicByManager": {
-        "rushy": 244850,
+        "rushy": null,
         "kellett": null,
         "wallis": null,
         "jls": null,
@@ -3690,5 +3690,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-27T15:15:52.161Z"
+  "generatedAt": "2026-12-27T15:18:06.563Z"
 }
