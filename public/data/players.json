@@ -2594,7 +2594,7 @@
       "assists": 5,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 72
+      "positionRank": 73
     },
     {
       "id": 16,
@@ -2610,13 +2610,13 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-10-28T00:00:08.492716Z",
-      "points": 41,
-      "ppg": 3.2,
+      "points": 42,
+      "ppg": 3,
       "goals": 2,
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 4,
-      "positionRank": 73
+      "positionRank": 71
     },
     {
       "id": 636,
@@ -4488,7 +4488,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 71
+      "positionRank": 72
     },
     {
       "id": 116,
@@ -6933,6 +6933,28 @@
       "positionRank": 35
     },
     {
+      "id": 9,
+      "name": "Hincapie",
+      "position": "DEF",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 448104,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-12T15:00:07.550884Z",
+      "points": 18,
+      "ppg": 1.6,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 105
+    },
+    {
       "id": 343,
       "name": "James",
       "position": "MID",
@@ -7018,7 +7040,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 2,
-      "positionRank": 106
+      "positionRank": 107
     },
     {
       "id": 241,
@@ -7062,7 +7084,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 105
+      "positionRank": 106
     },
     {
       "id": 548,
@@ -7173,28 +7195,6 @@
       "cleanSheets": 1,
       "bonus": 0,
       "positionRank": 160
-    },
-    {
-      "id": 9,
-      "name": "Hincapie",
-      "position": "DEF",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 448104,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-12T15:00:07.550884Z",
-      "points": 17,
-      "ppg": 1.7,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 107
     },
     {
       "id": 104,
@@ -15183,5 +15183,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-27T20:15:38.298Z"
+  "generatedAt": "2026-12-27T20:16:46.864Z"
 }
