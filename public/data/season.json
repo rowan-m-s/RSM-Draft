@@ -3,9 +3,9 @@
     {
       "key": "paddy",
       "rank": 1,
-      "total": 787,
-      "gw": 22,
-      "month": 230,
+      "total": 788,
+      "gw": 23,
+      "month": 231,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -20,9 +20,9 @@
     {
       "key": "wood",
       "rank": 2,
-      "total": 768,
-      "gw": 36,
-      "month": 198,
+      "total": 770,
+      "gw": 38,
+      "month": 200,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -52,8 +52,25 @@
       }
     },
     {
-      "key": "jason",
+      "key": "rowan",
       "rank": 4,
+      "total": 716,
+      "gw": 37,
+      "month": 185,
+      "kochCount": 3,
+      "motmCount": 1,
+      "forfeits": 15,
+      "potsWon": 15,
+      "balance": 0,
+      "topPerformer": {
+        "playerName": "Van Hecke",
+        "points": 84,
+        "managerKey": "rowan"
+      }
+    },
+    {
+      "key": "jason",
+      "rank": 5,
       "total": 715,
       "gw": 30,
       "month": 205,
@@ -66,23 +83,6 @@
         "playerName": "Ødegaard",
         "points": 77,
         "managerKey": "jason"
-      }
-    },
-    {
-      "key": "rowan",
-      "rank": 5,
-      "total": 714,
-      "gw": 35,
-      "month": 183,
-      "kochCount": 3,
-      "motmCount": 1,
-      "forfeits": 15,
-      "potsWon": 15,
-      "balance": 0,
-      "topPerformer": {
-        "playerName": "Van Hecke",
-        "points": 84,
-        "managerKey": "rowan"
       }
     },
     {
@@ -105,9 +105,9 @@
     {
       "key": "rushy",
       "rank": 7,
-      "total": 672,
-      "gw": 39,
-      "month": 192,
+      "total": 673,
+      "gw": 40,
+      "month": 193,
       "kochCount": 0,
       "motmCount": 0,
       "forfeits": 0,
@@ -154,28 +154,11 @@
       }
     },
     {
-      "key": "dj",
-      "rank": 10,
-      "total": 632,
-      "gw": 23,
-      "month": 171,
-      "kochCount": 2,
-      "motmCount": 0,
-      "forfeits": 10,
-      "potsWon": 0,
-      "balance": -10,
-      "topPerformer": {
-        "playerName": "Suzuki",
-        "points": 59,
-        "managerKey": "dj"
-      }
-    },
-    {
       "key": "ollie",
       "rank": 10,
-      "total": 632,
-      "gw": 23,
-      "month": 162,
+      "total": 634,
+      "gw": 25,
+      "month": 164,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -186,6 +169,23 @@
         "points": 72,
         "managerKey": "ollie"
       }
+    },
+    {
+      "key": "dj",
+      "rank": 11,
+      "total": 633,
+      "gw": 24,
+      "month": 172,
+      "kochCount": 2,
+      "motmCount": 0,
+      "forfeits": 10,
+      "potsWon": 0,
+      "balance": -10,
+      "topPerformer": {
+        "playerName": "Suzuki",
+        "points": 59,
+        "managerKey": "dj"
+      }
     }
   ],
   "latestSettledGameweek": 16,
@@ -195,7 +195,7 @@
     "keys": [
       "paddy"
     ],
-    "total": 787,
+    "total": 788,
     "since": 13,
     "sinceByKey": {
       "paddy": 13
@@ -205,7 +205,7 @@
     "displaced": "wood",
     "changed": false
   },
-  "generatedAt": "2026-12-27T15:52:57.348Z",
+  "generatedAt": "2026-12-27T16:34:06.132Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
