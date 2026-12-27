@@ -1154,10 +1154,10 @@
       "teamId": 6,
       "photoCode": 475168,
       "owner": "jls",
-      "status": "a",
+      "status": "d",
       "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-24T16:30:09.687729Z",
+      "news": "Unspecified injury - 75% chance of playing",
+      "newsAdded": "2026-12-27T15:30:06.955008Z",
       "points": 65,
       "ppg": 8.1,
       "goals": 8,
@@ -2289,28 +2289,6 @@
       "positionRank": 13
     },
     {
-      "id": 151,
-      "name": "Acheampong",
-      "position": "DEF",
-      "club": "Chelsea",
-      "clubShort": "CHE",
-      "clubCode": 8,
-      "teamId": 6,
-      "photoCode": 577016,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-08T15:00:09.230933Z",
-      "points": 47,
-      "ppg": 3.1,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 4,
-      "bonus": 4,
-      "positionRank": 45
-    },
-    {
       "id": 64,
       "name": "Smith",
       "position": "DEF",
@@ -2331,6 +2309,28 @@
       "cleanSheets": 6,
       "bonus": 0,
       "positionRank": 44
+    },
+    {
+      "id": 151,
+      "name": "Acheampong",
+      "position": "DEF",
+      "club": "Chelsea",
+      "clubShort": "CHE",
+      "clubCode": 8,
+      "teamId": 6,
+      "photoCode": 577016,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-08T15:00:09.230933Z",
+      "points": 46,
+      "ppg": 3.1,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 4,
+      "bonus": 3,
+      "positionRank": 47
     },
     {
       "id": 640,
@@ -3103,28 +3103,6 @@
       "positionRank": 76
     },
     {
-      "id": 583,
-      "name": "Chavarria",
-      "position": "DEF",
-      "club": "Chelsea",
-      "clubShort": "CHE",
-      "clubCode": 8,
-      "teamId": 6,
-      "photoCode": 498444,
-      "owner": "wood",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-17T12:00:10.154091Z",
-      "points": 31,
-      "ppg": 2.1,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 2,
-      "bonus": 1,
-      "positionRank": 79
-    },
-    {
       "id": 649,
       "name": "Fernandez-Pardo",
       "position": "FWD",
@@ -3169,6 +3147,28 @@
       "positionRank": 18
     },
     {
+      "id": 583,
+      "name": "Chavarria",
+      "position": "DEF",
+      "club": "Chelsea",
+      "clubShort": "CHE",
+      "clubCode": 8,
+      "teamId": 6,
+      "photoCode": 498444,
+      "owner": "wood",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-17T12:00:10.154091Z",
+      "points": 30,
+      "ppg": 2,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 2,
+      "bonus": 0,
+      "positionRank": 82
+    },
+    {
       "id": 200,
       "name": "Lacroix",
       "position": "DEF",
@@ -3188,7 +3188,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 81
+      "positionRank": 80
     },
     {
       "id": 465,
@@ -4180,7 +4180,7 @@
       "assists": 2,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 47
+      "positionRank": 46
     },
     {
       "id": 304,
@@ -4202,7 +4202,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 46
+      "positionRank": 45
     },
     {
       "id": 43,
@@ -5094,9 +5094,9 @@
       "teamId": 18,
       "photoCode": 432714,
       "owner": null,
-      "status": "d",
+      "status": "a",
       "chanceOfPlaying": 75,
-      "news": "Hamstring injury - 75% chance of playing",
+      "news": null,
       "newsAdded": "2026-12-02T20:00:06.129898Z",
       "points": 35,
       "ppg": 2.9,
@@ -5324,7 +5324,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 4,
-      "positionRank": 80
+      "positionRank": 79
     },
     {
       "id": 213,
@@ -5434,7 +5434,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 82
+      "positionRank": 81
     },
     {
       "id": 447,
@@ -15183,5 +15183,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-27T15:29:20.337Z"
+  "generatedAt": "2026-12-27T15:31:34.610Z"
 }
