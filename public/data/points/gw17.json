@@ -424,13 +424,19 @@
         "components": []
       },
       "194": {
-        "total": 1,
+        "total": 4,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
             "value": 22,
             "points": 1
+          },
+          {
+            "stat": "assists",
+            "name": "Assists",
+            "value": 1,
+            "points": 3
           }
         ]
       },
@@ -2144,5 +2150,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-27T15:37:13.009Z"
+  "generatedAt": "2026-12-27T15:38:20.765Z"
 }
