@@ -133,6 +133,28 @@
       "positionRank": 1
     },
     {
+      "id": 4,
+      "name": "Gabriel",
+      "position": "DEF",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 226597,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 93,
+      "ppg": 5.5,
+      "goals": 2,
+      "assists": 1,
+      "cleanSheets": 8,
+      "bonus": 9,
+      "positionRank": 3
+    },
+    {
       "id": 426,
       "name": "B.Fernandes",
       "position": "MID",
@@ -152,28 +174,6 @@
       "assists": 5,
       "cleanSheets": 1,
       "bonus": 11,
-      "positionRank": 3
-    },
-    {
-      "id": 4,
-      "name": "Gabriel",
-      "position": "DEF",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 226597,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 92,
-      "ppg": 5.4,
-      "goals": 2,
-      "assists": 1,
-      "cleanSheets": 8,
-      "bonus": 8,
       "positionRank": 3
     },
     {
@@ -5204,10 +5204,10 @@
       "teamId": 16,
       "photoCode": 596777,
       "owner": null,
-      "status": "a",
+      "status": "d",
       "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-14T10:00:05.646862Z",
+      "news": "Knock - 75% chance of playing",
+      "newsAdded": "2026-12-27T20:30:06.417195Z",
       "points": 33,
       "ppg": 2.5,
       "goals": 1,
@@ -15183,5 +15183,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-27T20:30:21.261Z"
+  "generatedAt": "2026-12-27T20:32:38.170Z"
 }
