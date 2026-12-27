@@ -3213,6 +3213,28 @@
       "positionRank": 19
     },
     {
+      "id": 429,
+      "name": "Rashford",
+      "position": "MID",
+      "club": "Man Utd",
+      "clubShort": "MUN",
+      "clubCode": 1,
+      "teamId": 16,
+      "photoCode": 176297,
+      "owner": "wood",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-20T20:00:09.925594Z",
+      "points": 28,
+      "ppg": 3.1,
+      "goals": 1,
+      "assists": 2,
+      "cleanSheets": 1,
+      "bonus": 3,
+      "positionRank": 113
+    },
+    {
       "id": 200,
       "name": "Lacroix",
       "position": "DEF",
@@ -3233,28 +3255,6 @@
       "cleanSheets": 1,
       "bonus": 0,
       "positionRank": 85
-    },
-    {
-      "id": 429,
-      "name": "Rashford",
-      "position": "MID",
-      "club": "Man Utd",
-      "clubShort": "MUN",
-      "clubCode": 1,
-      "teamId": 16,
-      "photoCode": 176297,
-      "owner": "wood",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-20T20:00:09.925594Z",
-      "points": 27,
-      "ppg": 3,
-      "goals": 1,
-      "assists": 2,
-      "cleanSheets": 1,
-      "bonus": 2,
-      "positionRank": 114
     },
     {
       "id": 583,
@@ -5720,7 +5720,7 @@
       "assists": 2,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 113
+      "positionRank": 114
     },
     {
       "id": 501,
@@ -15183,5 +15183,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-27T17:41:33.565Z"
+  "generatedAt": "2026-12-27T17:42:41.564Z"
 }
