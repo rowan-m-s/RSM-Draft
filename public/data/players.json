@@ -1340,7 +1340,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 7,
-      "positionRank": 23
+      "positionRank": 24
     },
     {
       "id": 597,
@@ -1363,6 +1363,28 @@
       "cleanSheets": 6,
       "bonus": 7,
       "positionRank": 9
+    },
+    {
+      "id": 10,
+      "name": "White",
+      "position": "DEF",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 198869,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-20T19:30:08.247780Z",
+      "points": 63,
+      "ppg": 5.7,
+      "goals": 0,
+      "assists": 5,
+      "cleanSheets": 5,
+      "bonus": 9,
+      "positionRank": 23
     },
     {
       "id": 481,
@@ -1451,28 +1473,6 @@
       "cleanSheets": 5,
       "bonus": 5,
       "positionRank": 27
-    },
-    {
-      "id": 10,
-      "name": "White",
-      "position": "DEF",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 198869,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-20T19:30:08.247780Z",
-      "points": 61,
-      "ppg": 5.5,
-      "goals": 0,
-      "assists": 5,
-      "cleanSheets": 5,
-      "bonus": 7,
-      "positionRank": 24
     },
     {
       "id": 399,
@@ -3276,7 +3276,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 94
+      "positionRank": 93
     },
     {
       "id": 598,
@@ -3364,7 +3364,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 95
+      "positionRank": 94
     },
     {
       "id": 464,
@@ -5855,28 +5855,6 @@
       "positionRank": 115
     },
     {
-      "id": 203,
-      "name": "Canvot",
-      "position": "DEF",
-      "club": "Crystal Palace",
-      "clubShort": "CRY",
-      "clubCode": 31,
-      "teamId": 8,
-      "photoCode": 651426,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-20T20:00:06.296055Z",
-      "points": 26,
-      "ppg": 2,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 2,
-      "positionRank": 92
-    },
-    {
       "id": 581,
       "name": "Diomande",
       "position": "DEF",
@@ -5896,7 +5874,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 93
+      "positionRank": 92
     },
     {
       "id": 153,
@@ -6053,6 +6031,28 @@
       "positionRank": 116
     },
     {
+      "id": 203,
+      "name": "Canvot",
+      "position": "DEF",
+      "club": "Crystal Palace",
+      "clubShort": "CRY",
+      "clubCode": 31,
+      "teamId": 8,
+      "photoCode": 651426,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-20T20:00:06.296055Z",
+      "points": 25,
+      "ppg": 1.9,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 1,
+      "positionRank": 96
+    },
+    {
       "id": 148,
       "name": "Hato",
       "position": "DEF",
@@ -6072,7 +6072,7 @@
       "assists": 3,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 96
+      "positionRank": 95
     },
     {
       "id": 541,
@@ -15183,5 +15183,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-27T19:36:01.820Z"
+  "generatedAt": "2026-12-27T19:37:10.690Z"
 }
