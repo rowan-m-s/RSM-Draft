@@ -1846,7 +1846,7 @@
       "assists": 3,
       "cleanSheets": 0,
       "bonus": 6,
-      "positionRank": 40
+      "positionRank": 41
     },
     {
       "id": 70,
@@ -1912,7 +1912,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 5,
-      "positionRank": 38
+      "positionRank": 39
     },
     {
       "id": 512,
@@ -3600,13 +3600,13 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-07-23T12:01:23.289376Z",
-      "points": 7,
-      "ppg": 2.3,
+      "points": 6,
+      "ppg": 2,
       "goals": 0,
       "assists": 0,
       "cleanSheets": 0,
-      "bonus": 1,
-      "positionRank": 134
+      "bonus": 0,
+      "positionRank": 139
     },
     {
       "id": 2,
@@ -3809,6 +3809,28 @@
       "positionRank": 34
     },
     {
+      "id": 214,
+      "name": "Kamada",
+      "position": "MID",
+      "club": "Crystal Palace",
+      "clubShort": "CRY",
+      "clubCode": 31,
+      "teamId": 8,
+      "photoCode": 209400,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 54,
+      "ppg": 3.2,
+      "goals": 1,
+      "assists": 3,
+      "cleanSheets": 1,
+      "bonus": 2,
+      "positionRank": 38
+    },
+    {
       "id": 567,
       "name": "Schlager",
       "position": "MID",
@@ -3828,7 +3850,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 39
+      "positionRank": 40
     },
     {
       "id": 261,
@@ -3851,28 +3873,6 @@
       "cleanSheets": 6,
       "bonus": 7,
       "positionRank": 42
-    },
-    {
-      "id": 214,
-      "name": "Kamada",
-      "position": "MID",
-      "club": "Crystal Palace",
-      "clubShort": "CRY",
-      "clubCode": 31,
-      "teamId": 8,
-      "photoCode": 209400,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 53,
-      "ppg": 3.1,
-      "goals": 1,
-      "assists": 3,
-      "cleanSheets": 1,
-      "bonus": 1,
-      "positionRank": 41
     },
     {
       "id": 73,
@@ -8558,7 +8558,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 136
+      "positionRank": 135
     },
     {
       "id": 565,
@@ -8602,7 +8602,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 138
+      "positionRank": 137
     },
     {
       "id": 62,
@@ -8624,7 +8624,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 135
+      "positionRank": 134
     },
     {
       "id": 650,
@@ -8690,7 +8690,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 139
+      "positionRank": 138
     },
     {
       "id": 564,
@@ -8734,7 +8734,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 137
+      "positionRank": 136
     },
     {
       "id": 661,
@@ -15183,5 +15183,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-27T20:08:45.640Z"
+  "generatedAt": "2026-12-27T20:11:03.324Z"
 }
