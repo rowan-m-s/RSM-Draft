@@ -1406,7 +1406,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 26
+      "positionRank": 27
     },
     {
       "id": 113,
@@ -1428,7 +1428,7 @@
       "assists": 0,
       "cleanSheets": 8,
       "bonus": 3,
-      "positionRank": 24
+      "positionRank": 25
     },
     {
       "id": 45,
@@ -1453,6 +1453,28 @@
       "positionRank": 27
     },
     {
+      "id": 10,
+      "name": "White",
+      "position": "DEF",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 198869,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-20T19:30:08.247780Z",
+      "points": 61,
+      "ppg": 5.5,
+      "goals": 0,
+      "assists": 5,
+      "cleanSheets": 5,
+      "bonus": 8,
+      "positionRank": 24
+    },
+    {
       "id": 399,
       "name": "Cherki",
       "position": "MID",
@@ -1473,28 +1495,6 @@
       "cleanSheets": 3,
       "bonus": 9,
       "positionRank": 28
-    },
-    {
-      "id": 10,
-      "name": "White",
-      "position": "DEF",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 198869,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-20T19:30:08.247780Z",
-      "points": 60,
-      "ppg": 5.5,
-      "goals": 0,
-      "assists": 5,
-      "cleanSheets": 5,
-      "bonus": 7,
-      "positionRank": 27
     },
     {
       "id": 105,
@@ -3762,7 +3762,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 25
+      "positionRank": 26
     },
     {
       "id": 338,
@@ -8759,28 +8759,6 @@
       "positionRank": 24
     },
     {
-      "id": 20,
-      "name": "Dowman",
-      "position": "MID",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 616077,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-27T22:30:09.534466Z",
-      "points": 6,
-      "ppg": 1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 191
-    },
-    {
       "id": 421,
       "name": "Heaven",
       "position": "DEF",
@@ -8822,7 +8800,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 194
+      "positionRank": 193
     },
     {
       "id": 287,
@@ -8844,7 +8822,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 193
+      "positionRank": 192
     },
     {
       "id": 600,
@@ -8866,7 +8844,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 195
+      "positionRank": 194
     },
     {
       "id": 190,
@@ -8888,7 +8866,29 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 192
+      "positionRank": 191
+    },
+    {
+      "id": 20,
+      "name": "Dowman",
+      "position": "MID",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 616077,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-27T22:30:09.534466Z",
+      "points": 5,
+      "ppg": 0.8,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 195
     },
     {
       "id": 576,
@@ -15183,5 +15183,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-27T20:11:03.324Z"
+  "generatedAt": "2026-12-27T20:13:20.788Z"
 }
