@@ -640,13 +640,19 @@
         ]
       },
       "15": {
-        "total": 3,
+        "total": 6,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
             "value": 71,
             "points": 2
+          },
+          {
+            "stat": "assists",
+            "name": "Assists",
+            "value": 1,
+            "points": 3
           },
           {
             "stat": "clean_sheets",
@@ -2526,5 +2532,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-27T20:29:12.865Z"
+  "generatedAt": "2026-12-27T20:30:21.261Z"
 }
