@@ -1513,7 +1513,7 @@
         ]
       },
       "412": {
-        "total": 6,
+        "total": 7,
         "components": [
           {
             "stat": "minutes",
@@ -1526,6 +1526,12 @@
             "name": "Clean sheets",
             "value": 1,
             "points": 4
+          },
+          {
+            "stat": "saves",
+            "name": "Saves",
+            "value": 3,
+            "points": 1
           }
         ]
       },
@@ -2324,5 +2330,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-27T18:21:35.289Z"
+  "generatedAt": "2026-12-27T18:24:58.214Z"
 }
