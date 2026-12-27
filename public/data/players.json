@@ -460,7 +460,7 @@
       "assists": 8,
       "cleanSheets": 4,
       "bonus": 14,
-      "positionRank": 7
+      "positionRank": 8
     },
     {
       "id": 40,
@@ -476,13 +476,13 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 82,
-      "ppg": 4.8,
+      "points": 83,
+      "ppg": 4.9,
       "goals": 6,
       "assists": 3,
       "cleanSheets": 4,
-      "bonus": 6,
-      "positionRank": 8
+      "bonus": 7,
+      "positionRank": 7
     },
     {
       "id": 449,
@@ -3103,6 +3103,28 @@
       "positionRank": 76
     },
     {
+      "id": 583,
+      "name": "Chavarria",
+      "position": "DEF",
+      "club": "Chelsea",
+      "clubShort": "CHE",
+      "clubCode": 8,
+      "teamId": 6,
+      "photoCode": 498444,
+      "owner": "wood",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-17T12:00:10.154091Z",
+      "points": 31,
+      "ppg": 2.1,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 2,
+      "bonus": 1,
+      "positionRank": 79
+    },
+    {
       "id": 649,
       "name": "Fernandez-Pardo",
       "position": "FWD",
@@ -3147,28 +3169,6 @@
       "positionRank": 18
     },
     {
-      "id": 583,
-      "name": "Chavarria",
-      "position": "DEF",
-      "club": "Chelsea",
-      "clubShort": "CHE",
-      "clubCode": 8,
-      "teamId": 6,
-      "photoCode": 498444,
-      "owner": "wood",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-17T12:00:10.154091Z",
-      "points": 30,
-      "ppg": 2,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 2,
-      "bonus": 0,
-      "positionRank": 82
-    },
-    {
       "id": 200,
       "name": "Lacroix",
       "position": "DEF",
@@ -3188,7 +3188,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 80
+      "positionRank": 81
     },
     {
       "id": 465,
@@ -5324,7 +5324,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 4,
-      "positionRank": 79
+      "positionRank": 80
     },
     {
       "id": 213,
@@ -5434,7 +5434,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 81
+      "positionRank": 82
     },
     {
       "id": 447,
@@ -15183,5 +15183,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-27T15:24:50.889Z"
+  "generatedAt": "2026-12-27T15:25:58.708Z"
 }
