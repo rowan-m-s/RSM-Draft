@@ -2034,10 +2034,10 @@
       "teamId": 17,
       "photoCode": 465642,
       "owner": "dj",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
+      "status": "d",
+      "chanceOfPlaying": 75,
+      "news": "Head injury - 75% chance of playing",
+      "newsAdded": "2026-12-27T08:30:06.152378Z",
       "points": 51,
       "ppg": 3.2,
       "goals": 1,
@@ -8572,7 +8572,7 @@
       "owner": null,
       "status": "d",
       "chanceOfPlaying": 75,
-      "news": "Unspecified injury - 75% chance of playing",
+      "news": "Unspecified injury - 25% chance of playing",
       "newsAdded": "2026-12-13T19:00:06.276940Z",
       "points": 7,
       "ppg": 2.3,
@@ -15183,5 +15183,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-27T03:50:20.037Z"
+  "generatedAt": "2026-12-27T12:29:06.612Z"
 }
