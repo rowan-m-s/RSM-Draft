@@ -2987,7 +2987,7 @@
       "waiversUtc": "2026-12-25T11:00:00Z",
       "tradesUtc": "2026-12-24T11:00:00Z",
       "month": "2026-12",
-      "finished": false,
+      "finished": true,
       "started": true,
       "scoresProvisional": false,
       "kochReady": true,
@@ -3004,8 +3004,8 @@
         "dj": 0,
         "ollie": 0
       },
-      "fixturesRemaining": true,
-      "dataChecked": false,
+      "fixturesRemaining": false,
+      "dataChecked": true,
       "locallyFinalised": true,
       "confirmed": true,
       "confirmExpectedUtc": "2026-12-28T19:00:00.000Z",
@@ -3692,5 +3692,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-28T04:52:38.416Z"
+  "generatedAt": "2026-12-28T10:43:12.703Z"
 }
