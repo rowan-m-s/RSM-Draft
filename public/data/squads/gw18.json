@@ -433,7 +433,7 @@
         "points": 0
       },
       {
-        "element": 16,
+        "element": 336,
         "starter": true,
         "position": 8,
         "subbedOn": false,
@@ -1485,18 +1485,6 @@
       "news": null,
       "newsAdded": null
     },
-    "16": {
-      "name": "Madueke",
-      "position": "MID",
-      "teamId": 1,
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "photoCode": 248857,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-28T00:00:08.492716Z"
-    },
     "25": {
       "name": "Gyökeres",
       "position": "FWD",
@@ -2445,6 +2433,18 @@
       "news": null,
       "newsAdded": null
     },
+    "336": {
+      "name": "Okafor",
+      "position": "MID",
+      "teamId": 13,
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "photoCode": 435997,
+      "status": "a",
+      "chanceOfPlaying": 50,
+      "news": null,
+      "newsAdded": "2026-12-05T19:00:05.944794Z"
+    },
     "346": {
       "name": "Calvert-Lewin",
       "position": "FWD",
@@ -3334,5 +3334,5 @@
       "newsAdded": "2026-11-29T14:30:06.094566Z"
     }
   },
-  "generatedAt": "2026-12-28T19:39:22.593Z"
+  "generatedAt": "2026-12-28T21:18:05.580Z"
 }
