@@ -6,8 +6,8 @@
   "started": true,
   "finished": false,
   "dataChecked": false,
-  "locallyFinalised": false,
-  "confirmed": false,
+  "locallyFinalised": true,
+  "confirmed": true,
   "squads": {
     "rushy": [
       {
@@ -451,9 +451,9 @@
       {
         "element": 401,
         "position": 10,
-        "starter": true,
+        "starter": false,
         "subbedOn": false,
-        "subbedOff": false,
+        "subbedOff": true,
         "points": 0
       },
       {
@@ -483,8 +483,8 @@
       {
         "element": 569,
         "position": 14,
-        "starter": false,
-        "subbedOn": false,
+        "starter": true,
+        "subbedOn": true,
         "subbedOff": false,
         "points": 0
       },
@@ -687,9 +687,9 @@
       {
         "element": 183,
         "position": 9,
-        "starter": true,
+        "starter": false,
         "subbedOn": false,
-        "subbedOff": false,
+        "subbedOff": true,
         "points": 0
       },
       {
@@ -719,8 +719,8 @@
       {
         "element": 194,
         "position": 13,
-        "starter": false,
-        "subbedOn": false,
+        "starter": true,
+        "subbedOn": true,
         "subbedOff": false,
         "points": 4
       },
@@ -761,9 +761,9 @@
       {
         "element": 31,
         "position": 3,
-        "starter": true,
+        "starter": false,
         "subbedOn": false,
-        "subbedOff": false,
+        "subbedOff": true,
         "points": 0
       },
       {
@@ -841,8 +841,8 @@
       {
         "element": 598,
         "position": 13,
-        "starter": false,
-        "subbedOn": false,
+        "starter": true,
+        "subbedOn": true,
         "subbedOff": false,
         "points": 1
       },
@@ -915,9 +915,9 @@
       {
         "element": 628,
         "position": 7,
-        "starter": true,
+        "starter": false,
         "subbedOn": false,
-        "subbedOff": false,
+        "subbedOff": true,
         "points": 0
       },
       {
@@ -963,8 +963,8 @@
       {
         "element": 375,
         "position": 13,
-        "starter": false,
-        "subbedOn": false,
+        "starter": true,
+        "subbedOn": true,
         "subbedOff": false,
         "points": 4
       },
@@ -1143,17 +1143,17 @@
       {
         "element": 34,
         "position": 5,
-        "starter": true,
+        "starter": false,
         "subbedOn": false,
-        "subbedOff": false,
+        "subbedOff": true,
         "points": 0
       },
       {
         "element": 52,
         "position": 6,
-        "starter": true,
+        "starter": false,
         "subbedOn": false,
-        "subbedOff": false,
+        "subbedOff": true,
         "points": 0
       },
       {
@@ -1207,16 +1207,16 @@
       {
         "element": 649,
         "position": 13,
-        "starter": false,
-        "subbedOn": false,
+        "starter": true,
+        "subbedOn": true,
         "subbedOff": false,
         "points": 2
       },
       {
         "element": 445,
         "position": 14,
-        "starter": false,
-        "subbedOn": false,
+        "starter": true,
+        "subbedOn": true,
         "subbedOff": false,
         "points": 1
       },
@@ -1265,9 +1265,9 @@
       {
         "element": 502,
         "position": 5,
-        "starter": true,
+        "starter": false,
         "subbedOn": false,
-        "subbedOff": false,
+        "subbedOff": true,
         "points": 0
       },
       {
@@ -1329,8 +1329,8 @@
       {
         "element": 5,
         "position": 13,
-        "starter": false,
-        "subbedOn": false,
+        "starter": true,
+        "subbedOn": true,
         "subbedOff": false,
         "points": 1
       },
@@ -3334,5 +3334,5 @@
       "newsAdded": "2026-11-29T14:30:06.094566Z"
     }
   },
-  "generatedAt": "2026-12-27T20:54:17.001Z"
+  "generatedAt": "2026-12-28T00:29:01.448Z"
 }

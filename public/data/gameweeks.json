@@ -2989,7 +2989,7 @@
       "month": "2026-12",
       "finished": false,
       "started": true,
-      "scoresProvisional": true,
+      "scoresProvisional": false,
       "kochReady": true,
       "yetByManager": {
         "rushy": 0,
@@ -3006,8 +3006,8 @@
       },
       "fixturesRemaining": true,
       "dataChecked": false,
-      "locallyFinalised": false,
-      "confirmed": false,
+      "locallyFinalised": true,
+      "confirmed": true,
       "confirmExpectedUtc": "2026-12-28T19:00:00.000Z",
       "revealFromUtc": "2026-12-28T00:00:00.000Z",
       "scores": {
@@ -3016,15 +3016,17 @@
         "wallis": 28,
         "jls": 49,
         "paddy": 33,
-        "bennett": 40,
-        "wood": 53,
-        "rowan": 38,
+        "bennett": 44,
+        "wood": 54,
+        "rowan": 42,
         "jason": 36,
-        "dj": 24,
-        "ollie": 32
+        "dj": 27,
+        "ollie": 33
       },
-      "kochKeys": [],
-      "charged": 0,
+      "kochKeys": [
+        "dj"
+      ],
+      "charged": 5,
       "topPerformerByManager": {
         "rushy": {
           "playerName": "Van den Berg",
@@ -3102,10 +3104,10 @@
           "element": 332
         },
         "jls": {
-          "playerName": "Osorio",
-          "points": 1,
+          "playerName": "Gonzalo",
+          "points": 0,
           "managerKey": "jls",
-          "element": 636
+          "element": 569
         },
         "paddy": {
           "playerName": "Cherki",
@@ -3120,10 +3122,10 @@
           "element": 229
         },
         "wood": {
-          "playerName": "Evanilson",
+          "playerName": "Cherif",
           "points": 1,
           "managerKey": "wood",
-          "element": 79
+          "element": 598
         },
         "rowan": {
           "playerName": "Muñoz",
@@ -3690,5 +3692,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-27T20:54:17.001Z"
+  "generatedAt": "2026-12-28T00:29:01.448Z"
 }

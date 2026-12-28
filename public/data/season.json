@@ -3,8 +3,8 @@
     {
       "key": "paddy",
       "rank": 1,
-      "total": 798,
-      "gw": 33,
+      "total": 765,
+      "gw": 65,
       "month": 241,
       "kochCount": 1,
       "motmCount": 1,
@@ -20,9 +20,9 @@
     {
       "key": "wood",
       "rank": 2,
-      "total": 785,
-      "gw": 53,
-      "month": 215,
+      "total": 732,
+      "gw": 55,
+      "month": 216,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -37,9 +37,9 @@
     {
       "key": "bennett",
       "rank": 3,
-      "total": 751,
-      "gw": 40,
-      "month": 190,
+      "total": 711,
+      "gw": 32,
+      "month": 194,
       "kochCount": 0,
       "motmCount": 1,
       "forfeits": 0,
@@ -54,8 +54,8 @@
     {
       "key": "jason",
       "rank": 4,
-      "total": 721,
-      "gw": 36,
+      "total": 685,
+      "gw": 28,
       "month": 211,
       "kochCount": 3,
       "motmCount": 0,
@@ -71,9 +71,9 @@
     {
       "key": "rowan",
       "rank": 5,
-      "total": 717,
+      "total": 679,
       "gw": 38,
-      "month": 186,
+      "month": 190,
       "kochCount": 3,
       "motmCount": 1,
       "forfeits": 15,
@@ -86,27 +86,10 @@
       }
     },
     {
-      "key": "kellett",
-      "rank": 6,
-      "total": 685,
-      "gw": 61,
-      "month": 246,
-      "kochCount": 1,
-      "motmCount": 0,
-      "forfeits": 5,
-      "potsWon": 0,
-      "balance": -5,
-      "topPerformer": {
-        "playerName": "Haaland",
-        "points": 126,
-        "managerKey": "kellett"
-      }
-    },
-    {
       "key": "rushy",
-      "rank": 7,
-      "total": 675,
-      "gw": 42,
+      "rank": 6,
+      "total": 633,
+      "gw": 32,
       "month": 195,
       "kochCount": 0,
       "motmCount": 0,
@@ -120,27 +103,27 @@
       }
     },
     {
-      "key": "jls",
-      "rank": 8,
-      "total": 657,
-      "gw": 49,
-      "month": 194,
-      "kochCount": 3,
+      "key": "kellett",
+      "rank": 7,
+      "total": 624,
+      "gw": 50,
+      "month": 246,
+      "kochCount": 1,
       "motmCount": 0,
-      "forfeits": 15,
+      "forfeits": 5,
       "potsWon": 0,
-      "balance": -15,
+      "balance": -5,
       "topPerformer": {
-        "playerName": "João Pedro",
-        "points": 65,
-        "managerKey": "jls"
+        "playerName": "Haaland",
+        "points": 126,
+        "managerKey": "kellett"
       }
     },
     {
       "key": "wallis",
-      "rank": 9,
-      "total": 652,
-      "gw": 28,
+      "rank": 7,
+      "total": 624,
+      "gw": 49,
       "month": 193,
       "kochCount": 3,
       "motmCount": 0,
@@ -154,11 +137,28 @@
       }
     },
     {
+      "key": "dj",
+      "rank": 9,
+      "total": 609,
+      "gw": 55,
+      "month": 175,
+      "kochCount": 3,
+      "motmCount": 0,
+      "forfeits": 15,
+      "potsWon": 0,
+      "balance": -15,
+      "topPerformer": {
+        "playerName": "Suzuki",
+        "points": 59,
+        "managerKey": "dj"
+      }
+    },
+    {
       "key": "ollie",
-      "rank": 10,
-      "total": 641,
-      "gw": 32,
-      "month": 171,
+      "rank": 9,
+      "total": 609,
+      "gw": 41,
+      "month": 172,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -171,24 +171,24 @@
       }
     },
     {
-      "key": "dj",
+      "key": "jls",
       "rank": 11,
-      "total": 633,
-      "gw": 24,
-      "month": 172,
-      "kochCount": 2,
+      "total": 608,
+      "gw": 39,
+      "month": 194,
+      "kochCount": 3,
       "motmCount": 0,
-      "forfeits": 10,
+      "forfeits": 15,
       "potsWon": 0,
-      "balance": -10,
+      "balance": -15,
       "topPerformer": {
-        "playerName": "Suzuki",
-        "points": 59,
-        "managerKey": "dj"
+        "playerName": "João Pedro",
+        "points": 65,
+        "managerKey": "jls"
       }
     }
   ],
-  "latestSettledGameweek": 16,
+  "latestSettledGameweek": 17,
   "currentMonth": "2026-12",
   "seasonPrize": 110,
   "leader": {
@@ -201,11 +201,11 @@
       "paddy": 13
     },
     "asOf": 17,
-    "weeks": 4,
+    "weeks": 5,
     "displaced": "wood",
     "changed": false
   },
-  "generatedAt": "2026-12-27T20:54:17.001Z",
+  "generatedAt": "2026-12-28T00:29:01.448Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
@@ -270,7 +270,7 @@
     "wood": 1,
     "rowan": 3,
     "jason": 3,
-    "dj": 2,
+    "dj": 3,
     "ollie": 3
   }
 }
