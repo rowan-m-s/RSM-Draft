@@ -1497,6 +1497,28 @@
       "positionRank": 28
     },
     {
+      "id": 388,
+      "name": "Guéhi",
+      "position": "DEF",
+      "club": "Man City",
+      "clubShort": "MCI",
+      "clubCode": 43,
+      "teamId": 15,
+      "photoCode": 209036,
+      "owner": "dj",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-07T21:30:08.741792Z",
+      "points": 61,
+      "ppg": 3.6,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 4,
+      "bonus": 8,
+      "positionRank": 27
+    },
+    {
       "id": 45,
       "name": "McGinn",
       "position": "MID",
@@ -1538,7 +1560,7 @@
       "assists": 4,
       "cleanSheets": 4,
       "bonus": 5,
-      "positionRank": 27
+      "positionRank": 28
     },
     {
       "id": 10,
@@ -1560,7 +1582,7 @@
       "assists": 5,
       "cleanSheets": 5,
       "bonus": 7,
-      "positionRank": 28
+      "positionRank": 29
     },
     {
       "id": 105,
@@ -1582,28 +1604,6 @@
       "assists": 4,
       "cleanSheets": 6,
       "bonus": 5,
-      "positionRank": 30
-    },
-    {
-      "id": 388,
-      "name": "Guéhi",
-      "position": "DEF",
-      "club": "Man City",
-      "clubShort": "MCI",
-      "clubCode": 43,
-      "teamId": 15,
-      "photoCode": 209036,
-      "owner": "dj",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-07T21:30:08.741792Z",
-      "points": 59,
-      "ppg": 3.5,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 4,
-      "bonus": 6,
       "positionRank": 30
     },
     {
@@ -1648,7 +1648,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 7,
-      "positionRank": 29
+      "positionRank": 30
     },
     {
       "id": 367,
@@ -3628,7 +3628,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 27
+      "positionRank": 26
     }
   ],
   "freeAgents": [
@@ -9749,28 +9749,6 @@
       "positionRank": 52
     },
     {
-      "id": 587,
-      "name": "Rulli",
-      "position": "GKP",
-      "club": "Man City",
-      "clubShort": "MCI",
-      "clubCode": 43,
-      "teamId": 15,
-      "photoCode": 106921,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 2,
-      "ppg": 2,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 1,
-      "positionRank": 26
-    },
-    {
       "id": 140,
       "name": "Sánchez",
       "position": "GKP",
@@ -10120,7 +10098,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 28
+      "positionRank": 27
     },
     {
       "id": 324,
@@ -10297,6 +10275,28 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 221
+    },
+    {
+      "id": 587,
+      "name": "Rulli",
+      "position": "GKP",
+      "club": "Man City",
+      "clubShort": "MCI",
+      "clubCode": 43,
+      "teamId": 15,
+      "photoCode": 106921,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 1,
+      "ppg": 1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 28
     },
     {
       "id": 573,
@@ -15227,5 +15227,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-29T21:20:37.946Z"
+  "generatedAt": "2026-12-29T21:22:54.492Z"
 }
