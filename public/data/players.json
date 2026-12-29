@@ -1488,34 +1488,12 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 61,
+      "points": 62,
       "ppg": 4.1,
       "goals": 5,
       "assists": 2,
       "cleanSheets": 3,
-      "bonus": 9,
-      "positionRank": 28
-    },
-    {
-      "id": 388,
-      "name": "Guéhi",
-      "position": "DEF",
-      "club": "Man City",
-      "clubShort": "MCI",
-      "clubCode": 43,
-      "teamId": 15,
-      "photoCode": 209036,
-      "owner": "dj",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-07T21:30:08.741792Z",
-      "points": 61,
-      "ppg": 3.6,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 4,
-      "bonus": 8,
+      "bonus": 10,
       "positionRank": 27
     },
     {
@@ -1538,7 +1516,7 @@
       "assists": 5,
       "cleanSheets": 5,
       "bonus": 5,
-      "positionRank": 27
+      "positionRank": 28
     },
     {
       "id": 502,
@@ -1560,7 +1538,29 @@
       "assists": 4,
       "cleanSheets": 4,
       "bonus": 5,
-      "positionRank": 28
+      "positionRank": 27
+    },
+    {
+      "id": 388,
+      "name": "Guéhi",
+      "position": "DEF",
+      "club": "Man City",
+      "clubShort": "MCI",
+      "clubCode": 43,
+      "teamId": 15,
+      "photoCode": 209036,
+      "owner": "dj",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-07T21:30:08.741792Z",
+      "points": 60,
+      "ppg": 3.5,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 4,
+      "bonus": 7,
+      "positionRank": 29
     },
     {
       "id": 10,
@@ -1582,7 +1582,7 @@
       "assists": 5,
       "cleanSheets": 5,
       "bonus": 7,
-      "positionRank": 29
+      "positionRank": 28
     },
     {
       "id": 105,
@@ -5811,6 +5811,28 @@
       "positionRank": 86
     },
     {
+      "id": 289,
+      "name": "Crooks",
+      "position": "MID",
+      "club": "Hull City",
+      "clubShort": "HUL",
+      "clubCode": 88,
+      "teamId": 11,
+      "photoCode": 101282,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-04T18:30:05.945586Z",
+      "points": 27,
+      "ppg": 1.9,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 4,
+      "bonus": 0,
+      "positionRank": 116
+    },
+    {
       "id": 417,
       "name": "Dalot",
       "position": "DEF",
@@ -5896,7 +5918,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 118
+      "positionRank": 119
     },
     {
       "id": 184,
@@ -5918,7 +5940,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 117
+      "positionRank": 118
     },
     {
       "id": 456,
@@ -5940,7 +5962,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 2,
-      "positionRank": 119
+      "positionRank": 120
     },
     {
       "id": 563,
@@ -5962,7 +5984,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 120
+      "positionRank": 121
     },
     {
       "id": 635,
@@ -5984,7 +6006,7 @@
       "assists": 2,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 122
+      "positionRank": 123
     },
     {
       "id": 604,
@@ -6006,7 +6028,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 3,
-      "positionRank": 121
+      "positionRank": 122
     },
     {
       "id": 102,
@@ -6028,7 +6050,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 1,
-      "positionRank": 116
+      "positionRank": 117
     },
     {
       "id": 203,
@@ -6051,28 +6073,6 @@
       "cleanSheets": 1,
       "bonus": 0,
       "positionRank": 96
-    },
-    {
-      "id": 289,
-      "name": "Crooks",
-      "position": "MID",
-      "club": "Hull City",
-      "clubShort": "HUL",
-      "clubCode": 88,
-      "teamId": 11,
-      "photoCode": 101282,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-04T18:30:05.945586Z",
-      "points": 25,
-      "ppg": 1.8,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 4,
-      "bonus": 0,
-      "positionRank": 123
     },
     {
       "id": 148,
@@ -15227,5 +15227,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-29T21:24:02.231Z"
+  "generatedAt": "2026-12-29T21:26:16.818Z"
 }
