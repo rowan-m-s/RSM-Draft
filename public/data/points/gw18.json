@@ -473,13 +473,13 @@
     },
     "176": {
       "279": {
-        "total": -1,
+        "total": 0,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 59,
-            "points": 1
+            "value": 61,
+            "points": 2
           },
           {
             "stat": "goals_conceded",
@@ -511,34 +511,19 @@
         "components": []
       },
       "330": {
-        "total": 1,
+        "total": 7,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 59,
-            "points": 1
-          }
-        ]
-      },
-      "331": {
-        "total": 0,
-        "components": []
-      },
-      "332": {
-        "total": 8,
-        "components": [
-          {
-            "stat": "minutes",
-            "name": "Minutes played",
-            "value": 59,
-            "points": 1
+            "value": 61,
+            "points": 2
           },
           {
-            "stat": "goals_scored",
-            "name": "Goals scored",
+            "stat": "clean_sheets",
+            "name": "Clean sheets",
             "value": 1,
-            "points": 6
+            "points": 4
           },
           {
             "stat": "bonus",
@@ -548,36 +533,81 @@
           }
         ]
       },
-      "334": {
-        "total": 1,
+      "331": {
+        "total": 0,
+        "components": []
+      },
+      "332": {
+        "total": 14,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 59,
-            "points": 1
+            "value": 61,
+            "points": 2
+          },
+          {
+            "stat": "goals_scored",
+            "name": "Goals scored",
+            "value": 1,
+            "points": 6
+          },
+          {
+            "stat": "clean_sheets",
+            "name": "Clean sheets",
+            "value": 1,
+            "points": 4
+          },
+          {
+            "stat": "bonus",
+            "name": "Bonus",
+            "value": 2,
+            "points": 2
+          }
+        ]
+      },
+      "334": {
+        "total": 6,
+        "components": [
+          {
+            "stat": "minutes",
+            "name": "Minutes played",
+            "value": 61,
+            "points": 2
+          },
+          {
+            "stat": "clean_sheets",
+            "name": "Clean sheets",
+            "value": 1,
+            "points": 4
           }
         ]
       },
       "336": {
-        "total": 1,
+        "total": 3,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 59,
+            "value": 60,
+            "points": 2
+          },
+          {
+            "stat": "clean_sheets",
+            "name": "Clean sheets",
+            "value": 1,
             "points": 1
           }
         ]
       },
       "346": {
-        "total": 5,
+        "total": 6,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 59,
-            "points": 1
+            "value": 61,
+            "points": 2
           },
           {
             "stat": "goals_scored",
@@ -588,24 +618,30 @@
         ]
       },
       "385": {
+        "total": 6,
+        "components": [
+          {
+            "stat": "minutes",
+            "name": "Minutes played",
+            "value": 61,
+            "points": 2
+          },
+          {
+            "stat": "clean_sheets",
+            "name": "Clean sheets",
+            "value": 1,
+            "points": 4
+          }
+        ]
+      },
+      "571": {
         "total": 1,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 59,
-            "points": 1
-          }
-        ]
-      },
-      "571": {
-        "total": 0,
-        "components": [
-          {
-            "stat": "minutes",
-            "name": "Minutes played",
-            "value": 59,
-            "points": 1
+            "value": 61,
+            "points": 2
           },
           {
             "stat": "goals_conceded",
@@ -616,19 +652,25 @@
         ]
       },
       "599": {
-        "total": 10,
+        "total": 15,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 59,
-            "points": 1
+            "value": 61,
+            "points": 2
           },
           {
             "stat": "goals_scored",
             "name": "Goals scored",
             "value": 1,
             "points": 6
+          },
+          {
+            "stat": "clean_sheets",
+            "name": "Clean sheets",
+            "value": 1,
+            "points": 4
           },
           {
             "stat": "bonus",
@@ -1079,5 +1121,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-29T20:51:14.606Z"
+  "generatedAt": "2026-12-29T20:52:22.527Z"
 }

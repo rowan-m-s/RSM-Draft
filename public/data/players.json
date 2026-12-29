@@ -177,6 +177,50 @@
       "positionRank": 4
     },
     {
+      "id": 330,
+      "name": "Bogle",
+      "position": "DEF",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 226182,
+      "owner": "jls",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-28T16:30:05.673310Z",
+      "points": 92,
+      "ppg": 5.4,
+      "goals": 2,
+      "assists": 1,
+      "cleanSheets": 10,
+      "bonus": 9,
+      "positionRank": 3
+    },
+    {
+      "id": 334,
+      "name": "Muharemović",
+      "position": "DEF",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 522047,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 92,
+      "ppg": 5.1,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 8,
+      "bonus": 3,
+      "positionRank": 4
+    },
+    {
       "id": 166,
       "name": "N.Jackson",
       "position": "FWD",
@@ -212,12 +256,78 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-12-17T15:30:05.764040Z",
-      "points": 90,
-      "ppg": 5,
+      "points": 91,
+      "ppg": 5.1,
       "goals": 10,
       "assists": 2,
+      "cleanSheets": 9,
+      "bonus": 14,
+      "positionRank": 3
+    },
+    {
+      "id": 385,
+      "name": "Trafford",
+      "position": "GKP",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 432720,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 91,
+      "ppg": 5.1,
+      "goals": 0,
+      "assists": 0,
       "cleanSheets": 8,
       "bonus": 14,
+      "positionRank": 2
+    },
+    {
+      "id": 332,
+      "name": "Justin",
+      "position": "DEF",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 220627,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-17T15:30:05.741703Z",
+      "points": 89,
+      "ppg": 4.9,
+      "goals": 2,
+      "assists": 0,
+      "cleanSheets": 8,
+      "bonus": 7,
+      "positionRank": 5
+    },
+    {
+      "id": 571,
+      "name": "Tzolakis",
+      "position": "GKP",
+      "club": "Hull City",
+      "clubShort": "HUL",
+      "clubCode": 88,
+      "teamId": 11,
+      "photoCode": 473284,
+      "owner": "rushy",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 89,
+      "ppg": 4.9,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 6,
+      "bonus": 15,
       "positionRank": 3
     },
     {
@@ -243,28 +353,6 @@
       "positionRank": 5
     },
     {
-      "id": 571,
-      "name": "Tzolakis",
-      "position": "GKP",
-      "club": "Hull City",
-      "clubShort": "HUL",
-      "clubCode": 88,
-      "teamId": 11,
-      "photoCode": 473284,
-      "owner": "rushy",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 88,
-      "ppg": 4.9,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 6,
-      "bonus": 15,
-      "positionRank": 2
-    },
-    {
       "id": 4,
       "name": "Gabriel",
       "position": "DEF",
@@ -284,51 +372,7 @@
       "assists": 1,
       "cleanSheets": 7,
       "bonus": 7,
-      "positionRank": 3
-    },
-    {
-      "id": 334,
-      "name": "Muharemović",
-      "position": "DEF",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 522047,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 87,
-      "ppg": 4.8,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 7,
-      "bonus": 3,
-      "positionRank": 4
-    },
-    {
-      "id": 330,
-      "name": "Bogle",
-      "position": "DEF",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 226182,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-28T16:30:05.673310Z",
-      "points": 86,
-      "ppg": 5.1,
-      "goals": 2,
-      "assists": 1,
-      "cleanSheets": 9,
-      "bonus": 8,
-      "positionRank": 7
+      "positionRank": 6
     },
     {
       "id": 60,
@@ -350,7 +394,7 @@
       "assists": 2,
       "cleanSheets": 5,
       "bonus": 7,
-      "positionRank": 5
+      "positionRank": 7
     },
     {
       "id": 68,
@@ -375,28 +419,6 @@
       "positionRank": 6
     },
     {
-      "id": 385,
-      "name": "Trafford",
-      "position": "GKP",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 432720,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 86,
-      "ppg": 4.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 7,
-      "bonus": 14,
-      "positionRank": 3
-    },
-    {
       "id": 112,
       "name": "Van Hecke",
       "position": "DEF",
@@ -416,7 +438,7 @@
       "assists": 0,
       "cleanSheets": 7,
       "bonus": 8,
-      "positionRank": 6
+      "positionRank": 8
     },
     {
       "id": 79,
@@ -439,28 +461,6 @@
       "cleanSheets": 8,
       "bonus": 12,
       "positionRank": 4
-    },
-    {
-      "id": 332,
-      "name": "Justin",
-      "position": "DEF",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 220627,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-17T15:30:05.741703Z",
-      "points": 83,
-      "ppg": 4.6,
-      "goals": 2,
-      "assists": 0,
-      "cleanSheets": 7,
-      "bonus": 6,
-      "positionRank": 8
     },
     {
       "id": 53,
@@ -630,8 +630,8 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-08-22T17:30:07.668197Z",
-      "points": 76,
-      "ppg": 4.2,
+      "points": 77,
+      "ppg": 4.3,
       "goals": 1,
       "assists": 0,
       "cleanSheets": 7,
@@ -659,6 +659,28 @@
       "cleanSheets": 4,
       "bonus": 13,
       "positionRank": 11
+    },
+    {
+      "id": 599,
+      "name": "Elvedi",
+      "position": "DEF",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 173774,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-25T17:00:10.080582Z",
+      "points": 76,
+      "ppg": 4.8,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 6,
+      "bonus": 4,
+      "positionRank": 12
     },
     {
       "id": 86,
@@ -724,7 +746,7 @@
       "assists": 0,
       "cleanSheets": 6,
       "bonus": 2,
-      "positionRank": 12
+      "positionRank": 13
     },
     {
       "id": 156,
@@ -922,7 +944,7 @@
       "assists": 0,
       "cleanSheets": 6,
       "bonus": 3,
-      "positionRank": 13
+      "positionRank": 14
     },
     {
       "id": 154,
@@ -966,29 +988,7 @@
       "assists": 3,
       "cleanSheets": 10,
       "bonus": 2,
-      "positionRank": 14
-    },
-    {
-      "id": 599,
-      "name": "Elvedi",
-      "position": "DEF",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 173774,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-25T17:00:10.080582Z",
-      "points": 71,
-      "ppg": 4.4,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 5,
-      "bonus": 4,
-      "positionRank": 16
+      "positionRank": 15
     },
     {
       "id": 480,
@@ -1032,7 +1032,7 @@
       "assists": 8,
       "cleanSheets": 3,
       "bonus": 6,
-      "positionRank": 15
+      "positionRank": 16
     },
     {
       "id": 95,
@@ -1582,7 +1582,7 @@
       "assists": 4,
       "cleanSheets": 6,
       "bonus": 5,
-      "positionRank": 29
+      "positionRank": 30
     },
     {
       "id": 539,
@@ -1692,7 +1692,7 @@
       "assists": 2,
       "cleanSheets": 3,
       "bonus": 6,
-      "positionRank": 31
+      "positionRank": 32
     },
     {
       "id": 237,
@@ -1956,7 +1956,7 @@
       "assists": 4,
       "cleanSheets": 6,
       "bonus": 5,
-      "positionRank": 43
+      "positionRank": 44
     },
     {
       "id": 400,
@@ -1978,7 +1978,7 @@
       "assists": 4,
       "cleanSheets": 1,
       "bonus": 6,
-      "positionRank": 46
+      "positionRank": 47
     },
     {
       "id": 384,
@@ -2022,7 +2022,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 6,
-      "positionRank": 44
+      "positionRank": 45
     },
     {
       "id": 233,
@@ -2045,6 +2045,28 @@
       "cleanSheets": 4,
       "bonus": 4,
       "positionRank": 35
+    },
+    {
+      "id": 336,
+      "name": "Okafor",
+      "position": "MID",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 435997,
+      "owner": "jls",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-05T19:00:05.944794Z",
+      "points": 52,
+      "ppg": 3.5,
+      "goals": 4,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 4,
+      "positionRank": 46
     },
     {
       "id": 57,
@@ -2110,7 +2132,7 @@
       "assists": 1,
       "cleanSheets": 7,
       "bonus": 0,
-      "positionRank": 47
+      "positionRank": 48
     },
     {
       "id": 226,
@@ -2220,7 +2242,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 1,
-      "positionRank": 50
+      "positionRank": 51
     },
     {
       "id": 457,
@@ -2264,28 +2286,6 @@
       "assists": 2,
       "cleanSheets": 6,
       "bonus": 4,
-      "positionRank": 51
-    },
-    {
-      "id": 336,
-      "name": "Okafor",
-      "position": "MID",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 435997,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-05T19:00:05.944794Z",
-      "points": 50,
-      "ppg": 3.3,
-      "goals": 4,
-      "assists": 0,
-      "cleanSheets": 4,
-      "bonus": 4,
       "positionRank": 52
     },
     {
@@ -2308,7 +2308,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 5,
-      "positionRank": 41
+      "positionRank": 42
     },
     {
       "id": 106,
@@ -2418,7 +2418,7 @@
       "assists": 3,
       "cleanSheets": 4,
       "bonus": 2,
-      "positionRank": 64
+      "positionRank": 65
     },
     {
       "id": 316,
@@ -2506,7 +2506,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 66
+      "positionRank": 67
     },
     {
       "id": 553,
@@ -2594,7 +2594,7 @@
       "assists": 3,
       "cleanSheets": 2,
       "bonus": 5,
-      "positionRank": 69
+      "positionRank": 68
     },
     {
       "id": 554,
@@ -3210,7 +3210,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 3,
-      "positionRank": 108
+      "positionRank": 109
     },
     {
       "id": 569,
@@ -3677,6 +3677,28 @@
       "positionRank": 24
     },
     {
+      "id": 277,
+      "name": "Egan",
+      "position": "DEF",
+      "club": "Hull City",
+      "clubShort": "HUL",
+      "clubCode": 88,
+      "teamId": 11,
+      "photoCode": 108416,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 62,
+      "ppg": 3.9,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 1,
+      "positionRank": 26
+    },
+    {
       "id": 98,
       "name": "Janelt",
       "position": "MID",
@@ -3699,26 +3721,26 @@
       "positionRank": 26
     },
     {
-      "id": 277,
-      "name": "Egan",
-      "position": "DEF",
-      "club": "Hull City",
-      "clubShort": "HUL",
-      "clubCode": 88,
-      "teamId": 11,
-      "photoCode": 108416,
+      "id": 338,
+      "name": "Ampadu",
+      "position": "MID",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 199598,
       "owner": null,
       "status": "a",
-      "chanceOfPlaying": null,
+      "chanceOfPlaying": 100,
       "news": null,
-      "newsAdded": null,
-      "points": 61,
-      "ppg": 3.8,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 1,
-      "positionRank": 26
+      "newsAdded": "2026-12-19T17:00:06.985867Z",
+      "points": 60,
+      "ppg": 3.5,
+      "goals": 0,
+      "assists": 3,
+      "cleanSheets": 8,
+      "bonus": 0,
+      "positionRank": 29
     },
     {
       "id": 214,
@@ -3740,29 +3762,7 @@
       "assists": 4,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 30
-    },
-    {
-      "id": 338,
-      "name": "Ampadu",
-      "position": "MID",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 199598,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-19T17:00:06.985867Z",
-      "points": 58,
-      "ppg": 3.4,
-      "goals": 0,
-      "assists": 3,
-      "cleanSheets": 7,
-      "bonus": 0,
-      "positionRank": 32
+      "positionRank": 31
     },
     {
       "id": 43,
@@ -3866,13 +3866,13 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 52,
+      "points": 53,
       "ppg": 2.9,
       "goals": 1,
       "assists": 2,
       "cleanSheets": 7,
       "bonus": 2,
-      "positionRank": 45
+      "positionRank": 43
     },
     {
       "id": 73,
@@ -3894,7 +3894,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 2,
-      "positionRank": 48
+      "positionRank": 49
     },
     {
       "id": 258,
@@ -3960,7 +3960,29 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 49
+      "positionRank": 50
+    },
+    {
+      "id": 282,
+      "name": "Giles",
+      "position": "DEF",
+      "club": "Hull City",
+      "clubShort": "HUL",
+      "clubCode": 88,
+      "teamId": 11,
+      "photoCode": 232351,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 50,
+      "news": null,
+      "newsAdded": "2026-12-17T22:00:06.258956Z",
+      "points": 50,
+      "ppg": 3.1,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 5,
+      "bonus": 4,
+      "positionRank": 40
     },
     {
       "id": 372,
@@ -3983,28 +4005,6 @@
       "cleanSheets": 4,
       "bonus": 3,
       "positionRank": 53
-    },
-    {
-      "id": 282,
-      "name": "Giles",
-      "position": "DEF",
-      "club": "Hull City",
-      "clubShort": "HUL",
-      "clubCode": 88,
-      "teamId": 11,
-      "photoCode": 232351,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 50,
-      "news": null,
-      "newsAdded": "2026-12-17T22:00:06.258956Z",
-      "points": 49,
-      "ppg": 3.1,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 5,
-      "bonus": 4,
-      "positionRank": 42
     },
     {
       "id": 432,
@@ -4070,7 +4070,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 3,
-      "positionRank": 40
+      "positionRank": 41
     },
     {
       "id": 452,
@@ -4268,7 +4268,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 63
+      "positionRank": 64
     },
     {
       "id": 592,
@@ -4293,6 +4293,28 @@
       "positionRank": 48
     },
     {
+      "id": 345,
+      "name": "Tanaka",
+      "position": "MID",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 248056,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 46,
+      "ppg": 2.7,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 8,
+      "bonus": 0,
+      "positionRank": 63
+    },
+    {
       "id": 455,
       "name": "Tonali",
       "position": "MID",
@@ -4312,7 +4334,7 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 2,
-      "positionRank": 65
+      "positionRank": 66
     },
     {
       "id": 257,
@@ -4335,28 +4357,6 @@
       "cleanSheets": 3,
       "bonus": 1,
       "positionRank": 53
-    },
-    {
-      "id": 339,
-      "name": "Longstaff",
-      "position": "MID",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 180135,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 44,
-      "ppg": 3.1,
-      "goals": 2,
-      "assists": 2,
-      "cleanSheets": 5,
-      "bonus": 6,
-      "positionRank": 67
     },
     {
       "id": 91,
@@ -4403,28 +4403,6 @@
       "positionRank": 52
     },
     {
-      "id": 345,
-      "name": "Tanaka",
-      "position": "MID",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 248056,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 44,
-      "ppg": 2.6,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 7,
-      "bonus": 0,
-      "positionRank": 68
-    },
-    {
       "id": 244,
       "name": "Armstrong",
       "position": "MID",
@@ -4444,7 +4422,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 70
+      "positionRank": 69
     },
     {
       "id": 265,
@@ -4466,7 +4444,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 71
+      "positionRank": 70
     },
     {
       "id": 579,
@@ -4489,6 +4467,28 @@
       "cleanSheets": 4,
       "bonus": 3,
       "positionRank": 73
+    },
+    {
+      "id": 339,
+      "name": "Longstaff",
+      "position": "MID",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 180135,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 43,
+      "ppg": 3.1,
+      "goals": 2,
+      "assists": 2,
+      "cleanSheets": 6,
+      "bonus": 3,
+      "positionRank": 71
     },
     {
       "id": 390,
@@ -5478,7 +5478,7 @@
       "assists": 2,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 106
+      "positionRank": 107
     },
     {
       "id": 588,
@@ -5522,7 +5522,29 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 2,
-      "positionRank": 107
+      "positionRank": 108
+    },
+    {
+      "id": 260,
+      "name": "Wilson",
+      "position": "MID",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 153682,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-18T13:30:09.626858Z",
+      "points": 30,
+      "ppg": 1.9,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 4,
+      "bonus": 0,
+      "positionRank": 106
     },
     {
       "id": 447,
@@ -5566,7 +5588,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 109
+      "positionRank": 110
     },
     {
       "id": 589,
@@ -5632,7 +5654,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 110
+      "positionRank": 111
     },
     {
       "id": 506,
@@ -5655,28 +5677,6 @@
       "cleanSheets": 3,
       "bonus": 0,
       "positionRank": 85
-    },
-    {
-      "id": 260,
-      "name": "Wilson",
-      "position": "MID",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 153682,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-18T13:30:09.626858Z",
-      "points": 29,
-      "ppg": 1.9,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 4,
-      "bonus": 0,
-      "positionRank": 111
     },
     {
       "id": 170,
@@ -5855,6 +5855,28 @@
       "positionRank": 91
     },
     {
+      "id": 289,
+      "name": "Crooks",
+      "position": "MID",
+      "club": "Hull City",
+      "clubShort": "HUL",
+      "clubCode": 88,
+      "teamId": 11,
+      "photoCode": 101282,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-04T18:30:05.945586Z",
+      "points": 26,
+      "ppg": 1.9,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 4,
+      "bonus": 0,
+      "positionRank": 118
+    },
+    {
       "id": 581,
       "name": "Diomande",
       "position": "DEF",
@@ -5896,7 +5918,7 @@
       "assists": 2,
       "cleanSheets": 0,
       "bonus": 3,
-      "positionRank": 118
+      "positionRank": 119
     },
     {
       "id": 184,
@@ -5940,7 +5962,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 2,
-      "positionRank": 119
+      "positionRank": 120
     },
     {
       "id": 563,
@@ -5962,7 +5984,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 120
+      "positionRank": 121
     },
     {
       "id": 635,
@@ -5984,7 +6006,7 @@
       "assists": 2,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 121
+      "positionRank": 122
     },
     {
       "id": 102,
@@ -6029,28 +6051,6 @@
       "cleanSheets": 1,
       "bonus": 0,
       "positionRank": 96
-    },
-    {
-      "id": 289,
-      "name": "Crooks",
-      "position": "MID",
-      "club": "Hull City",
-      "clubShort": "HUL",
-      "clubCode": 88,
-      "teamId": 11,
-      "photoCode": 101282,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-04T18:30:05.945586Z",
-      "points": 25,
-      "ppg": 1.8,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 4,
-      "bonus": 0,
-      "positionRank": 122
     },
     {
       "id": 148,
@@ -7175,6 +7175,28 @@
       "positionRank": 157
     },
     {
+      "id": 340,
+      "name": "Gelhardt",
+      "position": "MID",
+      "club": "Hull City",
+      "clubShort": "HUL",
+      "clubCode": 88,
+      "teamId": 11,
+      "photoCode": 462635,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-23T12:00:05.467109Z",
+      "points": 17,
+      "ppg": 1.9,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 1,
+      "positionRank": 159
+    },
+    {
       "id": 617,
       "name": "Goretzka",
       "position": "MID",
@@ -7194,7 +7216,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 160
+      "positionRank": 161
     },
     {
       "id": 104,
@@ -7238,7 +7260,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 159
+      "positionRank": 160
     },
     {
       "id": 634,
@@ -7260,29 +7282,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 110
-    },
-    {
-      "id": 340,
-      "name": "Gelhardt",
-      "position": "MID",
-      "club": "Hull City",
-      "clubShort": "HUL",
-      "clubCode": 88,
-      "teamId": 11,
-      "photoCode": 462635,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-23T12:00:05.467109Z",
-      "points": 16,
-      "ppg": 1.8,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 1,
-      "positionRank": 161
+      "positionRank": 111
     },
     {
       "id": 613,
@@ -7304,7 +7304,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 109
+      "positionRank": 110
     },
     {
       "id": 585,
@@ -7326,7 +7326,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 108
+      "positionRank": 109
     },
     {
       "id": 582,
@@ -7349,6 +7349,28 @@
       "cleanSheets": 0,
       "bonus": 2,
       "positionRank": 38
+    },
+    {
+      "id": 329,
+      "name": "Rodon",
+      "position": "DEF",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 214225,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-30T16:00:08.564382Z",
+      "points": 16,
+      "ppg": 2.7,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 2,
+      "bonus": 0,
+      "positionRank": 108
     },
     {
       "id": 320,
@@ -7392,7 +7414,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 112
+      "positionRank": 113
     },
     {
       "id": 359,
@@ -7414,7 +7436,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 111
+      "positionRank": 112
     },
     {
       "id": 381,
@@ -7458,7 +7480,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 113
+      "positionRank": 114
     },
     {
       "id": 450,
@@ -7480,7 +7502,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 116
+      "positionRank": 117
     },
     {
       "id": 310,
@@ -7524,7 +7546,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 114
+      "positionRank": 115
     },
     {
       "id": 498,
@@ -7546,7 +7568,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 117
+      "positionRank": 118
     },
     {
       "id": 269,
@@ -7568,7 +7590,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 115
+      "positionRank": 116
     },
     {
       "id": 462,
@@ -7700,7 +7722,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 119
+      "positionRank": 120
     },
     {
       "id": 446,
@@ -7722,7 +7744,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 118
+      "positionRank": 119
     },
     {
       "id": 490,
@@ -7766,7 +7788,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 120
+      "positionRank": 121
     },
     {
       "id": 318,
@@ -7832,7 +7854,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 121
+      "positionRank": 122
     },
     {
       "id": 420,
@@ -7854,7 +7876,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 122
+      "positionRank": 123
     },
     {
       "id": 84,
@@ -7876,7 +7898,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 123
+      "positionRank": 124
     },
     {
       "id": 51,
@@ -7965,28 +7987,6 @@
       "cleanSheets": 1,
       "bonus": 0,
       "positionRank": 172
-    },
-    {
-      "id": 329,
-      "name": "Rodon",
-      "position": "DEF",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 214225,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-30T16:00:08.564382Z",
-      "points": 11,
-      "ppg": 1.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 0,
-      "positionRank": 124
     },
     {
       "id": 403,
@@ -8957,6 +8957,28 @@
       "positionRank": 45
     },
     {
+      "id": 285,
+      "name": "McNair",
+      "position": "DEF",
+      "club": "Hull City",
+      "clubShort": "HUL",
+      "clubCode": 88,
+      "teamId": 11,
+      "photoCode": 160817,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-09T13:30:08.327907Z",
+      "points": 5,
+      "ppg": 1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 142
+    },
+    {
       "id": 561,
       "name": "Morita",
       "position": "MID",
@@ -9086,7 +9108,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 142
+      "positionRank": 143
     },
     {
       "id": 648,
@@ -9175,28 +9197,6 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 201
-    },
-    {
-      "id": 285,
-      "name": "McNair",
-      "position": "DEF",
-      "club": "Hull City",
-      "clubShort": "HUL",
-      "clubCode": 88,
-      "teamId": 11,
-      "photoCode": 160817,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-09T13:30:08.327907Z",
-      "points": 4,
-      "ppg": 0.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 143
     },
     {
       "id": 463,
@@ -15227,5 +15227,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-29T20:51:14.606Z"
+  "generatedAt": "2026-12-29T20:52:22.527Z"
 }
