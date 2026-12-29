@@ -3,9 +3,9 @@
     {
       "key": "paddy",
       "rank": 1,
-      "total": 807,
-      "gw": 9,
-      "month": 250,
+      "total": 809,
+      "gw": 11,
+      "month": 252,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -37,9 +37,9 @@
     {
       "key": "bennett",
       "rank": 3,
-      "total": 758,
-      "gw": 3,
-      "month": 197,
+      "total": 760,
+      "gw": 5,
+      "month": 199,
       "kochCount": 0,
       "motmCount": 1,
       "forfeits": 0,
@@ -52,25 +52,8 @@
       }
     },
     {
-      "key": "jason",
-      "rank": 4,
-      "total": 725,
-      "gw": 4,
-      "month": 215,
-      "kochCount": 3,
-      "motmCount": 0,
-      "forfeits": 15,
-      "potsWon": 0,
-      "balance": -15,
-      "topPerformer": {
-        "playerName": "Ødegaard",
-        "points": 83,
-        "managerKey": "jason"
-      }
-    },
-    {
       "key": "rowan",
-      "rank": 5,
+      "rank": 4,
       "total": 723,
       "gw": 2,
       "month": 192,
@@ -83,6 +66,23 @@
         "playerName": "Van Hecke",
         "points": 85,
         "managerKey": "rowan"
+      }
+    },
+    {
+      "key": "jason",
+      "rank": 4,
+      "total": 723,
+      "gw": 2,
+      "month": 213,
+      "kochCount": 3,
+      "motmCount": 0,
+      "forfeits": 15,
+      "potsWon": 0,
+      "balance": -15,
+      "topPerformer": {
+        "playerName": "Ødegaard",
+        "points": 83,
+        "managerKey": "jason"
       }
     },
     {
@@ -139,9 +139,9 @@
     {
       "key": "wallis",
       "rank": 9,
-      "total": 656,
-      "gw": 4,
-      "month": 197,
+      "total": 655,
+      "gw": 3,
+      "month": 196,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -195,7 +195,7 @@
     "keys": [
       "paddy"
     ],
-    "total": 807,
+    "total": 809,
     "since": 13,
     "sinceByKey": {
       "paddy": 13
@@ -205,7 +205,7 @@
     "displaced": "wood",
     "changed": false
   },
-  "generatedAt": "2026-12-29T19:53:38.333Z",
+  "generatedAt": "2026-12-29T19:57:00.339Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
