@@ -1189,6 +1189,28 @@
       "positionRank": 20
     },
     {
+      "id": 481,
+      "name": "Anderson",
+      "position": "MID",
+      "club": "Man City",
+      "clubShort": "MCI",
+      "clubCode": 43,
+      "teamId": 15,
+      "photoCode": 215379,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-02T21:30:06.372340Z",
+      "points": 66,
+      "ppg": 3.7,
+      "goals": 1,
+      "assists": 2,
+      "cleanSheets": 5,
+      "bonus": 9,
+      "positionRank": 22
+    },
+    {
       "id": 533,
       "name": "Mukiele",
       "position": "DEF",
@@ -1296,7 +1318,7 @@
       "assists": 2,
       "cleanSheets": 1,
       "bonus": 5,
-      "positionRank": 22
+      "positionRank": 23
     },
     {
       "id": 580,
@@ -1343,28 +1365,6 @@
       "positionRank": 7
     },
     {
-      "id": 481,
-      "name": "Anderson",
-      "position": "MID",
-      "club": "Man City",
-      "clubShort": "MCI",
-      "clubCode": 43,
-      "teamId": 15,
-      "photoCode": 215379,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-02T21:30:06.372340Z",
-      "points": 63,
-      "ppg": 3.5,
-      "goals": 1,
-      "assists": 2,
-      "cleanSheets": 5,
-      "bonus": 6,
-      "positionRank": 25
-    },
-    {
       "id": 428,
       "name": "Cunha",
       "position": "MID",
@@ -1384,7 +1384,7 @@
       "assists": 4,
       "cleanSheets": 1,
       "bonus": 9,
-      "positionRank": 24
+      "positionRank": 25
     },
     {
       "id": 82,
@@ -2550,7 +2550,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 55
+      "positionRank": 54
     },
     {
       "id": 110,
@@ -2660,7 +2660,7 @@
       "assists": 5,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 76
+      "positionRank": 75
     },
     {
       "id": 636,
@@ -2682,7 +2682,7 @@
       "assists": 5,
       "cleanSheets": 2,
       "bonus": 5,
-      "positionRank": 77
+      "positionRank": 76
     },
     {
       "id": 401,
@@ -3674,7 +3674,7 @@
       "assists": 1,
       "cleanSheets": 9,
       "bonus": 4,
-      "positionRank": 23
+      "positionRank": 24
     },
     {
       "id": 98,
@@ -4403,28 +4403,6 @@
       "positionRank": 52
     },
     {
-      "id": 390,
-      "name": "Rúben",
-      "position": "DEF",
-      "club": "Man City",
-      "clubShort": "MCI",
-      "clubCode": 43,
-      "teamId": 15,
-      "photoCode": 171314,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 44,
-      "ppg": 2.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 4,
-      "bonus": 2,
-      "positionRank": 54
-    },
-    {
       "id": 345,
       "name": "Tanaka",
       "position": "MID",
@@ -4513,6 +4491,28 @@
       "positionRank": 73
     },
     {
+      "id": 390,
+      "name": "Rúben",
+      "position": "DEF",
+      "club": "Man City",
+      "clubShort": "MCI",
+      "clubCode": 43,
+      "teamId": 15,
+      "photoCode": 171314,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 43,
+      "ppg": 2.7,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 1,
+      "positionRank": 55
+    },
+    {
       "id": 116,
       "name": "Dunk",
       "position": "DEF",
@@ -4533,28 +4533,6 @@
       "cleanSheets": 5,
       "bonus": 1,
       "positionRank": 56
-    },
-    {
-      "id": 242,
-      "name": "George",
-      "position": "MID",
-      "club": "Everton",
-      "clubShort": "EVE",
-      "clubCode": 11,
-      "teamId": 9,
-      "photoCode": 550615,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 42,
-      "ppg": 2.3,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 3,
-      "bonus": 6,
-      "positionRank": 75
     },
     {
       "id": 16,
@@ -4643,6 +4621,28 @@
       "cleanSheets": 1,
       "bonus": 3,
       "positionRank": 79
+    },
+    {
+      "id": 242,
+      "name": "George",
+      "position": "MID",
+      "club": "Everton",
+      "clubShort": "EVE",
+      "clubCode": 11,
+      "teamId": 9,
+      "photoCode": 550615,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 41,
+      "ppg": 2.3,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 3,
+      "bonus": 5,
+      "positionRank": 77
     },
     {
       "id": 474,
@@ -9441,28 +9441,6 @@
       "positionRank": 210
     },
     {
-      "id": 587,
-      "name": "Rulli",
-      "position": "GKP",
-      "club": "Man City",
-      "clubShort": "MCI",
-      "clubCode": 43,
-      "teamId": 15,
-      "photoCode": 106921,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 3,
-      "ppg": 3,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 2,
-      "positionRank": 25
-    },
-    {
       "id": 262,
       "name": "Smith Rowe",
       "position": "MID",
@@ -9771,6 +9749,28 @@
       "positionRank": 52
     },
     {
+      "id": 587,
+      "name": "Rulli",
+      "position": "GKP",
+      "club": "Man City",
+      "clubShort": "MCI",
+      "clubCode": 43,
+      "teamId": 15,
+      "photoCode": 106921,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 2,
+      "ppg": 2,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 1,
+      "positionRank": 26
+    },
+    {
       "id": 140,
       "name": "Sánchez",
       "position": "GKP",
@@ -9790,7 +9790,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 26
+      "positionRank": 25
     },
     {
       "id": 208,
@@ -15227,5 +15227,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-29T20:48:59.129Z"
+  "generatedAt": "2026-12-29T20:50:06.864Z"
 }
