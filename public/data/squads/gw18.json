@@ -629,7 +629,7 @@
         "points": 0
       },
       {
-        "element": 580,
+        "element": 279,
         "starter": true,
         "position": 2,
         "subbedOn": false,
@@ -637,7 +637,7 @@
         "points": 0
       },
       {
-        "element": 599,
+        "element": 580,
         "starter": true,
         "position": 3,
         "subbedOn": false,
@@ -645,7 +645,7 @@
         "points": 0
       },
       {
-        "element": 229,
+        "element": 599,
         "starter": true,
         "position": 4,
         "subbedOn": false,
@@ -717,7 +717,7 @@
         "points": 0
       },
       {
-        "element": 194,
+        "element": 229,
         "starter": false,
         "position": 13,
         "subbedOn": false,
@@ -725,7 +725,7 @@
         "points": 0
       },
       {
-        "element": 61,
+        "element": 194,
         "starter": false,
         "position": 14,
         "subbedOn": false,
@@ -1641,18 +1641,6 @@
       "news": null,
       "newsAdded": null
     },
-    "61": {
-      "name": "Truffert",
-      "position": "DEF",
-      "teamId": 3,
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "photoCode": 494521,
-      "status": "s",
-      "chanceOfPlaying": 0,
-      "news": "Suspended until 2 Jan",
-      "newsAdded": "2026-12-26T16:30:06.788154Z"
-    },
     "64": {
       "name": "Smith",
       "position": "DEF",
@@ -2324,6 +2312,18 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null
+    },
+    "279": {
+      "name": "Ajayi",
+      "position": "DEF",
+      "teamId": 11,
+      "clubShort": "HUL",
+      "clubCode": 88,
+      "photoCode": 146426,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-22T17:30:07.668197Z"
     },
     "286": {
       "name": "Belloumi",
@@ -3334,5 +3334,5 @@
       "newsAdded": "2026-11-29T14:30:06.094566Z"
     }
   },
-  "generatedAt": "2026-12-29T16:38:39.464Z"
+  "generatedAt": "2026-12-29T17:23:57.018Z"
 }

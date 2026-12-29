@@ -573,6 +573,28 @@
       "positionRank": 6
     },
     {
+      "id": 279,
+      "name": "Ajayi",
+      "position": "DEF",
+      "club": "Hull City",
+      "clubShort": "HUL",
+      "clubCode": 88,
+      "teamId": 11,
+      "photoCode": 146426,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-22T17:30:07.668197Z",
+      "points": 77,
+      "ppg": 4.5,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 7,
+      "bonus": 3,
+      "positionRank": 9
+    },
+    {
       "id": 86,
       "name": "Lewis-Potter",
       "position": "MID",
@@ -2267,28 +2289,6 @@
       "positionRank": 55
     },
     {
-      "id": 61,
-      "name": "Truffert",
-      "position": "DEF",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 494521,
-      "owner": "bennett",
-      "status": "s",
-      "chanceOfPlaying": 0,
-      "news": "Suspended until 2 Jan",
-      "newsAdded": "2026-12-26T16:30:06.788154Z",
-      "points": 49,
-      "ppg": 2.9,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 5,
-      "bonus": 3,
-      "positionRank": 40
-    },
-    {
       "id": 85,
       "name": "Van den Berg",
       "position": "DEF",
@@ -3633,28 +3633,6 @@
   ],
   "freeAgents": [
     {
-      "id": 279,
-      "name": "Ajayi",
-      "position": "DEF",
-      "club": "Hull City",
-      "clubShort": "HUL",
-      "clubCode": 88,
-      "teamId": 11,
-      "photoCode": 146426,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-22T17:30:07.668197Z",
-      "points": 77,
-      "ppg": 4.5,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 7,
-      "bonus": 3,
-      "positionRank": 9
-    },
-    {
       "id": 586,
       "name": "Mendy",
       "position": "DEF",
@@ -4071,6 +4049,28 @@
       "cleanSheets": 6,
       "bonus": 3,
       "positionRank": 57
+    },
+    {
+      "id": 61,
+      "name": "Truffert",
+      "position": "DEF",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 494521,
+      "owner": null,
+      "status": "s",
+      "chanceOfPlaying": 0,
+      "news": "Suspended until 2 Jan",
+      "newsAdded": "2026-12-26T16:30:06.788154Z",
+      "points": 49,
+      "ppg": 2.9,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 5,
+      "bonus": 3,
+      "positionRank": 40
     },
     {
       "id": 452,
@@ -15227,5 +15227,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-29T17:08:51.247Z"
+  "generatedAt": "2026-12-29T17:23:57.018Z"
 }
