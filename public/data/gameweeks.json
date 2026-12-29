@@ -3197,39 +3197,39 @@
       "confirmExpectedUtc": "2026-12-31T20:15:00.000Z",
       "revealFromUtc": "2026-12-31T00:25:00.000Z",
       "scores": {
-        "rushy": 0,
-        "kellett": 0,
-        "wallis": 0,
-        "jls": 0,
+        "rushy": 1,
+        "kellett": 1,
+        "wallis": 2,
+        "jls": 1,
         "paddy": 0,
-        "bennett": 0,
-        "wood": 0,
-        "rowan": 0,
-        "jason": 0,
+        "bennett": 1,
+        "wood": 2,
+        "rowan": 2,
+        "jason": 1,
         "dj": 0,
-        "ollie": 0
+        "ollie": 2
       },
       "kochKeys": [],
       "charged": 0,
       "topPerformerByManager": {
         "rushy": {
-          "playerName": "Tzolakis",
-          "points": 0,
+          "playerName": "Pedro Porro",
+          "points": 1,
           "managerKey": "rushy"
         },
         "kellett": {
-          "playerName": "Kelleher",
-          "points": 0,
+          "playerName": "Hinshelwood",
+          "points": 1,
           "managerKey": "kellett"
         },
         "wallis": {
-          "playerName": "Martinez",
-          "points": 0,
+          "playerName": "Vuskovic",
+          "points": 1,
           "managerKey": "wallis"
         },
         "jls": {
           "playerName": "Verbruggen",
-          "points": 0,
+          "points": 1,
           "managerKey": "jls"
         },
         "paddy": {
@@ -3239,22 +3239,22 @@
         },
         "bennett": {
           "playerName": "Kinsky",
-          "points": 0,
+          "points": 1,
           "managerKey": "bennett"
         },
         "wood": {
-          "playerName": "Donnarumma",
-          "points": 0,
+          "playerName": "De Cuyper",
+          "points": 1,
           "managerKey": "wood"
         },
         "rowan": {
-          "playerName": "Pickford",
-          "points": 0,
+          "playerName": "F.Kadıoğlu",
+          "points": 1,
           "managerKey": "rowan"
         },
         "jason": {
-          "playerName": "Trafford",
-          "points": 0,
+          "playerName": "Kostoulas",
+          "points": 1,
           "managerKey": "jason"
         },
         "dj": {
@@ -3263,23 +3263,68 @@
           "managerKey": "dj"
         },
         "ollie": {
-          "playerName": "Raya",
-          "points": 0,
+          "playerName": "Van de Ven",
+          "points": 1,
           "managerKey": "ollie"
         }
       },
       "scapegoatByManager": {
-        "rushy": null,
-        "kellett": null,
-        "wallis": null,
-        "jls": null,
+        "rushy": {
+          "playerName": "Pedro Porro",
+          "points": 1,
+          "managerKey": "rushy",
+          "element": 499
+        },
+        "kellett": {
+          "playerName": "Hinshelwood",
+          "points": 1,
+          "managerKey": "kellett",
+          "element": 123
+        },
+        "wallis": {
+          "playerName": "Gomez",
+          "points": 1,
+          "managerKey": "wallis",
+          "element": 127
+        },
+        "jls": {
+          "playerName": "Verbruggen",
+          "points": 1,
+          "managerKey": "jls",
+          "element": 109
+        },
         "paddy": null,
-        "bennett": null,
-        "wood": null,
-        "rowan": null,
-        "jason": null,
+        "bennett": {
+          "playerName": "Kinsky",
+          "points": 1,
+          "managerKey": "bennett",
+          "element": 496
+        },
+        "wood": {
+          "playerName": "De Cuyper",
+          "points": 1,
+          "managerKey": "wood",
+          "element": 115
+        },
+        "rowan": {
+          "playerName": "F.Kadıoğlu",
+          "points": 1,
+          "managerKey": "rowan",
+          "element": 113
+        },
+        "jason": {
+          "playerName": "Kostoulas",
+          "points": 1,
+          "managerKey": "jason",
+          "element": 138
+        },
         "dj": null,
-        "ollie": null
+        "ollie": {
+          "playerName": "Robertson",
+          "points": 1,
+          "managerKey": "ollie",
+          "element": 502
+        }
       },
       "kochGraphicByManager": {
         "rushy": null,
@@ -3796,5 +3841,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-29T19:31:44.020Z"
+  "generatedAt": "2026-12-29T19:32:51.534Z"
 }
