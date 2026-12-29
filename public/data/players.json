@@ -221,28 +221,6 @@
       "positionRank": 3
     },
     {
-      "id": 334,
-      "name": "Muharemović",
-      "position": "DEF",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 522047,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 89,
-      "ppg": 4.9,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 7,
-      "bonus": 5,
-      "positionRank": 3
-    },
-    {
       "id": 571,
       "name": "Tzolakis",
       "position": "GKP",
@@ -285,6 +263,28 @@
       "cleanSheets": 6,
       "bonus": 12,
       "positionRank": 5
+    },
+    {
+      "id": 334,
+      "name": "Muharemović",
+      "position": "DEF",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 522047,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 88,
+      "ppg": 4.9,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 7,
+      "bonus": 4,
+      "positionRank": 3
     },
     {
       "id": 4,
@@ -2484,7 +2484,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 66
+      "positionRank": 65
     },
     {
       "id": 397,
@@ -4268,7 +4268,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 64
+      "positionRank": 63
     },
     {
       "id": 592,
@@ -4293,28 +4293,6 @@
       "positionRank": 48
     },
     {
-      "id": 345,
-      "name": "Tanaka",
-      "position": "MID",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 248056,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 46,
-      "ppg": 2.7,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 7,
-      "bonus": 2,
-      "positionRank": 63
-    },
-    {
       "id": 455,
       "name": "Tonali",
       "position": "MID",
@@ -4334,7 +4312,29 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 2,
-      "positionRank": 65
+      "positionRank": 64
+    },
+    {
+      "id": 345,
+      "name": "Tanaka",
+      "position": "MID",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 248056,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 45,
+      "ppg": 2.6,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 7,
+      "bonus": 1,
+      "positionRank": 66
     },
     {
       "id": 257,
@@ -15227,5 +15227,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-29T19:58:08.180Z"
+  "generatedAt": "2026-12-29T20:02:40.109Z"
 }
