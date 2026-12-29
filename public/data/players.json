@@ -133,6 +133,28 @@
       "positionRank": 1
     },
     {
+      "id": 346,
+      "name": "Calvert-Lewin",
+      "position": "FWD",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 177815,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-17T15:30:05.764040Z",
+      "points": 93,
+      "ppg": 5.2,
+      "goals": 10,
+      "assists": 2,
+      "cleanSheets": 8,
+      "bonus": 17,
+      "positionRank": 2
+    },
+    {
       "id": 426,
       "name": "B.Fernandes",
       "position": "MID",
@@ -196,28 +218,6 @@
       "assists": 2,
       "cleanSheets": 6,
       "bonus": 18,
-      "positionRank": 2
-    },
-    {
-      "id": 346,
-      "name": "Calvert-Lewin",
-      "position": "FWD",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 177815,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-17T15:30:05.764040Z",
-      "points": 90,
-      "ppg": 5,
-      "goals": 10,
-      "assists": 2,
-      "cleanSheets": 8,
-      "bonus": 14,
       "positionRank": 3
     },
     {
@@ -263,6 +263,28 @@
       "cleanSheets": 6,
       "bonus": 12,
       "positionRank": 5
+    },
+    {
+      "id": 385,
+      "name": "Trafford",
+      "position": "GKP",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 432720,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 88,
+      "ppg": 4.9,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 7,
+      "bonus": 16,
+      "positionRank": 3
     },
     {
       "id": 4,
@@ -373,28 +395,6 @@
       "cleanSheets": 5,
       "bonus": 17,
       "positionRank": 6
-    },
-    {
-      "id": 385,
-      "name": "Trafford",
-      "position": "GKP",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 432720,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 86,
-      "ppg": 4.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 7,
-      "bonus": 14,
-      "positionRank": 3
     },
     {
       "id": 112,
@@ -608,12 +608,12 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-12-17T15:30:05.741703Z",
-      "points": 76,
-      "ppg": 4.2,
+      "points": 77,
+      "ppg": 4.3,
       "goals": 1,
       "assists": 0,
       "cleanSheets": 7,
-      "bonus": 5,
+      "bonus": 6,
       "positionRank": 10
     },
     {
@@ -6380,7 +6380,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 133
+      "positionRank": 132
     },
     {
       "id": 145,
@@ -6403,28 +6403,6 @@
       "cleanSheets": 1,
       "bonus": 2,
       "positionRank": 102
-    },
-    {
-      "id": 519,
-      "name": "Gallagher",
-      "position": "MID",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 232787,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 22,
-      "ppg": 1.7,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 2,
-      "bonus": 0,
-      "positionRank": 132
     },
     {
       "id": 17,
@@ -6556,7 +6534,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 134
+      "positionRank": 133
     },
     {
       "id": 516,
@@ -6578,7 +6556,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 137
+      "positionRank": 136
     },
     {
       "id": 71,
@@ -6600,7 +6578,29 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 135
+      "positionRank": 134
+    },
+    {
+      "id": 519,
+      "name": "Gallagher",
+      "position": "MID",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 232787,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 21,
+      "ppg": 1.6,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 2,
+      "bonus": 0,
+      "positionRank": 137
     },
     {
       "id": 655,
@@ -6644,7 +6644,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 136
+      "positionRank": 135
     },
     {
       "id": 584,
@@ -7439,6 +7439,28 @@
       "positionRank": 112
     },
     {
+      "id": 641,
+      "name": "Ansah",
+      "position": "FWD",
+      "club": "Hull City",
+      "clubShort": "HUL",
+      "clubCode": 88,
+      "teamId": 11,
+      "photoCode": 626751,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-09T10:00:08.919489Z",
+      "points": 14,
+      "ppg": 2.3,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 3,
+      "positionRank": 40
+    },
+    {
       "id": 613,
       "name": "Hadjam",
       "position": "DEF",
@@ -7615,28 +7637,6 @@
       "positionRank": 166
     },
     {
-      "id": 641,
-      "name": "Ansah",
-      "position": "FWD",
-      "club": "Hull City",
-      "clubShort": "HUL",
-      "clubCode": 88,
-      "teamId": 11,
-      "photoCode": 626751,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-09T10:00:08.919489Z",
-      "points": 13,
-      "ppg": 2.2,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 2,
-      "positionRank": 41
-    },
-    {
       "id": 199,
       "name": "Benitez",
       "position": "GKP",
@@ -7744,7 +7744,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 40
+      "positionRank": 41
     },
     {
       "id": 11,
@@ -15227,5 +15227,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-29T19:52:30.511Z"
+  "generatedAt": "2026-12-29T19:53:38.333Z"
 }
