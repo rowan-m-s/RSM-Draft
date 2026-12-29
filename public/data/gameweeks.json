@@ -3197,23 +3197,23 @@
       "confirmExpectedUtc": "2026-12-31T20:15:00.000Z",
       "revealFromUtc": "2026-12-31T00:25:00.000Z",
       "scores": {
-        "rushy": 1,
+        "rushy": 2,
         "kellett": 1,
-        "wallis": 2,
-        "jls": 1,
-        "paddy": 0,
-        "bennett": 1,
+        "wallis": 3,
+        "jls": 3,
+        "paddy": 2,
+        "bennett": 3,
         "wood": 2,
         "rowan": 2,
-        "jason": 1,
-        "dj": 0,
+        "jason": 2,
+        "dj": 1,
         "ollie": 2
       },
       "kochKeys": [],
       "charged": 0,
       "topPerformerByManager": {
         "rushy": {
-          "playerName": "Pedro Porro",
+          "playerName": "Tzolakis",
           "points": 1,
           "managerKey": "rushy"
         },
@@ -3233,8 +3233,8 @@
           "managerKey": "jls"
         },
         "paddy": {
-          "playerName": "Roefs",
-          "points": 0,
+          "playerName": "Muharemović",
+          "points": 1,
           "managerKey": "paddy"
         },
         "bennett": {
@@ -3253,13 +3253,13 @@
           "managerKey": "rowan"
         },
         "jason": {
-          "playerName": "Kostoulas",
+          "playerName": "Trafford",
           "points": 1,
           "managerKey": "jason"
         },
         "dj": {
-          "playerName": "Suzuki",
-          "points": 0,
+          "playerName": "Belloumi",
+          "points": 1,
           "managerKey": "dj"
         },
         "ollie": {
@@ -3288,17 +3288,22 @@
           "element": 127
         },
         "jls": {
-          "playerName": "Verbruggen",
+          "playerName": "Bogle",
           "points": 1,
           "managerKey": "jls",
-          "element": 109
+          "element": 330
         },
-        "paddy": null,
+        "paddy": {
+          "playerName": "Calvert-Lewin",
+          "points": 1,
+          "managerKey": "paddy",
+          "element": 346
+        },
         "bennett": {
-          "playerName": "Kinsky",
+          "playerName": "Ajayi",
           "points": 1,
           "managerKey": "bennett",
-          "element": 496
+          "element": 279
         },
         "wood": {
           "playerName": "De Cuyper",
@@ -3318,7 +3323,12 @@
           "managerKey": "jason",
           "element": 138
         },
-        "dj": null,
+        "dj": {
+          "playerName": "Belloumi",
+          "points": 1,
+          "managerKey": "dj",
+          "element": 286
+        },
         "ollie": {
           "playerName": "Robertson",
           "points": 1,
@@ -3841,5 +3851,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-29T19:32:51.534Z"
+  "generatedAt": "2026-12-29T19:33:58.917Z"
 }
