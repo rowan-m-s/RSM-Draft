@@ -1695,6 +1695,28 @@
       "positionRank": 32
     },
     {
+      "id": 331,
+      "name": "Gudmundsson",
+      "position": "DEF",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 243526,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": 50,
+      "news": null,
+      "newsAdded": "2026-12-23T14:30:06.427147Z",
+      "points": 57,
+      "ppg": 4.1,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 6,
+      "bonus": 4,
+      "positionRank": 32
+    },
+    {
       "id": 237,
       "name": "Ndiaye",
       "position": "MID",
@@ -1759,28 +1781,6 @@
       "cleanSheets": 6,
       "bonus": 3,
       "positionRank": 36
-    },
-    {
-      "id": 331,
-      "name": "Gudmundsson",
-      "position": "DEF",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 243526,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": 50,
-      "news": null,
-      "newsAdded": "2026-12-23T14:30:06.427147Z",
-      "points": 56,
-      "ppg": 4.3,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 6,
-      "bonus": 4,
-      "positionRank": 32
     },
     {
       "id": 566,
@@ -7241,28 +7241,6 @@
       "positionRank": 158
     },
     {
-      "id": 329,
-      "name": "Rodon",
-      "position": "DEF",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 214225,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-30T16:00:08.564382Z",
-      "points": 17,
-      "ppg": 2.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 2,
-      "bonus": 1,
-      "positionRank": 108
-    },
-    {
       "id": 549,
       "name": "Talbi",
       "position": "MID",
@@ -7371,6 +7349,28 @@
       "cleanSheets": 0,
       "bonus": 2,
       "positionRank": 38
+    },
+    {
+      "id": 329,
+      "name": "Rodon",
+      "position": "DEF",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 214225,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-30T16:00:08.564382Z",
+      "points": 16,
+      "ppg": 2.7,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 2,
+      "bonus": 0,
+      "positionRank": 108
     },
     {
       "id": 320,
@@ -15227,5 +15227,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-29T20:55:46.212Z"
+  "generatedAt": "2026-12-29T20:58:00.617Z"
 }
