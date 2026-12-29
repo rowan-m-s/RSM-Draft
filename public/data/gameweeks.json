@@ -3197,12 +3197,12 @@
       "confirmExpectedUtc": "2026-12-31T20:15:00.000Z",
       "revealFromUtc": "2026-12-31T00:25:00.000Z",
       "scores": {
-        "rushy": 2,
+        "rushy": 1,
         "kellett": 1,
-        "wallis": 4,
+        "wallis": 12,
         "jls": 3,
-        "paddy": 10,
-        "bennett": 6,
+        "paddy": 8,
+        "bennett": 4,
         "wood": 5,
         "rowan": 2,
         "jason": 9,
@@ -3213,7 +3213,7 @@
       "charged": 0,
       "topPerformerByManager": {
         "rushy": {
-          "playerName": "Tzolakis",
+          "playerName": "Pedro Porro",
           "points": 1,
           "managerKey": "rushy"
         },
@@ -3224,7 +3224,7 @@
         },
         "wallis": {
           "playerName": "Justin",
-          "points": 2,
+          "points": 10,
           "managerKey": "wallis"
         },
         "jls": {
@@ -3234,12 +3234,12 @@
         },
         "paddy": {
           "playerName": "Calvert-Lewin",
-          "points": 8,
+          "points": 7,
           "managerKey": "paddy"
         },
         "bennett": {
-          "playerName": "Elvedi",
-          "points": 3,
+          "playerName": "Kinsky",
+          "points": 2,
           "managerKey": "bennett"
         },
         "wood": {
@@ -3270,10 +3270,10 @@
       },
       "scapegoatByManager": {
         "rushy": {
-          "playerName": "Pedro Porro",
-          "points": 1,
+          "playerName": "Tzolakis",
+          "points": 0,
           "managerKey": "rushy",
-          "element": 499
+          "element": 571
         },
         "kellett": {
           "playerName": "Hinshelwood",
@@ -3295,13 +3295,13 @@
         },
         "paddy": {
           "playerName": "Muharemović",
-          "points": 2,
+          "points": 1,
           "managerKey": "paddy",
           "element": 334
         },
         "bennett": {
           "playerName": "Ajayi",
-          "points": 1,
+          "points": 0,
           "managerKey": "bennett",
           "element": 279
         },
@@ -3851,5 +3851,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-29T20:08:19.932Z"
+  "generatedAt": "2026-12-29T20:09:27.791Z"
 }
