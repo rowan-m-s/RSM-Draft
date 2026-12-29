@@ -3203,9 +3203,9 @@
         "jls": 3,
         "paddy": 10,
         "bennett": 5,
-        "wood": 2,
+        "wood": 5,
         "rowan": 2,
-        "jason": 2,
+        "jason": 8,
         "dj": 1,
         "ollie": 2
       },
@@ -3243,8 +3243,8 @@
           "managerKey": "bennett"
         },
         "wood": {
-          "playerName": "De Cuyper",
-          "points": 1,
+          "playerName": "Groß",
+          "points": 4,
           "managerKey": "wood"
         },
         "rowan": {
@@ -3253,8 +3253,8 @@
           "managerKey": "rowan"
         },
         "jason": {
-          "playerName": "Trafford",
-          "points": 1,
+          "playerName": "Kostoulas",
+          "points": 7,
           "managerKey": "jason"
         },
         "dj": {
@@ -3318,10 +3318,10 @@
           "element": 113
         },
         "jason": {
-          "playerName": "Kostoulas",
+          "playerName": "Trafford",
           "points": 1,
           "managerKey": "jason",
-          "element": 138
+          "element": 385
         },
         "dj": {
           "playerName": "Belloumi",
@@ -3851,5 +3851,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-29T20:02:40.109Z"
+  "generatedAt": "2026-12-29T20:04:55.895Z"
 }
