@@ -36,8 +36,8 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 116,
-      "ppg": 6.4,
+      "points": 117,
+      "ppg": 6.5,
       "goals": 2,
       "assists": 7,
       "cleanSheets": 11,
@@ -58,8 +58,8 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 107,
-      "ppg": 5.9,
+      "points": 108,
+      "ppg": 6,
       "goals": 6,
       "assists": 7,
       "cleanSheets": 11,
@@ -80,7 +80,7 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-11-29T15:30:06.190202Z",
-      "points": 104,
+      "points": 105,
       "ppg": 5.8,
       "goals": 1,
       "assists": 2,
@@ -124,8 +124,8 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 98,
-      "ppg": 5.4,
+      "points": 99,
+      "ppg": 5.5,
       "goals": 0,
       "assists": 0,
       "cleanSheets": 11,
@@ -146,7 +146,7 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 93,
+      "points": 94,
       "ppg": 5.2,
       "goals": 4,
       "assists": 5,
@@ -328,7 +328,7 @@
       "assists": 1,
       "cleanSheets": 9,
       "bonus": 8,
-      "positionRank": 6
+      "positionRank": 7
     },
     {
       "id": 60,
@@ -410,13 +410,13 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-12-14T20:30:05.420710Z",
-      "points": 85,
-      "ppg": 5,
+      "points": 86,
+      "ppg": 5.1,
       "goals": 2,
       "assists": 0,
       "cleanSheets": 7,
       "bonus": 8,
-      "positionRank": 7
+      "positionRank": 6
     },
     {
       "id": 79,
@@ -529,6 +529,28 @@
       "positionRank": 9
     },
     {
+      "id": 138,
+      "name": "Kostoulas",
+      "position": "FWD",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 647850,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 80,
+      "ppg": 4.4,
+      "goals": 6,
+      "assists": 5,
+      "cleanSheets": 8,
+      "bonus": 13,
+      "positionRank": 5
+    },
+    {
       "id": 449,
       "name": "Hall",
       "position": "DEF",
@@ -549,28 +571,6 @@
       "cleanSheets": 4,
       "bonus": 9,
       "positionRank": 9
-    },
-    {
-      "id": 138,
-      "name": "Kostoulas",
-      "position": "FWD",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 647850,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 79,
-      "ppg": 4.4,
-      "goals": 6,
-      "assists": 5,
-      "cleanSheets": 8,
-      "bonus": 13,
-      "positionRank": 5
     },
     {
       "id": 249,
@@ -771,6 +771,28 @@
       "positionRank": 8
     },
     {
+      "id": 496,
+      "name": "Kinsky",
+      "position": "GKP",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 485055,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 74,
+      "ppg": 4.1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 7,
+      "bonus": 5,
+      "positionRank": 5
+    },
+    {
       "id": 1,
       "name": "Raya",
       "position": "GKP",
@@ -835,28 +857,6 @@
       "cleanSheets": 5,
       "bonus": 4,
       "positionRank": 15
-    },
-    {
-      "id": 496,
-      "name": "Kinsky",
-      "position": "GKP",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 485055,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 73,
-      "ppg": 4.1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 7,
-      "bonus": 5,
-      "positionRank": 5
     },
     {
       "id": 295,
@@ -1453,6 +1453,28 @@
       "positionRank": 9
     },
     {
+      "id": 113,
+      "name": "F.Kadıoğlu",
+      "position": "DEF",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 231416,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-25T17:30:09.883815Z",
+      "points": 62,
+      "ppg": 4.1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 8,
+      "bonus": 3,
+      "positionRank": 25
+    },
+    {
       "id": 399,
       "name": "Cherki",
       "position": "MID",
@@ -1473,28 +1495,6 @@
       "cleanSheets": 3,
       "bonus": 9,
       "positionRank": 28
-    },
-    {
-      "id": 113,
-      "name": "F.Kadıoğlu",
-      "position": "DEF",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 231416,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-25T17:30:09.883815Z",
-      "points": 61,
-      "ppg": 4.1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 8,
-      "bonus": 3,
-      "positionRank": 25
     },
     {
       "id": 45,
@@ -1532,13 +1532,13 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-10-19T22:30:08.861525Z",
-      "points": 60,
+      "points": 61,
       "ppg": 3.8,
       "goals": 0,
       "assists": 4,
       "cleanSheets": 4,
       "bonus": 5,
-      "positionRank": 28
+      "positionRank": 27
     },
     {
       "id": 10,
@@ -1560,7 +1560,7 @@
       "assists": 5,
       "cleanSheets": 5,
       "bonus": 7,
-      "positionRank": 27
+      "positionRank": 28
     },
     {
       "id": 105,
@@ -1978,7 +1978,7 @@
       "assists": 4,
       "cleanSheets": 1,
       "bonus": 6,
-      "positionRank": 45
+      "positionRank": 46
     },
     {
       "id": 384,
@@ -2001,6 +2001,28 @@
       "cleanSheets": 4,
       "bonus": 1,
       "positionRank": 13
+    },
+    {
+      "id": 123,
+      "name": "Hinshelwood",
+      "position": "MID",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 532529,
+      "owner": "kellett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-27T19:30:07.780933Z",
+      "points": 52,
+      "ppg": 4.3,
+      "goals": 5,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 6,
+      "positionRank": 44
     },
     {
       "id": 233,
@@ -2047,26 +2069,26 @@
       "positionRank": 12
     },
     {
-      "id": 123,
-      "name": "Hinshelwood",
-      "position": "MID",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 532529,
-      "owner": "kellett",
+      "id": 503,
+      "name": "Van de Ven",
+      "position": "DEF",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 491279,
+      "owner": "ollie",
       "status": "a",
       "chanceOfPlaying": 100,
       "news": null,
-      "newsAdded": "2026-08-27T19:30:07.780933Z",
-      "points": 51,
-      "ppg": 4.3,
-      "goals": 5,
+      "newsAdded": "2026-08-21T15:00:07.610517Z",
+      "points": 52,
+      "ppg": 3.3,
+      "goals": 0,
       "assists": 0,
-      "cleanSheets": 4,
-      "bonus": 6,
-      "positionRank": 48
+      "cleanSheets": 6,
+      "bonus": 3,
+      "positionRank": 36
     },
     {
       "id": 47,
@@ -2088,7 +2110,7 @@
       "assists": 1,
       "cleanSheets": 7,
       "bonus": 0,
-      "positionRank": 46
+      "positionRank": 47
     },
     {
       "id": 226,
@@ -2132,7 +2154,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 38
+      "positionRank": 39
     },
     {
       "id": 194,
@@ -2155,28 +2177,6 @@
       "cleanSheets": 3,
       "bonus": 3,
       "positionRank": 12
-    },
-    {
-      "id": 503,
-      "name": "Van de Ven",
-      "position": "DEF",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 491279,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-21T15:00:07.610517Z",
-      "points": 51,
-      "ppg": 3.2,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 6,
-      "bonus": 3,
-      "positionRank": 39
     },
     {
       "id": 542,
@@ -2663,6 +2663,28 @@
       "positionRank": 75
     },
     {
+      "id": 401,
+      "name": "Marmoush",
+      "position": "FWD",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 438234,
+      "owner": "jls",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-19T22:30:08.721497Z",
+      "points": 42,
+      "ppg": 2.6,
+      "goals": 2,
+      "assists": 1,
+      "cleanSheets": 6,
+      "bonus": 5,
+      "positionRank": 17
+    },
+    {
       "id": 636,
       "name": "Osorio",
       "position": "MID",
@@ -2685,28 +2707,6 @@
       "positionRank": 76
     },
     {
-      "id": 401,
-      "name": "Marmoush",
-      "position": "FWD",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 438234,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-19T22:30:08.721497Z",
-      "points": 41,
-      "ppg": 2.6,
-      "goals": 2,
-      "assists": 1,
-      "cleanSheets": 6,
-      "bonus": 5,
-      "positionRank": 18
-    },
-    {
       "id": 222,
       "name": "Strand Larsen",
       "position": "FWD",
@@ -2726,7 +2726,7 @@
       "assists": 2,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 17
+      "positionRank": 18
     },
     {
       "id": 448,
@@ -2883,6 +2883,28 @@
       "positionRank": 20
     },
     {
+      "id": 499,
+      "name": "Pedro Porro",
+      "position": "DEF",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 441164,
+      "owner": "rushy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-19T12:00:08.823872Z",
+      "points": 38,
+      "ppg": 2.9,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 4,
+      "bonus": 3,
+      "positionRank": 65
+    },
+    {
       "id": 201,
       "name": "Muñoz",
       "position": "DEF",
@@ -2902,28 +2924,6 @@
       "assists": 2,
       "cleanSheets": 1,
       "bonus": 2,
-      "positionRank": 65
-    },
-    {
-      "id": 499,
-      "name": "Pedro Porro",
-      "position": "DEF",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 441164,
-      "owner": "rushy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-19T12:00:08.823872Z",
-      "points": 37,
-      "ppg": 2.8,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 4,
-      "bonus": 3,
       "positionRank": 66
     },
     {
@@ -3059,6 +3059,28 @@
       "positionRank": 69
     },
     {
+      "id": 328,
+      "name": "Struijk",
+      "position": "DEF",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 222694,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-18T16:30:06.447312Z",
+      "points": 34,
+      "ppg": 3.1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 0,
+      "positionRank": 72
+    },
+    {
       "id": 552,
       "name": "Brobbey",
       "position": "FWD",
@@ -3101,28 +3123,6 @@
       "cleanSheets": 2,
       "bonus": 2,
       "positionRank": 75
-    },
-    {
-      "id": 328,
-      "name": "Struijk",
-      "position": "DEF",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 222694,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-18T16:30:06.447312Z",
-      "points": 33,
-      "ppg": 3,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 0,
-      "positionRank": 74
     },
     {
       "id": 649,
@@ -3872,7 +3872,7 @@
       "assists": 2,
       "cleanSheets": 7,
       "bonus": 2,
-      "positionRank": 44
+      "positionRank": 45
     },
     {
       "id": 73,
@@ -3894,7 +3894,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 2,
-      "positionRank": 47
+      "positionRank": 48
     },
     {
       "id": 258,
@@ -3916,7 +3916,7 @@
       "assists": 2,
       "cleanSheets": 5,
       "bonus": 4,
-      "positionRank": 37
+      "positionRank": 38
     },
     {
       "id": 173,
@@ -3938,7 +3938,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 36
+      "positionRank": 37
     },
     {
       "id": 210,
@@ -4601,6 +4601,28 @@
       "positionRank": 58
     },
     {
+      "id": 525,
+      "name": "Fernandes",
+      "position": "MID",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 551226,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 41,
+      "ppg": 2.6,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 6,
+      "bonus": 0,
+      "positionRank": 79
+    },
+    {
       "id": 572,
       "name": "Florentino",
       "position": "MID",
@@ -4620,7 +4642,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 79
+      "positionRank": 80
     },
     {
       "id": 242,
@@ -4667,14 +4689,36 @@
       "positionRank": 59
     },
     {
-      "id": 525,
-      "name": "Fernandes",
+      "id": 632,
+      "name": "Andrés",
+      "position": "MID",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 592984,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-05T19:30:06.458669Z",
+      "points": 40,
+      "ppg": 2.9,
+      "goals": 1,
+      "assists": 2,
+      "cleanSheets": 8,
+      "bonus": 0,
+      "positionRank": 84
+    },
+    {
+      "id": 522,
+      "name": "Gray",
       "position": "MID",
       "club": "Spurs",
       "clubShort": "TOT",
       "clubCode": 6,
       "teamId": 19,
-      "photoCode": 551226,
+      "photoCode": 547701,
       "owner": null,
       "status": "a",
       "chanceOfPlaying": null,
@@ -4682,11 +4726,11 @@
       "newsAdded": null,
       "points": 40,
       "ppg": 2.5,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 6,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 81
+      "positionRank": 82
     },
     {
       "id": 551,
@@ -4708,7 +4752,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 82
+      "positionRank": 83
     },
     {
       "id": 254,
@@ -4752,51 +4796,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 2,
-      "positionRank": 80
-    },
-    {
-      "id": 632,
-      "name": "Andrés",
-      "position": "MID",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 592984,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-05T19:30:06.458669Z",
-      "points": 39,
-      "ppg": 2.8,
-      "goals": 1,
-      "assists": 2,
-      "cleanSheets": 8,
-      "bonus": 0,
-      "positionRank": 85
-    },
-    {
-      "id": 522,
-      "name": "Gray",
-      "position": "MID",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 547701,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 39,
-      "ppg": 2.4,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 0,
-      "positionRank": 84
+      "positionRank": 81
     },
     {
       "id": 161,
@@ -4818,7 +4818,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 83
+      "positionRank": 85
     },
     {
       "id": 656,
@@ -5170,7 +5170,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 73
+      "positionRank": 74
     },
     {
       "id": 153,
@@ -5192,7 +5192,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 72
+      "positionRank": 73
     },
     {
       "id": 415,
@@ -5217,6 +5217,28 @@
       "positionRank": 100
     },
     {
+      "id": 514,
+      "name": "Tel",
+      "position": "MID",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 511499,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-07T18:30:09.104275Z",
+      "points": 33,
+      "ppg": 2.8,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 3,
+      "bonus": 4,
+      "positionRank": 101
+    },
+    {
       "id": 544,
       "name": "Xhaka",
       "position": "MID",
@@ -5236,7 +5258,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 5,
-      "positionRank": 101
+      "positionRank": 102
     },
     {
       "id": 119,
@@ -5280,7 +5302,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 5,
-      "positionRank": 102
+      "positionRank": 103
     },
     {
       "id": 213,
@@ -5302,7 +5324,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 2,
-      "positionRank": 103
+      "positionRank": 104
     },
     {
       "id": 37,
@@ -5347,28 +5369,6 @@
       "cleanSheets": 2,
       "bonus": 1,
       "positionRank": 76
-    },
-    {
-      "id": 514,
-      "name": "Tel",
-      "position": "MID",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 511499,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-07T18:30:09.104275Z",
-      "points": 32,
-      "ppg": 2.7,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 3,
-      "bonus": 4,
-      "positionRank": 104
     },
     {
       "id": 614,
@@ -6867,6 +6867,28 @@
       "positionRank": 148
     },
     {
+      "id": 520,
+      "name": "Bergvall",
+      "position": "MID",
+      "club": "Spurs",
+      "clubShort": "TOT",
+      "clubCode": 6,
+      "teamId": 19,
+      "photoCode": 570526,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-27T15:30:06.712878Z",
+      "points": 19,
+      "ppg": 1.9,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 1,
+      "positionRank": 151
+    },
+    {
       "id": 186,
       "name": "Mason-Clark",
       "position": "MID",
@@ -6933,28 +6955,6 @@
       "positionRank": 35
     },
     {
-      "id": 520,
-      "name": "Bergvall",
-      "position": "MID",
-      "club": "Spurs",
-      "clubShort": "TOT",
-      "clubCode": 6,
-      "teamId": 19,
-      "photoCode": 570526,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-27T15:30:06.712878Z",
-      "points": 18,
-      "ppg": 1.8,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 1,
-      "positionRank": 154
-    },
-    {
       "id": 9,
       "name": "Hincapie",
       "position": "DEF",
@@ -6996,7 +6996,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 2,
-      "positionRank": 153
+      "positionRank": 154
     },
     {
       "id": 638,
@@ -7040,7 +7040,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 151
+      "positionRank": 152
     },
     {
       "id": 422,
@@ -7084,7 +7084,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 152
+      "positionRank": 153
     },
     {
       "id": 152,
@@ -7260,7 +7260,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 109
+      "positionRank": 110
     },
     {
       "id": 340,
@@ -7283,6 +7283,28 @@
       "cleanSheets": 0,
       "bonus": 1,
       "positionRank": 161
+    },
+    {
+      "id": 613,
+      "name": "Hadjam",
+      "position": "DEF",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 512123,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-14T15:00:05.225678Z",
+      "points": 16,
+      "ppg": 2,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 109
     },
     {
       "id": 585,
@@ -7370,7 +7392,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 111
+      "positionRank": 112
     },
     {
       "id": 359,
@@ -7392,29 +7414,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 110
-    },
-    {
-      "id": 613,
-      "name": "Hadjam",
-      "position": "DEF",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 512123,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-14T15:00:05.225678Z",
-      "points": 15,
-      "ppg": 1.9,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 112
+      "positionRank": 111
     },
     {
       "id": 381,
@@ -15227,5 +15227,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-29T20:50:06.864Z"
+  "generatedAt": "2026-12-29T20:51:14.606Z"
 }
