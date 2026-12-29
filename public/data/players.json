@@ -529,28 +529,6 @@
       "positionRank": 9
     },
     {
-      "id": 138,
-      "name": "Kostoulas",
-      "position": "FWD",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 647850,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 80,
-      "ppg": 4.4,
-      "goals": 6,
-      "assists": 5,
-      "cleanSheets": 8,
-      "bonus": 13,
-      "positionRank": 5
-    },
-    {
       "id": 449,
       "name": "Hall",
       "position": "DEF",
@@ -571,6 +549,28 @@
       "cleanSheets": 4,
       "bonus": 9,
       "positionRank": 9
+    },
+    {
+      "id": 138,
+      "name": "Kostoulas",
+      "position": "FWD",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 647850,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 79,
+      "ppg": 4.4,
+      "goals": 6,
+      "assists": 5,
+      "cleanSheets": 8,
+      "bonus": 13,
+      "positionRank": 5
     },
     {
       "id": 249,
@@ -2836,7 +2836,7 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 3,
-      "positionRank": 85
+      "positionRank": 86
     },
     {
       "id": 412,
@@ -4576,7 +4576,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 77
+      "positionRank": 78
     },
     {
       "id": 474,
@@ -4599,6 +4599,28 @@
       "cleanSheets": 2,
       "bonus": 1,
       "positionRank": 59
+    },
+    {
+      "id": 339,
+      "name": "Longstaff",
+      "position": "MID",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 180135,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 41,
+      "ppg": 2.9,
+      "goals": 2,
+      "assists": 2,
+      "cleanSheets": 5,
+      "bonus": 3,
+      "positionRank": 77
     },
     {
       "id": 390,
@@ -4642,7 +4664,7 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 0,
-      "positionRank": 79
+      "positionRank": 80
     },
     {
       "id": 551,
@@ -4664,7 +4686,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 80
+      "positionRank": 81
     },
     {
       "id": 254,
@@ -4708,7 +4730,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 2,
-      "positionRank": 78
+      "positionRank": 79
     },
     {
       "id": 632,
@@ -4730,7 +4752,7 @@
       "assists": 2,
       "cleanSheets": 8,
       "bonus": 0,
-      "positionRank": 83
+      "positionRank": 84
     },
     {
       "id": 522,
@@ -4752,7 +4774,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 82
+      "positionRank": 83
     },
     {
       "id": 161,
@@ -4774,7 +4796,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 81
+      "positionRank": 82
     },
     {
       "id": 656,
@@ -4818,7 +4840,7 @@
       "assists": 2,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 87
+      "positionRank": 88
     },
     {
       "id": 242,
@@ -4840,7 +4862,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 86
+      "positionRank": 87
     },
     {
       "id": 54,
@@ -4862,29 +4884,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 6,
-      "positionRank": 84
-    },
-    {
-      "id": 339,
-      "name": "Longstaff",
-      "position": "MID",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 180135,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 38,
-      "ppg": 2.7,
-      "goals": 2,
-      "assists": 1,
-      "cleanSheets": 5,
-      "bonus": 3,
-      "positionRank": 89
+      "positionRank": 85
     },
     {
       "id": 204,
@@ -4928,7 +4928,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 88
+      "positionRank": 89
     },
     {
       "id": 459,
@@ -15227,5 +15227,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-29T20:11:43.319Z"
+  "generatedAt": "2026-12-29T20:12:51.056Z"
 }
