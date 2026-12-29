@@ -3197,15 +3197,15 @@
       "confirmExpectedUtc": "2026-12-31T20:15:00.000Z",
       "revealFromUtc": "2026-12-31T00:25:00.000Z",
       "scores": {
-        "rushy": 3,
+        "rushy": 2,
         "kellett": 3,
-        "wallis": 19,
-        "jls": 13,
+        "wallis": 18,
+        "jls": 12,
         "paddy": 14,
-        "bennett": 19,
+        "bennett": 18,
         "wood": 7,
         "rowan": 6,
-        "jason": 18,
+        "jason": 19,
         "dj": 4,
         "ollie": 6
       },
@@ -3224,12 +3224,12 @@
         },
         "wallis": {
           "playerName": "Justin",
-          "points": 14,
+          "points": 13,
           "managerKey": "wallis"
         },
         "jls": {
           "playerName": "Bogle",
-          "points": 7,
+          "points": 6,
           "managerKey": "jls"
         },
         "paddy": {
@@ -3271,7 +3271,7 @@
       "scapegoatByManager": {
         "rushy": {
           "playerName": "Tzolakis",
-          "points": 1,
+          "points": 0,
           "managerKey": "rushy",
           "element": 571
         },
@@ -3301,7 +3301,7 @@
         },
         "bennett": {
           "playerName": "Ajayi",
-          "points": 0,
+          "points": -1,
           "managerKey": "bennett",
           "element": 279
         },
@@ -3318,10 +3318,10 @@
           "element": 226
         },
         "jason": {
-          "playerName": "Anderson",
-          "points": 4,
+          "playerName": "Georginio",
+          "points": 1,
           "managerKey": "jason",
-          "element": 481
+          "element": 125
         },
         "dj": {
           "playerName": "Belloumi",
@@ -3851,5 +3851,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-29T21:08:13.411Z"
+  "generatedAt": "2026-12-29T21:11:35.544Z"
 }
