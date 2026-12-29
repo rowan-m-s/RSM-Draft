@@ -1157,7 +1157,7 @@
         "points": 0
       },
       {
-        "element": 367,
+        "element": 286,
         "starter": true,
         "position": 7,
         "subbedOn": false,
@@ -1165,7 +1165,7 @@
         "points": 0
       },
       {
-        "element": 591,
+        "element": 367,
         "starter": true,
         "position": 8,
         "subbedOn": false,
@@ -1205,7 +1205,7 @@
         "points": 0
       },
       {
-        "element": 34,
+        "element": 649,
         "starter": false,
         "position": 13,
         "subbedOn": false,
@@ -1213,7 +1213,7 @@
         "points": 0
       },
       {
-        "element": 649,
+        "element": 418,
         "starter": false,
         "position": 14,
         "subbedOn": false,
@@ -1544,18 +1544,6 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-11-15T10:30:05.648897Z"
-    },
-    "34": {
-      "name": "Pau",
-      "position": "DEF",
-      "teamId": 2,
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "photoCode": 244954,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-12T18:00:08.712707Z"
     },
     "36": {
       "name": "Maatsen",
@@ -2337,6 +2325,18 @@
       "news": null,
       "newsAdded": null
     },
+    "286": {
+      "name": "Belloumi",
+      "position": "MID",
+      "teamId": 11,
+      "clubShort": "HUL",
+      "clubCode": 88,
+      "photoCode": 540324,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-10T19:00:09.431074Z"
+    },
     "295": {
       "name": "McBurnie",
       "position": "FWD",
@@ -2696,6 +2696,18 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null
+    },
+    "418": {
+      "name": "Maguire",
+      "position": "DEF",
+      "teamId": 16,
+      "clubShort": "MUN",
+      "clubCode": 1,
+      "photoCode": 95658,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-05T19:00:06.023910Z"
     },
     "426": {
       "name": "B.Fernandes",
@@ -3225,18 +3237,6 @@
       "news": null,
       "newsAdded": "2026-10-17T12:00:10.154091Z"
     },
-    "591": {
-      "name": "Enciso",
-      "position": "MID",
-      "teamId": 12,
-      "clubShort": "IPS",
-      "clubCode": 40,
-      "photoCode": 474120,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-22T18:00:07.551930Z"
-    },
     "597": {
       "name": "Suzuki",
       "position": "GKP",
@@ -3334,5 +3334,5 @@
       "newsAdded": "2026-11-29T14:30:06.094566Z"
     }
   },
-  "generatedAt": "2026-12-28T21:18:05.580Z"
+  "generatedAt": "2026-12-29T05:32:59.747Z"
 }
