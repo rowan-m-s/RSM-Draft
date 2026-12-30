@@ -384,10 +384,10 @@
       "teamId": 3,
       "photoCode": 463981,
       "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
+      "status": "d",
+      "chanceOfPlaying": 75,
+      "news": "Head injury - 75% chance of playing",
+      "newsAdded": "2026-12-30T20:30:06.130549Z",
       "points": 86,
       "ppg": 4.8,
       "goals": 1,
@@ -2022,7 +2022,7 @@
       "assists": 4,
       "cleanSheets": 2,
       "bonus": 6,
-      "positionRank": 42
+      "positionRank": 43
     },
     {
       "id": 472,
@@ -2368,13 +2368,13 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 49,
+      "points": 48,
       "ppg": 2.7,
       "goals": 1,
       "assists": 0,
       "cleanSheets": 5,
-      "bonus": 3,
-      "positionRank": 60
+      "bonus": 2,
+      "positionRank": 63
     },
     {
       "id": 397,
@@ -3809,6 +3809,28 @@
       "positionRank": 40
     },
     {
+      "id": 73,
+      "name": "Adams",
+      "position": "MID",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 200785,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-15T16:30:07.029928Z",
+      "points": 54,
+      "ppg": 3,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 4,
+      "positionRank": 41
+    },
+    {
       "id": 261,
       "name": "Iwobi",
       "position": "MID",
@@ -3828,7 +3850,7 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 7,
-      "positionRank": 41
+      "positionRank": 42
     },
     {
       "id": 567,
@@ -3850,28 +3872,6 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 43
-    },
-    {
-      "id": 73,
-      "name": "Adams",
-      "position": "MID",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 200785,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-15T16:30:07.029928Z",
-      "points": 53,
-      "ppg": 2.9,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 3,
       "positionRank": 44
     },
     {
@@ -4092,7 +4092,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 6,
-      "positionRank": 61
+      "positionRank": 60
     },
     {
       "id": 282,
@@ -4180,7 +4180,7 @@
       "assists": 2,
       "cleanSheets": 4,
       "bonus": 3,
-      "positionRank": 62
+      "positionRank": 61
     },
     {
       "id": 305,
@@ -4268,7 +4268,7 @@
       "assists": 2,
       "cleanSheets": 4,
       "bonus": 6,
-      "positionRank": 63
+      "positionRank": 62
     },
     {
       "id": 304,
@@ -5644,10 +5644,10 @@
       "teamId": 3,
       "photoCode": 158499,
       "owner": null,
-      "status": "a",
+      "status": "s",
       "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-07-24T17:30:10.035483Z",
+      "news": "Suspended until 5 Jan",
+      "newsAdded": "2026-12-30T20:30:06.148546Z",
       "points": 29,
       "ppg": 1.8,
       "goals": 0,
@@ -15249,5 +15249,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-30T20:27:16.778Z"
+  "generatedAt": "2026-12-30T20:31:54.236Z"
 }
