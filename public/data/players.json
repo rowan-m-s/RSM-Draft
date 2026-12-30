@@ -1145,6 +1145,28 @@
       "positionRank": 20
     },
     {
+      "id": 211,
+      "name": "Yeremy",
+      "position": "MID",
+      "club": "Crystal Palace",
+      "clubShort": "CRY",
+      "clubCode": 31,
+      "teamId": 8,
+      "photoCode": 488024,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-21T17:30:05.694046Z",
+      "points": 69,
+      "ppg": 4.1,
+      "goals": 3,
+      "assists": 5,
+      "cleanSheets": 3,
+      "bonus": 9,
+      "positionRank": 21
+    },
+    {
       "id": 350,
       "name": "A.Becker",
       "position": "GKP",
@@ -1186,7 +1208,7 @@
       "assists": 4,
       "cleanSheets": 6,
       "bonus": 8,
-      "positionRank": 21
+      "positionRank": 22
     },
     {
       "id": 534,
@@ -1209,28 +1231,6 @@
       "cleanSheets": 6,
       "bonus": 4,
       "positionRank": 18
-    },
-    {
-      "id": 211,
-      "name": "Yeremy",
-      "position": "MID",
-      "club": "Crystal Palace",
-      "clubShort": "CRY",
-      "clubCode": 31,
-      "teamId": 8,
-      "photoCode": 488024,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-21T17:30:05.694046Z",
-      "points": 68,
-      "ppg": 4,
-      "goals": 3,
-      "assists": 5,
-      "cleanSheets": 3,
-      "bonus": 8,
-      "positionRank": 22
     },
     {
       "id": 388,
@@ -1968,10 +1968,10 @@
       "teamId": 18,
       "photoCode": 456512,
       "owner": "paddy",
-      "status": "a",
+      "status": "d",
       "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-29T15:00:10.057610Z",
+      "news": "Thigh injury - 75% chance of playing",
+      "newsAdded": "2026-12-30T20:00:07.158787Z",
       "points": 55,
       "ppg": 3.2,
       "goals": 4,
@@ -2346,13 +2346,13 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 48,
+      "points": 49,
       "ppg": 2.7,
       "goals": 1,
       "assists": 0,
       "cleanSheets": 5,
-      "bonus": 2,
-      "positionRank": 62
+      "bonus": 3,
+      "positionRank": 60
     },
     {
       "id": 397,
@@ -3752,10 +3752,10 @@
       "teamId": 8,
       "photoCode": 209400,
       "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
+      "status": "s",
+      "chanceOfPlaying": 0,
+      "news": "Suspended until 6 Jan",
+      "newsAdded": "2026-12-30T20:00:06.928679Z",
       "points": 59,
       "ppg": 3.3,
       "goals": 1,
@@ -4092,7 +4092,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 6,
-      "positionRank": 60
+      "positionRank": 61
     },
     {
       "id": 282,
@@ -4202,7 +4202,29 @@
       "assists": 2,
       "cleanSheets": 4,
       "bonus": 3,
-      "positionRank": 61
+      "positionRank": 62
+    },
+    {
+      "id": 579,
+      "name": "Charles",
+      "position": "MID",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 463210,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-19T17:00:07.303262Z",
+      "points": 48,
+      "ppg": 2.8,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 4,
+      "bonus": 4,
+      "positionRank": 66
     },
     {
       "id": 339,
@@ -4269,28 +4291,6 @@
       "cleanSheets": 5,
       "bonus": 1,
       "positionRank": 45
-    },
-    {
-      "id": 579,
-      "name": "Charles",
-      "position": "MID",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 463210,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-19T17:00:07.303262Z",
-      "points": 47,
-      "ppg": 2.8,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 4,
-      "bonus": 3,
-      "positionRank": 66
     },
     {
       "id": 305,
@@ -15249,5 +15249,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-30T20:00:55.946Z"
+  "generatedAt": "2026-12-30T20:02:05.177Z"
 }
