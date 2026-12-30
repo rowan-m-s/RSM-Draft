@@ -3,9 +3,9 @@
     {
       "key": "paddy",
       "rank": 1,
-      "total": 846,
-      "gw": 48,
-      "month": 289,
+      "total": 845,
+      "gw": 47,
+      "month": 288,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -37,9 +37,9 @@
     {
       "key": "bennett",
       "rank": 3,
-      "total": 786,
-      "gw": 31,
-      "month": 225,
+      "total": 785,
+      "gw": 30,
+      "month": 224,
       "kochCount": 0,
       "motmCount": 1,
       "forfeits": 0,
@@ -71,9 +71,9 @@
     {
       "key": "rowan",
       "rank": 5,
-      "total": 737,
-      "gw": 16,
-      "month": 206,
+      "total": 740,
+      "gw": 19,
+      "month": 209,
       "kochCount": 3,
       "motmCount": 1,
       "forfeits": 15,
@@ -105,9 +105,9 @@
     {
       "key": "wallis",
       "rank": 7,
-      "total": 684,
-      "gw": 32,
-      "month": 225,
+      "total": 683,
+      "gw": 31,
+      "month": 224,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -154,8 +154,25 @@
       }
     },
     {
-      "key": "ollie",
+      "key": "dj",
       "rank": 10,
+      "total": 671,
+      "gw": 35,
+      "month": 210,
+      "kochCount": 3,
+      "motmCount": 0,
+      "forfeits": 15,
+      "potsWon": 0,
+      "balance": -15,
+      "topPerformer": {
+        "playerName": "Thiago",
+        "points": 59,
+        "managerKey": "dj"
+      }
+    },
+    {
+      "key": "ollie",
+      "rank": 11,
       "total": 666,
       "gw": 24,
       "month": 196,
@@ -169,23 +186,6 @@
         "points": 73,
         "managerKey": "ollie"
       }
-    },
-    {
-      "key": "dj",
-      "rank": 11,
-      "total": 664,
-      "gw": 28,
-      "month": 203,
-      "kochCount": 3,
-      "motmCount": 0,
-      "forfeits": 15,
-      "potsWon": 0,
-      "balance": -15,
-      "topPerformer": {
-        "playerName": "Suzuki",
-        "points": 59,
-        "managerKey": "dj"
-      }
     }
   ],
   "latestSettledGameweek": 17,
@@ -195,7 +195,7 @@
     "keys": [
       "paddy"
     ],
-    "total": 846,
+    "total": 845,
     "since": 13,
     "sinceByKey": {
       "paddy": 13
@@ -205,7 +205,7 @@
     "displaced": "wood",
     "changed": false
   },
-  "generatedAt": "2026-12-30T20:14:42.695Z",
+  "generatedAt": "2026-12-30T20:16:59.226Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
