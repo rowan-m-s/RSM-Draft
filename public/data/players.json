@@ -1167,28 +1167,6 @@
       "positionRank": 7
     },
     {
-      "id": 105,
-      "name": "Anthony",
-      "position": "MID",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 444180,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 68,
-      "ppg": 4,
-      "goals": 3,
-      "assists": 4,
-      "cleanSheets": 6,
-      "bonus": 8,
-      "positionRank": 21
-    },
-    {
       "id": 534,
       "name": "Hume",
       "position": "DEF",
@@ -1230,6 +1208,28 @@
       "assists": 5,
       "cleanSheets": 3,
       "bonus": 8,
+      "positionRank": 21
+    },
+    {
+      "id": 105,
+      "name": "Anthony",
+      "position": "MID",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 444180,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 67,
+      "ppg": 3.9,
+      "goals": 3,
+      "assists": 4,
+      "cleanSheets": 6,
+      "bonus": 7,
       "positionRank": 22
     },
     {
@@ -2346,13 +2346,13 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 49,
+      "points": 48,
       "ppg": 2.7,
       "goals": 1,
       "assists": 0,
       "cleanSheets": 5,
-      "bonus": 3,
-      "positionRank": 60
+      "bonus": 2,
+      "positionRank": 62
     },
     {
       "id": 397,
@@ -4092,7 +4092,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 6,
-      "positionRank": 61
+      "positionRank": 60
     },
     {
       "id": 282,
@@ -4202,7 +4202,7 @@
       "assists": 2,
       "cleanSheets": 4,
       "bonus": 3,
-      "positionRank": 62
+      "positionRank": 61
     },
     {
       "id": 579,
@@ -15249,5 +15249,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-30T20:06:44.040Z"
+  "generatedAt": "2026-12-30T20:07:52.335Z"
 }
