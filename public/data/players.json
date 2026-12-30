@@ -441,28 +441,6 @@
       "positionRank": 8
     },
     {
-      "id": 15,
-      "name": "Ødegaard",
-      "position": "MID",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 184029,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 85,
-      "ppg": 4.7,
-      "goals": 5,
-      "assists": 2,
-      "cleanSheets": 7,
-      "bonus": 14,
-      "positionRank": 7
-    },
-    {
       "id": 79,
       "name": "Evanilson",
       "position": "FWD",
@@ -505,6 +483,28 @@
       "cleanSheets": 4,
       "bonus": 14,
       "positionRank": 8
+    },
+    {
+      "id": 15,
+      "name": "Ødegaard",
+      "position": "MID",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 184029,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 84,
+      "ppg": 4.7,
+      "goals": 5,
+      "assists": 2,
+      "cleanSheets": 7,
+      "bonus": 13,
+      "positionRank": 7
     },
     {
       "id": 40,
@@ -573,6 +573,28 @@
       "positionRank": 9
     },
     {
+      "id": 26,
+      "name": "Havertz",
+      "position": "FWD",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 219847,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-24T22:00:09.120308Z",
+      "points": 80,
+      "ppg": 4.4,
+      "goals": 7,
+      "assists": 2,
+      "cleanSheets": 6,
+      "bonus": 14,
+      "positionRank": 5
+    },
+    {
       "id": 138,
       "name": "Kostoulas",
       "position": "FWD",
@@ -592,7 +614,7 @@
       "assists": 5,
       "cleanSheets": 8,
       "bonus": 13,
-      "positionRank": 5
+      "positionRank": 6
     },
     {
       "id": 249,
@@ -615,28 +637,6 @@
       "cleanSheets": 4,
       "bonus": 10,
       "positionRank": 7
-    },
-    {
-      "id": 26,
-      "name": "Havertz",
-      "position": "FWD",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 219847,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-24T22:00:09.120308Z",
-      "points": 79,
-      "ppg": 4.4,
-      "goals": 7,
-      "assists": 2,
-      "cleanSheets": 6,
-      "bonus": 13,
-      "positionRank": 6
     },
     {
       "id": 379,
@@ -4337,28 +4337,6 @@
       "positionRank": 67
     },
     {
-      "id": 579,
-      "name": "Charles",
-      "position": "MID",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 463210,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-19T17:00:07.303262Z",
-      "points": 47,
-      "ppg": 2.8,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 4,
-      "bonus": 3,
-      "positionRank": 68
-    },
-    {
       "id": 592,
       "name": "Ouattara",
       "position": "DEF",
@@ -4400,7 +4378,7 @@
       "assists": 4,
       "cleanSheets": 3,
       "bonus": 3,
-      "positionRank": 69
+      "positionRank": 68
     },
     {
       "id": 377,
@@ -4422,7 +4400,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 71
+      "positionRank": 70
     },
     {
       "id": 345,
@@ -4444,7 +4422,7 @@
       "assists": 2,
       "cleanSheets": 8,
       "bonus": 0,
-      "positionRank": 70
+      "positionRank": 69
     },
     {
       "id": 455,
@@ -4466,7 +4444,7 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 2,
-      "positionRank": 72
+      "positionRank": 71
     },
     {
       "id": 244,
@@ -4488,7 +4466,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 73
+      "positionRank": 72
     },
     {
       "id": 202,
@@ -4532,6 +4510,28 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 0,
+      "positionRank": 73
+    },
+    {
+      "id": 579,
+      "name": "Charles",
+      "position": "MID",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 463210,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-19T17:00:07.303262Z",
+      "points": 44,
+      "ppg": 2.6,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 4,
+      "bonus": 3,
       "positionRank": 74
     },
     {
@@ -15249,5 +15249,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-30T20:34:15.223Z"
+  "generatedAt": "2026-12-30T20:37:45.453Z"
 }
