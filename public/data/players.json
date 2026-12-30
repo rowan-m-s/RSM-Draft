@@ -441,6 +441,28 @@
       "positionRank": 8
     },
     {
+      "id": 15,
+      "name": "Ødegaard",
+      "position": "MID",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 184029,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 85,
+      "ppg": 4.7,
+      "goals": 5,
+      "assists": 2,
+      "cleanSheets": 7,
+      "bonus": 14,
+      "positionRank": 7
+    },
+    {
       "id": 79,
       "name": "Evanilson",
       "position": "FWD",
@@ -461,28 +483,6 @@
       "cleanSheets": 8,
       "bonus": 12,
       "positionRank": 4
-    },
-    {
-      "id": 15,
-      "name": "Ødegaard",
-      "position": "MID",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 184029,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 84,
-      "ppg": 4.7,
-      "goals": 5,
-      "assists": 2,
-      "cleanSheets": 7,
-      "bonus": 13,
-      "positionRank": 7
     },
     {
       "id": 53,
@@ -9108,7 +9108,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 142
+      "positionRank": 143
     },
     {
       "id": 648,
@@ -9218,7 +9218,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 143
+      "positionRank": 144
     },
     {
       "id": 645,
@@ -9241,6 +9241,28 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 204
+    },
+    {
+      "id": 66,
+      "name": "Soler",
+      "position": "DEF",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 575901,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-15T16:30:07.021055Z",
+      "points": 4,
+      "ppg": 1.3,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 1,
+      "positionRank": 142
     },
     {
       "id": 463,
@@ -9483,28 +9505,6 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 206
-    },
-    {
-      "id": 66,
-      "name": "Soler",
-      "position": "DEF",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 575901,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-15T16:30:07.021055Z",
-      "points": 3,
-      "ppg": 1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 144
     },
     {
       "id": 575,
@@ -15249,5 +15249,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-30T20:18:09.580Z"
+  "generatedAt": "2026-12-30T20:19:17.956Z"
 }
