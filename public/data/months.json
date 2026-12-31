@@ -378,21 +378,23 @@
       ],
       "totals": {
         "rushy": 243,
-        "kellett": 259,
-        "wallis": 259,
+        "kellett": 266,
+        "wallis": 265,
         "jls": 223,
-        "paddy": 292,
+        "paddy": 295,
         "bennett": 233,
-        "wood": 258,
-        "rowan": 246,
+        "wood": 259,
+        "rowan": 247,
         "jason": 243,
-        "dj": 224,
+        "dj": 225,
         "ollie": 212
       },
-      "pot": 25,
-      "settled": false,
-      "winnerKeys": [],
-      "potPerWinner": 0,
+      "pot": 30,
+      "settled": true,
+      "winnerKeys": [
+        "paddy"
+      ],
+      "potPerWinner": 30,
       "topPerformer": {
         "playerName": "Barnes",
         "points": 55,
@@ -457,5 +459,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-30T22:17:15.205Z"
+  "generatedAt": "2026-12-31T01:33:06.027Z"
 }

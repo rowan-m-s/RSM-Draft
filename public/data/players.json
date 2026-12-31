@@ -595,6 +595,28 @@
       "positionRank": 10
     },
     {
+      "id": 480,
+      "name": "Gibbs-White",
+      "position": "MID",
+      "club": "Nott'm Forest",
+      "clubShort": "NFO",
+      "clubCode": 17,
+      "teamId": 18,
+      "photoCode": 222531,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-16T17:30:09.546992Z",
+      "points": 80,
+      "ppg": 4.7,
+      "goals": 4,
+      "assists": 4,
+      "cleanSheets": 2,
+      "bonus": 12,
+      "positionRank": 11
+    },
+    {
       "id": 379,
       "name": "Isak",
       "position": "FWD",
@@ -659,28 +681,6 @@
       "cleanSheets": 4,
       "bonus": 10,
       "positionRank": 8
-    },
-    {
-      "id": 480,
-      "name": "Gibbs-White",
-      "position": "MID",
-      "club": "Nott'm Forest",
-      "clubShort": "NFO",
-      "clubCode": 17,
-      "teamId": 18,
-      "photoCode": 222531,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-16T17:30:09.546992Z",
-      "points": 79,
-      "ppg": 4.6,
-      "goals": 4,
-      "assists": 4,
-      "cleanSheets": 2,
-      "bonus": 11,
-      "positionRank": 11
     },
     {
       "id": 26,
@@ -2540,9 +2540,9 @@
       "teamId": 14,
       "photoCode": 544877,
       "owner": "jason",
-      "status": "s",
+      "status": "a",
       "chanceOfPlaying": 0,
-      "news": "Suspended until 2 Jan",
+      "news": null,
       "newsAdded": "2026-12-26T19:30:06.293423Z",
       "points": 45,
       "ppg": 2.6,
@@ -3664,9 +3664,9 @@
       "teamId": 11,
       "photoCode": 606930,
       "owner": null,
-      "status": "d",
+      "status": "i",
       "chanceOfPlaying": 75,
-      "news": "Thigh injury - 75% chance of playing",
+      "news": "Hamstring injury - Expected back 31 Jan",
       "newsAdded": "2026-12-26T19:00:06.575674Z",
       "points": 65,
       "ppg": 4.6,
@@ -4962,9 +4962,9 @@
       "teamId": 2,
       "photoCode": 448089,
       "owner": null,
-      "status": "s",
+      "status": "a",
       "chanceOfPlaying": 0,
-      "news": "Suspended until 2 Jan",
+      "news": null,
       "newsAdded": "2026-12-21T21:30:05.731548Z",
       "points": 38,
       "ppg": 3.2,
@@ -7184,10 +7184,10 @@
       "teamId": 6,
       "photoCode": 50175,
       "owner": null,
-      "status": "a",
+      "status": "d",
       "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-20T14:00:07.949090Z",
+      "news": "Unspecified injury - 75% chance of playing",
+      "newsAdded": "2026-12-30T23:30:06.123149Z",
       "points": 18,
       "ppg": 1.2,
       "goals": 0,
@@ -7736,7 +7736,7 @@
       "owner": null,
       "status": "d",
       "chanceOfPlaying": 100,
-      "news": "Unspecified injury - 75% chance of playing",
+      "news": "Unspecified injury - 50% chance of playing",
       "newsAdded": "2026-12-30T19:00:07.609742Z",
       "points": 13,
       "ppg": 1.9,
@@ -9617,6 +9617,28 @@
       "positionRank": 150
     },
     {
+      "id": 693,
+      "name": "Ezenwata",
+      "position": "FWD",
+      "club": "Chelsea",
+      "clubShort": "CHE",
+      "clubCode": 8,
+      "teamId": 6,
+      "photoCode": 630811,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 2,
+      "ppg": 2,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 0,
+      "positionRank": 54
+    },
+    {
       "id": 308,
       "name": "Furlong",
       "position": "DEF",
@@ -10010,7 +10032,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 54
+      "positionRank": 55
     },
     {
       "id": 438,
@@ -10220,10 +10242,10 @@
       "teamId": 20,
       "photoCode": 638411,
       "owner": null,
-      "status": "a",
+      "status": "d",
       "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-26T21:00:06.487816Z",
+      "news": "Unspecified injury - 50% chance of playing",
+      "newsAdded": "2026-12-30T23:30:06.572698Z",
       "points": 1,
       "ppg": 0.3,
       "goals": 0,
@@ -10604,7 +10626,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 71
+      "positionRank": 72
     },
     {
       "id": 394,
@@ -10868,7 +10890,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 65
+      "positionRank": 66
     },
     {
       "id": 413,
@@ -11022,7 +11044,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 80
+      "positionRank": 81
     },
     {
       "id": 386,
@@ -11286,7 +11308,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 69
+      "positionRank": 70
     },
     {
       "id": 274,
@@ -11660,7 +11682,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 75
+      "positionRank": 76
     },
     {
       "id": 325,
@@ -11792,7 +11814,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 68
+      "positionRank": 69
     },
     {
       "id": 215,
@@ -12034,7 +12056,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 74
+      "positionRank": 75
     },
     {
       "id": 531,
@@ -12122,7 +12144,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 57
+      "positionRank": 58
     },
     {
       "id": 216,
@@ -12188,7 +12210,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 60
+      "positionRank": 61
     },
     {
       "id": 58,
@@ -12276,7 +12298,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 58
+      "positionRank": 59
     },
     {
       "id": 676,
@@ -12320,7 +12342,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 55
+      "positionRank": 56
     },
     {
       "id": 443,
@@ -12496,7 +12518,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 70
+      "positionRank": 71
     },
     {
       "id": 538,
@@ -12961,6 +12983,28 @@
       "positionRank": 259
     },
     {
+      "id": 694,
+      "name": "Kindon",
+      "position": "DEF",
+      "club": "Sunderland",
+      "clubShort": "SUN",
+      "clubCode": 56,
+      "teamId": 20,
+      "photoCode": 578589,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 0,
+      "ppg": 0,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 227
+    },
+    {
       "id": 228,
       "name": "King",
       "position": "GKP",
@@ -13046,7 +13090,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 67
+      "positionRank": 68
     },
     {
       "id": 251,
@@ -13244,7 +13288,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 61
+      "positionRank": 62
     },
     {
       "id": 196,
@@ -13266,7 +13310,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 64
+      "positionRank": 65
     },
     {
       "id": 18,
@@ -13354,7 +13398,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 73
+      "positionRank": 74
     },
     {
       "id": 559,
@@ -13486,7 +13530,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 62
+      "positionRank": 63
     },
     {
       "id": 99,
@@ -13750,7 +13794,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 77
+      "positionRank": 78
     },
     {
       "id": 39,
@@ -13860,7 +13904,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 76
+      "positionRank": 77
     },
     {
       "id": 517,
@@ -14212,7 +14256,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 72
+      "positionRank": 73
     },
     {
       "id": 664,
@@ -14454,7 +14498,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 79
+      "positionRank": 80
     },
     {
       "id": 653,
@@ -14520,7 +14564,29 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 78
+      "positionRank": 79
+    },
+    {
+      "id": 695,
+      "name": "Scott",
+      "position": "MID",
+      "club": "Sunderland",
+      "clubShort": "SUN",
+      "clubCode": 56,
+      "teamId": 20,
+      "photoCode": 610820,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 0,
+      "ppg": 0,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 307
     },
     {
       "id": 537,
@@ -14828,7 +14894,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 59
+      "positionRank": 60
     },
     {
       "id": 225,
@@ -14850,7 +14916,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 66
+      "positionRank": 67
     },
     {
       "id": 433,
@@ -14960,7 +15026,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 56
+      "positionRank": 57
     },
     {
       "id": 133,
@@ -15114,7 +15180,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 63
+      "positionRank": 64
     },
     {
       "id": 663,
@@ -15158,7 +15224,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 81
+      "positionRank": 82
     },
     {
       "id": 513,
@@ -15249,5 +15315,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-30T22:17:15.205Z"
+  "generatedAt": "2026-12-31T01:33:06.027Z"
 }

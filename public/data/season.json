@@ -3,14 +3,14 @@
     {
       "key": "paddy",
       "rank": 1,
-      "total": 849,
-      "gw": 51,
-      "month": 292,
+      "total": 798,
+      "gw": 33,
+      "month": 295,
       "kochCount": 1,
-      "motmCount": 1,
+      "motmCount": 2,
       "forfeits": 5,
-      "potsWon": 10,
-      "balance": 5,
+      "potsWon": 40,
+      "balance": 35,
       "topPerformer": {
         "playerName": "Barnes",
         "points": 115,
@@ -20,9 +20,9 @@
     {
       "key": "wood",
       "rank": 2,
-      "total": 828,
-      "gw": 42,
-      "month": 258,
+      "total": 786,
+      "gw": 54,
+      "month": 259,
       "kochCount": 1,
       "motmCount": 1,
       "forfeits": 5,
@@ -37,8 +37,8 @@
     {
       "key": "bennett",
       "rank": 3,
-      "total": 794,
-      "gw": 39,
+      "total": 755,
+      "gw": 44,
       "month": 233,
       "kochCount": 0,
       "motmCount": 1,
@@ -54,9 +54,9 @@
     {
       "key": "rowan",
       "rank": 4,
-      "total": 777,
-      "gw": 56,
-      "month": 246,
+      "total": 721,
+      "gw": 42,
+      "month": 247,
       "kochCount": 3,
       "motmCount": 1,
       "forfeits": 15,
@@ -70,9 +70,9 @@
     },
     {
       "key": "jason",
-      "rank": 5,
-      "total": 753,
-      "gw": 32,
+      "rank": 4,
+      "total": 721,
+      "gw": 36,
       "month": 243,
       "kochCount": 3,
       "motmCount": 0,
@@ -86,10 +86,27 @@
       }
     },
     {
-      "key": "rushy",
+      "key": "kellett",
       "rank": 6,
-      "total": 723,
-      "gw": 48,
+      "total": 685,
+      "gw": 61,
+      "month": 266,
+      "kochCount": 2,
+      "motmCount": 0,
+      "forfeits": 10,
+      "potsWon": 0,
+      "balance": -10,
+      "topPerformer": {
+        "playerName": "Haaland",
+        "points": 128,
+        "managerKey": "kellett"
+      }
+    },
+    {
+      "key": "rushy",
+      "rank": 7,
+      "total": 675,
+      "gw": 42,
       "month": 243,
       "kochCount": 0,
       "motmCount": 0,
@@ -103,44 +120,10 @@
       }
     },
     {
-      "key": "wallis",
-      "rank": 7,
-      "total": 718,
-      "gw": 66,
-      "month": 259,
-      "kochCount": 3,
-      "motmCount": 0,
-      "forfeits": 15,
-      "potsWon": 0,
-      "balance": -15,
-      "topPerformer": {
-        "playerName": "Vuskovic",
-        "points": 99,
-        "managerKey": "wallis"
-      }
-    },
-    {
-      "key": "kellett",
-      "rank": 8,
-      "total": 698,
-      "gw": 13,
-      "month": 259,
-      "kochCount": 1,
-      "motmCount": 0,
-      "forfeits": 5,
-      "potsWon": 0,
-      "balance": -5,
-      "topPerformer": {
-        "playerName": "Haaland",
-        "points": 128,
-        "managerKey": "kellett"
-      }
-    },
-    {
       "key": "jls",
-      "rank": 9,
-      "total": 686,
-      "gw": 29,
+      "rank": 8,
+      "total": 657,
+      "gw": 49,
       "month": 223,
       "kochCount": 3,
       "motmCount": 0,
@@ -154,27 +137,27 @@
       }
     },
     {
-      "key": "dj",
-      "rank": 10,
-      "total": 685,
-      "gw": 49,
-      "month": 224,
+      "key": "wallis",
+      "rank": 9,
+      "total": 652,
+      "gw": 28,
+      "month": 265,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
       "potsWon": 0,
       "balance": -15,
       "topPerformer": {
-        "playerName": "Thiago",
-        "points": 63,
-        "managerKey": "dj"
+        "playerName": "Vuskovic",
+        "points": 99,
+        "managerKey": "wallis"
       }
     },
     {
       "key": "ollie",
-      "rank": 11,
-      "total": 682,
-      "gw": 40,
+      "rank": 10,
+      "total": 642,
+      "gw": 33,
       "month": 212,
       "kochCount": 3,
       "motmCount": 0,
@@ -186,26 +169,43 @@
         "points": 74,
         "managerKey": "ollie"
       }
+    },
+    {
+      "key": "dj",
+      "rank": 11,
+      "total": 636,
+      "gw": 27,
+      "month": 225,
+      "kochCount": 3,
+      "motmCount": 0,
+      "forfeits": 15,
+      "potsWon": 0,
+      "balance": -15,
+      "topPerformer": {
+        "playerName": "Thiago",
+        "points": 63,
+        "managerKey": "dj"
+      }
     }
   ],
-  "latestSettledGameweek": 17,
+  "latestSettledGameweek": 18,
   "currentMonth": "2026-12",
   "seasonPrize": 110,
   "leader": {
     "keys": [
       "paddy"
     ],
-    "total": 849,
+    "total": 852,
     "since": 13,
     "sinceByKey": {
       "paddy": 13
     },
     "asOf": 18,
-    "weeks": 5,
+    "weeks": 6,
     "displaced": "wood",
     "changed": false
   },
-  "generatedAt": "2026-12-30T22:17:15.205Z",
+  "generatedAt": "2026-12-31T01:33:06.027Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
@@ -262,7 +262,7 @@
   },
   "kochCount": {
     "rushy": 0,
-    "kellett": 1,
+    "kellett": 2,
     "wallis": 3,
     "jls": 3,
     "paddy": 1,

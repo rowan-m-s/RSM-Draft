@@ -6,8 +6,8 @@
   "started": true,
   "finished": false,
   "dataChecked": false,
-  "locallyFinalised": false,
-  "confirmed": false,
+  "locallyFinalised": true,
+  "confirmed": true,
   "squads": {
     "rushy": [
       {
@@ -143,17 +143,17 @@
       {
         "element": 8,
         "position": 2,
-        "starter": true,
+        "starter": false,
         "subbedOn": false,
-        "subbedOff": false,
+        "subbedOff": true,
         "points": 0
       },
       {
         "element": 114,
         "position": 3,
-        "starter": true,
+        "starter": false,
         "subbedOn": false,
-        "subbedOff": false,
+        "subbedOff": true,
         "points": 0
       },
       {
@@ -231,16 +231,16 @@
       {
         "element": 149,
         "position": 13,
-        "starter": false,
-        "subbedOn": false,
+        "starter": true,
+        "subbedOn": true,
         "subbedOff": false,
         "points": 6
       },
       {
         "element": 465,
         "position": 14,
-        "starter": false,
-        "subbedOn": false,
+        "starter": true,
+        "subbedOn": true,
         "subbedOff": false,
         "points": 1
       },
@@ -289,9 +289,9 @@
       {
         "element": 64,
         "position": 5,
-        "starter": true,
+        "starter": false,
         "subbedOn": false,
-        "subbedOff": false,
+        "subbedOff": true,
         "points": 0
       },
       {
@@ -353,8 +353,8 @@
       {
         "element": 387,
         "position": 13,
-        "starter": false,
-        "subbedOn": false,
+        "starter": true,
+        "subbedOn": true,
         "subbedOff": false,
         "points": 6
       },
@@ -525,9 +525,9 @@
       {
         "element": 10,
         "position": 4,
-        "starter": true,
+        "starter": false,
         "subbedOn": false,
-        "subbedOff": false,
+        "subbedOff": true,
         "points": 0
       },
       {
@@ -597,8 +597,8 @@
       {
         "element": 640,
         "position": 13,
-        "starter": false,
-        "subbedOn": false,
+        "starter": true,
+        "subbedOn": true,
         "subbedOff": false,
         "points": 3
       },
@@ -769,9 +769,9 @@
       {
         "element": 391,
         "position": 4,
-        "starter": true,
+        "starter": false,
         "subbedOn": false,
-        "subbedOff": false,
+        "subbedOff": true,
         "points": 0
       },
       {
@@ -857,8 +857,8 @@
       {
         "element": 542,
         "position": 15,
-        "starter": false,
-        "subbedOn": false,
+        "starter": true,
+        "subbedOn": true,
         "subbedOff": false,
         "points": 1
       }
@@ -934,7 +934,7 @@
         "starter": true,
         "subbedOn": false,
         "subbedOff": false,
-        "points": 8
+        "points": 9
       },
       {
         "element": 457,
@@ -1175,9 +1175,9 @@
       {
         "element": 367,
         "position": 9,
-        "starter": true,
+        "starter": false,
         "subbedOn": false,
-        "subbedOff": false,
+        "subbedOff": true,
         "points": 0
       },
       {
@@ -1207,8 +1207,8 @@
       {
         "element": 472,
         "position": 13,
-        "starter": false,
-        "subbedOn": false,
+        "starter": true,
+        "subbedOn": true,
         "subbedOff": false,
         "points": 1
       },
@@ -2488,9 +2488,9 @@
       "clubShort": "LIV",
       "clubCode": 14,
       "photoCode": 544877,
-      "status": "s",
+      "status": "a",
       "chanceOfPlaying": 0,
-      "news": "Suspended until 2 Jan",
+      "news": null,
       "newsAdded": "2026-12-26T19:30:06.293423Z"
     },
     "362": {
@@ -3334,5 +3334,5 @@
       "newsAdded": "2026-11-29T14:30:06.094566Z"
     }
   },
-  "generatedAt": "2026-12-30T22:17:15.205Z"
+  "generatedAt": "2026-12-31T01:33:06.027Z"
 }

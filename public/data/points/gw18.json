@@ -3,8 +3,8 @@
   "started": true,
   "finished": false,
   "dataChecked": false,
-  "locallyFinalised": false,
-  "confirmed": false,
+  "locallyFinalised": true,
+  "confirmed": true,
   "byFixture": {
     "171": {
       "32": {
@@ -88,7 +88,7 @@
           {
             "stat": "defensive_contribution",
             "name": "Defensive Contribution",
-            "value": 15,
+            "value": 14,
             "points": 2
           }
         ]
@@ -778,7 +778,7 @@
           {
             "stat": "defensive_contribution",
             "name": "Defensive Contribution",
-            "value": 10,
+            "value": 11,
             "points": 2
           }
         ]
@@ -2086,7 +2086,7 @@
           {
             "stat": "defensive_contribution",
             "name": "Defensive Contribution",
-            "value": 15,
+            "value": 13,
             "points": 2
           }
         ]
@@ -2138,7 +2138,7 @@
           {
             "stat": "defensive_contribution",
             "name": "Defensive Contribution",
-            "value": 11,
+            "value": 12,
             "points": 2
           }
         ]
@@ -2198,7 +2198,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 10,
+            "value": 9,
             "points": 1
           }
         ]
@@ -2267,7 +2267,7 @@
         ]
       },
       "480": {
-        "total": 8,
+        "total": 9,
         "components": [
           {
             "stat": "minutes",
@@ -2284,8 +2284,8 @@
           {
             "stat": "bonus",
             "name": "Bonus",
-            "value": 1,
-            "points": 1
+            "value": 2,
+            "points": 2
           }
         ]
       },
@@ -2340,7 +2340,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 79,
+            "value": 80,
             "points": 2
           }
         ]
@@ -2645,5 +2645,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-30T22:18:39.767Z"
+  "generatedAt": "2026-12-31T01:33:06.027Z"
 }
