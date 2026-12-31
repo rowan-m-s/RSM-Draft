@@ -1149,7 +1149,7 @@
         "points": 0
       },
       {
-        "element": 52,
+        "element": 390,
         "starter": true,
         "position": 6,
         "subbedOn": false,
@@ -1157,7 +1157,7 @@
         "points": 0
       },
       {
-        "element": 286,
+        "element": 52,
         "starter": true,
         "position": 7,
         "subbedOn": false,
@@ -1165,7 +1165,7 @@
         "points": 0
       },
       {
-        "element": 367,
+        "element": 286,
         "starter": true,
         "position": 8,
         "subbedOn": false,
@@ -1173,7 +1173,7 @@
         "points": 0
       },
       {
-        "element": 67,
+        "element": 367,
         "starter": true,
         "position": 9,
         "subbedOn": false,
@@ -1181,7 +1181,7 @@
         "points": 0
       },
       {
-        "element": 397,
+        "element": 67,
         "starter": true,
         "position": 10,
         "subbedOn": false,
@@ -1205,7 +1205,7 @@
         "points": 0
       },
       {
-        "element": 418,
+        "element": 397,
         "starter": false,
         "position": 13,
         "subbedOn": false,
@@ -2601,6 +2601,18 @@
       "news": null,
       "newsAdded": "2026-11-07T21:30:08.741792Z"
     },
+    "390": {
+      "name": "Rúben",
+      "position": "DEF",
+      "teamId": 15,
+      "clubShort": "MCI",
+      "clubCode": 43,
+      "photoCode": 171314,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null
+    },
     "391": {
       "name": "Gvardiol",
       "position": "DEF",
@@ -2696,18 +2708,6 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null
-    },
-    "418": {
-      "name": "Maguire",
-      "position": "DEF",
-      "teamId": 16,
-      "clubShort": "MUN",
-      "clubCode": 1,
-      "photoCode": 95658,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-05T19:00:06.023910Z"
     },
     "426": {
       "name": "B.Fernandes",
@@ -3334,5 +3334,5 @@
       "newsAdded": "2026-11-29T14:30:06.094566Z"
     }
   },
-  "generatedAt": "2026-12-31T19:22:50.953Z"
+  "generatedAt": "2026-12-31T21:42:56.560Z"
 }

@@ -2377,6 +2377,28 @@
       "positionRank": 65
     },
     {
+      "id": 390,
+      "name": "Rúben",
+      "position": "DEF",
+      "club": "Man City",
+      "clubShort": "MCI",
+      "clubCode": 43,
+      "teamId": 15,
+      "photoCode": 171314,
+      "owner": "dj",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 48,
+      "ppg": 3,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 1,
+      "positionRank": 47
+    },
+    {
       "id": 397,
       "name": "Semenyo",
       "position": "MID",
@@ -2815,28 +2837,6 @@
       "cleanSheets": 6,
       "bonus": 3,
       "positionRank": 85
-    },
-    {
-      "id": 418,
-      "name": "Maguire",
-      "position": "DEF",
-      "club": "Man Utd",
-      "clubShort": "MUN",
-      "clubCode": 1,
-      "teamId": 16,
-      "photoCode": 95658,
-      "owner": "dj",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-05T19:00:06.023910Z",
-      "points": 40,
-      "ppg": 2.4,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 2,
-      "bonus": 2,
-      "positionRank": 64
     },
     {
       "id": 526,
@@ -4337,28 +4337,6 @@
       "positionRank": 48
     },
     {
-      "id": 390,
-      "name": "Rúben",
-      "position": "DEF",
-      "club": "Man City",
-      "clubShort": "MCI",
-      "clubCode": 43,
-      "teamId": 15,
-      "photoCode": 171314,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 48,
-      "ppg": 3,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 1,
-      "positionRank": 47
-    },
-    {
       "id": 41,
       "name": "Buendía",
       "position": "MID",
@@ -4907,6 +4885,28 @@
       "cleanSheets": 3,
       "bonus": 0,
       "positionRank": 88
+    },
+    {
+      "id": 418,
+      "name": "Maguire",
+      "position": "DEF",
+      "club": "Man Utd",
+      "clubShort": "MUN",
+      "clubCode": 1,
+      "teamId": 16,
+      "photoCode": 95658,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-05T19:00:06.023910Z",
+      "points": 40,
+      "ppg": 2.4,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 2,
+      "bonus": 2,
+      "positionRank": 64
     },
     {
       "id": 551,
@@ -15315,5 +15315,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2026-12-31T19:22:50.953Z"
+  "generatedAt": "2026-12-31T21:42:56.560Z"
 }
