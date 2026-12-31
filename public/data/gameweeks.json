@@ -3173,7 +3173,7 @@
       "waiversUtc": "2026-12-28T18:00:00Z",
       "tradesUtc": "2026-12-27T18:00:00Z",
       "month": "2026-12",
-      "finished": false,
+      "finished": true,
       "started": true,
       "scoresProvisional": false,
       "kochReady": true,
@@ -3190,23 +3190,23 @@
         "dj": 0,
         "ollie": 0
       },
-      "fixturesRemaining": true,
-      "dataChecked": false,
+      "fixturesRemaining": false,
+      "dataChecked": true,
       "locallyFinalised": true,
       "confirmed": true,
       "confirmExpectedUtc": "2026-12-31T20:15:00.000Z",
       "revealFromUtc": "2026-12-31T00:25:00.000Z",
       "scores": {
-        "rushy": 48,
+        "rushy": 47,
         "kellett": 20,
         "wallis": 72,
         "jls": 29,
         "paddy": 54,
         "bennett": 39,
-        "wood": 43,
+        "wood": 41,
         "rowan": 57,
         "jason": 32,
-        "dj": 50,
+        "dj": 52,
         "ollie": 40
       },
       "kochKeys": [
@@ -3216,7 +3216,7 @@
       "topPerformerByManager": {
         "rushy": {
           "playerName": "Rogers",
-          "points": 17,
+          "points": 16,
           "managerKey": "rushy"
         },
         "kellett": {
@@ -3225,7 +3225,7 @@
           "managerKey": "kellett"
         },
         "wallis": {
-          "playerName": "McGinn",
+          "playerName": "Kluivert",
           "points": 14,
           "managerKey": "wallis"
         },
@@ -3853,5 +3853,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2026-12-31T05:04:49.655Z"
+  "generatedAt": "2026-12-31T10:02:28.412Z"
 }

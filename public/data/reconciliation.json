@@ -1112,7 +1112,108 @@
         "dj"
       ],
       "kochMatch": true
+    },
+    {
+      "event": 18,
+      "reconciledAt": "2026-12-31T10:02:32.300Z",
+      "perManager": {
+        "rushy": {
+          "xiMatch": true,
+          "ourTotal": 48,
+          "fplTotal": 47,
+          "totalMatch": false,
+          "totalDelta": 1,
+          "mismatchSource": "points"
+        },
+        "kellett": {
+          "xiMatch": true,
+          "ourTotal": 20,
+          "fplTotal": 20,
+          "totalMatch": true,
+          "totalDelta": 0,
+          "mismatchSource": null
+        },
+        "wallis": {
+          "xiMatch": true,
+          "ourTotal": 72,
+          "fplTotal": 72,
+          "totalMatch": true,
+          "totalDelta": 0,
+          "mismatchSource": null
+        },
+        "jls": {
+          "xiMatch": true,
+          "ourTotal": 29,
+          "fplTotal": 29,
+          "totalMatch": true,
+          "totalDelta": 0,
+          "mismatchSource": null
+        },
+        "paddy": {
+          "xiMatch": true,
+          "ourTotal": 54,
+          "fplTotal": 54,
+          "totalMatch": true,
+          "totalDelta": 0,
+          "mismatchSource": null
+        },
+        "bennett": {
+          "xiMatch": true,
+          "ourTotal": 39,
+          "fplTotal": 39,
+          "totalMatch": true,
+          "totalDelta": 0,
+          "mismatchSource": null
+        },
+        "wood": {
+          "xiMatch": true,
+          "ourTotal": 43,
+          "fplTotal": 41,
+          "totalMatch": false,
+          "totalDelta": 2,
+          "mismatchSource": "points"
+        },
+        "rowan": {
+          "xiMatch": true,
+          "ourTotal": 57,
+          "fplTotal": 57,
+          "totalMatch": true,
+          "totalDelta": 0,
+          "mismatchSource": null
+        },
+        "jason": {
+          "xiMatch": true,
+          "ourTotal": 32,
+          "fplTotal": 32,
+          "totalMatch": true,
+          "totalDelta": 0,
+          "mismatchSource": null
+        },
+        "dj": {
+          "xiMatch": true,
+          "ourTotal": 50,
+          "fplTotal": 52,
+          "totalMatch": false,
+          "totalDelta": -2,
+          "mismatchSource": "points"
+        },
+        "ollie": {
+          "xiMatch": true,
+          "ourTotal": 40,
+          "fplTotal": 40,
+          "totalMatch": true,
+          "totalDelta": 0,
+          "mismatchSource": null
+        }
+      },
+      "ourKochKeys": [
+        "kellett"
+      ],
+      "fplKochKeys": [
+        "kellett"
+      ],
+      "kochMatch": true
     }
   ],
-  "generatedAt": "2026-12-31T05:04:49.655Z"
+  "generatedAt": "2026-12-31T10:02:28.412Z"
 }
