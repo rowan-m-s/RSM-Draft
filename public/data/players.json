@@ -133,6 +133,28 @@
       "positionRank": 3
     },
     {
+      "id": 346,
+      "name": "Calvert-Lewin",
+      "position": "FWD",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 177815,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-17T15:30:05.764040Z",
+      "points": 102,
+      "ppg": 5.4,
+      "goals": 11,
+      "assists": 3,
+      "cleanSheets": 9,
+      "bonus": 17,
+      "positionRank": 2
+    },
+    {
       "id": 426,
       "name": "B.Fernandes",
       "position": "MID",
@@ -199,26 +221,26 @@
       "positionRank": 5
     },
     {
-      "id": 346,
-      "name": "Calvert-Lewin",
-      "position": "FWD",
+      "id": 330,
+      "name": "Bogle",
+      "position": "DEF",
       "club": "Leeds",
       "clubShort": "LEE",
       "clubCode": 2,
       "teamId": 13,
-      "photoCode": 177815,
-      "owner": "paddy",
+      "photoCode": 226182,
+      "owner": "jls",
       "status": "a",
       "chanceOfPlaying": 100,
       "news": null,
-      "newsAdded": "2026-12-17T15:30:05.764040Z",
+      "newsAdded": "2026-11-28T16:30:05.673310Z",
       "points": 95,
-      "ppg": 5,
-      "goals": 10,
-      "assists": 3,
-      "cleanSheets": 9,
-      "bonus": 14,
-      "positionRank": 2
+      "ppg": 5.3,
+      "goals": 2,
+      "assists": 2,
+      "cleanSheets": 10,
+      "bonus": 8,
+      "positionRank": 3
     },
     {
       "id": 127,
@@ -243,28 +265,6 @@
       "positionRank": 6
     },
     {
-      "id": 334,
-      "name": "Muharemović",
-      "position": "DEF",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 522047,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 94,
-      "ppg": 4.9,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 8,
-      "bonus": 4,
-      "positionRank": 3
-    },
-    {
       "id": 166,
       "name": "N.Jackson",
       "position": "FWD",
@@ -287,25 +287,25 @@
       "positionRank": 3
     },
     {
-      "id": 330,
-      "name": "Bogle",
+      "id": 334,
+      "name": "Muharemović",
       "position": "DEF",
       "club": "Leeds",
       "clubShort": "LEE",
       "clubCode": 2,
       "teamId": 13,
-      "photoCode": 226182,
-      "owner": "jls",
+      "photoCode": 522047,
+      "owner": "paddy",
       "status": "a",
-      "chanceOfPlaying": 100,
+      "chanceOfPlaying": null,
       "news": null,
-      "newsAdded": "2026-11-28T16:30:05.673310Z",
-      "points": 92,
-      "ppg": 5.1,
-      "goals": 2,
-      "assists": 1,
-      "cleanSheets": 10,
-      "bonus": 8,
+      "newsAdded": null,
+      "points": 93,
+      "ppg": 4.9,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 8,
+      "bonus": 3,
       "positionRank": 4
     },
     {
@@ -1651,28 +1651,6 @@
       "positionRank": 11
     },
     {
-      "id": 336,
-      "name": "Okafor",
-      "position": "MID",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 435997,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-05T19:00:05.944794Z",
-      "points": 61,
-      "ppg": 3.8,
-      "goals": 5,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 7,
-      "positionRank": 33
-    },
-    {
       "id": 502,
       "name": "Robertson",
       "position": "DEF",
@@ -1693,6 +1671,28 @@
       "cleanSheets": 4,
       "bonus": 5,
       "positionRank": 29
+    },
+    {
+      "id": 336,
+      "name": "Okafor",
+      "position": "MID",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 435997,
+      "owner": "jls",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-05T19:00:05.944794Z",
+      "points": 60,
+      "ppg": 3.8,
+      "goals": 5,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 6,
+      "positionRank": 35
     },
     {
       "id": 10,
@@ -3762,7 +3762,7 @@
       "assists": 3,
       "cleanSheets": 8,
       "bonus": 0,
-      "positionRank": 34
+      "positionRank": 33
     },
     {
       "id": 159,
@@ -3806,7 +3806,7 @@
       "assists": 4,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 35
+      "positionRank": 34
     },
     {
       "id": 43,
@@ -15315,5 +15315,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2027-01-01T20:42:15.186Z"
+  "generatedAt": "2027-01-01T20:47:58.026Z"
 }
