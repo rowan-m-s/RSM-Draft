@@ -3,9 +3,9 @@
     {
       "key": "paddy",
       "rank": 1,
-      "total": 878,
-      "gw": 26,
-      "month": 26,
+      "total": 869,
+      "gw": 17,
+      "month": 17,
       "kochCount": 1,
       "motmCount": 2,
       "forfeits": 5,
@@ -37,9 +37,9 @@
     {
       "key": "bennett",
       "rank": 3,
-      "total": 803,
-      "gw": 9,
-      "month": 9,
+      "total": 799,
+      "gw": 5,
+      "month": 5,
       "kochCount": 0,
       "motmCount": 1,
       "forfeits": 0,
@@ -54,9 +54,9 @@
     {
       "key": "rowan",
       "rank": 4,
-      "total": 780,
-      "gw": 2,
-      "month": 2,
+      "total": 781,
+      "gw": 3,
+      "month": 3,
       "kochCount": 3,
       "motmCount": 1,
       "forfeits": 15,
@@ -71,9 +71,9 @@
     {
       "key": "jason",
       "rank": 5,
-      "total": 759,
-      "gw": 6,
-      "month": 6,
+      "total": 755,
+      "gw": 2,
+      "month": 2,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -88,9 +88,9 @@
     {
       "key": "wallis",
       "rank": 6,
-      "total": 730,
-      "gw": 6,
-      "month": 6,
+      "total": 726,
+      "gw": 2,
+      "month": 2,
       "kochCount": 3,
       "motmCount": 0,
       "forfeits": 15,
@@ -120,25 +120,8 @@
       }
     },
     {
-      "key": "jls",
-      "rank": 8,
-      "total": 706,
-      "gw": 20,
-      "month": 20,
-      "kochCount": 3,
-      "motmCount": 0,
-      "forfeits": 15,
-      "potsWon": 0,
-      "balance": -15,
-      "topPerformer": {
-        "playerName": "Bogle",
-        "points": 79,
-        "managerKey": "jls"
-      }
-    },
-    {
       "key": "kellett",
-      "rank": 9,
+      "rank": 8,
       "total": 705,
       "gw": 0,
       "month": 0,
@@ -151,6 +134,23 @@
         "playerName": "Haaland",
         "points": 128,
         "managerKey": "kellett"
+      }
+    },
+    {
+      "key": "jls",
+      "rank": 9,
+      "total": 700,
+      "gw": 14,
+      "month": 14,
+      "kochCount": 3,
+      "motmCount": 0,
+      "forfeits": 15,
+      "potsWon": 0,
+      "balance": -15,
+      "topPerformer": {
+        "playerName": "Bogle",
+        "points": 73,
+        "managerKey": "jls"
       }
     },
     {
@@ -195,7 +195,7 @@
     "keys": [
       "paddy"
     ],
-    "total": 878,
+    "total": 869,
     "since": 13,
     "sinceByKey": {
       "paddy": 13
@@ -205,7 +205,7 @@
     "displaced": "wood",
     "changed": false
   },
-  "generatedAt": "2027-01-01T21:41:48.539Z",
+  "generatedAt": "2027-01-01T21:42:56.836Z",
   "graphics": {
     "koch": {
       "rushy": 244850,
