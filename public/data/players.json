@@ -168,8 +168,8 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-11-28T16:30:05.673310Z",
-      "points": 102,
-      "ppg": 5.7,
+      "points": 101,
+      "ppg": 5.6,
       "goals": 2,
       "assists": 2,
       "cleanSheets": 11,
@@ -4664,6 +4664,28 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 3,
+      "positionRank": 83
+    },
+    {
+      "id": 242,
+      "name": "George",
+      "position": "MID",
+      "club": "Everton",
+      "clubShort": "EVE",
+      "clubCode": 11,
+      "teamId": 9,
+      "photoCode": 550615,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 42,
+      "ppg": 2.2,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 4,
+      "bonus": 3,
       "positionRank": 82
     },
     {
@@ -4775,28 +4797,6 @@
       "cleanSheets": 5,
       "bonus": 0,
       "positionRank": 61
-    },
-    {
-      "id": 242,
-      "name": "George",
-      "position": "MID",
-      "club": "Everton",
-      "clubShort": "EVE",
-      "clubCode": 11,
-      "teamId": 9,
-      "photoCode": 550615,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 41,
-      "ppg": 2.3,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 4,
-      "bonus": 3,
-      "positionRank": 83
     },
     {
       "id": 389,
@@ -15315,5 +15315,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2027-01-01T21:33:48.667Z"
+  "generatedAt": "2027-01-01T21:39:29.657Z"
 }
