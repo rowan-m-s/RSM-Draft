@@ -783,7 +783,7 @@
         "points": 0
       },
       {
-        "element": 124,
+        "element": 144,
         "starter": true,
         "position": 6,
         "subbedOn": false,
@@ -791,7 +791,7 @@
         "points": 0
       },
       {
-        "element": 426,
+        "element": 124,
         "starter": true,
         "position": 7,
         "subbedOn": false,
@@ -799,7 +799,7 @@
         "points": 0
       },
       {
-        "element": 542,
+        "element": 426,
         "starter": true,
         "position": 8,
         "subbedOn": false,
@@ -807,7 +807,7 @@
         "points": 0
       },
       {
-        "element": 429,
+        "element": 542,
         "starter": true,
         "position": 9,
         "subbedOn": false,
@@ -815,7 +815,7 @@
         "points": 0
       },
       {
-        "element": 79,
+        "element": 429,
         "starter": true,
         "position": 10,
         "subbedOn": false,
@@ -823,7 +823,7 @@
         "points": 0
       },
       {
-        "element": 552,
+        "element": 79,
         "starter": true,
         "position": 11,
         "subbedOn": false,
@@ -839,7 +839,7 @@
         "points": 0
       },
       {
-        "element": 583,
+        "element": 552,
         "starter": false,
         "position": 13,
         "subbedOn": false,
@@ -1988,6 +1988,18 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null
+    },
+    "144": {
+      "name": "Gusto",
+      "position": "DEF",
+      "teamId": 6,
+      "clubShort": "CHE",
+      "clubCode": 8,
+      "photoCode": 482609,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-29T22:00:09.886054Z"
     },
     "149": {
       "name": "Colwill",
@@ -3213,18 +3225,6 @@
       "news": null,
       "newsAdded": "2026-12-19T19:30:06.705410Z"
     },
-    "583": {
-      "name": "Chavarria",
-      "position": "DEF",
-      "teamId": 6,
-      "clubShort": "CHE",
-      "clubCode": 8,
-      "photoCode": 498444,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-17T12:00:10.154091Z"
-    },
     "587": {
       "name": "Rulli",
       "position": "GKP",
@@ -3334,5 +3334,5 @@
       "newsAdded": "2026-11-29T14:30:06.094566Z"
     }
   },
-  "generatedAt": "2027-01-01T01:45:46.066Z"
+  "generatedAt": "2027-01-01T10:32:51.242Z"
 }

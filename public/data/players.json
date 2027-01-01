@@ -3169,6 +3169,28 @@
       "positionRank": 22
     },
     {
+      "id": 144,
+      "name": "Gusto",
+      "position": "DEF",
+      "club": "Chelsea",
+      "clubShort": "CHE",
+      "clubCode": 8,
+      "teamId": 6,
+      "photoCode": 482609,
+      "owner": "wood",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-29T22:00:09.886054Z",
+      "points": 33,
+      "ppg": 2.4,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 2,
+      "bonus": 3,
+      "positionRank": 80
+    },
+    {
       "id": 200,
       "name": "Lacroix",
       "position": "DEF",
@@ -3211,28 +3233,6 @@
       "cleanSheets": 1,
       "bonus": 0,
       "positionRank": 104
-    },
-    {
-      "id": 583,
-      "name": "Chavarria",
-      "position": "DEF",
-      "club": "Chelsea",
-      "clubShort": "CHE",
-      "clubCode": 8,
-      "teamId": 6,
-      "photoCode": 498444,
-      "owner": "wood",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-17T12:00:10.154091Z",
-      "points": 31,
-      "ppg": 1.9,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 2,
-      "bonus": 0,
-      "positionRank": 85
     },
     {
       "id": 465,
@@ -5371,28 +5371,6 @@
       "positionRank": 81
     },
     {
-      "id": 144,
-      "name": "Gusto",
-      "position": "DEF",
-      "club": "Chelsea",
-      "clubShort": "CHE",
-      "clubCode": 8,
-      "teamId": 6,
-      "photoCode": 482609,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-29T22:00:09.886054Z",
-      "points": 33,
-      "ppg": 2.4,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 2,
-      "bonus": 3,
-      "positionRank": 80
-    },
-    {
       "id": 514,
       "name": "Tel",
       "position": "MID",
@@ -5567,6 +5545,28 @@
       "cleanSheets": 1,
       "bonus": 1,
       "positionRank": 19
+    },
+    {
+      "id": 583,
+      "name": "Chavarria",
+      "position": "DEF",
+      "club": "Chelsea",
+      "clubShort": "CHE",
+      "clubCode": 8,
+      "teamId": 6,
+      "photoCode": 498444,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-17T12:00:10.154091Z",
+      "points": 31,
+      "ppg": 1.9,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 2,
+      "bonus": 0,
+      "positionRank": 85
     },
     {
       "id": 75,
@@ -15315,5 +15315,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2027-01-01T01:45:46.066Z"
+  "generatedAt": "2027-01-01T10:32:51.242Z"
 }
