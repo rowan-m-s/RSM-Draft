@@ -35,7 +35,7 @@
         "points": 0
       },
       {
-        "element": 448,
+        "element": 499,
         "starter": true,
         "position": 4,
         "subbedOn": false,
@@ -43,7 +43,7 @@
         "points": 0
       },
       {
-        "element": 499,
+        "element": 32,
         "starter": true,
         "position": 5,
         "subbedOn": false,
@@ -107,7 +107,7 @@
         "points": 0
       },
       {
-        "element": 32,
+        "element": 9,
         "starter": false,
         "position": 13,
         "subbedOn": false,
@@ -595,7 +595,7 @@
         "points": 0
       },
       {
-        "element": 483,
+        "element": 335,
         "starter": false,
         "position": 13,
         "subbedOn": false,
@@ -1424,6 +1424,18 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-10-24T18:30:08.735545Z"
+    },
+    "9": {
+      "name": "Hincapie",
+      "position": "DEF",
+      "teamId": 1,
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "photoCode": 448104,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-12T15:00:07.550884Z"
     },
     "10": {
       "name": "White",
@@ -2409,6 +2421,18 @@
       "news": null,
       "newsAdded": null
     },
+    "335": {
+      "name": "Stach",
+      "position": "MID",
+      "teamId": 13,
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "photoCode": 466525,
+      "status": "a",
+      "chanceOfPlaying": 50,
+      "news": null,
+      "newsAdded": "2026-12-23T14:30:06.433985Z"
+    },
     "336": {
       "name": "Okafor",
       "position": "MID",
@@ -2454,7 +2478,7 @@
       "photoCode": 97032,
       "status": "d",
       "chanceOfPlaying": 50,
-      "news": "Knee injury - 50% chance of playing",
+      "news": "Knee injury - 25% chance of playing",
       "newsAdded": "2026-12-10T07:00:06.082425Z"
     },
     "358": {
@@ -2793,18 +2817,6 @@
       "news": null,
       "newsAdded": "2026-12-27T08:30:06.152378Z"
     },
-    "448": {
-      "name": "Burn",
-      "position": "DEF",
-      "teamId": 17,
-      "clubShort": "NEW",
-      "clubCode": 4,
-      "photoCode": 78916,
-      "status": "s",
-      "chanceOfPlaying": 100,
-      "news": "Suspended until 16 Jan",
-      "newsAdded": "2026-12-30T21:30:06.388726Z"
-    },
     "449": {
       "name": "Hall",
       "position": "DEF",
@@ -2924,18 +2936,6 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-12-02T21:30:06.372340Z"
-    },
-    "483": {
-      "name": "Ndoye",
-      "position": "MID",
-      "teamId": 18,
-      "clubShort": "NFO",
-      "clubCode": 17,
-      "photoCode": 456512,
-      "status": "d",
-      "chanceOfPlaying": 100,
-      "news": "Thigh injury - 25% chance of playing",
-      "newsAdded": "2026-12-30T20:00:07.158787Z"
     },
     "491": {
       "name": "Igor Jesus",
@@ -3334,5 +3334,5 @@
       "newsAdded": "2026-11-29T14:30:06.094566Z"
     }
   },
-  "generatedAt": "2027-01-01T10:32:51.242Z"
+  "generatedAt": "2027-01-01T16:03:25.577Z"
 }
