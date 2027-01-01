@@ -243,6 +243,28 @@
       "positionRank": 6
     },
     {
+      "id": 334,
+      "name": "Muharemović",
+      "position": "DEF",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 522047,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 94,
+      "ppg": 4.9,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 8,
+      "bonus": 4,
+      "positionRank": 3
+    },
+    {
       "id": 166,
       "name": "N.Jackson",
       "position": "FWD",
@@ -262,28 +284,6 @@
       "assists": 2,
       "cleanSheets": 6,
       "bonus": 18,
-      "positionRank": 3
-    },
-    {
-      "id": 334,
-      "name": "Muharemović",
-      "position": "DEF",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 522047,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 93,
-      "ppg": 4.9,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 8,
-      "bonus": 3,
       "positionRank": 3
     },
     {
@@ -2286,7 +2286,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 5,
-      "positionRank": 61
+      "positionRank": 60
     },
     {
       "id": 469,
@@ -4180,29 +4180,7 @@
       "assists": 0,
       "cleanSheets": 6,
       "bonus": 3,
-      "positionRank": 62
-    },
-    {
-      "id": 345,
-      "name": "Tanaka",
-      "position": "MID",
-      "club": "Leeds",
-      "clubShort": "LEE",
-      "clubCode": 2,
-      "teamId": 13,
-      "photoCode": 248056,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 51,
-      "ppg": 2.8,
-      "goals": 0,
-      "assists": 3,
-      "cleanSheets": 8,
-      "bonus": 1,
-      "positionRank": 60
+      "positionRank": 61
     },
     {
       "id": 268,
@@ -4224,6 +4202,28 @@
       "assists": 2,
       "cleanSheets": 6,
       "bonus": 4,
+      "positionRank": 62
+    },
+    {
+      "id": 345,
+      "name": "Tanaka",
+      "position": "MID",
+      "club": "Leeds",
+      "clubShort": "LEE",
+      "clubCode": 2,
+      "teamId": 13,
+      "photoCode": 248056,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 50,
+      "ppg": 2.8,
+      "goals": 0,
+      "assists": 3,
+      "cleanSheets": 8,
+      "bonus": 0,
       "positionRank": 63
     },
     {
@@ -15315,5 +15315,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2027-01-01T20:27:24.627Z"
+  "generatedAt": "2027-01-01T20:42:15.186Z"
 }
