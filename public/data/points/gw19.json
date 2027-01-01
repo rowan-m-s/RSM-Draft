@@ -367,7 +367,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 89,
+            "value": 90,
             "points": 2
           },
           {
@@ -390,7 +390,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 89,
+            "value": 90,
             "points": 2
           },
           {
@@ -424,7 +424,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 89,
+            "value": 90,
             "points": 2
           },
           {
@@ -453,13 +453,19 @@
         ]
       },
       "239": {
-        "total": 4,
+        "total": 3,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 89,
+            "value": 90,
             "points": 2
+          },
+          {
+            "stat": "yellow_cards",
+            "name": "Yellow cards",
+            "value": 1,
+            "points": -1
           },
           {
             "stat": "defensive_contribution",
@@ -475,7 +481,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 44,
+            "value": 45,
             "points": 1
           }
         ]
@@ -486,7 +492,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 89,
+            "value": 90,
             "points": 2
           },
           {
@@ -520,7 +526,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 89,
+            "value": 90,
             "points": 2
           }
         ]
@@ -531,7 +537,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 89,
+            "value": 90,
             "points": 2
           }
         ]
@@ -542,7 +548,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 19,
+            "value": 20,
             "points": 1
           }
         ]
@@ -576,7 +582,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 89,
+            "value": 90,
             "points": 2
           },
           {
@@ -605,7 +611,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 89,
+            "value": 90,
             "points": 2
           }
         ]
@@ -616,7 +622,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 89,
+            "value": 90,
             "points": 2
           }
         ]
@@ -883,5 +889,5 @@
       }
     }
   },
-  "generatedAt": "2027-01-01T21:49:45.886Z"
+  "generatedAt": "2027-01-01T21:52:02.699Z"
 }
