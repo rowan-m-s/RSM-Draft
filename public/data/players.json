@@ -595,6 +595,28 @@
       "positionRank": 10
     },
     {
+      "id": 249,
+      "name": "Barry",
+      "position": "FWD",
+      "club": "Everton",
+      "clubShort": "EVE",
+      "clubCode": 11,
+      "teamId": 9,
+      "photoCode": 586309,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 80,
+      "ppg": 4.2,
+      "goals": 7,
+      "assists": 2,
+      "cleanSheets": 4,
+      "bonus": 10,
+      "positionRank": 6
+    },
+    {
       "id": 480,
       "name": "Gibbs-White",
       "position": "MID",
@@ -636,7 +658,7 @@
       "assists": 1,
       "cleanSheets": 7,
       "bonus": 16,
-      "positionRank": 6
+      "positionRank": 7
     },
     {
       "id": 138,
@@ -659,28 +681,6 @@
       "cleanSheets": 8,
       "bonus": 13,
       "positionRank": 5
-    },
-    {
-      "id": 249,
-      "name": "Barry",
-      "position": "FWD",
-      "club": "Everton",
-      "clubShort": "EVE",
-      "clubCode": 11,
-      "teamId": 9,
-      "photoCode": 586309,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 79,
-      "ppg": 4.4,
-      "goals": 7,
-      "assists": 2,
-      "cleanSheets": 4,
-      "bonus": 10,
-      "positionRank": 8
     },
     {
       "id": 236,
@@ -724,7 +724,7 @@
       "assists": 2,
       "cleanSheets": 6,
       "bonus": 12,
-      "positionRank": 7
+      "positionRank": 8
     },
     {
       "id": 86,
@@ -6644,7 +6644,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 1,
-      "positionRank": 139
+      "positionRank": 140
     },
     {
       "id": 46,
@@ -6688,7 +6688,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 141
+      "positionRank": 142
     },
     {
       "id": 145,
@@ -6713,6 +6713,28 @@
       "positionRank": 106
     },
     {
+      "id": 238,
+      "name": "Grealish",
+      "position": "MID",
+      "club": "Everton",
+      "clubShort": "EVE",
+      "clubCode": 11,
+      "teamId": 9,
+      "photoCode": 114283,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-26T22:30:05.992933Z",
+      "points": 22,
+      "ppg": 1.6,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 1,
+      "positionRank": 139
+    },
+    {
       "id": 584,
       "name": "Hamer",
       "position": "MID",
@@ -6732,7 +6754,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 142
+      "positionRank": 143
     },
     {
       "id": 488,
@@ -6754,7 +6776,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 2,
-      "positionRank": 140
+      "positionRank": 141
     },
     {
       "id": 17,
@@ -6843,28 +6865,6 @@
       "cleanSheets": 2,
       "bonus": 0,
       "positionRank": 145
-    },
-    {
-      "id": 238,
-      "name": "Grealish",
-      "position": "MID",
-      "club": "Everton",
-      "clubShort": "EVE",
-      "clubCode": 11,
-      "teamId": 9,
-      "photoCode": 114283,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-26T22:30:05.992933Z",
-      "points": 21,
-      "ppg": 1.6,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 1,
-      "positionRank": 143
     },
     {
       "id": 381,
@@ -15315,5 +15315,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2027-01-01T20:51:21.486Z"
+  "generatedAt": "2027-01-01T21:07:09.622Z"
 }
