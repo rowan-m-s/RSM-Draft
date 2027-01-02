@@ -3384,16 +3384,16 @@
       "revealFromUtc": "2027-01-04T00:00:00.000Z",
       "scores": {
         "rushy": 0,
-        "kellett": 0,
-        "wallis": 2,
-        "jls": 15,
+        "kellett": 2,
+        "wallis": 4,
+        "jls": 16,
         "paddy": 17,
         "bennett": 5,
-        "wood": 0,
+        "wood": 4,
         "rowan": 3,
-        "jason": 2,
+        "jason": 3,
         "dj": 0,
-        "ollie": 0
+        "ollie": 1
       },
       "kochKeys": [],
       "charged": 0,
@@ -3404,8 +3404,8 @@
           "managerKey": "rushy"
         },
         "kellett": {
-          "playerName": "Kelleher",
-          "points": 0,
+          "playerName": "Boscagli",
+          "points": 1,
           "managerKey": "kellett"
         },
         "wallis": {
@@ -3429,8 +3429,8 @@
           "managerKey": "bennett"
         },
         "wood": {
-          "playerName": "Donnarumma",
-          "points": 0,
+          "playerName": "De Cuyper",
+          "points": 1,
           "managerKey": "wood"
         },
         "rowan": {
@@ -3449,25 +3449,30 @@
           "managerKey": "dj"
         },
         "ollie": {
-          "playerName": "Raya",
-          "points": 0,
+          "playerName": "Mbeumo",
+          "points": 1,
           "managerKey": "ollie"
         }
       },
       "scapegoatByManager": {
         "rushy": null,
-        "kellett": null,
+        "kellett": {
+          "playerName": "Boscagli",
+          "points": 1,
+          "managerKey": "kellett",
+          "element": 114
+        },
         "wallis": {
-          "playerName": "Justin",
-          "points": 2,
+          "playerName": "Gomez",
+          "points": 1,
           "managerKey": "wallis",
-          "element": 332
+          "element": 127
         },
         "jls": {
-          "playerName": "Garner",
-          "points": 3,
+          "playerName": "Verbruggen",
+          "points": 1,
           "managerKey": "jls",
-          "element": 239
+          "element": 109
         },
         "paddy": {
           "playerName": "Branthwaite",
@@ -3481,7 +3486,12 @@
           "managerKey": "bennett",
           "element": 229
         },
-        "wood": null,
+        "wood": {
+          "playerName": "B.Fernandes",
+          "points": 1,
+          "managerKey": "wood",
+          "element": 426
+        },
         "rowan": {
           "playerName": "Barry",
           "points": 1,
@@ -3489,10 +3499,10 @@
           "element": 249
         },
         "jason": {
-          "playerName": "Trafford",
-          "points": 2,
+          "playerName": "Kostoulas",
+          "points": 1,
           "managerKey": "jason",
-          "element": 385
+          "element": 138
         },
         "dj": null,
         "ollie": {
@@ -3509,7 +3519,7 @@
         "jls": null,
         "paddy": null,
         "bennett": null,
-        "wood": null,
+        "wood": 141746,
         "rowan": null,
         "jason": null,
         "dj": null,
@@ -3992,5 +4002,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2027-01-02T12:20:56.220Z"
+  "generatedAt": "2027-01-02T12:33:13.601Z"
 }
