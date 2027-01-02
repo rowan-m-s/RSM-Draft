@@ -190,12 +190,12 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 101,
+      "points": 100,
       "ppg": 5.3,
       "goals": 0,
       "assists": 0,
       "cleanSheets": 11,
-      "bonus": 13,
+      "bonus": 12,
       "positionRank": 1
     },
     {
@@ -2924,7 +2924,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 4,
-      "positionRank": 96
+      "positionRank": 97
     },
     {
       "id": 14,
@@ -5151,6 +5151,28 @@
       "positionRank": 72
     },
     {
+      "id": 415,
+      "name": "Dorgu",
+      "position": "MID",
+      "club": "Man Utd",
+      "clubShort": "MUN",
+      "clubCode": 1,
+      "teamId": 16,
+      "photoCode": 596777,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-27T20:30:06.417195Z",
+      "points": 37,
+      "ppg": 2.5,
+      "goals": 1,
+      "assists": 2,
+      "cleanSheets": 2,
+      "bonus": 3,
+      "positionRank": 96
+    },
+    {
       "id": 232,
       "name": "O'Brien",
       "position": "DEF",
@@ -5171,28 +5193,6 @@
       "cleanSheets": 2,
       "bonus": 1,
       "positionRank": 71
-    },
-    {
-      "id": 415,
-      "name": "Dorgu",
-      "position": "MID",
-      "club": "Man Utd",
-      "clubShort": "MUN",
-      "clubCode": 1,
-      "teamId": 16,
-      "photoCode": 596777,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-27T20:30:06.417195Z",
-      "points": 36,
-      "ppg": 2.4,
-      "goals": 1,
-      "assists": 2,
-      "cleanSheets": 2,
-      "bonus": 2,
-      "positionRank": 98
     },
     {
       "id": 644,
@@ -5236,7 +5236,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 97
+      "positionRank": 98
     },
     {
       "id": 153,
@@ -15315,5 +15315,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2027-01-02T12:51:25.483Z"
+  "generatedAt": "2027-01-02T12:52:34.365Z"
 }
