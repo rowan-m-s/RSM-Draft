@@ -1013,6 +1013,28 @@
       "positionRank": 20
     },
     {
+      "id": 105,
+      "name": "Anthony",
+      "position": "MID",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 444180,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 74,
+      "ppg": 4.1,
+      "goals": 4,
+      "assists": 4,
+      "cleanSheets": 6,
+      "bonus": 6,
+      "positionRank": 22
+    },
+    {
       "id": 496,
       "name": "Kinsky",
       "position": "GKP",
@@ -1098,7 +1120,7 @@
       "assists": 4,
       "cleanSheets": 5,
       "bonus": 4,
-      "positionRank": 23
+      "positionRank": 24
     },
     {
       "id": 230,
@@ -1186,7 +1208,7 @@
       "assists": 6,
       "cleanSheets": 7,
       "bonus": 9,
-      "positionRank": 24
+      "positionRank": 25
     },
     {
       "id": 529,
@@ -1319,28 +1341,6 @@
       "cleanSheets": 6,
       "bonus": 7,
       "positionRank": 19
-    },
-    {
-      "id": 105,
-      "name": "Anthony",
-      "position": "MID",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 444180,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 69,
-      "ppg": 3.8,
-      "goals": 3,
-      "assists": 4,
-      "cleanSheets": 6,
-      "bonus": 6,
-      "positionRank": 25
     },
     {
       "id": 533,
@@ -2792,7 +2792,7 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 3,
-      "positionRank": 86
+      "positionRank": 87
     },
     {
       "id": 401,
@@ -3674,7 +3674,7 @@
       "assists": 0,
       "cleanSheets": 7,
       "bonus": 5,
-      "positionRank": 22
+      "positionRank": 23
     },
     {
       "id": 277,
@@ -4818,7 +4818,7 @@
       "assists": 3,
       "cleanSheets": 2,
       "bonus": 5,
-      "positionRank": 83
+      "positionRank": 84
     },
     {
       "id": 525,
@@ -4840,7 +4840,29 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 0,
-      "positionRank": 84
+      "positionRank": 85
+    },
+    {
+      "id": 185,
+      "name": "Sakamoto",
+      "position": "MID",
+      "club": "Coventry City",
+      "clubShort": "COV",
+      "clubCode": 9,
+      "teamId": 7,
+      "photoCode": 501459,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 43,
+      "ppg": 2.9,
+      "goals": 3,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 2,
+      "positionRank": 83
     },
     {
       "id": 644,
@@ -4862,7 +4884,7 @@
       "assists": 3,
       "cleanSheets": 4,
       "bonus": 5,
-      "positionRank": 85
+      "positionRank": 86
     },
     {
       "id": 116,
@@ -4929,28 +4951,6 @@
       "cleanSheets": 3,
       "bonus": 3,
       "positionRank": 89
-    },
-    {
-      "id": 185,
-      "name": "Sakamoto",
-      "position": "MID",
-      "club": "Coventry City",
-      "clubShort": "COV",
-      "clubCode": 9,
-      "teamId": 7,
-      "photoCode": 501459,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 42,
-      "ppg": 3,
-      "goals": 3,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 2,
-      "positionRank": 87
     },
     {
       "id": 264,
@@ -5459,28 +5459,6 @@
       "positionRank": 104
     },
     {
-      "id": 588,
-      "name": "Khalaili",
-      "position": "DEF",
-      "club": "Crystal Palace",
-      "clubShort": "CRY",
-      "clubCode": 31,
-      "teamId": 8,
-      "photoCode": 570794,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-04T22:00:08.963040Z",
-      "points": 33,
-      "ppg": 1.7,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 0,
-      "positionRank": 83
-    },
-    {
       "id": 514,
       "name": "Tel",
       "position": "MID",
@@ -5544,7 +5522,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 85
+      "positionRank": 84
     },
     {
       "id": 157,
@@ -5591,6 +5569,28 @@
       "positionRank": 110
     },
     {
+      "id": 588,
+      "name": "Khalaili",
+      "position": "DEF",
+      "club": "Crystal Palace",
+      "clubShort": "CRY",
+      "clubCode": 31,
+      "teamId": 8,
+      "photoCode": 570794,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-04T22:00:08.963040Z",
+      "points": 32,
+      "ppg": 1.7,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 0,
+      "positionRank": 85
+    },
+    {
       "id": 37,
       "name": "Lindelöf",
       "position": "DEF",
@@ -5610,7 +5610,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 1,
-      "positionRank": 84
+      "positionRank": 83
     },
     {
       "id": 583,
@@ -15315,5 +15315,5 @@
     "bonus": 14,
     "positionRank": 1
   },
-  "generatedAt": "2027-01-02T16:26:00.841Z"
+  "generatedAt": "2027-01-02T16:27:08.556Z"
 }
