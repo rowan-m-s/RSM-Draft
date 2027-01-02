@@ -903,6 +903,28 @@
       "positionRank": 4
     },
     {
+      "id": 350,
+      "name": "A.Becker",
+      "position": "GKP",
+      "club": "Liverpool",
+      "clubShort": "LIV",
+      "clubCode": 14,
+      "teamId": 14,
+      "photoCode": 116535,
+      "owner": "jls",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 75,
+      "ppg": 3.9,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 6,
+      "bonus": 8,
+      "positionRank": 5
+    },
+    {
       "id": 45,
       "name": "McGinn",
       "position": "MID",
@@ -1010,7 +1032,7 @@
       "assists": 0,
       "cleanSheets": 7,
       "bonus": 5,
-      "positionRank": 5
+      "positionRank": 6
     },
     {
       "id": 529,
@@ -1032,7 +1054,7 @@
       "assists": 0,
       "cleanSheets": 6,
       "bonus": 12,
-      "positionRank": 6
+      "positionRank": 7
     },
     {
       "id": 286,
@@ -1099,28 +1121,6 @@
       "cleanSheets": 5,
       "bonus": 12,
       "positionRank": 9
-    },
-    {
-      "id": 350,
-      "name": "A.Becker",
-      "position": "GKP",
-      "club": "Liverpool",
-      "clubShort": "LIV",
-      "clubCode": 14,
-      "teamId": 14,
-      "photoCode": 116535,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 72,
-      "ppg": 3.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 6,
-      "bonus": 5,
-      "positionRank": 7
     },
     {
       "id": 114,
@@ -1497,28 +1497,6 @@
       "positionRank": 28
     },
     {
-      "id": 167,
-      "name": "Delap",
-      "position": "FWD",
-      "club": "Nott'm Forest",
-      "clubShort": "NFO",
-      "clubCode": 17,
-      "teamId": 18,
-      "photoCode": 463034,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-02T21:00:06.141878Z",
-      "points": 65,
-      "ppg": 3.8,
-      "goals": 6,
-      "assists": 2,
-      "cleanSheets": 2,
-      "bonus": 11,
-      "positionRank": 11
-    },
-    {
       "id": 31,
       "name": "Konsa",
       "position": "DEF",
@@ -1539,6 +1517,28 @@
       "cleanSheets": 5,
       "bonus": 7,
       "positionRank": 26
+    },
+    {
+      "id": 167,
+      "name": "Delap",
+      "position": "FWD",
+      "club": "Nott'm Forest",
+      "clubShort": "NFO",
+      "clubCode": 17,
+      "teamId": 18,
+      "photoCode": 463034,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-02T21:00:06.141878Z",
+      "points": 64,
+      "ppg": 3.8,
+      "goals": 6,
+      "assists": 2,
+      "cleanSheets": 2,
+      "bonus": 10,
+      "positionRank": 12
     },
     {
       "id": 597,
@@ -1582,7 +1582,7 @@
       "assists": 6,
       "cleanSheets": 5,
       "bonus": 9,
-      "positionRank": 12
+      "positionRank": 11
     },
     {
       "id": 399,
@@ -1824,28 +1824,6 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 4,
-      "positionRank": 11
-    },
-    {
-      "id": 250,
-      "name": "Leno",
-      "position": "GKP",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 80201,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 59,
-      "ppg": 3.1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 3,
-      "bonus": 5,
       "positionRank": 10
     },
     {
@@ -1869,6 +1847,28 @@
       "cleanSheets": 5,
       "bonus": 8,
       "positionRank": 43
+    },
+    {
+      "id": 250,
+      "name": "Leno",
+      "position": "GKP",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 80201,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 58,
+      "ppg": 3.1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 3,
+      "bonus": 4,
+      "positionRank": 13
     },
     {
       "id": 237,
@@ -1912,7 +1912,7 @@
       "assists": 0,
       "cleanSheets": 6,
       "bonus": 0,
-      "positionRank": 12
+      "positionRank": 11
     },
     {
       "id": 226,
@@ -1934,7 +1934,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 2,
-      "positionRank": 13
+      "positionRank": 12
     },
     {
       "id": 233,
@@ -2465,28 +2465,6 @@
       "positionRank": 69
     },
     {
-      "id": 110,
-      "name": "Rushworth",
-      "position": "GKP",
-      "club": "Coventry City",
-      "clubShort": "COV",
-      "clubCode": 9,
-      "teamId": 7,
-      "photoCode": 472739,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 47,
-      "ppg": 2.5,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 2,
-      "bonus": 3,
-      "positionRank": 15
-    },
-    {
       "id": 64,
       "name": "Smith",
       "position": "DEF",
@@ -2572,7 +2550,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 2,
-      "positionRank": 54
+      "positionRank": 53
     },
     {
       "id": 429,
@@ -2595,6 +2573,28 @@
       "cleanSheets": 3,
       "bonus": 6,
       "positionRank": 74
+    },
+    {
+      "id": 110,
+      "name": "Rushworth",
+      "position": "GKP",
+      "club": "Coventry City",
+      "clubShort": "COV",
+      "clubCode": 9,
+      "teamId": 7,
+      "photoCode": 472739,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 46,
+      "ppg": 2.4,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 2,
+      "bonus": 2,
+      "positionRank": 15
     },
     {
       "id": 628,
@@ -4535,28 +4535,6 @@
       "positionRank": 73
     },
     {
-      "id": 254,
-      "name": "Robinson",
-      "position": "DEF",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 169528,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-19T16:00:06.510309Z",
-      "points": 46,
-      "ppg": 2.7,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 3,
-      "bonus": 6,
-      "positionRank": 53
-    },
-    {
       "id": 455,
       "name": "Tonali",
       "position": "MID",
@@ -4642,6 +4620,28 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
+      "positionRank": 54
+    },
+    {
+      "id": 254,
+      "name": "Robinson",
+      "position": "DEF",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 169528,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-19T16:00:06.510309Z",
+      "points": 45,
+      "ppg": 2.6,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 3,
+      "bonus": 5,
       "positionRank": 55
     },
     {
@@ -7571,6 +7571,28 @@
       "positionRank": 166
     },
     {
+      "id": 266,
+      "name": "Cairney",
+      "position": "MID",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 76357,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-06T10:30:09.529201Z",
+      "points": 15,
+      "ppg": 1.3,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 3,
+      "positionRank": 167
+    },
+    {
       "id": 207,
       "name": "Mingueza",
       "position": "DEF",
@@ -7635,28 +7657,6 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 169
-    },
-    {
-      "id": 266,
-      "name": "Cairney",
-      "position": "MID",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 76357,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-06T10:30:09.529201Z",
-      "points": 14,
-      "ppg": 1.2,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 2,
-      "positionRank": 167
     },
     {
       "id": 620,
@@ -8847,6 +8847,28 @@
       "positionRank": 24
     },
     {
+      "id": 253,
+      "name": "Andersen",
+      "position": "DEF",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 174874,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-27T13:00:06.047138Z",
+      "points": 6,
+      "ppg": 1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 1,
+      "positionRank": 141
+    },
+    {
       "id": 661,
       "name": "Balcombe",
       "position": "GKP",
@@ -8888,7 +8910,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 141
+      "positionRank": 142
     },
     {
       "id": 576,
@@ -9001,28 +9023,6 @@
       "positionRank": 194
     },
     {
-      "id": 253,
-      "name": "Andersen",
-      "position": "DEF",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 174874,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-27T13:00:06.047138Z",
-      "points": 5,
-      "ppg": 0.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 143
-    },
-    {
       "id": 594,
       "name": "Gozo",
       "position": "MID",
@@ -9108,7 +9108,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 142
+      "positionRank": 143
     },
     {
       "id": 642,
@@ -15315,5 +15315,5 @@
     "bonus": 14,
     "positionRank": 1
   },
-  "generatedAt": "2027-01-02T15:23:57.323Z"
+  "generatedAt": "2027-01-02T15:25:05.169Z"
 }
