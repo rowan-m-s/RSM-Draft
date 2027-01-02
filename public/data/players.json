@@ -1167,6 +1167,28 @@
       "positionRank": 16
     },
     {
+      "id": 13,
+      "name": "Rice",
+      "position": "MID",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 204480,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-29T16:30:05.064448Z",
+      "points": 72,
+      "ppg": 4,
+      "goals": 0,
+      "assists": 6,
+      "cleanSheets": 7,
+      "bonus": 9,
+      "positionRank": 24
+    },
+    {
       "id": 529,
       "name": "Roefs",
       "position": "GKP",
@@ -1231,28 +1253,6 @@
       "cleanSheets": 3,
       "bonus": 6,
       "positionRank": 18
-    },
-    {
-      "id": 13,
-      "name": "Rice",
-      "position": "MID",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 204480,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-29T16:30:05.064448Z",
-      "points": 71,
-      "ppg": 4.2,
-      "goals": 0,
-      "assists": 6,
-      "cleanSheets": 7,
-      "bonus": 9,
-      "positionRank": 24
     },
     {
       "id": 534,
@@ -1708,12 +1708,12 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-12-13T16:00:05.631403Z",
-      "points": 61,
+      "points": 62,
       "ppg": 3.4,
       "goals": 0,
       "assists": 1,
       "cleanSheets": 3,
-      "bonus": 3,
+      "bonus": 4,
       "positionRank": 31
     },
     {
@@ -2594,7 +2594,7 @@
       "assists": 5,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 77
+      "positionRank": 78
     },
     {
       "id": 316,
@@ -2638,7 +2638,7 @@
       "assists": 3,
       "cleanSheets": 3,
       "bonus": 6,
-      "positionRank": 75
+      "positionRank": 76
     },
     {
       "id": 412,
@@ -2927,6 +2927,28 @@
       "positionRank": 71
     },
     {
+      "id": 12,
+      "name": "Saka",
+      "position": "MID",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 223340,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": 0,
+      "news": null,
+      "newsAdded": "2026-10-21T20:30:09.540957Z",
+      "points": 38,
+      "ppg": 4.8,
+      "goals": 3,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 4,
+      "positionRank": 96
+    },
+    {
       "id": 454,
       "name": "Elanga",
       "position": "MID",
@@ -3013,28 +3035,6 @@
       "cleanSheets": 4,
       "bonus": 3,
       "positionRank": 75
-    },
-    {
-      "id": 12,
-      "name": "Saka",
-      "position": "MID",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 223340,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": 0,
-      "news": null,
-      "newsAdded": "2026-10-21T20:30:09.540957Z",
-      "points": 37,
-      "ppg": 5.3,
-      "goals": 3,
-      "assists": 0,
-      "cleanSheets": 4,
-      "bonus": 4,
-      "positionRank": 98
     },
     {
       "id": 369,
@@ -4576,7 +4576,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 73
+      "positionRank": 74
     },
     {
       "id": 377,
@@ -4598,7 +4598,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 74
+      "positionRank": 75
     },
     {
       "id": 455,
@@ -4620,7 +4620,29 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 2,
-      "positionRank": 76
+      "positionRank": 77
+    },
+    {
+      "id": 188,
+      "name": "Torp",
+      "position": "MID",
+      "club": "Coventry City",
+      "clubShort": "COV",
+      "clubCode": 9,
+      "teamId": 7,
+      "photoCode": 226965,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 46,
+      "ppg": 3.1,
+      "goals": 1,
+      "assists": 1,
+      "cleanSheets": 2,
+      "bonus": 5,
+      "positionRank": 73
     },
     {
       "id": 175,
@@ -4686,7 +4708,7 @@
       "assists": 2,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 78
+      "positionRank": 79
     },
     {
       "id": 656,
@@ -4731,28 +4753,6 @@
       "cleanSheets": 2,
       "bonus": 0,
       "positionRank": 58
-    },
-    {
-      "id": 188,
-      "name": "Torp",
-      "position": "MID",
-      "club": "Coventry City",
-      "clubShort": "COV",
-      "clubCode": 9,
-      "teamId": 7,
-      "photoCode": 226965,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 45,
-      "ppg": 3,
-      "goals": 1,
-      "assists": 1,
-      "cleanSheets": 2,
-      "bonus": 4,
-      "positionRank": 79
     },
     {
       "id": 176,
@@ -5192,7 +5192,7 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 6,
-      "positionRank": 96
+      "positionRank": 97
     },
     {
       "id": 459,
@@ -5214,7 +5214,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 97
+      "positionRank": 98
     },
     {
       "id": 34,
@@ -15315,5 +15315,5 @@
     "bonus": 14,
     "positionRank": 1
   },
-  "generatedAt": "2027-01-02T16:22:36.878Z"
+  "generatedAt": "2027-01-02T16:23:44.577Z"
 }
