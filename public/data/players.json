@@ -2355,6 +2355,28 @@
       "positionRank": 14
     },
     {
+      "id": 69,
+      "name": "Scott",
+      "position": "MID",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 503139,
+      "owner": "kellett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-19T17:00:06.677630Z",
+      "points": 52,
+      "ppg": 3.7,
+      "goals": 1,
+      "assists": 4,
+      "cleanSheets": 2,
+      "bonus": 6,
+      "positionRank": 63
+    },
+    {
       "id": 503,
       "name": "Van de Ven",
       "position": "DEF",
@@ -2377,28 +2399,6 @@
       "positionRank": 44
     },
     {
-      "id": 69,
-      "name": "Scott",
-      "position": "MID",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 503139,
-      "owner": "kellett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-19T17:00:06.677630Z",
-      "points": 51,
-      "ppg": 3.6,
-      "goals": 1,
-      "assists": 4,
-      "cleanSheets": 2,
-      "bonus": 5,
-      "positionRank": 64
-    },
-    {
       "id": 36,
       "name": "Maatsen",
       "position": "DEF",
@@ -2412,13 +2412,13 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-09-12T18:00:08.729468Z",
-      "points": 50,
+      "points": 49,
       "ppg": 3.1,
       "goals": 0,
       "assists": 1,
       "cleanSheets": 5,
-      "bonus": 2,
-      "positionRank": 47
+      "bonus": 1,
+      "positionRank": 48
     },
     {
       "id": 271,
@@ -4180,7 +4180,7 @@
       "assists": 4,
       "cleanSheets": 2,
       "bonus": 7,
-      "positionRank": 63
+      "positionRank": 64
     },
     {
       "id": 474,
@@ -4312,7 +4312,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 48
+      "positionRank": 47
     },
     {
       "id": 460,
@@ -15315,5 +15315,5 @@
     "bonus": 14,
     "positionRank": 1
   },
-  "generatedAt": "2027-01-02T19:16:42.264Z"
+  "generatedAt": "2027-01-02T19:17:52.152Z"
 }
