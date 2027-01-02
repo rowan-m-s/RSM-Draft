@@ -36,7 +36,7 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 123,
+      "points": 124,
       "ppg": 6.5,
       "goals": 3,
       "assists": 7,
@@ -80,8 +80,8 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 109,
-      "ppg": 5.7,
+      "points": 110,
+      "ppg": 5.8,
       "goals": 6,
       "assists": 7,
       "cleanSheets": 11,
@@ -102,8 +102,8 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-11-29T15:30:06.190202Z",
-      "points": 107,
-      "ppg": 5.6,
+      "points": 108,
+      "ppg": 5.7,
       "goals": 1,
       "assists": 2,
       "cleanSheets": 11,
@@ -168,8 +168,8 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-11-27T13:00:06.141043Z",
-      "points": 101,
-      "ppg": 5.6,
+      "points": 102,
+      "ppg": 5.7,
       "goals": 8,
       "assists": 5,
       "cleanSheets": 2,
@@ -190,13 +190,35 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 100,
+      "points": 101,
       "ppg": 5.3,
       "goals": 0,
       "assists": 0,
       "cleanSheets": 11,
       "bonus": 12,
       "positionRank": 1
+    },
+    {
+      "id": 127,
+      "name": "Gomez",
+      "position": "MID",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 514254,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 98,
+      "ppg": 5.2,
+      "goals": 4,
+      "assists": 5,
+      "cleanSheets": 12,
+      "bonus": 5,
+      "positionRank": 5
     },
     {
       "id": 40,
@@ -218,7 +240,7 @@
       "assists": 5,
       "cleanSheets": 4,
       "bonus": 8,
-      "positionRank": 5
+      "positionRank": 6
     },
     {
       "id": 330,
@@ -241,28 +263,6 @@
       "cleanSheets": 10,
       "bonus": 8,
       "positionRank": 3
-    },
-    {
-      "id": 127,
-      "name": "Gomez",
-      "position": "MID",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 514254,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 95,
-      "ppg": 5,
-      "goals": 4,
-      "assists": 5,
-      "cleanSheets": 12,
-      "bonus": 5,
-      "positionRank": 6
     },
     {
       "id": 334,
@@ -573,6 +573,28 @@
       "positionRank": 10
     },
     {
+      "id": 138,
+      "name": "Kostoulas",
+      "position": "FWD",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 647850,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 82,
+      "ppg": 4.3,
+      "goals": 6,
+      "assists": 5,
+      "cleanSheets": 8,
+      "bonus": 13,
+      "positionRank": 5
+    },
+    {
       "id": 183,
       "name": "Rudoni",
       "position": "MID",
@@ -593,28 +615,6 @@
       "cleanSheets": 3,
       "bonus": 9,
       "positionRank": 10
-    },
-    {
-      "id": 138,
-      "name": "Kostoulas",
-      "position": "FWD",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 647850,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 81,
-      "ppg": 4.3,
-      "goals": 6,
-      "assists": 5,
-      "cleanSheets": 8,
-      "bonus": 13,
-      "positionRank": 5
     },
     {
       "id": 249,
@@ -680,7 +680,7 @@
       "assists": 4,
       "cleanSheets": 2,
       "bonus": 12,
-      "positionRank": 12
+      "positionRank": 13
     },
     {
       "id": 379,
@@ -705,6 +705,28 @@
       "positionRank": 7
     },
     {
+      "id": 427,
+      "name": "Mbeumo",
+      "position": "MID",
+      "club": "Man Utd",
+      "clubShort": "MUN",
+      "clubCode": 1,
+      "teamId": 16,
+      "photoCode": 446008,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 80,
+      "ppg": 4.2,
+      "goals": 6,
+      "assists": 3,
+      "cleanSheets": 2,
+      "bonus": 8,
+      "positionRank": 12
+    },
+    {
       "id": 26,
       "name": "Havertz",
       "position": "FWD",
@@ -725,28 +747,6 @@
       "cleanSheets": 6,
       "bonus": 12,
       "positionRank": 8
-    },
-    {
-      "id": 427,
-      "name": "Mbeumo",
-      "position": "MID",
-      "club": "Man Utd",
-      "clubShort": "MUN",
-      "clubCode": 1,
-      "teamId": 16,
-      "photoCode": 446008,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 79,
-      "ppg": 4.2,
-      "goals": 6,
-      "assists": 3,
-      "cleanSheets": 2,
-      "bonus": 8,
-      "positionRank": 13
     },
     {
       "id": 86,
@@ -1079,6 +1079,28 @@
       "positionRank": 9
     },
     {
+      "id": 114,
+      "name": "Boscagli",
+      "position": "DEF",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 204120,
+      "owner": "kellett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-29T23:30:05.866665Z",
+      "points": 72,
+      "ppg": 4.5,
+      "goals": 0,
+      "assists": 3,
+      "cleanSheets": 10,
+      "bonus": 2,
+      "positionRank": 16
+    },
+    {
       "id": 350,
       "name": "A.Becker",
       "position": "GKP",
@@ -1099,28 +1121,6 @@
       "cleanSheets": 6,
       "bonus": 5,
       "positionRank": 6
-    },
-    {
-      "id": 114,
-      "name": "Boscagli",
-      "position": "DEF",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 204120,
-      "owner": "kellett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-29T23:30:05.866665Z",
-      "points": 71,
-      "ppg": 4.4,
-      "goals": 0,
-      "assists": 3,
-      "cleanSheets": 10,
-      "bonus": 2,
-      "positionRank": 16
     },
     {
       "id": 391,
@@ -1299,6 +1299,28 @@
       "positionRank": 25
     },
     {
+      "id": 113,
+      "name": "F.Kadıoğlu",
+      "position": "DEF",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 231416,
+      "owner": "rowan",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-25T17:30:09.883815Z",
+      "points": 67,
+      "ppg": 4.2,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 8,
+      "bonus": 3,
+      "positionRank": 19
+    },
+    {
       "id": 388,
       "name": "Guéhi",
       "position": "DEF",
@@ -1318,7 +1340,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 7,
-      "positionRank": 20
+      "positionRank": 21
     },
     {
       "id": 533,
@@ -1340,7 +1362,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 3,
-      "positionRank": 21
+      "positionRank": 22
     },
     {
       "id": 229,
@@ -1362,7 +1384,7 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 7,
-      "positionRank": 19
+      "positionRank": 20
     },
     {
       "id": 580,
@@ -1387,28 +1409,6 @@
       "positionRank": 24
     },
     {
-      "id": 113,
-      "name": "F.Kadıoğlu",
-      "position": "DEF",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 231416,
-      "owner": "rowan",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-25T17:30:09.883815Z",
-      "points": 66,
-      "ppg": 4.1,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 8,
-      "bonus": 3,
-      "positionRank": 23
-    },
-    {
       "id": 88,
       "name": "Kayode",
       "position": "DEF",
@@ -1428,7 +1428,7 @@
       "assists": 1,
       "cleanSheets": 7,
       "bonus": 1,
-      "positionRank": 22
+      "positionRank": 23
     },
     {
       "id": 82,
@@ -1673,6 +1673,28 @@
       "positionRank": 29
     },
     {
+      "id": 123,
+      "name": "Hinshelwood",
+      "position": "MID",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 532529,
+      "owner": "kellett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-27T19:30:07.780933Z",
+      "points": 60,
+      "ppg": 4.6,
+      "goals": 6,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 7,
+      "positionRank": 35
+    },
+    {
       "id": 336,
       "name": "Okafor",
       "position": "MID",
@@ -1692,7 +1714,7 @@
       "assists": 0,
       "cleanSheets": 6,
       "bonus": 4,
-      "positionRank": 36
+      "positionRank": 37
     },
     {
       "id": 10,
@@ -1737,28 +1759,6 @@
       "cleanSheets": 6,
       "bonus": 4,
       "positionRank": 31
-    },
-    {
-      "id": 123,
-      "name": "Hinshelwood",
-      "position": "MID",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 532529,
-      "owner": "kellett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-27T19:30:07.780933Z",
-      "points": 59,
-      "ppg": 4.5,
-      "goals": 6,
-      "assists": 0,
-      "cleanSheets": 4,
-      "bonus": 7,
-      "positionRank": 37
     },
     {
       "id": 566,
@@ -2044,7 +2044,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 46
+      "positionRank": 47
     },
     {
       "id": 515,
@@ -2487,6 +2487,28 @@
       "positionRank": 15
     },
     {
+      "id": 429,
+      "name": "Rashford",
+      "position": "MID",
+      "club": "Man Utd",
+      "clubShort": "MUN",
+      "clubCode": 1,
+      "teamId": 16,
+      "photoCode": 176297,
+      "owner": "wood",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-10-20T20:00:09.925594Z",
+      "points": 46,
+      "ppg": 4.2,
+      "goals": 2,
+      "assists": 3,
+      "cleanSheets": 3,
+      "bonus": 6,
+      "positionRank": 72
+    },
+    {
       "id": 553,
       "name": "Isidor",
       "position": "FWD",
@@ -2531,6 +2553,28 @@
       "positionRank": 54
     },
     {
+      "id": 412,
+      "name": "Lammens",
+      "position": "GKP",
+      "club": "Man Utd",
+      "clubShort": "MUN",
+      "clubCode": 1,
+      "teamId": 16,
+      "photoCode": 465247,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 45,
+      "ppg": 2.4,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 2,
+      "bonus": 0,
+      "positionRank": 16
+    },
+    {
       "id": 636,
       "name": "Osorio",
       "position": "MID",
@@ -2551,28 +2595,6 @@
       "cleanSheets": 3,
       "bonus": 5,
       "positionRank": 78
-    },
-    {
-      "id": 429,
-      "name": "Rashford",
-      "position": "MID",
-      "club": "Man Utd",
-      "clubShort": "MUN",
-      "clubCode": 1,
-      "teamId": 16,
-      "photoCode": 176297,
-      "owner": "wood",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-10-20T20:00:09.925594Z",
-      "points": 45,
-      "ppg": 4.1,
-      "goals": 2,
-      "assists": 3,
-      "cleanSheets": 3,
-      "bonus": 6,
-      "positionRank": 75
     },
     {
       "id": 110,
@@ -2639,28 +2661,6 @@
       "cleanSheets": 4,
       "bonus": 0,
       "positionRank": 56
-    },
-    {
-      "id": 412,
-      "name": "Lammens",
-      "position": "GKP",
-      "club": "Man Utd",
-      "clubShort": "MUN",
-      "clubCode": 1,
-      "teamId": 16,
-      "photoCode": 465247,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 44,
-      "ppg": 2.3,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 2,
-      "bonus": 0,
-      "positionRank": 16
     },
     {
       "id": 36,
@@ -3204,13 +3204,13 @@
       "chanceOfPlaying": 100,
       "news": null,
       "newsAdded": "2026-12-18T16:30:06.447312Z",
-      "points": 32,
-      "ppg": 2.7,
+      "points": 33,
+      "ppg": 2.8,
       "goals": 0,
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 0,
-      "positionRank": 83
+      "positionRank": 82
     },
     {
       "id": 465,
@@ -3320,7 +3320,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 93
+      "positionRank": 94
     },
     {
       "id": 598,
@@ -3784,6 +3784,28 @@
       "assists": 1,
       "cleanSheets": 5,
       "bonus": 6,
+      "positionRank": 34
+    },
+    {
+      "id": 43,
+      "name": "Tielemans",
+      "position": "MID",
+      "club": "Man Utd",
+      "clubShort": "MUN",
+      "clubCode": 1,
+      "teamId": 16,
+      "photoCode": 166989,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-07-23T12:01:23.321726Z",
+      "points": 61,
+      "ppg": 3.4,
+      "goals": 2,
+      "assists": 1,
+      "cleanSheets": 2,
+      "bonus": 4,
       "positionRank": 33
     },
     {
@@ -3806,29 +3828,7 @@
       "assists": 4,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 35
-    },
-    {
-      "id": 43,
-      "name": "Tielemans",
-      "position": "MID",
-      "club": "Man Utd",
-      "clubShort": "MUN",
-      "clubCode": 1,
-      "teamId": 16,
-      "photoCode": 166989,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-07-23T12:01:23.321726Z",
-      "points": 60,
-      "ppg": 3.3,
-      "goals": 2,
-      "assists": 1,
-      "cleanSheets": 2,
-      "bonus": 4,
-      "positionRank": 34
+      "positionRank": 36
     },
     {
       "id": 339,
@@ -3894,6 +3894,28 @@
       "assists": 3,
       "cleanSheets": 0,
       "bonus": 6,
+      "positionRank": 45
+    },
+    {
+      "id": 432,
+      "name": "Mainoo",
+      "position": "MID",
+      "club": "Man Utd",
+      "clubShort": "MUN",
+      "clubCode": 1,
+      "teamId": 16,
+      "photoCode": 516895,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-06T21:00:06.667965Z",
+      "points": 56,
+      "ppg": 3.5,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 2,
+      "bonus": 3,
       "positionRank": 44
     },
     {
@@ -3916,7 +3938,7 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 7,
-      "positionRank": 47
+      "positionRank": 48
     },
     {
       "id": 47,
@@ -3938,29 +3960,7 @@
       "assists": 1,
       "cleanSheets": 7,
       "bonus": 0,
-      "positionRank": 45
-    },
-    {
-      "id": 432,
-      "name": "Mainoo",
-      "position": "MID",
-      "club": "Man Utd",
-      "clubShort": "MUN",
-      "clubCode": 1,
-      "teamId": 16,
-      "photoCode": 516895,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-06T21:00:06.667965Z",
-      "points": 55,
-      "ppg": 3.4,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 2,
-      "bonus": 3,
-      "positionRank": 48
+      "positionRank": 46
     },
     {
       "id": 483,
@@ -4510,7 +4510,7 @@
       "assists": 1,
       "cleanSheets": 6,
       "bonus": 2,
-      "positionRank": 72
+      "positionRank": 73
     },
     {
       "id": 632,
@@ -4531,7 +4531,7 @@
       "goals": 1,
       "assists": 3,
       "cleanSheets": 8,
-      "bonus": 1,
+      "bonus": 0,
       "positionRank": 77
     },
     {
@@ -4554,7 +4554,7 @@
       "assists": 1,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 74
+      "positionRank": 75
     },
     {
       "id": 579,
@@ -4598,7 +4598,7 @@
       "assists": 2,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 73
+      "positionRank": 74
     },
     {
       "id": 91,
@@ -4645,6 +4645,28 @@
       "positionRank": 81
     },
     {
+      "id": 415,
+      "name": "Dorgu",
+      "position": "MID",
+      "club": "Man Utd",
+      "clubShort": "MUN",
+      "clubCode": 1,
+      "teamId": 16,
+      "photoCode": 596777,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-27T20:30:06.417195Z",
+      "points": 42,
+      "ppg": 2.8,
+      "goals": 1,
+      "assists": 3,
+      "cleanSheets": 2,
+      "bonus": 4,
+      "positionRank": 84
+    },
+    {
       "id": 116,
       "name": "Dunk",
       "position": "DEF",
@@ -4686,7 +4708,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 84
+      "positionRank": 85
     },
     {
       "id": 242,
@@ -4796,7 +4818,7 @@
       "assists": 1,
       "cleanSheets": 7,
       "bonus": 4,
-      "positionRank": 85
+      "positionRank": 86
     },
     {
       "id": 280,
@@ -4821,26 +4843,26 @@
       "positionRank": 61
     },
     {
-      "id": 415,
-      "name": "Dorgu",
-      "position": "MID",
+      "id": 418,
+      "name": "Maguire",
+      "position": "DEF",
       "club": "Man Utd",
       "clubShort": "MUN",
       "clubCode": 1,
       "teamId": 16,
-      "photoCode": 596777,
+      "photoCode": 95658,
       "owner": null,
       "status": "a",
       "chanceOfPlaying": 100,
       "news": null,
-      "newsAdded": "2026-12-27T20:30:06.417195Z",
+      "newsAdded": "2026-12-05T19:00:06.023910Z",
       "points": 41,
-      "ppg": 2.7,
-      "goals": 1,
-      "assists": 3,
+      "ppg": 2.3,
+      "goals": 0,
+      "assists": 2,
       "cleanSheets": 2,
-      "bonus": 4,
-      "positionRank": 86
+      "bonus": 2,
+      "positionRank": 63
     },
     {
       "id": 389,
@@ -4909,28 +4931,6 @@
       "positionRank": 90
     },
     {
-      "id": 418,
-      "name": "Maguire",
-      "position": "DEF",
-      "club": "Man Utd",
-      "clubShort": "MUN",
-      "clubCode": 1,
-      "teamId": 16,
-      "photoCode": 95658,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-05T19:00:06.023910Z",
-      "points": 40,
-      "ppg": 2.2,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 2,
-      "bonus": 2,
-      "positionRank": 64
-    },
-    {
       "id": 551,
       "name": "N.Angulo",
       "position": "MID",
@@ -4994,7 +4994,7 @@
       "assists": 2,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 63
+      "positionRank": 64
     },
     {
       "id": 448,
@@ -5544,7 +5544,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 1,
-      "positionRank": 82
+      "positionRank": 83
     },
     {
       "id": 300,
@@ -5767,6 +5767,28 @@
       "positionRank": 115
     },
     {
+      "id": 417,
+      "name": "Dalot",
+      "position": "DEF",
+      "club": "Man Utd",
+      "clubShort": "MUN",
+      "clubCode": 1,
+      "teamId": 16,
+      "photoCode": 216051,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 29,
+      "ppg": 1.5,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 88
+    },
+    {
       "id": 589,
       "name": "Gourna-Douath",
       "position": "MID",
@@ -5830,7 +5852,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 88
+      "positionRank": 89
     },
     {
       "id": 203,
@@ -5851,28 +5873,6 @@
       "goals": 0,
       "assists": 0,
       "cleanSheets": 1,
-      "bonus": 0,
-      "positionRank": 89
-    },
-    {
-      "id": 417,
-      "name": "Dalot",
-      "position": "DEF",
-      "club": "Man Utd",
-      "clubShort": "MUN",
-      "clubCode": 1,
-      "teamId": 16,
-      "photoCode": 216051,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 28,
-      "ppg": 1.5,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 90
     },
@@ -5896,7 +5896,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 91
+      "positionRank": 92
     },
     {
       "id": 170,
@@ -5962,7 +5962,29 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 2,
-      "positionRank": 92
+      "positionRank": 93
+    },
+    {
+      "id": 422,
+      "name": "Mazraoui",
+      "position": "DEF",
+      "club": "Man Utd",
+      "clubShort": "MUN",
+      "clubCode": 1,
+      "teamId": 16,
+      "photoCode": 230001,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-30T16:30:06.615649Z",
+      "points": 28,
+      "ppg": 2.5,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 2,
+      "bonus": 2,
+      "positionRank": 91
     },
     {
       "id": 102,
@@ -6053,28 +6075,6 @@
       "positionRank": 121
     },
     {
-      "id": 422,
-      "name": "Mazraoui",
-      "position": "DEF",
-      "club": "Man Utd",
-      "clubShort": "MUN",
-      "clubCode": 1,
-      "teamId": 16,
-      "photoCode": 230001,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-30T16:30:06.615649Z",
-      "points": 27,
-      "ppg": 2.5,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 2,
-      "bonus": 2,
-      "positionRank": 95
-    },
-    {
       "id": 33,
       "name": "Mings",
       "position": "DEF",
@@ -6094,7 +6094,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 1,
-      "positionRank": 94
+      "positionRank": 95
     },
     {
       "id": 581,
@@ -8074,7 +8074,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 126
+      "positionRank": 127
     },
     {
       "id": 266,
@@ -8185,6 +8185,28 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 176
+    },
+    {
+      "id": 419,
+      "name": "Martinez",
+      "position": "DEF",
+      "club": "Man Utd",
+      "clubShort": "MUN",
+      "clubCode": 1,
+      "teamId": 16,
+      "photoCode": 221820,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 75,
+      "news": null,
+      "newsAdded": "2026-12-07T15:00:06.115927Z",
+      "points": 11,
+      "ppg": 0.9,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 126
     },
     {
       "id": 403,
@@ -8319,28 +8341,6 @@
       "positionRank": 183
     },
     {
-      "id": 419,
-      "name": "Martinez",
-      "position": "DEF",
-      "club": "Man Utd",
-      "clubShort": "MUN",
-      "clubCode": 1,
-      "teamId": 16,
-      "photoCode": 221820,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 75,
-      "news": null,
-      "newsAdded": "2026-12-07T15:00:06.115927Z",
-      "points": 10,
-      "ppg": 0.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 128
-    },
-    {
       "id": 478,
       "name": "Netz",
       "position": "DEF",
@@ -8382,7 +8382,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 2,
-      "positionRank": 127
+      "positionRank": 128
     },
     {
       "id": 357,
@@ -15315,5 +15315,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2027-01-02T13:41:06.756Z"
+  "generatedAt": "2027-01-02T13:49:01.692Z"
 }
