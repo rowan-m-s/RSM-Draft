@@ -3383,23 +3383,23 @@
       "confirmExpectedUtc": "2027-01-04T16:30:00.000Z",
       "revealFromUtc": "2027-01-04T00:00:00.000Z",
       "scores": {
-        "rushy": 2,
+        "rushy": 5,
         "kellett": 9,
-        "wallis": 13,
+        "wallis": 14,
         "jls": 17,
         "paddy": 18,
-        "bennett": 5,
+        "bennett": 8,
         "wood": 24,
-        "rowan": 3,
-        "jason": 9,
-        "dj": 0,
-        "ollie": 8
+        "rowan": 7,
+        "jason": 10,
+        "dj": 1,
+        "ollie": 11
       },
       "kochKeys": [],
       "charged": 0,
       "topPerformerByManager": {
         "rushy": {
-          "playerName": "Eze",
+          "playerName": "N.Williams",
           "points": 1,
           "managerKey": "rushy"
         },
@@ -3444,8 +3444,8 @@
           "managerKey": "jason"
         },
         "dj": {
-          "playerName": "Suzuki",
-          "points": 0,
+          "playerName": "Murillo",
+          "points": 1,
           "managerKey": "dj"
         },
         "ollie": {
@@ -3498,18 +3498,23 @@
           "element": 31
         },
         "rowan": {
-          "playerName": "Barry",
+          "playerName": "Barcola",
           "points": 1,
           "managerKey": "rowan",
-          "element": 249
+          "element": 628
         },
         "jason": {
-          "playerName": "Ødegaard",
+          "playerName": "Kerkez",
           "points": 1,
           "managerKey": "jason",
-          "element": 15
+          "element": 358
         },
-        "dj": null,
+        "dj": {
+          "playerName": "Murillo",
+          "points": 1,
+          "managerKey": "dj",
+          "element": 472
+        },
         "ollie": {
           "playerName": "Mykolenko",
           "points": 0,
@@ -4007,5 +4012,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2027-01-02T15:02:00.652Z"
+  "generatedAt": "2027-01-02T15:03:09.137Z"
 }
