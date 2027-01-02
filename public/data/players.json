@@ -111,6 +111,28 @@
       "positionRank": 2
     },
     {
+      "id": 127,
+      "name": "Gomez",
+      "position": "MID",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 514254,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 106,
+      "ppg": 5.6,
+      "goals": 5,
+      "assists": 5,
+      "cleanSheets": 12,
+      "bonus": 8,
+      "positionRank": 3
+    },
+    {
       "id": 366,
       "name": "Wirtz",
       "position": "MID",
@@ -130,7 +152,7 @@
       "assists": 10,
       "cleanSheets": 6,
       "bonus": 15,
-      "positionRank": 3
+      "positionRank": 4
     },
     {
       "id": 346,
@@ -174,7 +196,7 @@
       "assists": 5,
       "cleanSheets": 2,
       "bonus": 13,
-      "positionRank": 4
+      "positionRank": 5
     },
     {
       "id": 109,
@@ -197,28 +219,6 @@
       "cleanSheets": 11,
       "bonus": 12,
       "positionRank": 1
-    },
-    {
-      "id": 127,
-      "name": "Gomez",
-      "position": "MID",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 514254,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 98,
-      "ppg": 5.2,
-      "goals": 4,
-      "assists": 5,
-      "cleanSheets": 12,
-      "bonus": 5,
-      "positionRank": 5
     },
     {
       "id": 40,
@@ -680,7 +680,7 @@
       "assists": 4,
       "cleanSheets": 2,
       "bonus": 12,
-      "positionRank": 13
+      "positionRank": 12
     },
     {
       "id": 379,
@@ -705,28 +705,6 @@
       "positionRank": 7
     },
     {
-      "id": 427,
-      "name": "Mbeumo",
-      "position": "MID",
-      "club": "Man Utd",
-      "clubShort": "MUN",
-      "clubCode": 1,
-      "teamId": 16,
-      "photoCode": 446008,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 80,
-      "ppg": 4.2,
-      "goals": 6,
-      "assists": 3,
-      "cleanSheets": 2,
-      "bonus": 8,
-      "positionRank": 12
-    },
-    {
       "id": 26,
       "name": "Havertz",
       "position": "FWD",
@@ -747,6 +725,28 @@
       "cleanSheets": 6,
       "bonus": 12,
       "positionRank": 8
+    },
+    {
+      "id": 427,
+      "name": "Mbeumo",
+      "position": "MID",
+      "club": "Man Utd",
+      "clubShort": "MUN",
+      "clubCode": 1,
+      "teamId": 16,
+      "photoCode": 446008,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 79,
+      "ppg": 4.2,
+      "goals": 6,
+      "assists": 3,
+      "cleanSheets": 2,
+      "bonus": 7,
+      "positionRank": 13
     },
     {
       "id": 86,
@@ -1673,28 +1673,6 @@
       "positionRank": 29
     },
     {
-      "id": 123,
-      "name": "Hinshelwood",
-      "position": "MID",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 532529,
-      "owner": "kellett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-27T19:30:07.780933Z",
-      "points": 60,
-      "ppg": 4.6,
-      "goals": 6,
-      "assists": 0,
-      "cleanSheets": 4,
-      "bonus": 7,
-      "positionRank": 35
-    },
-    {
       "id": 336,
       "name": "Okafor",
       "position": "MID",
@@ -1714,7 +1692,7 @@
       "assists": 0,
       "cleanSheets": 6,
       "bonus": 4,
-      "positionRank": 37
+      "positionRank": 36
     },
     {
       "id": 10,
@@ -1759,6 +1737,28 @@
       "cleanSheets": 6,
       "bonus": 4,
       "positionRank": 31
+    },
+    {
+      "id": 123,
+      "name": "Hinshelwood",
+      "position": "MID",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 532529,
+      "owner": "kellett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-27T19:30:07.780933Z",
+      "points": 59,
+      "ppg": 4.5,
+      "goals": 6,
+      "assists": 0,
+      "cleanSheets": 4,
+      "bonus": 6,
+      "positionRank": 37
     },
     {
       "id": 566,
@@ -3828,7 +3828,7 @@
       "assists": 4,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 36
+      "positionRank": 35
     },
     {
       "id": 339,
@@ -4645,28 +4645,6 @@
       "positionRank": 81
     },
     {
-      "id": 415,
-      "name": "Dorgu",
-      "position": "MID",
-      "club": "Man Utd",
-      "clubShort": "MUN",
-      "clubCode": 1,
-      "teamId": 16,
-      "photoCode": 596777,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-27T20:30:06.417195Z",
-      "points": 42,
-      "ppg": 2.8,
-      "goals": 1,
-      "assists": 3,
-      "cleanSheets": 2,
-      "bonus": 4,
-      "positionRank": 84
-    },
-    {
       "id": 116,
       "name": "Dunk",
       "position": "DEF",
@@ -4708,7 +4686,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 85
+      "positionRank": 84
     },
     {
       "id": 242,
@@ -4818,7 +4796,7 @@
       "assists": 1,
       "cleanSheets": 7,
       "bonus": 4,
-      "positionRank": 86
+      "positionRank": 85
     },
     {
       "id": 280,
@@ -4841,6 +4819,28 @@
       "cleanSheets": 5,
       "bonus": 0,
       "positionRank": 61
+    },
+    {
+      "id": 415,
+      "name": "Dorgu",
+      "position": "MID",
+      "club": "Man Utd",
+      "clubShort": "MUN",
+      "clubCode": 1,
+      "teamId": 16,
+      "photoCode": 596777,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-27T20:30:06.417195Z",
+      "points": 41,
+      "ppg": 2.7,
+      "goals": 1,
+      "assists": 3,
+      "cleanSheets": 2,
+      "bonus": 3,
+      "positionRank": 86
     },
     {
       "id": 418,
@@ -15315,5 +15315,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2027-01-02T13:56:54.977Z"
+  "generatedAt": "2027-01-02T13:58:03.761Z"
 }
