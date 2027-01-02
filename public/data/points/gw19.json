@@ -512,7 +512,7 @@
         "components": []
       },
       "198": {
-        "total": 1,
+        "total": 0,
         "components": [
           {
             "stat": "minutes",
@@ -525,6 +525,12 @@
             "name": "Goals conceded",
             "value": 4,
             "points": -2
+          },
+          {
+            "stat": "yellow_cards",
+            "name": "Yellow cards",
+            "value": 1,
+            "points": -1
           },
           {
             "stat": "saves",
@@ -1930,5 +1936,5 @@
       }
     }
   },
-  "generatedAt": "2027-01-02T16:58:47.452Z"
+  "generatedAt": "2027-01-02T16:59:55.250Z"
 }
