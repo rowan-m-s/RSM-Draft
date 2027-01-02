@@ -661,28 +661,6 @@
       "positionRank": 6
     },
     {
-      "id": 1,
-      "name": "Raya",
-      "position": "GKP",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 154561,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-21T19:00:05.753960Z",
-      "points": 81,
-      "ppg": 4.3,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 7,
-      "bonus": 9,
-      "positionRank": 4
-    },
-    {
       "id": 249,
       "name": "Barry",
       "position": "FWD",
@@ -725,6 +703,28 @@
       "cleanSheets": 5,
       "bonus": 13,
       "positionRank": 12
+    },
+    {
+      "id": 1,
+      "name": "Raya",
+      "position": "GKP",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 154561,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-21T19:00:05.753960Z",
+      "points": 80,
+      "ppg": 4.2,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 7,
+      "bonus": 8,
+      "positionRank": 4
     },
     {
       "id": 26,
@@ -1780,7 +1780,7 @@
       "assists": 0,
       "cleanSheets": 4,
       "bonus": 6,
-      "positionRank": 38
+      "positionRank": 37
     },
     {
       "id": 566,
@@ -3809,28 +3809,6 @@
       "positionRank": 33
     },
     {
-      "id": 591,
-      "name": "Enciso",
-      "position": "MID",
-      "club": "Ipswich Town",
-      "clubShort": "IPS",
-      "clubCode": 40,
-      "teamId": 12,
-      "photoCode": 474120,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-08-22T18:00:07.551930Z",
-      "points": 60,
-      "ppg": 3.2,
-      "goals": 2,
-      "assists": 3,
-      "cleanSheets": 0,
-      "bonus": 9,
-      "positionRank": 37
-    },
-    {
       "id": 214,
       "name": "Kamada",
       "position": "MID",
@@ -3851,6 +3829,28 @@
       "cleanSheets": 1,
       "bonus": 3,
       "positionRank": 35
+    },
+    {
+      "id": 591,
+      "name": "Enciso",
+      "position": "MID",
+      "club": "Ipswich Town",
+      "clubShort": "IPS",
+      "clubCode": 40,
+      "teamId": 12,
+      "photoCode": 474120,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-08-22T18:00:07.551930Z",
+      "points": 59,
+      "ppg": 3.1,
+      "goals": 2,
+      "assists": 3,
+      "cleanSheets": 0,
+      "bonus": 8,
+      "positionRank": 38
     },
     {
       "id": 339,
@@ -5274,12 +5274,12 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 37,
-      "ppg": 2.5,
+      "points": 36,
+      "ppg": 2.4,
       "goals": 0,
       "assists": 0,
       "cleanSheets": 1,
-      "bonus": 4,
+      "bonus": 3,
       "positionRank": 19
     },
     {
@@ -9001,28 +9001,6 @@
       "positionRank": 194
     },
     {
-      "id": 253,
-      "name": "Andersen",
-      "position": "DEF",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 174874,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-27T13:00:06.047138Z",
-      "points": 5,
-      "ppg": 0.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 143
-    },
-    {
       "id": 594,
       "name": "Gozo",
       "position": "MID",
@@ -9175,6 +9153,28 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 206
+    },
+    {
+      "id": 253,
+      "name": "Andersen",
+      "position": "DEF",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 174874,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-27T13:00:06.047138Z",
+      "points": 4,
+      "ppg": 0.7,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 143
     },
     {
       "id": 648,
@@ -15315,5 +15315,5 @@
     "bonus": 14,
     "positionRank": 1
   },
-  "generatedAt": "2027-01-02T16:06:42.278Z"
+  "generatedAt": "2027-01-02T16:07:50.058Z"
 }
