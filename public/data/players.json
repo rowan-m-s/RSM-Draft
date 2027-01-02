@@ -190,7 +190,7 @@
       "chanceOfPlaying": null,
       "news": null,
       "newsAdded": null,
-      "points": 100,
+      "points": 101,
       "ppg": 5.3,
       "goals": 0,
       "assists": 0,
@@ -3037,6 +3037,28 @@
       "positionRank": 94
     },
     {
+      "id": 328,
+      "name": "Struijk",
+      "position": "DEF",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 222694,
+      "owner": "bennett",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-18T16:30:06.447312Z",
+      "points": 36,
+      "ppg": 3,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 5,
+      "bonus": 1,
+      "positionRank": 75
+    },
+    {
       "id": 32,
       "name": "Cash",
       "position": "DEF",
@@ -3056,29 +3078,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 0,
-      "positionRank": 75
-    },
-    {
-      "id": 328,
-      "name": "Struijk",
-      "position": "DEF",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 222694,
-      "owner": "bennett",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-18T16:30:06.447312Z",
-      "points": 35,
-      "ppg": 2.9,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 5,
-      "bonus": 0,
-      "positionRank": 77
+      "positionRank": 76
     },
     {
       "id": 369,
@@ -5258,7 +5258,7 @@
       "assists": 1,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 76
+      "positionRank": 77
     },
     {
       "id": 101,
@@ -15315,5 +15315,5 @@
     "bonus": 25,
     "positionRank": 1
   },
-  "generatedAt": "2027-01-02T13:13:00.421Z"
+  "generatedAt": "2027-01-02T13:16:24.237Z"
 }
