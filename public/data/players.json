@@ -5041,6 +5041,28 @@
       "positionRank": 65
     },
     {
+      "id": 54,
+      "name": "Gomes",
+      "position": "MID",
+      "club": "Aston Villa",
+      "clubShort": "AVL",
+      "clubCode": 7,
+      "teamId": 2,
+      "photoCode": 448089,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-21T21:30:05.731548Z",
+      "points": 40,
+      "ppg": 3.1,
+      "goals": 2,
+      "assists": 2,
+      "cleanSheets": 2,
+      "bonus": 7,
+      "positionRank": 95
+    },
+    {
       "id": 522,
       "name": "Gray",
       "position": "MID",
@@ -5060,7 +5082,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 96
+      "positionRank": 97
     },
     {
       "id": 418,
@@ -5104,7 +5126,7 @@
       "assists": 1,
       "cleanSheets": 4,
       "bonus": 2,
-      "positionRank": 95
+      "positionRank": 96
     },
     {
       "id": 448,
@@ -5149,28 +5171,6 @@
       "cleanSheets": 1,
       "bonus": 3,
       "positionRank": 68
-    },
-    {
-      "id": 54,
-      "name": "Gomes",
-      "position": "MID",
-      "club": "Aston Villa",
-      "clubShort": "AVL",
-      "clubCode": 7,
-      "teamId": 2,
-      "photoCode": 448089,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-21T21:30:05.731548Z",
-      "points": 39,
-      "ppg": 3,
-      "goals": 2,
-      "assists": 2,
-      "cleanSheets": 2,
-      "bonus": 6,
-      "positionRank": 97
     },
     {
       "id": 204,
@@ -8360,7 +8360,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 132
+      "positionRank": 131
     },
     {
       "id": 568,
@@ -8385,28 +8385,6 @@
       "positionRank": 186
     },
     {
-      "id": 62,
-      "name": "Diakité",
-      "position": "DEF",
-      "club": "Bournemouth",
-      "clubShort": "BOU",
-      "clubCode": 91,
-      "teamId": 3,
-      "photoCode": 242882,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 10,
-      "ppg": 1.1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 1,
-      "positionRank": 130
-    },
-    {
       "id": 357,
       "name": "Frimpong",
       "position": "DEF",
@@ -8426,7 +8404,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 133
+      "positionRank": 132
     },
     {
       "id": 72,
@@ -8514,7 +8492,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 2,
-      "positionRank": 131
+      "positionRank": 130
     },
     {
       "id": 370,
@@ -8537,6 +8515,28 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 187
+    },
+    {
+      "id": 62,
+      "name": "Diakité",
+      "position": "DEF",
+      "club": "Bournemouth",
+      "clubShort": "BOU",
+      "clubCode": 91,
+      "teamId": 3,
+      "photoCode": 242882,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 9,
+      "ppg": 1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 133
     },
     {
       "id": 90,
@@ -15315,5 +15315,5 @@
     "bonus": 14,
     "positionRank": 1
   },
-  "generatedAt": "2027-01-02T18:01:24.189Z"
+  "generatedAt": "2027-01-02T18:02:32.221Z"
 }
