@@ -353,6 +353,28 @@
       "positionRank": 3
     },
     {
+      "id": 15,
+      "name": "Ødegaard",
+      "position": "MID",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 184029,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 91,
+      "ppg": 4.8,
+      "goals": 5,
+      "assists": 2,
+      "cleanSheets": 7,
+      "bonus": 18,
+      "positionRank": 7
+    },
+    {
       "id": 4,
       "name": "Gabriel",
       "position": "DEF",
@@ -395,28 +417,6 @@
       "cleanSheets": 8,
       "bonus": 5,
       "positionRank": 6
-    },
-    {
-      "id": 15,
-      "name": "Ødegaard",
-      "position": "MID",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 184029,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 89,
-      "ppg": 4.7,
-      "goals": 5,
-      "assists": 2,
-      "cleanSheets": 7,
-      "bonus": 16,
-      "positionRank": 7
     },
     {
       "id": 53,
@@ -1651,28 +1651,6 @@
       "positionRank": 29
     },
     {
-      "id": 10,
-      "name": "White",
-      "position": "DEF",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 198869,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-20T19:30:08.247780Z",
-      "points": 62,
-      "ppg": 5.2,
-      "goals": 0,
-      "assists": 5,
-      "cleanSheets": 5,
-      "bonus": 8,
-      "positionRank": 29
-    },
-    {
       "id": 502,
       "name": "Robertson",
       "position": "DEF",
@@ -1693,6 +1671,28 @@
       "cleanSheets": 4,
       "bonus": 5,
       "positionRank": 30
+    },
+    {
+      "id": 10,
+      "name": "White",
+      "position": "DEF",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 198869,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-20T19:30:08.247780Z",
+      "points": 61,
+      "ppg": 5.1,
+      "goals": 0,
+      "assists": 5,
+      "cleanSheets": 5,
+      "bonus": 7,
+      "positionRank": 29
     },
     {
       "id": 250,
@@ -15315,5 +15315,5 @@
     "bonus": 14,
     "positionRank": 1
   },
-  "generatedAt": "2027-01-02T16:04:26.701Z"
+  "generatedAt": "2027-01-02T16:05:34.448Z"
 }
