@@ -494,9 +494,9 @@
       "teamId": 3,
       "photoCode": 463981,
       "owner": "jls",
-      "status": "d",
+      "status": "a",
       "chanceOfPlaying": 75,
-      "news": "Head injury - 75% chance of playing",
+      "news": null,
       "newsAdded": "2026-12-30T20:30:06.130549Z",
       "points": 86,
       "ppg": 4.8,
@@ -746,7 +746,7 @@
       "assists": 2,
       "cleanSheets": 4,
       "bonus": 10,
-      "positionRank": 7
+      "positionRank": 8
     },
     {
       "id": 236,
@@ -771,6 +771,28 @@
       "positionRank": 13
     },
     {
+      "id": 26,
+      "name": "Havertz",
+      "position": "FWD",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 219847,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-24T22:00:09.120308Z",
+      "points": 80,
+      "ppg": 4.2,
+      "goals": 7,
+      "assists": 2,
+      "cleanSheets": 6,
+      "bonus": 12,
+      "positionRank": 7
+    },
+    {
       "id": 368,
       "name": "Szoboszlai",
       "position": "MID",
@@ -791,28 +813,6 @@
       "cleanSheets": 6,
       "bonus": 10,
       "positionRank": 14
-    },
-    {
-      "id": 26,
-      "name": "Havertz",
-      "position": "FWD",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 219847,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-24T22:00:09.120308Z",
-      "points": 79,
-      "ppg": 4.4,
-      "goals": 7,
-      "assists": 2,
-      "cleanSheets": 6,
-      "bonus": 12,
-      "positionRank": 8
     },
     {
       "id": 87,
@@ -903,28 +903,6 @@
       "positionRank": 17
     },
     {
-      "id": 105,
-      "name": "Anthony",
-      "position": "MID",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 444180,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 75,
-      "ppg": 4.2,
-      "goals": 4,
-      "assists": 4,
-      "cleanSheets": 6,
-      "bonus": 7,
-      "positionRank": 19
-    },
-    {
       "id": 362,
       "name": "Jacquet",
       "position": "DEF",
@@ -988,7 +966,7 @@
       "assists": 6,
       "cleanSheets": 4,
       "bonus": 4,
-      "positionRank": 20
+      "positionRank": 19
     },
     {
       "id": 106,
@@ -1032,7 +1010,29 @@
       "assists": 2,
       "cleanSheets": 2,
       "bonus": 9,
-      "positionRank": 21
+      "positionRank": 20
+    },
+    {
+      "id": 105,
+      "name": "Anthony",
+      "position": "MID",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 444180,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 74,
+      "ppg": 4.1,
+      "goals": 4,
+      "assists": 4,
+      "cleanSheets": 6,
+      "bonus": 6,
+      "positionRank": 22
     },
     {
       "id": 286,
@@ -1098,7 +1098,7 @@
       "assists": 6,
       "cleanSheets": 5,
       "bonus": 8,
-      "positionRank": 22
+      "positionRank": 21
     },
     {
       "id": 350,
@@ -2462,7 +2462,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 50
+      "positionRank": 51
     },
     {
       "id": 397,
@@ -2594,7 +2594,7 @@
       "assists": 0,
       "cleanSheets": 6,
       "bonus": 0,
-      "positionRank": 52
+      "positionRank": 53
     },
     {
       "id": 628,
@@ -3213,6 +3213,28 @@
       "positionRank": 82
     },
     {
+      "id": 569,
+      "name": "Gonzalo",
+      "position": "FWD",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 551466,
+      "owner": "jls",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 31,
+      "ppg": 1.7,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 6,
+      "bonus": 0,
+      "positionRank": 24
+    },
+    {
       "id": 198,
       "name": "Henderson",
       "position": "GKP",
@@ -3255,28 +3277,6 @@
       "cleanSheets": 3,
       "bonus": 3,
       "positionRank": 23
-    },
-    {
-      "id": 569,
-      "name": "Gonzalo",
-      "position": "FWD",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 551466,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 30,
-      "ppg": 1.8,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 6,
-      "bonus": 0,
-      "positionRank": 24
     },
     {
       "id": 491,
@@ -4356,7 +4356,7 @@
       "assists": 2,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 49
+      "positionRank": 50
     },
     {
       "id": 282,
@@ -4378,7 +4378,7 @@
       "assists": 2,
       "cleanSheets": 5,
       "bonus": 4,
-      "positionRank": 47
+      "positionRank": 48
     },
     {
       "id": 304,
@@ -4400,7 +4400,29 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 48
+      "positionRank": 49
+    },
+    {
+      "id": 202,
+      "name": "Richards",
+      "position": "DEF",
+      "club": "Crystal Palace",
+      "clubShort": "CRY",
+      "clubCode": 31,
+      "teamId": 8,
+      "photoCode": 427623,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 49,
+      "ppg": 2.6,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 0,
+      "positionRank": 47
     },
     {
       "id": 61,
@@ -4444,7 +4466,7 @@
       "assists": 3,
       "cleanSheets": 1,
       "bonus": 5,
-      "positionRank": 51
+      "positionRank": 52
     },
     {
       "id": 265,
@@ -4533,28 +4555,6 @@
       "cleanSheets": 2,
       "bonus": 2,
       "positionRank": 73
-    },
-    {
-      "id": 202,
-      "name": "Richards",
-      "position": "DEF",
-      "club": "Crystal Palace",
-      "clubShort": "CRY",
-      "clubCode": 31,
-      "teamId": 8,
-      "photoCode": 427623,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 47,
-      "ppg": 2.5,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 0,
-      "positionRank": 53
     },
     {
       "id": 244,
@@ -5600,9 +5600,9 @@
       "teamId": 2,
       "photoCode": 184667,
       "owner": null,
-      "status": "d",
+      "status": "a",
       "chanceOfPlaying": 50,
-      "news": "Hamstring injury - 50% chance of playing",
+      "news": null,
       "newsAdded": "2026-12-13T18:00:05.153898Z",
       "points": 32,
       "ppg": 2.3,
@@ -7096,9 +7096,9 @@
       "teamId": 3,
       "photoCode": 489888,
       "owner": null,
-      "status": "d",
+      "status": "a",
       "chanceOfPlaying": 75,
-      "news": "Illness - 75% chance of playing",
+      "news": null,
       "newsAdded": "2027-01-01T16:30:06.937651Z",
       "points": 19,
       "ppg": 2.1,
@@ -9020,7 +9020,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 200
+      "positionRank": 201
     },
     {
       "id": 493,
@@ -9060,6 +9060,28 @@
       "newsAdded": "2026-11-05T18:30:08.257672Z",
       "points": 5,
       "ppg": 1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 200
+    },
+    {
+      "id": 262,
+      "name": "Smith Rowe",
+      "position": "MID",
+      "club": "Fulham",
+      "clubShort": "FUL",
+      "clubCode": 54,
+      "teamId": 10,
+      "photoCode": 209289,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-20T11:30:05.541395Z",
+      "points": 5,
+      "ppg": 0.8,
       "goals": 0,
       "assists": 0,
       "cleanSheets": 0,
@@ -9240,7 +9262,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 201
+      "positionRank": 202
     },
     {
       "id": 550,
@@ -9307,28 +9329,6 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 207
-    },
-    {
-      "id": 262,
-      "name": "Smith Rowe",
-      "position": "MID",
-      "club": "Fulham",
-      "clubShort": "FUL",
-      "clubCode": 54,
-      "teamId": 10,
-      "photoCode": 209289,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-20T11:30:05.541395Z",
-      "points": 4,
-      "ppg": 0.8,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 202
     },
     {
       "id": 463,
@@ -15315,5 +15315,5 @@
     "bonus": 14,
     "positionRank": 1
   },
-  "generatedAt": "2027-01-02T16:35:02.359Z"
+  "generatedAt": "2027-01-02T16:36:10.537Z"
 }
