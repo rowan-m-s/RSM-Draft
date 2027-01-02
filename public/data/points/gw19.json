@@ -1240,8 +1240,15 @@
         ]
       },
       "375": {
-        "total": 0,
-        "components": []
+        "total": 1,
+        "components": [
+          {
+            "stat": "minutes",
+            "name": "Minutes played",
+            "value": 1,
+            "points": 1
+          }
+        ]
       },
       "379": {
         "total": 1,
@@ -1627,5 +1634,5 @@
       }
     }
   },
-  "generatedAt": "2027-01-02T15:50:00.089Z"
+  "generatedAt": "2027-01-02T16:03:18.761Z"
 }
