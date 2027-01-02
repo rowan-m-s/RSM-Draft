@@ -815,6 +815,28 @@
       "positionRank": 15
     },
     {
+      "id": 1,
+      "name": "Raya",
+      "position": "GKP",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 154561,
+      "owner": "ollie",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-11-21T19:00:05.753960Z",
+      "points": 78,
+      "ppg": 4.1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 7,
+      "bonus": 7,
+      "positionRank": 4
+    },
+    {
       "id": 279,
       "name": "Ajayi",
       "position": "DEF",
@@ -879,50 +901,6 @@
       "cleanSheets": 2,
       "bonus": 5,
       "positionRank": 16
-    },
-    {
-      "id": 1,
-      "name": "Raya",
-      "position": "GKP",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 154561,
-      "owner": "ollie",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-11-21T19:00:05.753960Z",
-      "points": 77,
-      "ppg": 4.1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 7,
-      "bonus": 6,
-      "positionRank": 4
-    },
-    {
-      "id": 350,
-      "name": "A.Becker",
-      "position": "GKP",
-      "club": "Liverpool",
-      "clubShort": "LIV",
-      "clubCode": 14,
-      "teamId": 14,
-      "photoCode": 116535,
-      "owner": "jls",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 75,
-      "ppg": 3.9,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 6,
-      "bonus": 8,
-      "positionRank": 5
     },
     {
       "id": 45,
@@ -1032,7 +1010,7 @@
       "assists": 0,
       "cleanSheets": 7,
       "bonus": 5,
-      "positionRank": 6
+      "positionRank": 5
     },
     {
       "id": 529,
@@ -1054,7 +1032,7 @@
       "assists": 0,
       "cleanSheets": 6,
       "bonus": 12,
-      "positionRank": 7
+      "positionRank": 6
     },
     {
       "id": 286,
@@ -1121,6 +1099,28 @@
       "cleanSheets": 5,
       "bonus": 12,
       "positionRank": 9
+    },
+    {
+      "id": 350,
+      "name": "A.Becker",
+      "position": "GKP",
+      "club": "Liverpool",
+      "clubShort": "LIV",
+      "clubCode": 14,
+      "teamId": 14,
+      "photoCode": 116535,
+      "owner": "jls",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 72,
+      "ppg": 3.8,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 6,
+      "bonus": 5,
+      "positionRank": 7
     },
     {
       "id": 114,
@@ -1651,28 +1651,6 @@
       "positionRank": 29
     },
     {
-      "id": 10,
-      "name": "White",
-      "position": "DEF",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 198869,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-20T19:30:08.247780Z",
-      "points": 63,
-      "ppg": 5.3,
-      "goals": 0,
-      "assists": 5,
-      "cleanSheets": 5,
-      "bonus": 9,
-      "positionRank": 28
-    },
-    {
       "id": 539,
       "name": "O'Nien",
       "position": "DEF",
@@ -1693,6 +1671,28 @@
       "cleanSheets": 5,
       "bonus": 4,
       "positionRank": 30
+    },
+    {
+      "id": 10,
+      "name": "White",
+      "position": "DEF",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 198869,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-20T19:30:08.247780Z",
+      "points": 62,
+      "ppg": 5.2,
+      "goals": 0,
+      "assists": 5,
+      "cleanSheets": 5,
+      "bonus": 8,
+      "positionRank": 29
     },
     {
       "id": 502,
@@ -2465,6 +2465,28 @@
       "positionRank": 69
     },
     {
+      "id": 110,
+      "name": "Rushworth",
+      "position": "GKP",
+      "club": "Coventry City",
+      "clubShort": "COV",
+      "clubCode": 9,
+      "teamId": 7,
+      "photoCode": 472739,
+      "owner": "paddy",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 47,
+      "ppg": 2.5,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 2,
+      "bonus": 3,
+      "positionRank": 15
+    },
+    {
       "id": 64,
       "name": "Smith",
       "position": "DEF",
@@ -2573,28 +2595,6 @@
       "cleanSheets": 3,
       "bonus": 6,
       "positionRank": 74
-    },
-    {
-      "id": 110,
-      "name": "Rushworth",
-      "position": "GKP",
-      "club": "Coventry City",
-      "clubShort": "COV",
-      "clubCode": 9,
-      "teamId": 7,
-      "photoCode": 472739,
-      "owner": "paddy",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 46,
-      "ppg": 2.4,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 2,
-      "bonus": 2,
-      "positionRank": 15
     },
     {
       "id": 628,
@@ -3740,7 +3740,7 @@
       "assists": 0,
       "cleanSheets": 5,
       "bonus": 1,
-      "positionRank": 29
+      "positionRank": 28
     },
     {
       "id": 338,
@@ -15315,5 +15315,5 @@
     "bonus": 14,
     "positionRank": 1
   },
-  "generatedAt": "2027-01-02T15:26:12.858Z"
+  "generatedAt": "2027-01-02T15:27:20.590Z"
 }
