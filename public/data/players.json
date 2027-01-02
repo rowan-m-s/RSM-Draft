@@ -45,6 +45,28 @@
       "positionRank": 1
     },
     {
+      "id": 124,
+      "name": "Groß",
+      "position": "MID",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 60307,
+      "owner": "wood",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 117,
+      "ppg": 6.2,
+      "goals": 7,
+      "assists": 7,
+      "cleanSheets": 11,
+      "bonus": 16,
+      "positionRank": 1
+    },
+    {
       "id": 453,
       "name": "Barnes",
       "position": "MID",
@@ -65,28 +87,6 @@
       "cleanSheets": 4,
       "bonus": 14,
       "positionRank": 2
-    },
-    {
-      "id": 124,
-      "name": "Groß",
-      "position": "MID",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 60307,
-      "owner": "wood",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 115,
-      "ppg": 6.1,
-      "goals": 7,
-      "assists": 7,
-      "cleanSheets": 11,
-      "bonus": 14,
-      "positionRank": 1
     },
     {
       "id": 366,
@@ -155,28 +155,6 @@
       "positionRank": 2
     },
     {
-      "id": 127,
-      "name": "Gomez",
-      "position": "MID",
-      "club": "Brighton",
-      "clubShort": "BHA",
-      "clubCode": 36,
-      "teamId": 5,
-      "photoCode": 514254,
-      "owner": "wallis",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 103,
-      "ppg": 5.4,
-      "goals": 5,
-      "assists": 5,
-      "cleanSheets": 12,
-      "bonus": 6,
-      "positionRank": 5
-    },
-    {
       "id": 15,
       "name": "Ødegaard",
       "position": "MID",
@@ -219,6 +197,28 @@
       "cleanSheets": 2,
       "bonus": 13,
       "positionRank": 6
+    },
+    {
+      "id": 127,
+      "name": "Gomez",
+      "position": "MID",
+      "club": "Brighton",
+      "clubShort": "BHA",
+      "clubCode": 36,
+      "teamId": 5,
+      "photoCode": 514254,
+      "owner": "wallis",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 102,
+      "ppg": 5.4,
+      "goals": 5,
+      "assists": 5,
+      "cleanSheets": 12,
+      "bonus": 5,
+      "positionRank": 5
     },
     {
       "id": 109,
@@ -15315,5 +15315,5 @@
     "bonus": 14,
     "positionRank": 1
   },
-  "generatedAt": "2027-01-02T18:19:24.210Z"
+  "generatedAt": "2027-01-02T18:25:00.115Z"
 }
