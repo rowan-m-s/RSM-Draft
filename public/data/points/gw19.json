@@ -1469,7 +1469,7 @@
           {
             "stat": "defensive_contribution",
             "name": "Defensive Contribution",
-            "value": 12,
+            "value": 13,
             "points": 2
           }
         ]
@@ -1698,7 +1698,7 @@
           {
             "stat": "defensive_contribution",
             "name": "Defensive Contribution",
-            "value": 11,
+            "value": 12,
             "points": 2
           }
         ]
@@ -1773,7 +1773,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 88,
+            "value": 90,
             "points": 2
           },
           {
@@ -1797,7 +1797,7 @@
           {
             "stat": "defensive_contribution",
             "name": "Defensive Contribution",
-            "value": 13,
+            "value": 14,
             "points": 2
           }
         ]
@@ -1808,7 +1808,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 17,
+            "value": 19,
             "points": 1
           }
         ]
@@ -1823,7 +1823,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 88,
+            "value": 90,
             "points": 2
           }
         ]
@@ -1845,7 +1845,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 88,
+            "value": 90,
             "points": 2
           }
         ]
@@ -1856,7 +1856,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 88,
+            "value": 90,
             "points": 2
           },
           {
@@ -1868,12 +1868,18 @@
         ]
       },
       "542": {
-        "total": 2,
+        "total": 4,
         "components": [
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 88,
+            "value": 90,
+            "points": 2
+          },
+          {
+            "stat": "defensive_contribution",
+            "name": "Defensive Contribution",
+            "value": 13,
             "points": 2
           }
         ]
@@ -1888,7 +1894,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 88,
+            "value": 90,
             "points": 2
           }
         ]
@@ -1899,7 +1905,7 @@
           {
             "stat": "minutes",
             "name": "Minutes played",
-            "value": 88,
+            "value": 90,
             "points": 2
           },
           {
@@ -1924,5 +1930,5 @@
       }
     }
   },
-  "generatedAt": "2027-01-02T16:50:55.383Z"
+  "generatedAt": "2027-01-02T16:52:03.298Z"
 }
