@@ -3383,24 +3383,24 @@
       "confirmExpectedUtc": "2027-01-04T16:30:00.000Z",
       "revealFromUtc": "2027-01-04T00:00:00.000Z",
       "scores": {
-        "rushy": 9,
-        "kellett": 17,
+        "rushy": 10,
+        "kellett": 16,
         "wallis": 15,
-        "jls": 26,
+        "jls": 29,
         "paddy": 22,
         "bennett": 10,
         "wood": 26,
-        "rowan": 10,
-        "jason": 15,
-        "dj": 10,
-        "ollie": 12
+        "rowan": 9,
+        "jason": 14,
+        "dj": 9,
+        "ollie": 10
       },
       "kochKeys": [],
       "charged": 0,
       "topPerformerByManager": {
         "rushy": {
-          "playerName": "Eze",
-          "points": 2,
+          "playerName": "Wirtz",
+          "points": 3,
           "managerKey": "rushy"
         },
         "kellett": {
@@ -3415,7 +3415,7 @@
         },
         "jls": {
           "playerName": "Osorio",
-          "points": 8,
+          "points": 12,
           "managerKey": "jls"
         },
         "paddy": {
@@ -3434,8 +3434,8 @@
           "managerKey": "wood"
         },
         "rowan": {
-          "playerName": "Szoboszlai",
-          "points": 3,
+          "playerName": "Pickford",
+          "points": 2,
           "managerKey": "rowan"
         },
         "jason": {
@@ -3445,7 +3445,7 @@
         },
         "dj": {
           "playerName": "Thiago",
-          "points": 8,
+          "points": 7,
           "managerKey": "dj"
         },
         "ollie": {
@@ -3456,10 +3456,10 @@
       },
       "scapegoatByManager": {
         "rushy": {
-          "playerName": "Gyökeres",
-          "points": 1,
+          "playerName": "Van den Berg",
+          "points": 0,
           "managerKey": "rushy",
-          "element": 25
+          "element": 85
         },
         "kellett": {
           "playerName": "Boscagli",
@@ -3475,7 +3475,7 @@
         },
         "jls": {
           "playerName": "Ajer",
-          "points": 1,
+          "points": 0,
           "managerKey": "jls",
           "element": 87
         },
@@ -3504,10 +3504,10 @@
           "element": 628
         },
         "jason": {
-          "playerName": "Isidor",
-          "points": 1,
+          "playerName": "Kayode",
+          "points": 0,
           "managerKey": "jason",
-          "element": 553
+          "element": 88
         },
         "dj": {
           "playerName": "Mukiele",
@@ -4012,5 +4012,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2027-01-02T15:38:40.267Z"
+  "generatedAt": "2027-01-02T15:40:56.072Z"
 }
