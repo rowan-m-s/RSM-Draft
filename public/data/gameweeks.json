@@ -3383,24 +3383,24 @@
       "confirmExpectedUtc": "2027-01-04T16:30:00.000Z",
       "revealFromUtc": "2027-01-04T00:00:00.000Z",
       "scores": {
-        "rushy": 0,
-        "kellett": 8,
-        "wallis": 12,
+        "rushy": 2,
+        "kellett": 9,
+        "wallis": 13,
         "jls": 17,
-        "paddy": 17,
+        "paddy": 18,
         "bennett": 5,
-        "wood": 23,
+        "wood": 24,
         "rowan": 3,
-        "jason": 8,
+        "jason": 9,
         "dj": 0,
-        "ollie": 7
+        "ollie": 8
       },
       "kochKeys": [],
       "charged": 0,
       "topPerformerByManager": {
         "rushy": {
-          "playerName": "Tzolakis",
-          "points": 0,
+          "playerName": "Eze",
+          "points": 1,
           "managerKey": "rushy"
         },
         "kellett": {
@@ -3455,7 +3455,12 @@
         }
       },
       "scapegoatByManager": {
-        "rushy": null,
+        "rushy": {
+          "playerName": "Eze",
+          "points": 1,
+          "managerKey": "rushy",
+          "element": 14
+        },
         "kellett": {
           "playerName": "Boscagli",
           "points": 1,
@@ -3487,10 +3492,10 @@
           "element": 229
         },
         "wood": {
-          "playerName": "B.Fernandes",
-          "points": 2,
+          "playerName": "Konsa",
+          "points": 1,
           "managerKey": "wood",
-          "element": 426
+          "element": 31
         },
         "rowan": {
           "playerName": "Barry",
@@ -3499,10 +3504,10 @@
           "element": 249
         },
         "jason": {
-          "playerName": "Kostoulas",
-          "points": 2,
+          "playerName": "Ødegaard",
+          "points": 1,
           "managerKey": "jason",
-          "element": 138
+          "element": 15
         },
         "dj": null,
         "ollie": {
@@ -3519,7 +3524,7 @@
         "jls": null,
         "paddy": null,
         "bennett": null,
-        "wood": 141746,
+        "wood": null,
         "rowan": null,
         "jason": null,
         "dj": null,
@@ -4002,5 +4007,5 @@
       "kochGraphicByManager": {}
     }
   ],
-  "generatedAt": "2027-01-02T14:18:27.369Z"
+  "generatedAt": "2027-01-02T15:02:00.652Z"
 }
