@@ -174,6 +174,28 @@
       "assists": 5,
       "cleanSheets": 12,
       "bonus": 6,
+      "positionRank": 5
+    },
+    {
+      "id": 15,
+      "name": "Ødegaard",
+      "position": "MID",
+      "club": "Arsenal",
+      "clubShort": "ARS",
+      "clubCode": 3,
+      "teamId": 1,
+      "photoCode": 184029,
+      "owner": "jason",
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 103,
+      "ppg": 5.4,
+      "goals": 7,
+      "assists": 2,
+      "cleanSheets": 8,
+      "bonus": 18,
       "positionRank": 4
     },
     {
@@ -196,7 +218,7 @@
       "assists": 5,
       "cleanSheets": 2,
       "bonus": 13,
-      "positionRank": 5
+      "positionRank": 6
     },
     {
       "id": 109,
@@ -219,28 +241,6 @@
       "cleanSheets": 11,
       "bonus": 12,
       "positionRank": 1
-    },
-    {
-      "id": 15,
-      "name": "Ødegaard",
-      "position": "MID",
-      "club": "Arsenal",
-      "clubShort": "ARS",
-      "clubCode": 3,
-      "teamId": 1,
-      "photoCode": 184029,
-      "owner": "jason",
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 98,
-      "ppg": 5.2,
-      "goals": 6,
-      "assists": 2,
-      "cleanSheets": 8,
-      "bonus": 18,
-      "positionRank": 6
     },
     {
       "id": 40,
@@ -1585,28 +1585,6 @@
       "positionRank": 29
     },
     {
-      "id": 472,
-      "name": "Murillo",
-      "position": "DEF",
-      "club": "Nott'm Forest",
-      "clubShort": "NFO",
-      "clubCode": 17,
-      "teamId": 18,
-      "photoCode": 575476,
-      "owner": "dj",
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-13T16:00:05.631403Z",
-      "points": 64,
-      "ppg": 3.6,
-      "goals": 0,
-      "assists": 1,
-      "cleanSheets": 3,
-      "bonus": 4,
-      "positionRank": 31
-    },
-    {
       "id": 94,
       "name": "Schade",
       "position": "MID",
@@ -1692,6 +1670,28 @@
       "assists": 4,
       "cleanSheets": 1,
       "bonus": 9,
+      "positionRank": 31
+    },
+    {
+      "id": 472,
+      "name": "Murillo",
+      "position": "DEF",
+      "club": "Nott'm Forest",
+      "clubShort": "NFO",
+      "clubCode": 17,
+      "teamId": 18,
+      "photoCode": 575476,
+      "owner": "dj",
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-13T16:00:05.631403Z",
+      "points": 63,
+      "ppg": 3.5,
+      "goals": 0,
+      "assists": 1,
+      "cleanSheets": 3,
+      "bonus": 3,
       "positionRank": 31
     },
     {
@@ -2352,7 +2352,7 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 46
+      "positionRank": 45
     },
     {
       "id": 271,
@@ -4205,28 +4205,6 @@
       "positionRank": 42
     },
     {
-      "id": 304,
-      "name": "O'Shea",
-      "position": "DEF",
-      "club": "Ipswich Town",
-      "clubShort": "IPS",
-      "clubCode": 40,
-      "teamId": 12,
-      "photoCode": 216616,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 51,
-      "ppg": 2.7,
-      "goals": 1,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 3,
-      "positionRank": 44
-    },
-    {
       "id": 536,
       "name": "Reinildo",
       "position": "DEF",
@@ -4246,7 +4224,7 @@
       "assists": 0,
       "cleanSheets": 6,
       "bonus": 0,
-      "positionRank": 45
+      "positionRank": 44
     },
     {
       "id": 345,
@@ -4293,14 +4271,14 @@
       "positionRank": 64
     },
     {
-      "id": 556,
-      "name": "M.Sangaré",
-      "position": "MID",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 513545,
+      "id": 304,
+      "name": "O'Shea",
+      "position": "DEF",
+      "club": "Ipswich Town",
+      "clubShort": "IPS",
+      "clubCode": 40,
+      "teamId": 12,
+      "photoCode": 216616,
       "owner": null,
       "status": "a",
       "chanceOfPlaying": null,
@@ -4308,11 +4286,11 @@
       "newsAdded": null,
       "points": 50,
       "ppg": 2.6,
-      "goals": 0,
-      "assists": 2,
-      "cleanSheets": 4,
+      "goals": 1,
+      "assists": 0,
+      "cleanSheets": 1,
       "bonus": 3,
-      "positionRank": 66
+      "positionRank": 46
     },
     {
       "id": 460,
@@ -4359,28 +4337,6 @@
       "positionRank": 67
     },
     {
-      "id": 305,
-      "name": "Davis",
-      "position": "DEF",
-      "club": "Ipswich Town",
-      "clubShort": "IPS",
-      "clubCode": 40,
-      "teamId": 12,
-      "photoCode": 455084,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-12-20T15:00:06.505920Z",
-      "points": 49,
-      "ppg": 2.6,
-      "goals": 3,
-      "assists": 2,
-      "cleanSheets": 1,
-      "bonus": 1,
-      "positionRank": 49
-    },
-    {
       "id": 282,
       "name": "Giles",
       "position": "DEF",
@@ -4403,6 +4359,28 @@
       "positionRank": 48
     },
     {
+      "id": 556,
+      "name": "M.Sangaré",
+      "position": "MID",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 513545,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 49,
+      "ppg": 2.6,
+      "goals": 0,
+      "assists": 2,
+      "cleanSheets": 4,
+      "bonus": 3,
+      "positionRank": 66
+    },
+    {
       "id": 61,
       "name": "Truffert",
       "position": "DEF",
@@ -4423,6 +4401,28 @@
       "cleanSheets": 5,
       "bonus": 3,
       "positionRank": 47
+    },
+    {
+      "id": 305,
+      "name": "Davis",
+      "position": "DEF",
+      "club": "Ipswich Town",
+      "clubShort": "IPS",
+      "clubCode": 40,
+      "teamId": 12,
+      "photoCode": 455084,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-12-20T15:00:06.505920Z",
+      "points": 48,
+      "ppg": 2.5,
+      "goals": 3,
+      "assists": 2,
+      "cleanSheets": 1,
+      "bonus": 1,
+      "positionRank": 50
     },
     {
       "id": 592,
@@ -4466,7 +4466,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 50
+      "positionRank": 49
     },
     {
       "id": 265,
@@ -5126,28 +5126,6 @@
       "assists": 0,
       "cleanSheets": 3,
       "bonus": 0,
-      "positionRank": 69
-    },
-    {
-      "id": 259,
-      "name": "Diop",
-      "position": "DEF",
-      "club": "Ipswich Town",
-      "clubShort": "IPS",
-      "clubCode": 40,
-      "teamId": 12,
-      "photoCode": 219924,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 39,
-      "ppg": 2.1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 0,
       "positionRank": 68
     },
     {
@@ -5171,6 +5149,28 @@
       "cleanSheets": 1,
       "bonus": 3,
       "positionRank": 67
+    },
+    {
+      "id": 259,
+      "name": "Diop",
+      "position": "DEF",
+      "club": "Ipswich Town",
+      "clubShort": "IPS",
+      "clubCode": 40,
+      "teamId": 12,
+      "photoCode": 219924,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 38,
+      "ppg": 2,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 0,
+      "positionRank": 70
     },
     {
       "id": 54,
@@ -5236,7 +5236,7 @@
       "assists": 1,
       "cleanSheets": 2,
       "bonus": 1,
-      "positionRank": 70
+      "positionRank": 69
     },
     {
       "id": 232,
@@ -5281,28 +5281,6 @@
       "cleanSheets": 0,
       "bonus": 2,
       "positionRank": 101
-    },
-    {
-      "id": 300,
-      "name": "Walton",
-      "position": "GKP",
-      "club": "Ipswich Town",
-      "clubShort": "IPS",
-      "clubCode": 40,
-      "teamId": 12,
-      "photoCode": 108813,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 36,
-      "ppg": 2.4,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 1,
-      "positionRank": 19
     },
     {
       "id": 614,
@@ -5391,6 +5369,28 @@
       "cleanSheets": 2,
       "bonus": 0,
       "positionRank": 77
+    },
+    {
+      "id": 300,
+      "name": "Walton",
+      "position": "GKP",
+      "club": "Ipswich Town",
+      "clubShort": "IPS",
+      "clubCode": 40,
+      "teamId": 12,
+      "photoCode": 108813,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 35,
+      "ppg": 2.3,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 1,
+      "positionRank": 19
     },
     {
       "id": 119,
@@ -7307,28 +7307,6 @@
       "positionRank": 37
     },
     {
-      "id": 532,
-      "name": "Ballard",
-      "position": "DEF",
-      "club": "Sunderland",
-      "clubShort": "SUN",
-      "clubCode": 56,
-      "teamId": 20,
-      "photoCode": 223827,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 100,
-      "news": null,
-      "newsAdded": "2026-09-25T21:30:10.370384Z",
-      "points": 17,
-      "ppg": 2.1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 1,
-      "bonus": 0,
-      "positionRank": 112
-    },
-    {
       "id": 340,
       "name": "Gelhardt",
       "position": "MID",
@@ -7414,7 +7392,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 113
+      "positionRank": 112
     },
     {
       "id": 582,
@@ -7505,6 +7483,28 @@
       "positionRank": 39
     },
     {
+      "id": 532,
+      "name": "Ballard",
+      "position": "DEF",
+      "club": "Sunderland",
+      "clubShort": "SUN",
+      "clubCode": 56,
+      "teamId": 20,
+      "photoCode": 223827,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 100,
+      "news": null,
+      "newsAdded": "2026-09-25T21:30:10.370384Z",
+      "points": 16,
+      "ppg": 2,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 1,
+      "bonus": 0,
+      "positionRank": 114
+    },
+    {
       "id": 634,
       "name": "Chilwell",
       "position": "DEF",
@@ -7546,7 +7546,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 114
+      "positionRank": 113
     },
     {
       "id": 104,
@@ -7591,6 +7591,28 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 166
+    },
+    {
+      "id": 620,
+      "name": "Diouf",
+      "position": "DEF",
+      "club": "Brentford",
+      "clubShort": "BRE",
+      "clubCode": 94,
+      "teamId": 4,
+      "photoCode": 613804,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 15,
+      "ppg": 1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 117
     },
     {
       "id": 318,
@@ -7659,28 +7681,6 @@
       "positionRank": 168
     },
     {
-      "id": 620,
-      "name": "Diouf",
-      "position": "DEF",
-      "club": "Brentford",
-      "clubShort": "BRE",
-      "clubCode": 94,
-      "teamId": 4,
-      "photoCode": 613804,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 14,
-      "ppg": 1,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 120
-    },
-    {
       "id": 450,
       "name": "Livramento",
       "position": "DEF",
@@ -7700,7 +7700,7 @@
       "assists": 1,
       "cleanSheets": 1,
       "bonus": 1,
-      "positionRank": 119
+      "positionRank": 120
     },
     {
       "id": 207,
@@ -7722,7 +7722,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 117
+      "positionRank": 118
     },
     {
       "id": 269,
@@ -7744,7 +7744,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 118
+      "positionRank": 119
     },
     {
       "id": 462,
@@ -7857,28 +7857,6 @@
       "positionRank": 171
     },
     {
-      "id": 306,
-      "name": "Greaves",
-      "position": "DEF",
-      "club": "Ipswich Town",
-      "clubShort": "IPS",
-      "clubCode": 40,
-      "teamId": 12,
-      "photoCode": 449429,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": null,
-      "news": null,
-      "newsAdded": null,
-      "points": 13,
-      "ppg": 1.2,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 122
-    },
-    {
       "id": 81,
       "name": "Rodríguez",
       "position": "FWD",
@@ -7920,7 +7898,7 @@
       "assists": 0,
       "cleanSheets": 1,
       "bonus": 0,
-      "positionRank": 123
+      "positionRank": 122
     },
     {
       "id": 195,
@@ -8033,6 +8011,28 @@
       "positionRank": 174
     },
     {
+      "id": 306,
+      "name": "Greaves",
+      "position": "DEF",
+      "club": "Ipswich Town",
+      "clubShort": "IPS",
+      "clubCode": 40,
+      "teamId": 12,
+      "photoCode": 449429,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": null,
+      "news": null,
+      "newsAdded": null,
+      "points": 12,
+      "ppg": 1.1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 124
+    },
+    {
       "id": 263,
       "name": "Kevin",
       "position": "MID",
@@ -8118,7 +8118,7 @@
       "assists": 0,
       "cleanSheets": 2,
       "bonus": 0,
-      "positionRank": 124
+      "positionRank": 123
     },
     {
       "id": 164,
@@ -9988,7 +9988,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 227
+      "positionRank": 228
     },
     {
       "id": 35,
@@ -10098,7 +10098,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 225
+      "positionRank": 226
     },
     {
       "id": 158,
@@ -10121,6 +10121,28 @@
       "cleanSheets": 0,
       "bonus": 0,
       "positionRank": 222
+    },
+    {
+      "id": 297,
+      "name": "Gyabi",
+      "position": "MID",
+      "club": "Hull City",
+      "clubShort": "HUL",
+      "clubCode": 88,
+      "teamId": 11,
+      "photoCode": 470294,
+      "owner": null,
+      "status": "a",
+      "chanceOfPlaying": 75,
+      "news": null,
+      "newsAdded": "2026-08-04T18:30:11.027155Z",
+      "points": 1,
+      "ppg": 1,
+      "goals": 0,
+      "assists": 0,
+      "cleanSheets": 0,
+      "bonus": 0,
+      "positionRank": 224
     },
     {
       "id": 89,
@@ -10274,7 +10296,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 224
+      "positionRank": 225
     },
     {
       "id": 612,
@@ -10318,7 +10340,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 226
+      "positionRank": 227
     },
     {
       "id": 662,
@@ -10340,7 +10362,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 229
+      "positionRank": 230
     },
     {
       "id": 21,
@@ -10384,7 +10406,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 228
+      "positionRank": 229
     },
     {
       "id": 270,
@@ -10626,7 +10648,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 261
+      "positionRank": 262
     },
     {
       "id": 322,
@@ -10714,7 +10736,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 249
+      "positionRank": 250
     },
     {
       "id": 558,
@@ -10824,7 +10846,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 234
+      "positionRank": 235
     },
     {
       "id": 376,
@@ -11132,7 +11154,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 248
+      "positionRank": 249
     },
     {
       "id": 333,
@@ -11242,7 +11264,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 241
+      "positionRank": 242
     },
     {
       "id": 311,
@@ -11286,7 +11308,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 237
+      "positionRank": 238
     },
     {
       "id": 299,
@@ -11660,7 +11682,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 245
+      "positionRank": 246
     },
     {
       "id": 382,
@@ -11726,7 +11748,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 239
+      "positionRank": 240
     },
     {
       "id": 355,
@@ -11836,7 +11858,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 250
+      "positionRank": 251
     },
     {
       "id": 615,
@@ -11902,7 +11924,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 253
+      "positionRank": 254
     },
     {
       "id": 171,
@@ -11946,7 +11968,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 256
+      "positionRank": 257
     },
     {
       "id": 221,
@@ -11968,7 +11990,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 255
+      "positionRank": 256
     },
     {
       "id": 497,
@@ -12012,7 +12034,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 246
+      "positionRank": 247
     },
     {
       "id": 407,
@@ -12166,7 +12188,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 251
+      "positionRank": 252
     },
     {
       "id": 23,
@@ -12188,7 +12210,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 232
+      "positionRank": 233
     },
     {
       "id": 139,
@@ -12433,28 +12455,6 @@
       "positionRank": 75
     },
     {
-      "id": 297,
-      "name": "Gyabi",
-      "position": "MID",
-      "club": "Hull City",
-      "clubShort": "HUL",
-      "clubCode": 88,
-      "teamId": 11,
-      "photoCode": 470294,
-      "owner": null,
-      "status": "a",
-      "chanceOfPlaying": 75,
-      "news": null,
-      "newsAdded": "2026-08-04T18:30:11.027155Z",
-      "points": 0,
-      "ppg": 0,
-      "goals": 0,
-      "assists": 0,
-      "cleanSheets": 0,
-      "bonus": 0,
-      "positionRank": 262
-    },
-    {
       "id": 342,
       "name": "Harrison",
       "position": "MID",
@@ -12562,7 +12562,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 242
+      "positionRank": 243
     },
     {
       "id": 278,
@@ -12694,7 +12694,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 236
+      "positionRank": 237
     },
     {
       "id": 65,
@@ -12760,7 +12760,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 254
+      "positionRank": 255
     },
     {
       "id": 283,
@@ -12980,7 +12980,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 259
+      "positionRank": 260
     },
     {
       "id": 694,
@@ -13222,7 +13222,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 252
+      "positionRank": 253
     },
     {
       "id": 150,
@@ -13332,7 +13332,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 230
+      "positionRank": 231
     },
     {
       "id": 540,
@@ -13376,7 +13376,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 257
+      "positionRank": 258
     },
     {
       "id": 349,
@@ -13552,7 +13552,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 238
+      "positionRank": 239
     },
     {
       "id": 659,
@@ -13662,7 +13662,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 240
+      "positionRank": 241
     },
     {
       "id": 410,
@@ -13838,7 +13838,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 233
+      "positionRank": 234
     },
     {
       "id": 22,
@@ -13860,7 +13860,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 231
+      "positionRank": 232
     },
     {
       "id": 476,
@@ -13992,7 +13992,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 258
+      "positionRank": 259
     },
     {
       "id": 48,
@@ -14014,7 +14014,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 235
+      "positionRank": 236
     },
     {
       "id": 134,
@@ -14036,7 +14036,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 244
+      "positionRank": 245
     },
     {
       "id": 518,
@@ -14674,7 +14674,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 247
+      "positionRank": 248
     },
     {
       "id": 205,
@@ -15048,7 +15048,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 243
+      "positionRank": 244
     },
     {
       "id": 690,
@@ -15268,7 +15268,7 @@
       "assists": 0,
       "cleanSheets": 0,
       "bonus": 0,
-      "positionRank": 260
+      "positionRank": 261
     },
     {
       "id": 627,
@@ -15315,5 +15315,5 @@
     "bonus": 14,
     "positionRank": 1
   },
-  "generatedAt": "2027-01-02T16:41:49.960Z"
+  "generatedAt": "2027-01-02T16:42:58.190Z"
 }
